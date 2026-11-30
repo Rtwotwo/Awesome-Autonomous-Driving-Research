@@ -2,7 +2,7 @@
 
 <p align="center"><strong>A research map for autonomous driving.</strong><br><sub>Explore papers, implementations, datasets, and evaluation benchmarks.</sub></p>
 
-<p align="center"><strong>497</strong> papers &nbsp;·&nbsp; <strong>46</strong> datasets &nbsp;·&nbsp; <strong>8</strong> benchmarks<br><sub>Updated 2026-11-30 · Verified paper &amp; author links</sub></p>
+<p align="center"><strong>496</strong> papers &nbsp;·&nbsp; <strong>46</strong> datasets &nbsp;·&nbsp; <strong>8</strong> benchmarks<br><sub>Updated 2026-11-30 · Verified paper &amp; author links</sub></p>
 
 <p align="center"><a href="#industry-research-news">News</a> &nbsp;/&nbsp; <a href="#papers">Papers</a> &nbsp;/&nbsp; <a href="#public-datasets">Datasets</a> &nbsp;/&nbsp; <a href="#public-evaluation-benchmarks">Benchmarks</a> &nbsp;/&nbsp; <a href="#leaderboard">Leaderboard</a> &nbsp;/&nbsp; <a href="CONTRIBUTING.md">Contribute</a></p>
 
@@ -13,7 +13,7 @@
 ## Industry Research News
 
 <details open>
-<summary><strong>Company research</strong> · 20 reports · 1 series paper · 1 project preview</summary>
+<summary><strong>Company research</strong> · 19 reports · 1 series paper · 1 project preview</summary>
 
 **On our radar** · Xiaomi · XPeng · NIO · Momenta · Horizon Robotics · ByteDance · Alibaba · Li Auto · Zhuoyu Technology (ZYT) · NVIDIA · Tesla · Motional
 
@@ -24,7 +24,6 @@
 | 2026-11-26<br><sub>Report release</sub> | **Horizon Robotics** | [**EponaX**](#driving-world-models)<br><sub>Surround-view world-action training and onboard trajectory planning tested on public roads.</sub> | <a href="https://garlicba.github.io/EponaX/paper/EponaX_Tech_Report.pdf" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a>&nbsp;<a href="https://garlicba.github.io/EponaX/" title="Official project page"><img src="assets/icons/project.svg" alt="Official project page" width="28" height="24"></a> |
 | 2026-11-24<br><sub>Announcement</sub> | **XPeng** | **WorldGPT**<br><sub>Project preview · Report pending · Cross-embodiment world-action model with driving evaluation and demonstrations.</sub> | <a href="https://worldgpt-1.github.io/" title="Official project preview"><img src="assets/icons/project.svg" alt="Official project preview" width="28" height="24"></a> |
 | 2026-11-19 | **XPeng** | [**TuringPAI**](#vision-language-action-models)<br><sub>Draft report: a compact vision-language foundation for onboard driving.</sub> | <a href="https://arxiv.org/abs/2611.25474" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
-| 2026-11-19<br><sub>Report release</sub> | **Motional** | [**Motional Safety Framework**](#perception--other-driving-research)<br><sub>Safety white paper covering system redundancy, fault response, and staged simulation, closed-course, and on-road validation.</sub> | <a href="https://motional.com/sites/default/files/2026-11/motionals_safety_framework_for_commercial_driverless_operations.pdf" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a>&nbsp;<a href="https://motional.com/news/safety-built-motionals-safety-framework-driverless-operation" title="Official project page"><img src="assets/icons/project.svg" alt="Official project page" width="28" height="24"></a> |
 | 2026-11-08 | **Xiaomi** | [**DriveFoundry**](#vision-language-action-models)<br><sub>Draft report: co-evolving driving data and Xiaomi-Drive-o1 with adaptive reasoning.</sub> | <a href="https://arxiv.org/abs/2611.11532" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a>&nbsp;<a href="https://github.com/Xiaomi-EV/Xiaomi-Drive-o1" title="GitHub — code pending"><img src="assets/icons/github-pending.svg" alt="GitHub — code pending" width="28" height="24"></a>&nbsp;<a href="https://xiaomi-ev.github.io/Xiaomi-Drive-o1/" title="Official project page"><img src="assets/icons/project.svg" alt="Official project page" width="28" height="24"></a> |
 | 2026-11-05 | **NVIDIA** | [**VFlash**](#vision-language-action-models)<br><sub>Parallel decoding produces structured visual plans that condition driving policies on NAVSIM and Waymo E2E.</sub> | <a href="https://arxiv.org/abs/2611.08449" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a>&nbsp;<a href="https://github.com/NVlabs/Eagle" title="GitHub — partial code release"><img src="assets/icons/github-partial.svg" alt="GitHub — partial code release" width="28" height="24"></a>&nbsp;<a href="https://research.nvidia.com/labs/lpr/vflash/" title="Official project page"><img src="assets/icons/project.svg" alt="Official project page" width="28" height="24"></a> |
 | 2026-11-04 | **NVIDIA** | [**Cosmos Interactive World Simulation**](#driving-world-models)<br><sub>Streaming simulation produces synchronized camera views and LiDAR for driving environments.</sub> | <a href="https://arxiv.org/abs/2611.06627" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a>&nbsp;<a href="https://github.com/NVIDIA/cosmos-framework" title="GitHub — code released"><img src="assets/icons/github.svg" alt="GitHub — code released" width="28" height="24"></a>&nbsp;<a href="https://research.nvidia.com/labs/cosmos-lab/cosmos-simulation/" title="Official project page"><img src="assets/icons/project.svg" alt="Official project page" width="28" height="24"></a> |
@@ -52,7 +51,7 @@
 
 | [**E2E**](#end-to-end-autonomous-driving) | [**VLA**](#vision-language-action-models) | [**World Models**](#driving-world-models) | [**RSI**](#recursive-self-improvement-for-autonomous-driving) | [**Perception**](#perception--other-driving-research) |
 |:---:|:---:|:---:|:---:|:---:|
-| 123 papers | 141 papers | 140 papers | 39 papers | 54 papers |
+| 123 papers | 141 papers | 140 papers | 39 papers | 53 papers |
 
 <details>
 <summary><strong>Resource Guide</strong> · Datasets, evaluation protocols, and tools</summary>
@@ -632,10 +631,10 @@ _39 papers; 17 with a verified public code link._
 
 ### Perception & Other Driving Research
 
-_54 papers; 16 with a verified public code link._
+_53 papers; 16 with a verified public code link._
 
 <details open>
-<summary><strong>2026</strong> · 24 papers</summary>
+<summary><strong>2026</strong> · 23 papers</summary>
 
 | **Method / Paper** | **Venue** | **Focus** | **Datasets** | **Links** |
 |---|---|---|---|:---:|
@@ -648,7 +647,6 @@ _54 papers; 16 with a verified public code link._
 | **RSLaA**<br><sub>RSLaA: Self-Reconfiguring Roadside LiDARs as Agents for 3D Traffic Perception</sub> | arXiv 2026 | <sub>Roadside LiDAR · Adaptive Sensing</sub> | KITTI-360, WHU-Urban3D | <a href="https://arxiv.org/abs/2611.29294" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a>&nbsp;<a href="https://github.com/yangma93/RSLaA" title="GitHub — code released"><img src="assets/icons/github.svg" alt="GitHub — code released" width="28" height="24"></a> |
 | **ProMo-CoOp**<br><sub>Data-Driven Trajectory Prediction via Probabilistic Modes and Constrained Optimization</sub> | arXiv 2026 | <sub>Motion Prediction · Constrained Optimization</sub> | CARLA trajectory dataset | <a href="https://arxiv.org/abs/2611.28720" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
 | **Mechanism Parity**<br><sub>Mechanism Parity for Simulation-Based Validation of Autonomous-Driving Perception</sub> | arXiv 2026 | <sub>Simulation Validation · Perception Diagnostics</sub> | KITTI, Virtual KITTI 2 | <a href="https://arxiv.org/abs/2611.27447" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
-| **Motional Safety Framework**<br><sub>Motional’s Safety Framework for Commercial Driverless Operations</sub> | Technical Report 2026 | <sub>System Safety · Validation · Driverless Operations</sub> | Euro NCAP collision avoidance scenarios | <a href="https://motional.com/sites/default/files/2026-11/motionals_safety_framework_for_commercial_driverless_operations.pdf" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a>&nbsp;<a href="https://motional.com/news/safety-built-motionals-safety-framework-driverless-operation" title="Official project page"><img src="assets/icons/project.svg" alt="Official project page" width="28" height="24"></a> |
 | **Robust Trajectory Prediction Under Sensing and V2X Noise**<br><sub>Robust Trajectory Prediction Under Sensing and V2X Noise: Evaluation and Mitigation Strategies</sub> | arXiv 2026 | <sub>Trajectory Prediction · V2X Noise · Robustness</sub> | Argoverse 2 Motion Forecasting, Noise-Augmented Argoverse 2 | <a href="https://arxiv.org/abs/2611.28128" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a>&nbsp;<a href="https://github.com/Networked-Systems-Lab-UMH/noise-augmented-av2" title="GitHub — project repository; no verified implementation"><img src="assets/icons/github.svg" alt="GitHub — project repository; no verified implementation" width="28" height="24"></a> |
 | **Old-School Planners**<br><sub>Old-School Planners Drive (Sometimes) Better Than Learned Ones</sub> | arXiv 2026 | <sub>Classical Planning · Controlled Comparison · Closed-Loop Evaluation</sub> | nuScenes, nuPlan, HUGSIM | <a href="https://arxiv.org/abs/2611.25138" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
 | **Attention Is Not Relevance**<br><sub>Attention Is Not Relevance: Challenging the Causality of Attention in Autonomous Driving</sub> | arXiv 2026 | <sub>Interpretability · Counterfactual Analysis · Object Relevance</sub> |  | <a href="https://arxiv.org/abs/2611.24051" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |

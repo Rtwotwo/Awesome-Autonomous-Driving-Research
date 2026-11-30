@@ -1776,6 +1776,20 @@
           ]
         }
       ]
+    },
+    {
+      "checkedAt": "2026-11-30",
+      "catalogBefore": 497,
+      "catalogAfter": 496,
+      "removedPapers": [
+        {
+          "id": "motional-safety-framework-2026",
+          "title": "Motional’s Safety Framework for Commercial Driverless Operations",
+          "paper": "https://motional.com/sites/default/files/2026-11/motionals_safety_framework_for_commercial_driverless_operations.pdf",
+          "reason": "User requested removal of technical white papers. This corporate safety and operations white paper has been removed from both News and the paper catalog."
+        }
+      ],
+      "scope": "User-directed removal following the daily update. Earlier discovery history is retained for traceability."
     }
   ]
 }

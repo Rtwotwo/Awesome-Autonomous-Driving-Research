@@ -1,6 +1,6 @@
 {
   "checkedAt": "2026-11-30",
-  "policy": "Company-team autonomous-driving technical reports selected from the five-track catalog. Require primary evidence of an official team report or company release; affiliations alone, individual/intern-led projects, sponsorships and backbone usage do not qualify. Do not infer internship or employment status. Dates are first arXiv submission dates, not media dates or revisions. Reuse catalog resource links and release status. Non-arXiv team reports use verified official release dates. Explicitly approved previews use company announcement dates and stay outside the paper catalog until a report is available. Documented series papers within the News window have separate rows with a series label.",
+  "policy": "Company-team autonomous-driving technical reports selected from the five-track catalog. Require primary evidence of an official team report or company release; affiliations alone, individual/intern-led projects, sponsorships and backbone usage do not qualify. Do not infer internship or employment status. Dates are first arXiv submission dates, not media dates or revisions. Reuse catalog resource links and release status. Non-arXiv team reports use verified official release dates. Explicitly approved previews use company announcement dates and stay outside the paper catalog until a report is available. Documented series papers within the News window have separate rows with a series label. Corporate safety, compliance, and operations white papers are excluded from both News and the paper catalog. Research papers and research technical reports remain eligible under the criteria above.",
   "watchlist": [
     "Xiaomi",
     "XPeng",
@@ -68,32 +68,6 @@
           "company": "Horizon Robotics",
           "url": "https://garlicba.github.io/EponaX/paper/EponaX_Tech_Report.pdf",
           "note": "The PDF is signed Horizon Robotics World Model Team. The author project commit dated November 26 publishes and links the PDF."
-        }
-      ]
-    },
-    {
-      "paperId": "motional-safety-framework-2026",
-      "date": "2026-11-19",
-      "dateType": "official-report-release",
-      "companies": [
-        "Motional"
-      ],
-      "highlight": "Safety white paper covering system redundancy, fault response, and staged simulation, closed-course, and on-road validation.",
-      "checkedAt": "2026-11-30",
-      "dateSource": "https://motional.com/news/safety-built-motionals-safety-framework-driverless-operation",
-      "affiliationEvidence": [
-        {
-          "company": "Motional",
-          "url": "https://motional.com/sites/default/files/2026-11/motionals_safety_framework_for_commercial_driverless_operations.pdf",
-          "note": "The report is titled and branded by Motional and hosted on its official corporate domain."
-        }
-      ],
-      "publicationType": "company-technical-report",
-      "reportEvidence": [
-        {
-          "company": "Motional",
-          "url": "https://motional.com/news/safety-built-motionals-safety-framework-driverless-operation",
-          "note": "Motional’s dated November 19, 2026 official announcement links its full driverless safety white paper."
         }
       ]
     },
@@ -692,6 +666,35 @@
       ],
       "reviewedAt": "2026-11-25",
       "exclusionReason": "Company affiliation was verified, but the reviewed sources do not establish an official company-team technical report. Retained in the main paper catalog; no inference about author internship status."
+    },
+    {
+      "paperId": "motional-safety-framework-2026",
+      "date": "2026-11-19",
+      "dateType": "official-report-release",
+      "companies": [
+        "Motional"
+      ],
+      "highlight": "Safety white paper covering system redundancy, fault response, and staged simulation, closed-course, and on-road validation.",
+      "checkedAt": "2026-11-30",
+      "dateSource": "https://motional.com/news/safety-built-motionals-safety-framework-driverless-operation",
+      "affiliationEvidence": [
+        {
+          "company": "Motional",
+          "url": "https://motional.com/sites/default/files/2026-11/motionals_safety_framework_for_commercial_driverless_operations.pdf",
+          "note": "The report is titled and branded by Motional and hosted on its official corporate domain."
+        }
+      ],
+      "publicationType": "company-technical-report",
+      "reportEvidence": [
+        {
+          "company": "Motional",
+          "url": "https://motional.com/news/safety-built-motionals-safety-framework-driverless-operation",
+          "note": "Motional’s dated November 19, 2026 official announcement links its full driverless safety white paper."
+        }
+      ],
+      "reviewedAt": "2026-11-30",
+      "exclusionReason": "User requested removal of technical white papers. This corporate safety and operations white paper has been removed from both News and the paper catalog.",
+      "removedFromCatalog": true
     }
   ],
   "coverageStart": "2026-01-01",

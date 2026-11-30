@@ -16291,40 +16291,6 @@
     "citationURL": null
   },
   {
-    "id": "motional-safety-framework-2026",
-    "name": "Motional Safety Framework",
-    "title": "Motional’s Safety Framework for Commercial Driverless Operations",
-    "track": "perception-other",
-    "year": 2026,
-    "published": "2026-11",
-    "venue": "Technical Report 2026",
-    "tags": [
-      "System Safety",
-      "Validation",
-      "Driverless Operations"
-    ],
-    "datasets": [
-      "Euro NCAP collision avoidance scenarios"
-    ],
-    "paper": "https://motional.com/sites/default/files/2026-11/motionals_safety_framework_for_commercial_driverless_operations.pdf",
-    "project": "https://motional.com/news/safety-built-motionals-safety-framework-driverless-operation",
-    "openSource": false,
-    "codeStatus": "not-found",
-    "codeNote": "The official publication provides a safety white paper. No author implementation repository was linked.",
-    "stars": null,
-    "summary": "Documents Motional’s system safety architecture and staged validation methodology for driverless operations. Covers fault responses, simulation, closed-course testing, and public-road evaluation.",
-    "codeCheckedAt": "2026-11-30",
-    "githubRepo": null,
-    "githubRepoRole": null,
-    "githubStarsCheckedAt": null,
-    "citationCount": null,
-    "citationSource": "OpenAlex",
-    "citationStatus": "unavailable",
-    "citationCheckedAt": "2026-11-30",
-    "citationURL": null,
-    "releasedAt": "2026-11-19"
-  },
-  {
     "id": "2611-28128",
     "name": "Robust Trajectory Prediction Under Sensing and V2X Noise",
     "title": "Robust Trajectory Prediction Under Sensing and V2X Noise: Evaluation and Mitigation Strategies",

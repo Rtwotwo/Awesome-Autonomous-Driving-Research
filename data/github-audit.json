@@ -12407,22 +12407,6 @@
       ],
       "searches": []
     },
-    "motional-safety-framework-2026": {
-      "checkedAt": "2026-11-30",
-      "codeStatus": "not-found",
-      "codeScope": null,
-      "repository": null,
-      "repositoryRole": null,
-      "stars": null,
-      "note": "The official publication provides a safety white paper. No author implementation repository was linked.",
-      "evidence": [
-        "https://motional.com/sites/default/files/2026-11/motionals_safety_framework_for_commercial_driverless_operations.pdf",
-        "https://motional.com/news/safety-built-motionals-safety-framework-driverless-operation"
-      ],
-      "readmeMatch": null,
-      "rootFiles": [],
-      "searches": []
-    },
     "2611-33040": {
       "checkedAt": "2026-11-30",
       "codeStatus": "not-found",
@@ -12679,6 +12663,13 @@
       ],
       "scope": "Daily primary-source verification of eight missing driving papers and one official Motional report. Verified experimental resources and author implementation status.",
       "discoveryAudit": "data/media-discovery-audit.json"
+    },
+    {
+      "checkedAt": "2026-11-30",
+      "removed": [
+        "motional-safety-framework-2026"
+      ],
+      "scope": "User-requested exclusion of corporate safety and operations white papers from the research catalog."
     }
   ]
 }
