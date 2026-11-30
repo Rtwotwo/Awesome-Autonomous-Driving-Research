@@ -12308,6 +12308,175 @@
         "infer_onevl.py"
       ],
       "searches": []
+    },
+    "2611-33654": {
+      "checkedAt": "2026-11-30",
+      "codeStatus": "pending",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "The paper promises public code, data, and model weights. An author release URL was not verified.",
+      "evidence": [
+        "https://arxiv.org/abs/2611.33654",
+        "https://arxiv.org/html/2611.33654v1"
+      ],
+      "readmeMatch": null,
+      "rootFiles": [],
+      "searches": []
+    },
+    "2611-32209": {
+      "checkedAt": "2026-11-30",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/xiangxiangliuwo/XMind",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "The paper links this author repository. It contains the driving agent, configuration, and run_XMind.py entry point.",
+      "evidence": [
+        "https://arxiv.org/abs/2611.32209",
+        "https://arxiv.org/html/2611.32209v1",
+        "https://github.com/xiangxiangliuwo/XMind/blob/main/run_XMind.py",
+        "https://github.com/xiangxiangliuwo/XMind"
+      ],
+      "readmeMatch": "XMind",
+      "rootFiles": [
+        "XMind/",
+        "run_XMind.py",
+        "config.yaml",
+        "requirements.txt"
+      ],
+      "searches": []
+    },
+    "2611-29753": {
+      "checkedAt": "2026-11-30",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation was linked in the inspected primary paper.",
+      "evidence": [
+        "https://arxiv.org/abs/2611.29753",
+        "https://arxiv.org/html/2611.29753v1"
+      ],
+      "readmeMatch": null,
+      "rootFiles": [],
+      "searches": []
+    },
+    "2611-28128": {
+      "checkedAt": "2026-11-30",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": "https://github.com/Networked-Systems-Lab-UMH/noise-augmented-av2",
+      "repositoryRole": "dataset",
+      "stars": null,
+      "note": "The author repository publishes dataset documentation and a Zenodo download. Predictor implementation code was not verified.",
+      "evidence": [
+        "https://arxiv.org/abs/2611.28128",
+        "https://arxiv.org/pdf/2611.28128",
+        "https://zenodo.org/records/24080078",
+        "https://github.com/Networked-Systems-Lab-UMH/noise-augmented-av2"
+      ],
+      "readmeMatch": "Robust Trajectory Prediction Under Sensing and V2X Noise",
+      "rootFiles": [
+        "README.md",
+        "LICENSE"
+      ],
+      "searches": []
+    },
+    "2611-01663": {
+      "checkedAt": "2026-11-30",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/Azuma413/GatedVLA",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "The paper identifies commit 80ab247. That version contains the QwenDrive policy, training configurations, and camera-based emergency-braking implementation, despite the inherited framework README.",
+      "evidence": [
+        "https://arxiv.org/abs/2611.01663",
+        "https://arxiv.org/html/2611.01663v1",
+        "https://github.com/Azuma413/GatedVLA/tree/80ab24788272da6ec8c629e3dd8de9788195f548",
+        "https://github.com/Azuma413/GatedVLA"
+      ],
+      "readmeMatch": "GatedVLA",
+      "rootFiles": [
+        "src/py123d_garage/evaluation/alpasim/help/aeb.py",
+        "src/py123d_garage/policy/qwendrive_pi/qwendrive_pi_policy.py",
+        "lib/starVLA/examples/drive/PAI-AV/train_files/"
+      ],
+      "searches": []
+    },
+    "motional-safety-framework-2026": {
+      "checkedAt": "2026-11-30",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "The official publication provides a safety white paper. No author implementation repository was linked.",
+      "evidence": [
+        "https://motional.com/sites/default/files/2026-11/motionals_safety_framework_for_commercial_driverless_operations.pdf",
+        "https://motional.com/news/safety-built-motionals-safety-framework-driverless-operation"
+      ],
+      "readmeMatch": null,
+      "rootFiles": [],
+      "searches": []
+    },
+    "2611-33040": {
+      "checkedAt": "2026-11-30",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation was linked in the inspected primary paper.",
+      "evidence": [
+        "https://arxiv.org/abs/2611.33040",
+        "https://arxiv.org/html/2611.33040v1"
+      ],
+      "readmeMatch": null,
+      "rootFiles": [],
+      "searches": []
+    },
+    "2611-31667": {
+      "checkedAt": "2026-11-30",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/davidepossenti/AV-SensorFault-Toolkit",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "The paper links the author repository, which contains camera, LiDAR, and radar injection modules. Inspected the camera injection implementation and usage documentation.",
+      "evidence": [
+        "https://arxiv.org/abs/2611.31667",
+        "https://arxiv.org/html/2611.31667v1",
+        "https://github.com/davidepossenti/AV-SensorFault-Toolkit/blob/main/camera/camera_injector.py",
+        "https://github.com/davidepossenti/AV-SensorFault-Toolkit"
+      ],
+      "readmeMatch": "AV Sensor Fault Injection Toolkit",
+      "rootFiles": [
+        "camera/camera_injector.py",
+        "lidar/",
+        "radar/",
+        "README.md"
+      ],
+      "searches": []
+    },
+    "2611-32960": {
+      "checkedAt": "2026-11-30",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation was linked in the inspected primary paper.",
+      "evidence": [
+        "https://arxiv.org/abs/2611.32960",
+        "https://arxiv.org/pdf/2611.32960"
+      ],
+      "readmeMatch": null,
+      "rootFiles": [],
+      "searches": []
     }
   },
   "lastIncrementalUpdate": {
@@ -12494,6 +12663,22 @@
         "2604-18486"
       ],
       "scope": "User-supplied Xiaomi OneVL paper and official company technical report. Verified all four reported evaluation benchmarks and released inference and training resources."
+    },
+    {
+      "checkedAt": "2026-11-30",
+      "added": [
+        "2611-33654",
+        "2611-32209",
+        "2611-29753",
+        "2611-28128",
+        "2611-01663",
+        "motional-safety-framework-2026",
+        "2611-33040",
+        "2611-31667",
+        "2611-32960"
+      ],
+      "scope": "Daily primary-source verification of eight missing driving papers and one official Motional report. Verified experimental resources and author implementation status.",
+      "discoveryAudit": "data/media-discovery-audit.json"
     }
   ]
 }

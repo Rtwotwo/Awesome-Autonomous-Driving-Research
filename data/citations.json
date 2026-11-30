@@ -7185,6 +7185,87 @@
       "status": "unavailable",
       "matchedTitle": null,
       "note": "Citation count was not checked during this primary-source verification."
+    },
+    "2611-33654": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-11-30",
+      "status": "unavailable",
+      "matchedTitle": null,
+      "note": "Citation count was not checked during primary-source catalog verification."
+    },
+    "2611-32209": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-11-30",
+      "status": "unavailable",
+      "matchedTitle": null,
+      "note": "Citation count was not checked during primary-source catalog verification."
+    },
+    "2611-29753": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-11-30",
+      "status": "unavailable",
+      "matchedTitle": null,
+      "note": "Citation count was not checked during primary-source catalog verification."
+    },
+    "2611-28128": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-11-30",
+      "status": "unavailable",
+      "matchedTitle": null,
+      "note": "Citation count was not checked during primary-source catalog verification."
+    },
+    "2611-01663": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-11-30",
+      "status": "unavailable",
+      "matchedTitle": null,
+      "note": "Citation count was not checked during primary-source catalog verification."
+    },
+    "motional-safety-framework-2026": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-11-30",
+      "status": "unavailable",
+      "matchedTitle": null,
+      "note": "Citation count was not checked during primary-source catalog verification."
+    },
+    "2611-33040": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-11-30",
+      "status": "unavailable",
+      "matchedTitle": null,
+      "note": "Citation count was not checked during primary-source catalog verification."
+    },
+    "2611-31667": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-11-30",
+      "status": "unavailable",
+      "matchedTitle": null,
+      "note": "Citation count was not checked during primary-source catalog verification."
+    },
+    "2611-32960": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-11-30",
+      "status": "unavailable",
+      "matchedTitle": null,
+      "note": "Citation count was not checked during primary-source catalog verification."
     }
   },
   "failures": []

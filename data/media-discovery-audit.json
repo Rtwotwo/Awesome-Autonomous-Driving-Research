@@ -1569,6 +1569,213 @@
           "datasetVerification": "The driving policy experiments train and evaluate on NAVSIM and WOD-E2E. The other listed benchmarks are used for robot control or trajectory evaluation."
         }
       ]
+    },
+    {
+      "checkedAt": "2026-11-30",
+      "searchWindow": {
+        "from": "2026-11-24",
+        "to": "2026-11-30"
+      },
+      "catalogBefore": 488,
+      "catalogAfter": 497,
+      "sources": [
+        {
+          "source": "Physical AI Heart",
+          "urls": [
+            "https://www.jintiankansha.com/column/KoaJGso2E0",
+            "https://www.jintiankansha.com/column/SRQSJLMVTf?type=recent"
+          ],
+          "finding": "The current public index attributes articles about AutoVLA-D and WAM-Sim to this account. Both papers are already cataloged. The predecessor index explicitly stopped updating after migration.",
+          "duplicates": [
+            {
+              "id": "2611-12382",
+              "name": "AutoVLA-D"
+            },
+            {
+              "id": "2611-07939",
+              "name": "WAM-Sim0.1"
+            }
+          ]
+        },
+        {
+          "source": "ADFeed (AI DevFeed)",
+          "urls": [
+            "https://www.jintiankansha.me/column/HW4Hx23mHq?page=1",
+            "https://www.jintiankansha.com/column/HW4Hx23mHq"
+          ],
+          "finding": "Both public indexes loaded. The most recent visible items carried relative dates of about five months ago. Current seven-day account coverage remains incomplete."
+        },
+        {
+          "source": "QbitAI",
+          "urls": [
+            "https://tech.sinsc.com/media/rss-mp-lzl",
+            "https://tech.sinsc.com/media/rss-mp-lzl/page/2",
+            "https://www.qbitai.com/2026/11/512897.html",
+            "https://www.nio.com/news/20261125001"
+          ],
+          "finding": "The public feed includes November 27-29 articles. Recent NWM 3.0 coverage led to NIO’s November 25 announcement, which did not link a full technical report. No new attributable eligible paper was verified."
+        },
+        {
+          "source": "Intelligent Driving and Embodied Data Mining",
+          "urls": [
+            "https://www.gairdao.com/app/articles/cypbpypv"
+          ],
+          "finding": "The signed SafeDriveVLA repost remains accessible and explicitly attributes the source account, but its October 26 date falls outside this seven-day window. A fresh attributable article was not verified."
+        },
+        {
+          "source": "AI Era",
+          "urls": [
+            "https://aiera.com.cn/",
+            "https://www.sina.cn/media/5703921756"
+          ],
+          "finding": "Inspected the official website and attributed public feed. Tesla FSD v15 posts discuss a product release without a linked qualifying paper. No new driving paper was verified."
+        },
+        {
+          "source": "arXiv and official author sources",
+          "urls": [
+            "https://arxiv.org/list/cs.CV/recent?show=500",
+            "https://arxiv.org/list/cs.RO/recent?show=500",
+            "https://arxiv.org/list/cs.AI/recent?show=500",
+            "https://arxiv.org/list/eess.SY/recent?show=500"
+          ],
+          "finding": "Used primary papers and author resources to verify catalog omissions. Latest visible category announcements were dated November 26. Earlier papers are recorded with their original submission dates."
+        },
+        {
+          "source": "Motional",
+          "urls": [
+            "https://motional.com/news/safety-built-motionals-safety-framework-driverless-operation",
+            "https://motional.com/sites/default/files/2026-11/motionals_safety_framework_for_commercial_driverless_operations.pdf"
+          ],
+          "finding": "Official November 19 announcement links a company-authored safety technical white paper. Added to the catalog and company News during the 2026 backfill."
+        }
+      ],
+      "additions": [
+        {
+          "id": "2611-33654",
+          "name": "DenseEgo / EgoManeuver",
+          "submitted": "2026-11-25",
+          "paper": "https://arxiv.org/abs/2611.33654",
+          "datasetEvidence": "https://arxiv.org/html/2611.33654v1",
+          "discovery": "arXiv",
+          "datasetVerification": "Sections 5.1 and 5.3 evaluate on EgoManeuver, HDD, and ROAD-Waymo. The seven source datasets are incorporated into EgoManeuver and are not presented as separate downstream benchmarks.",
+          "primaryEvidence": [
+            "https://arxiv.org/abs/2611.33654",
+            "https://arxiv.org/html/2611.33654v1"
+          ]
+        },
+        {
+          "id": "2611-32209",
+          "name": "XMind",
+          "submitted": "2026-11-24",
+          "paper": "https://arxiv.org/abs/2611.32209",
+          "datasetEvidence": "https://arxiv.org/html/2611.32209v1",
+          "discovery": "arXiv",
+          "datasetVerification": "Section IV evaluates HighwayEnv and K-Risk events from highD, NGSIM, and the extreme CitySim subset. Cataloged with the existing LLM-driving track used for DiLu. The authors list KAIST, NTU, and Tongji. This is distinct from XPeng X-Mind.",
+          "primaryEvidence": [
+            "https://arxiv.org/abs/2611.32209",
+            "https://arxiv.org/html/2611.32209v1",
+            "https://github.com/xiangxiangliuwo/XMind/blob/main/run_XMind.py",
+            "https://github.com/xiangxiangliuwo/XMind"
+          ]
+        },
+        {
+          "id": "2611-29753",
+          "name": "DREAM",
+          "submitted": "2026-11-22",
+          "paper": "https://arxiv.org/abs/2611.29753",
+          "datasetEvidence": "https://arxiv.org/html/2611.29753v1",
+          "discovery": "arXiv",
+          "datasetVerification": "Section 4.1 and the main evaluation tables use SemanticKITTI, nuScenes, and PandaSet. The arXiv record mentions a CVPR workshop, but a matching official proceedings page was not verified, so the catalog uses arXiv 2026.",
+          "primaryEvidence": [
+            "https://arxiv.org/abs/2611.29753",
+            "https://arxiv.org/html/2611.29753v1"
+          ]
+        },
+        {
+          "id": "2611-28128",
+          "name": "Robust Trajectory Prediction Under Sensing and V2X Noise",
+          "submitted": "2026-11-18",
+          "paper": "https://arxiv.org/abs/2611.28128",
+          "datasetEvidence": "https://arxiv.org/pdf/2611.28128",
+          "discovery": "arXiv",
+          "datasetVerification": "Sections III and V train and evaluate on Argoverse 2 Motion Forecasting and its noise-augmented variant. INTERACTION appears in background discussion and is not included as an experimental dataset.",
+          "primaryEvidence": [
+            "https://arxiv.org/abs/2611.28128",
+            "https://arxiv.org/pdf/2611.28128",
+            "https://zenodo.org/records/24080078",
+            "https://github.com/Networked-Systems-Lab-UMH/noise-augmented-av2"
+          ]
+        },
+        {
+          "id": "2611-01663",
+          "name": "GatedVLA",
+          "submitted": "2026-11-01",
+          "paper": "https://arxiv.org/abs/2611.01663",
+          "datasetEvidence": "https://arxiv.org/html/2611.01663v1",
+          "discovery": "arXiv",
+          "datasetVerification": "Section 5 trains on PhysicalAI-Autonomous-Vehicles. Appendix I evaluates 150 scenes selected from nurec_curated_val in AlpaSim. The report is an academic challenge entry and is not added to company News.",
+          "primaryEvidence": [
+            "https://arxiv.org/abs/2611.01663",
+            "https://arxiv.org/html/2611.01663v1",
+            "https://github.com/Azuma413/GatedVLA/tree/80ab24788272da6ec8c629e3dd8de9788195f548",
+            "https://github.com/Azuma413/GatedVLA"
+          ]
+        },
+        {
+          "id": "motional-safety-framework-2026",
+          "name": "Motional Safety Framework",
+          "releasedAt": "2026-11-19",
+          "paper": "https://motional.com/sites/default/files/2026-11/motionals_safety_framework_for_commercial_driverless_operations.pdf",
+          "datasetEvidence": "https://motional.com/sites/default/files/2026-11/motionals_safety_framework_for_commercial_driverless_operations.pdf",
+          "discovery": "Motional official publication",
+          "datasetVerification": "The official report describes using Euro NCAP collision-avoidance scenarios for closed-course evaluation. Proprietary road and simulation data have no verified public dataset name and are omitted.",
+          "primaryEvidence": [
+            "https://motional.com/sites/default/files/2026-11/motionals_safety_framework_for_commercial_driverless_operations.pdf",
+            "https://motional.com/news/safety-built-motionals-safety-framework-driverless-operation"
+          ]
+        },
+        {
+          "id": "2611-33040",
+          "name": "At the Limit",
+          "submitted": "2026-11-24",
+          "paper": "https://arxiv.org/abs/2611.33040",
+          "datasetEvidence": "https://arxiv.org/html/2611.33040v1",
+          "discovery": "arXiv",
+          "datasetVerification": "Sections III and V construct expert demonstrations and evaluate an F1TENTH digital twin. This names the actual simulation testbed and does not imply a released real-world driving dataset.",
+          "primaryEvidence": [
+            "https://arxiv.org/abs/2611.33040",
+            "https://arxiv.org/html/2611.33040v1"
+          ]
+        },
+        {
+          "id": "2611-31667",
+          "name": "AV Sensor Fault Injection Toolkit",
+          "submitted": "2026-11-23",
+          "paper": "https://arxiv.org/abs/2611.31667",
+          "datasetEvidence": "https://arxiv.org/html/2611.31667v1",
+          "discovery": "arXiv",
+          "datasetVerification": "Section IV applies the fault injection routines to Boreas camera, LiDAR, and radar recordings. The study presents qualitative demonstrations and does not establish a full detector benchmark.",
+          "primaryEvidence": [
+            "https://arxiv.org/abs/2611.31667",
+            "https://arxiv.org/html/2611.31667v1",
+            "https://github.com/davidepossenti/AV-SensorFault-Toolkit/blob/main/camera/camera_injector.py",
+            "https://github.com/davidepossenti/AV-SensorFault-Toolkit"
+          ]
+        },
+        {
+          "id": "2611-32960",
+          "name": "From Safety-Driven Redundancy to Value-Driven Architecture",
+          "submitted": "2026-11-24",
+          "paper": "https://arxiv.org/abs/2611.32960",
+          "datasetEvidence": "https://arxiv.org/pdf/2611.32960",
+          "discovery": "arXiv",
+          "datasetVerification": "The full paper uses a generic, synthetically parameterized Level 4 architecture and a computational cost-sensitivity case study. No named training or evaluation dataset was identified, so the dataset field is empty.",
+          "primaryEvidence": [
+            "https://arxiv.org/abs/2611.32960",
+            "https://arxiv.org/pdf/2611.32960"
+          ]
+        }
+      ]
     }
   ]
 }
