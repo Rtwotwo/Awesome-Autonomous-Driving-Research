@@ -11863,18 +11863,21 @@
       "searches": []
     },
     "eponax-horizon-2026": {
-      "checkedAt": "2026-11-27",
+      "checkedAt": "2026-12-01",
       "codeStatus": "not-found",
       "codeScope": null,
       "repository": null,
       "repositoryRole": null,
       "stars": null,
-      "note": "The author GitHub repository hosts the project website and report. The model implementation was not verified.",
+      "note": "The author project links the arXiv report and a Hugging Face paper page; no model implementation was verified.",
       "evidence": [
         "https://garlicba.github.io/EponaX/paper/EponaX_Tech_Report.pdf",
         "https://garlicba.github.io/EponaX/",
         "https://github.com/GarlicBa/EponaX/commit/14c582fe269961ff8b7d42e97cc203e541d1a692",
-        "https://github.com/GarlicBa/EponaX"
+        "https://github.com/GarlicBa/EponaX",
+        "https://arxiv.org/abs/2611.35081",
+        "https://arxiv.org/html/2611.35081v1",
+        "https://huggingface.co/papers/2611.35081"
       ],
       "readmeMatch": null,
       "rootFiles": [],
@@ -12461,6 +12464,26 @@
       "readmeMatch": null,
       "rootFiles": [],
       "searches": []
+    },
+    "2609-30436": {
+      "checkedAt": "2026-12-01",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation or standalone project was linked in the inspected paper or author publication list.",
+      "evidence": [
+        "https://lmx760581375.github.io/",
+        "https://arxiv.org/abs/2609.30436",
+        "https://arxiv.org/html/2609.30436v1"
+      ],
+      "readmeMatch": null,
+      "rootFiles": [],
+      "searches": [
+        "\"WALT\" \"2609.30436\" github",
+        "\"WALT\" \"Mingkai\" code"
+      ]
     }
   },
   "lastIncrementalUpdate": {
@@ -12670,6 +12693,17 @@
         "motional-safety-framework-2026"
       ],
       "scope": "User-requested exclusion of corporate safety and operations white papers from the research catalog."
+    },
+    {
+      "checkedAt": "2026-12-01",
+      "added": [
+        "2609-30436"
+      ],
+      "updated": [
+        "eponax-horizon-2026"
+      ],
+      "scope": "Author-homepage gap audit: add WALT and resolve the existing EponaX record to its arXiv release without duplicating it.",
+      "discoveryAudit": "data/media-discovery-audit.json"
     }
   ]
 }

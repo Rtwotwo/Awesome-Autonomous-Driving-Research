@@ -1790,6 +1790,112 @@
         }
       ],
       "scope": "User-directed removal following the daily update. Earlier discovery history is retained for traceability."
+    },
+    {
+      "checkedAt": "2026-12-01",
+      "catalogBefore": 496,
+      "catalogAfter": 497,
+      "scope": "User-requested author-homepage audit, not a rolling media discovery run. Reviewed all 13 selected publications: one driving paper added, three already cataloged, nine outside the verified direct-driving scope.",
+      "sources": [
+        {
+          "source": "Mingxiao Li — author homepage",
+          "urls": [
+            "https://lmx760581375.github.io/"
+          ],
+          "finding": "WALT was missing. VITAL, EponaV2 and EponaX were already present. The author homepage still says EponaX arXiv forthcoming, while the official project now links the verified arXiv record."
+        }
+      ],
+      "additions": [
+        {
+          "id": "2609-30436",
+          "name": "WALT",
+          "submitted": "2026-09-24",
+          "paper": "https://arxiv.org/abs/2609.30436",
+          "discovery": "User-provided author homepage",
+          "discoveryUrl": "https://lmx760581375.github.io/",
+          "datasetEvidence": "https://arxiv.org/html/2609.30436v1",
+          "datasetVerification": "Section IV-A explicitly evaluates NAVSIM v1 navtest and NAVSIM v2 using their official splits and protocols. EponaV2 is a frozen pretrained teacher; its other pretraining datasets are not copied into WALT's dataset list.",
+          "primaryEvidence": [
+            "https://arxiv.org/abs/2609.30436",
+            "https://arxiv.org/html/2609.30436v1",
+            "https://lmx760581375.github.io/"
+          ]
+        }
+      ],
+      "updatedPapers": [
+        {
+          "id": "eponax-horizon-2026",
+          "name": "EponaX",
+          "previousPaper": "https://garlicba.github.io/EponaX/paper/EponaX_Tech_Report.pdf",
+          "paper": "https://arxiv.org/abs/2611.35081",
+          "submitted": "2026-11-25",
+          "previousNewsDate": "2026-11-26",
+          "previousNewsDateType": "official-report-release",
+          "previousDateSource": "https://github.com/GarlicBa/EponaX/commit/14c582fe269961ff8b7d42e97cc203e541d1a692",
+          "dateType": "arxiv-first-submission",
+          "dateSource": "https://arxiv.org/abs/2611.35081",
+          "reason": "Resolve the existing record to the arXiv paper and use its original submission date in News; retain the historical official release date separately and do not create a duplicate.",
+          "datasetEvidence": "https://arxiv.org/html/2611.35081v1",
+          "datasetVerification": "The arXiv report confirms NAVSIM v1/v2 training and evaluation plus zero-shot transfer on nuScenes and Bench2Drive. Its unnamed 35K-hour driving-video corpus is not given an invented dataset name.",
+          "primaryEvidence": [
+            "https://arxiv.org/abs/2611.35081",
+            "https://arxiv.org/html/2611.35081v1",
+            "https://garlicba.github.io/EponaX/"
+          ]
+        }
+      ],
+      "alreadyCataloged": [
+        "2610-20604",
+        "2605-14696",
+        "eponax-horizon-2026"
+      ],
+      "notAdded": [
+        {
+          "title": "DINO-Tok: Adapting DINO for Visual Tokenizers",
+          "paper": "https://arxiv.org/abs/2511.20565",
+          "reason": "General-purpose image tokenization, reconstruction and generation; the inspected v2 experiments use ImageNet-1k, without a driving task evaluation. Use as a component in a driving model does not make this paper itself driving-specific."
+        },
+        {
+          "title": "RLVMR: Reinforcement Learning with Verifiable Meta-Reasoning Rewards for Robust Long-Horizon Agents",
+          "paper": "https://arxiv.org/abs/2507.22844",
+          "reason": "General long-horizon agents evaluated on ALFWorld and ScienceWorld, without a verified autonomous-driving task."
+        },
+        {
+          "title": "VISTA: Enhancing Vision-Text Alignment in MLLMs via Cross-Modal Mutual Information Maximization",
+          "paper": "https://arxiv.org/abs/2505.10917",
+          "reason": "General vision-language alignment; no directly related autonomous-driving task established by the inspected primary abstract."
+        },
+        {
+          "title": "From Visuals to Vocabulary: Establishing Equivalence Between Image and Text Token Through Autoregressive Pre-training in MLLMs",
+          "paper": "https://arxiv.org/abs/2502.09093",
+          "reason": "General multimodal pretraining; no directly related autonomous-driving task established by the inspected primary abstract."
+        },
+        {
+          "title": "Advancing General Multimodal Capability of Vision-language Models with Pyramid-descent Visual Position Encoding",
+          "paper": "https://aclanthology.org/2025.findings-acl.327/",
+          "reason": "General visual position encoding for vision-language models; no directly related autonomous-driving task established by the inspected primary abstract."
+        },
+        {
+          "title": "SimPER: A Minimalist Approach to Preference Alignment without Hyperparameters",
+          "paper": "https://arxiv.org/abs/2502.00883",
+          "reason": "Language-model preference alignment evaluated on general language-model benchmarks, outside the driving catalog scope."
+        },
+        {
+          "title": "On a Connection Between Imitation Learning and RLHF",
+          "paper": "https://arxiv.org/abs/2503.05079",
+          "reason": "Imitation-learning interpretation of language-model alignment, rather than a verified autonomous-driving imitation-learning study."
+        },
+        {
+          "title": "Cal-DPO: Calibrated Direct Preference Optimization for Language Model Alignment",
+          "paper": "https://arxiv.org/abs/2412.14516",
+          "reason": "Language-model preference alignment, outside the driving catalog scope."
+        },
+        {
+          "title": "How to Leverage Demonstration Data in Alignment for Large Language Model? A Self-Imitation Learning Perspective",
+          "paper": "https://aclanthology.org/2024.emnlp-main.744/",
+          "reason": "Language-model alignment evaluated on coding, mathematics and instruction following, outside the driving catalog scope."
+        }
+      ]
     }
   ]
 }

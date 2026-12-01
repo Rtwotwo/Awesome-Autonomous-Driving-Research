@@ -7257,6 +7257,15 @@
       "status": "unavailable",
       "matchedTitle": null,
       "note": "Citation count was not checked during primary-source catalog verification."
+    },
+    "2609-30436": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-01",
+      "status": "unavailable",
+      "matchedTitle": null,
+      "note": "Citation count was not checked during primary-source catalog verification."
     }
   },
   "failures": []

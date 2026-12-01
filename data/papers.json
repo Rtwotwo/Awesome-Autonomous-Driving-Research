@@ -9628,14 +9628,14 @@
       "nuScenes",
       "Bench2Drive"
     ],
-    "paper": "https://garlicba.github.io/EponaX/paper/EponaX_Tech_Report.pdf",
+    "paper": "https://arxiv.org/abs/2611.35081",
     "project": "https://garlicba.github.io/EponaX/",
     "openSource": false,
     "codeStatus": "not-found",
-    "codeNote": "The author GitHub repository hosts the project website and report. The model implementation was not verified.",
+    "codeNote": "The author project links the arXiv report and a Hugging Face paper page; no model implementation was verified.",
     "stars": null,
     "summary": "Learns future appearance, depth, and semantics from surround cameras and structured navigation during training. Deployment keeps the trajectory path and uses recurrent conditioning to refine candidate plans, with benchmark and urban road tests reported.",
-    "codeCheckedAt": "2026-11-27",
+    "codeCheckedAt": "2026-12-01",
     "githubRepo": null,
     "githubRepoRole": null,
     "githubStarsCheckedAt": null,
@@ -9644,7 +9644,8 @@
     "citationStatus": "unavailable",
     "citationCheckedAt": "2026-11-27",
     "citationURL": null,
-    "releasedAt": "2026-11-26"
+    "releasedAt": "2026-11-26",
+    "submitted": "2026-11-25"
   },
   {
     "id": "2611-30007",
@@ -11297,6 +11298,41 @@
     "githubRepo": "https://github.com/HaoranZhuExplorer/AD-E2E-JEPA",
     "githubRepoRole": "implementation",
     "githubStarsCheckedAt": "2026-10-09"
+  },
+  {
+    "id": "2609-30436",
+    "name": "WALT",
+    "title": "WALT: Learning World-Model-Aligned Latent Trajectories for Autonomous Driving",
+    "track": "world-model",
+    "year": 2026,
+    "published": "2026-09",
+    "venue": "arXiv 2026",
+    "tags": [
+      "Latent Trajectory Planning",
+      "World-Model Alignment",
+      "Flow Matching"
+    ],
+    "datasets": [
+      "NAVSIM v1",
+      "NAVSIM v2"
+    ],
+    "paper": "https://arxiv.org/abs/2609.30436",
+    "project": null,
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No author implementation or standalone project was linked in the inspected paper or author publication list.",
+    "stars": null,
+    "summary": "Transfers scene semantics from a frozen EponaV2 world model into a dual-branch trajectory autoencoder. A flow-matching planner generates compact trajectory latents and decodes them into waypoints, improving NAVSIM planning scores while reducing trajectory-head computation.",
+    "codeCheckedAt": "2026-12-01",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-01",
+    "citationURL": null,
+    "submitted": "2026-09-24"
   },
   {
     "id": "2609-26792",
