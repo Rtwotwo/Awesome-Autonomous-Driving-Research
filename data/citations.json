@@ -7266,6 +7266,159 @@
       "status": "unavailable",
       "matchedTitle": null,
       "note": "Citation count was not checked during primary-source catalog verification."
+    },
+    "2612-01806": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-02",
+      "status": "unavailable",
+      "matchedTitle": null,
+      "note": "Citation count was not checked during primary-source catalog verification."
+    },
+    "2612-01597": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-02",
+      "status": "unavailable",
+      "matchedTitle": null,
+      "note": "Citation count was not checked during primary-source catalog verification."
+    },
+    "2612-01352": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-02",
+      "status": "unavailable",
+      "matchedTitle": null,
+      "note": "Citation count was not checked during primary-source catalog verification."
+    },
+    "2612-01252": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-02",
+      "status": "unavailable",
+      "matchedTitle": null,
+      "note": "Citation count was not checked during primary-source catalog verification."
+    },
+    "2611-41524": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-02",
+      "status": "unavailable",
+      "matchedTitle": null,
+      "note": "Citation count was not checked during primary-source catalog verification."
+    },
+    "2611-40897": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-02",
+      "status": "unavailable",
+      "matchedTitle": null,
+      "note": "Citation count was not checked during primary-source catalog verification."
+    },
+    "2611-38945": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-02",
+      "status": "unavailable",
+      "matchedTitle": null,
+      "note": "Citation count was not checked during primary-source catalog verification."
+    },
+    "2611-38920": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-02",
+      "status": "unavailable",
+      "matchedTitle": null,
+      "note": "Citation count was not checked during primary-source catalog verification."
+    },
+    "2611-38219": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-02",
+      "status": "unavailable",
+      "matchedTitle": null,
+      "note": "Citation count was not checked during primary-source catalog verification."
+    },
+    "2611-37876": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-02",
+      "status": "unavailable",
+      "matchedTitle": null,
+      "note": "Citation count was not checked during primary-source catalog verification."
+    },
+    "2611-36445": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-02",
+      "status": "unavailable",
+      "matchedTitle": null,
+      "note": "Citation count was not checked during primary-source catalog verification."
+    },
+    "2611-35682": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-02",
+      "status": "unavailable",
+      "matchedTitle": null,
+      "note": "Citation count was not checked during primary-source catalog verification."
+    },
+    "2611-41463": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-02",
+      "status": "unavailable",
+      "matchedTitle": null,
+      "note": "Citation count was not checked during primary-source catalog verification."
+    },
+    "2607-14203": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-02",
+      "status": "unavailable",
+      "matchedTitle": null,
+      "note": "Citation count was not checked during primary-source catalog verification."
+    },
+    "2605-12625": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-02",
+      "status": "unavailable",
+      "matchedTitle": null,
+      "note": "Citation count was not checked during primary-source catalog verification."
+    },
+    "2605-12624": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-02",
+      "status": "unavailable",
+      "matchedTitle": null,
+      "note": "Citation count was not checked during primary-source catalog verification."
+    },
+    "2605-12622": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-02",
+      "status": "unavailable",
+      "matchedTitle": null,
+      "note": "Citation count was not checked during primary-source catalog verification."
     }
   },
   "failures": []

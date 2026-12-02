@@ -9971,16 +9971,17 @@
       ]
     },
     "2610-30340": {
-      "checkedAt": "2026-10-30",
+      "checkedAt": "2026-12-02",
       "codeStatus": "not-found",
       "codeScope": null,
       "repository": null,
       "repositoryRole": null,
       "stars": null,
-      "note": "No author implementation URL verified in the official paper or targeted NVIDIA/GitHub searches. The paper reports a benchmark release, which is distinct from releasing model source code.",
+      "note": "The official NVIDIA project releases the benchmark and report, but no model implementation link was verified.",
       "evidence": [
         "https://arxiv.org/abs/2610.30340",
-        "https://arxiv.org/html/2610.30340v1"
+        "https://arxiv.org/html/2610.30340v1",
+        "https://research.nvidia.com/labs/sil/projects/foundation4d/"
       ],
       "sourceNotes": [
         {
@@ -12484,6 +12485,330 @@
         "\"WALT\" \"2609.30436\" github",
         "\"WALT\" \"Mingkai\" code"
       ]
+    },
+    "2612-01806": {
+      "checkedAt": "2026-12-02",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation was linked in the inspected original paper and verified project resources.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.01806",
+        "https://arxiv.org/html/2612.01806"
+      ],
+      "readmeMatch": null,
+      "rootFiles": [],
+      "searches": []
+    },
+    "2612-01597": {
+      "checkedAt": "2026-12-02",
+      "codeStatus": "pending",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "The paper promises code upon publication; no implementation URL is supplied.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.01597",
+        "https://arxiv.org/html/2612.01597"
+      ],
+      "readmeMatch": null,
+      "rootFiles": [],
+      "searches": []
+    },
+    "2612-01352": {
+      "checkedAt": "2026-12-02",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation was linked in the inspected original paper and verified project resources.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.01352",
+        "https://arxiv.org/html/2612.01352"
+      ],
+      "readmeMatch": null,
+      "rootFiles": [],
+      "searches": []
+    },
+    "2612-01252": {
+      "checkedAt": "2026-12-02",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation was linked in the inspected original paper and verified project resources.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.01252",
+        "https://arxiv.org/html/2612.01252"
+      ],
+      "readmeMatch": null,
+      "rootFiles": [],
+      "searches": []
+    },
+    "2611-41524": {
+      "checkedAt": "2026-12-02",
+      "codeStatus": "pending",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "The author project explicitly labels code and checkpoints as coming soon; no repository link is available.",
+      "evidence": [
+        "https://arxiv.org/abs/2611.41524",
+        "https://arxiv.org/html/2611.41524",
+        "https://lty2226262.github.io/genone/"
+      ],
+      "readmeMatch": null,
+      "rootFiles": [],
+      "searches": []
+    },
+    "2611-40897": {
+      "checkedAt": "2026-12-02",
+      "codeStatus": "released",
+      "codeScope": "partial",
+      "repository": "https://github.com/GWM-Drive-Research/GWMDriveVLA",
+      "repositoryRole": "code",
+      "stars": null,
+      "note": "Training, evaluation and model adapters are public. The release documents nine integration routes, not every paper configuration; several routes are inference-only.",
+      "evidence": [
+        "https://arxiv.org/abs/2611.40897",
+        "https://arxiv.org/html/2611.40897",
+        "https://github.com/GWM-Drive-Research/GWMDriveVLA"
+      ],
+      "readmeMatch": "method-name",
+      "rootFiles": [
+        "gwmdrivevla",
+        "cfgs",
+        "tools",
+        "docs",
+        "pyproject.toml"
+      ],
+      "searches": []
+    },
+    "2611-38945": {
+      "checkedAt": "2026-12-02",
+      "codeStatus": "released",
+      "codeScope": "partial",
+      "repository": "https://github.com/fjscfy/LandV",
+      "repositoryRole": "code",
+      "stars": null,
+      "note": "Inference, model weights and LandV-Bench evaluation code are released; model-training code is not included in the inspected repository.",
+      "evidence": [
+        "https://arxiv.org/abs/2611.38945",
+        "https://arxiv.org/html/2611.38945",
+        "https://landv-wm.github.io/",
+        "https://github.com/fjscfy/LandV"
+      ],
+      "readmeMatch": "method-name",
+      "rootFiles": [
+        "inference",
+        "benchmark",
+        "assets",
+        "README.md",
+        "LICENSE"
+      ],
+      "searches": []
+    },
+    "2611-38920": {
+      "checkedAt": "2026-12-02",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/chtholly3/Bench2Drive-Plan",
+      "repositoryRole": "code",
+      "stars": null,
+      "note": "Scene preprocessing, planner adapters, training and evaluation code are present in the author-linked repository.",
+      "evidence": [
+        "https://arxiv.org/abs/2611.38920",
+        "https://arxiv.org/html/2611.38920",
+        "https://github.com/chtholly3/Bench2Drive-Plan"
+      ],
+      "readmeMatch": "method-name",
+      "rootFiles": [
+        "b2d_plan",
+        "baselines",
+        "evaluation",
+        "scripts",
+        "splits",
+        "pyproject.toml"
+      ],
+      "searches": []
+    },
+    "2611-38219": {
+      "checkedAt": "2026-12-02",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation was linked in the inspected original paper and verified project resources.",
+      "evidence": [
+        "https://arxiv.org/abs/2611.38219",
+        "https://arxiv.org/html/2611.38219"
+      ],
+      "readmeMatch": null,
+      "rootFiles": [],
+      "searches": []
+    },
+    "2611-37876": {
+      "checkedAt": "2026-12-02",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": "https://github.com/valeoai/Argus",
+      "repositoryRole": "project",
+      "stars": null,
+      "note": "The official Valeo repository contains only README.md and .gitignore. It is a project repository, not a released implementation.",
+      "evidence": [
+        "https://arxiv.org/abs/2611.37876",
+        "https://arxiv.org/html/2611.37876",
+        "https://valeoai.github.io/Argus/",
+        "https://github.com/valeoai/Argus"
+      ],
+      "readmeMatch": "method-name",
+      "rootFiles": [
+        ".gitignore",
+        "README.md"
+      ],
+      "searches": []
+    },
+    "2611-36445": {
+      "checkedAt": "2026-12-02",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation was linked in the inspected original paper and verified project resources.",
+      "evidence": [
+        "https://arxiv.org/abs/2611.36445",
+        "https://arxiv.org/html/2611.36445",
+        "https://apollogo.com/apolloworld"
+      ],
+      "readmeMatch": null,
+      "rootFiles": [],
+      "searches": []
+    },
+    "2611-35682": {
+      "checkedAt": "2026-12-02",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/HaoyunT/CrashDojo",
+      "repositoryRole": "code",
+      "stars": null,
+      "note": "The author repository includes the generator, training launcher, evaluation runners, planner integrations and tests. Model weights and datasets are not bundled.",
+      "evidence": [
+        "https://arxiv.org/abs/2611.35682",
+        "https://arxiv.org/html/2611.35682",
+        "https://crashdojo.github.io/",
+        "https://github.com/HaoyunT/CrashDojo"
+      ],
+      "readmeMatch": "method-name",
+      "rootFiles": [
+        "ccdiff",
+        "analysis",
+        "experiments",
+        "planners",
+        "configs",
+        "tests",
+        "setup.py"
+      ],
+      "searches": []
+    },
+    "2611-41463": {
+      "checkedAt": "2026-12-02",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation was linked in the inspected original paper and verified project resources.",
+      "evidence": [
+        "https://arxiv.org/abs/2611.41463",
+        "https://arxiv.org/html/2611.41463"
+      ],
+      "readmeMatch": null,
+      "rootFiles": [],
+      "searches": []
+    },
+    "2607-14203": {
+      "checkedAt": "2026-12-02",
+      "codeStatus": "released",
+      "codeScope": "partial",
+      "repository": "https://github.com/nvidia/instant-nurec",
+      "repositoryRole": "code",
+      "stars": null,
+      "note": "Public code includes static Gaussian/sky inference and two-phase dense front-camera training. Varying-camera, point-query and TokenGS training are excluded from this release.",
+      "evidence": [
+        "https://arxiv.org/abs/2607.14203",
+        "https://arxiv.org/html/2607.14203",
+        "https://research.nvidia.com/labs/sil/projects/instant-nurec/",
+        "https://github.com/nvidia/instant-nurec"
+      ],
+      "readmeMatch": "method-name",
+      "rootFiles": [
+        "instant_nurec",
+        "run_inference.py",
+        "configs",
+        "docs",
+        "tests",
+        "pyproject.toml"
+      ],
+      "searches": []
+    },
+    "2605-12625": {
+      "checkedAt": "2026-12-02",
+      "codeStatus": "pending",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "The official team project disables its Code button and says the repository will be added after release.",
+      "evidence": [
+        "https://arxiv.org/abs/2605.12625",
+        "https://arxiv.org/html/2605.12625",
+        "https://mind-omni.github.io/projects/dial/index.html"
+      ],
+      "readmeMatch": null,
+      "rootFiles": [],
+      "searches": []
+    },
+    "2605-12624": {
+      "checkedAt": "2026-12-02",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "The official team project has a Code placeholder linking to #, with no verifiable implementation. The manuscript is explicitly work in progress.",
+      "evidence": [
+        "https://arxiv.org/abs/2605.12624",
+        "https://arxiv.org/html/2605.12624",
+        "https://mind-omni.github.io/projects/u1/index.html"
+      ],
+      "readmeMatch": null,
+      "rootFiles": [],
+      "searches": []
+    },
+    "2605-12622": {
+      "checkedAt": "2026-12-02",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "The official team project has a Code placeholder linking to #; no implementation repository was verified.",
+      "evidence": [
+        "https://arxiv.org/abs/2605.12622",
+        "https://arxiv.org/html/2605.12622",
+        "https://mind-omni.github.io/projects/intent/index.html"
+      ],
+      "readmeMatch": null,
+      "rootFiles": [],
+      "searches": []
     }
   },
   "lastIncrementalUpdate": {
@@ -12703,6 +13028,33 @@
         "eponax-horizon-2026"
       ],
       "scope": "Author-homepage gap audit: add WALT and resolve the existing EponaX record to its arXiv release without duplicating it.",
+      "discoveryAudit": "data/media-discovery-audit.json"
+    },
+    {
+      "checkedAt": "2026-12-02",
+      "added": [
+        "2612-01806",
+        "2612-01597",
+        "2612-01352",
+        "2612-01252",
+        "2611-41524",
+        "2611-40897",
+        "2611-38945",
+        "2611-38920",
+        "2611-38219",
+        "2611-37876",
+        "2611-36445",
+        "2611-35682",
+        "2611-41463",
+        "2607-14203",
+        "2605-12625",
+        "2605-12624",
+        "2605-12622"
+      ],
+      "updated": [
+        "2610-30340"
+      ],
+      "scope": "Primary-source daily paper and official company-report audit; inspect implementation files and distinguish partial or documentation-only repositories.",
       "discoveryAudit": "data/media-discovery-audit.json"
     }
   ]

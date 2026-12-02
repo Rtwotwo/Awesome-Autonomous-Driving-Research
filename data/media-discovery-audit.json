@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-15",
+  "checkedAt": "2026-12-02",
   "searchWindow": {
     "from": "2026-10-26",
     "to": "2026-11-15"
@@ -1895,6 +1895,353 @@
           "paper": "https://aclanthology.org/2024.emnlp-main.744/",
           "reason": "Language-model alignment evaluated on coding, mathematics and instruction following, outside the driving catalog scope."
         }
+      ]
+    },
+    {
+      "checkedAt": "2026-12-02",
+      "catalogBefore": 497,
+      "catalogAfter": 514,
+      "scope": "December 2 Beijing-time maintenance: recent reports from November 26 through December 2 plus explicitly dated 2026 report backfills.",
+      "searchWindow": {
+        "fromDate": "2026-11-26",
+        "throughDate": "2026-12-02",
+        "timezone": "Asia/Shanghai"
+      },
+      "sources": [
+        {
+          "source": "Physical AI public archive",
+          "urls": [
+            "https://www.jintiankansha.com/column/KoaJGso2E0"
+          ],
+          "finding": "Visible account-attributed recent headlines include Xiaomi Auto World Model 2.0 (already cataloged), MachEmbodied-World (unresolved), and AutoVLA-D (already cataloged). Relative labels were not converted into article dates."
+        },
+        {
+          "source": "ADFeed (AI DevFeed)",
+          "urls": [
+            "https://www.jintiankansha.me/column/HW4Hx23mHq?page=1"
+          ],
+          "finding": "The accessible archive still starts with Fast-dDrive and LVDrive from May; no recent missing account-attributed paper confirmed."
+        },
+        {
+          "source": "QbitAI",
+          "urls": [
+            "https://www.qbitai.com/2026/09/496834.html",
+            "https://www.qbitai.com/2026/11/507647.html"
+          ],
+          "finding": "MM-Future is an existing entry. The previously unresolved Apollo World announcement is now resolved by the November 26 Baidu team-signed arXiv report; the prior media date is not reused as its paper date."
+        },
+        {
+          "source": "AI Era",
+          "urls": [
+            "https://aiera.com.cn/asi-post.html?id=122251"
+          ],
+          "finding": "The attributed November 5 Apollo World report is an older discovery lead, not a new paper publication date. Recent account coverage remains incomplete."
+        },
+        {
+          "source": "arXiv and official team resources",
+          "urls": [
+            "https://arxiv.org/list/cs.RO/recent?show=1000",
+            "https://arxiv.org/list/cs.CV/recent?show=1000",
+            "https://mind-omni.github.io/",
+            "https://shengyuh.github.io/"
+          ],
+          "finding": "Primary-source fallback supplied the new records; no unsupported attribution to a WeChat account is assigned."
+        }
+      ],
+      "additions": [
+        {
+          "id": "2612-01806",
+          "name": "Trailblazer",
+          "submitted": "2026-12-01",
+          "paper": "https://arxiv.org/abs/2612.01806",
+          "discovery": "arXiv recent-submission fallback",
+          "discoveryUrl": "https://arxiv.org/abs/2612.01806",
+          "datasetEvidence": "https://arxiv.org/html/2612.01806",
+          "datasetVerification": "Section V-A trains the draft heads on the nuScenes training split and evaluates two frozen driving VLAs on nuScenes.",
+          "primaryEvidence": [
+            "https://arxiv.org/abs/2612.01806",
+            "https://arxiv.org/html/2612.01806"
+          ]
+        },
+        {
+          "id": "2612-01597",
+          "name": "CurbDrive",
+          "submitted": "2026-12-01",
+          "paper": "https://arxiv.org/abs/2612.01597",
+          "discovery": "arXiv recent-submission fallback",
+          "discoveryUrl": "https://arxiv.org/abs/2612.01597",
+          "datasetEvidence": "https://arxiv.org/html/2612.01597",
+          "datasetVerification": "Section 4.1 reports paired closed-loop experiments on the official Bench2Drive 220-route split and a 54-route ablation panel.",
+          "primaryEvidence": [
+            "https://arxiv.org/abs/2612.01597",
+            "https://arxiv.org/html/2612.01597"
+          ]
+        },
+        {
+          "id": "2612-01352",
+          "name": "CoMeT-VLA",
+          "submitted": "2026-12-01",
+          "paper": "https://arxiv.org/abs/2612.01352",
+          "discovery": "arXiv recent-submission fallback",
+          "discoveryUrl": "https://arxiv.org/abs/2612.01352",
+          "datasetEvidence": "https://arxiv.org/html/2612.01352",
+          "datasetVerification": "Section 4.1 evaluates 840 held-out PAI clips and AlpaSim with NuRec 26.04 reconstructions; AlpaSim is evaluation-only.",
+          "primaryEvidence": [
+            "https://arxiv.org/abs/2612.01352",
+            "https://arxiv.org/html/2612.01352"
+          ]
+        },
+        {
+          "id": "2612-01252",
+          "name": "DriveEL",
+          "submitted": "2026-12-01",
+          "paper": "https://arxiv.org/abs/2612.01252",
+          "discovery": "arXiv recent-submission fallback",
+          "discoveryUrl": "https://arxiv.org/abs/2612.01252",
+          "datasetEvidence": "https://arxiv.org/html/2612.01252",
+          "datasetVerification": "Section 4.1 evaluates open-loop Senna-2, pseudo closed-loop NAVSIM v2 and zero-shot closed-loop HUGSIM.",
+          "primaryEvidence": [
+            "https://arxiv.org/abs/2612.01252",
+            "https://arxiv.org/html/2612.01252"
+          ]
+        },
+        {
+          "id": "2611-41524",
+          "name": "GenOne",
+          "submitted": "2026-11-30",
+          "paper": "https://arxiv.org/abs/2611.41524",
+          "discovery": "arXiv recent-submission fallback",
+          "discoveryUrl": "https://lty2226262.github.io/genone/",
+          "datasetEvidence": "https://arxiv.org/html/2611.41524",
+          "datasetVerification": "Section 4.1 trains on 153,625 NVIDIA PhysicalAI Autonomous Vehicles clips and evaluates 99 held-out clips using seven cameras.",
+          "primaryEvidence": [
+            "https://arxiv.org/abs/2611.41524",
+            "https://arxiv.org/html/2611.41524",
+            "https://lty2226262.github.io/genone/"
+          ]
+        },
+        {
+          "id": "2611-40897",
+          "name": "GWMDriveVLA",
+          "submitted": "2026-11-30",
+          "paper": "https://arxiv.org/abs/2611.40897",
+          "discovery": "arXiv recent-submission fallback",
+          "discoveryUrl": "https://arxiv.org/abs/2611.40897",
+          "datasetEvidence": "https://arxiv.org/html/2611.40897",
+          "datasetVerification": "Section 3.2 and the experimental protocol run NAVSIM and nuScenes open-loop evaluation and Bench2Drive closed-loop evaluation.",
+          "primaryEvidence": [
+            "https://arxiv.org/abs/2611.40897",
+            "https://arxiv.org/html/2611.40897",
+            "https://github.com/GWM-Drive-Research/GWMDriveVLA"
+          ]
+        },
+        {
+          "id": "2611-38945",
+          "name": "LandV",
+          "submitted": "2026-11-28",
+          "paper": "https://arxiv.org/abs/2611.38945",
+          "discovery": "arXiv recent-submission fallback",
+          "discoveryUrl": "https://landv-wm.github.io/",
+          "datasetEvidence": "https://arxiv.org/html/2611.38945",
+          "datasetVerification": "Section 4.1 uses 700 nuScenes training scenes and 150 validation scenes, with LandV-Bench metrics and downstream reconstruction evaluation.",
+          "primaryEvidence": [
+            "https://arxiv.org/abs/2611.38945",
+            "https://arxiv.org/html/2611.38945",
+            "https://landv-wm.github.io/",
+            "https://github.com/fjscfy/LandV"
+          ]
+        },
+        {
+          "id": "2611-38920",
+          "name": "Bench2Drive-Plan",
+          "submitted": "2026-11-28",
+          "paper": "https://arxiv.org/abs/2611.38920",
+          "discovery": "arXiv recent-submission fallback",
+          "discoveryUrl": "https://arxiv.org/abs/2611.38920",
+          "datasetEvidence": "https://arxiv.org/html/2611.38920",
+          "datasetVerification": "Section 4.2 trains on the official 950-scene Bench2Drive split and evaluates the held-out 220-route base split.",
+          "primaryEvidence": [
+            "https://arxiv.org/abs/2611.38920",
+            "https://arxiv.org/html/2611.38920",
+            "https://github.com/chtholly3/Bench2Drive-Plan"
+          ]
+        },
+        {
+          "id": "2611-38219",
+          "name": "Perception-Guided E2E Driving",
+          "submitted": "2026-11-27",
+          "paper": "https://arxiv.org/abs/2611.38219",
+          "discovery": "arXiv recent-submission fallback",
+          "discoveryUrl": "https://arxiv.org/abs/2611.38219",
+          "datasetEvidence": "https://arxiv.org/html/2611.38219",
+          "datasetVerification": "Sections 4.1-4.2 evaluate NAVSIM-v1 navtest and NAVSIM-v2 navhard-two-stage, with matched training recipes across backbones.",
+          "primaryEvidence": [
+            "https://arxiv.org/abs/2611.38219",
+            "https://arxiv.org/html/2611.38219"
+          ]
+        },
+        {
+          "id": "2611-37876",
+          "name": "Argus",
+          "submitted": "2026-11-27",
+          "paper": "https://arxiv.org/abs/2611.37876",
+          "discovery": "arXiv recent-submission fallback",
+          "discoveryUrl": "https://valeoai.github.io/Argus/",
+          "datasetEvidence": "https://arxiv.org/html/2611.37876",
+          "datasetVerification": "Section 4 trains with CARLA towns, nuPlan cities, PAI and NAVSIM scenes. Appendix B.1 specifies AlpaSim PAI/nuPlan, HUGSIM, NavSafe-infinity and Odyssey evaluation.",
+          "primaryEvidence": [
+            "https://arxiv.org/abs/2611.37876",
+            "https://arxiv.org/html/2611.37876",
+            "https://valeoai.github.io/Argus/",
+            "https://github.com/valeoai/Argus"
+          ]
+        },
+        {
+          "id": "2611-36445",
+          "name": "Apollo World",
+          "submitted": "2026-11-26",
+          "paper": "https://arxiv.org/abs/2611.36445",
+          "discovery": "arXiv recent-submission fallback",
+          "discoveryUrl": "https://apollogo.com/apolloworld",
+          "datasetEvidence": "https://arxiv.org/html/2611.36445",
+          "datasetVerification": "Section 4.5 evaluates reconstruction on ten nuScenes sequences. Other system experiments use internal collections; using a Waymo realism metric does not establish use of the Waymo dataset.",
+          "primaryEvidence": [
+            "https://arxiv.org/abs/2611.36445",
+            "https://arxiv.org/html/2611.36445",
+            "https://apollogo.com/apolloworld"
+          ]
+        },
+        {
+          "id": "2611-35682",
+          "name": "CrashDojo",
+          "submitted": "2026-11-26",
+          "paper": "https://arxiv.org/abs/2611.35682",
+          "discovery": "arXiv recent-submission fallback",
+          "discoveryUrl": "https://crashdojo.github.io/",
+          "datasetEvidence": "https://arxiv.org/html/2611.35682",
+          "datasetVerification": "Section 5.1 evaluates 100 nuScenes validation scenes and 100 nuPlan-mini scenes. The nuPlan generator is transferred without retraining.",
+          "primaryEvidence": [
+            "https://arxiv.org/abs/2611.35682",
+            "https://arxiv.org/html/2611.35682",
+            "https://crashdojo.github.io/",
+            "https://github.com/HaoyunT/CrashDojo"
+          ]
+        },
+        {
+          "id": "2611-41463",
+          "name": "GeoSCope",
+          "submitted": "2026-11-25",
+          "paper": "https://arxiv.org/abs/2611.41463",
+          "discovery": "arXiv recent-submission fallback",
+          "discoveryUrl": "https://arxiv.org/abs/2611.41463",
+          "datasetEvidence": "https://arxiv.org/html/2611.41463",
+          "datasetVerification": "Section 4.1 trains on nuPlan, tests on nuPlan-Turns, Waymo validation clips, MARS and nuScenes, and builds Ann-Arbor-City-Bench from 30 MARS traversal pairs.",
+          "primaryEvidence": [
+            "https://arxiv.org/abs/2611.41463",
+            "https://arxiv.org/html/2611.41463"
+          ]
+        },
+        {
+          "id": "2607-14203",
+          "name": "Instant NuRec",
+          "submitted": "2026-07-15",
+          "paper": "https://arxiv.org/abs/2607.14203",
+          "discovery": "Official company/team or author resource",
+          "discoveryUrl": "https://research.nvidia.com/labs/sil/projects/instant-nurec/",
+          "datasetEvidence": "https://arxiv.org/html/2607.14203",
+          "datasetVerification": "Section 4.2 trains on an internal NVIDIA AV collection; Section 5.1 explicitly evaluates the Waymo Open Dataset validation split. Do not relabel the internal corpus as the public PAI dataset.",
+          "primaryEvidence": [
+            "https://arxiv.org/abs/2607.14203",
+            "https://arxiv.org/html/2607.14203",
+            "https://research.nvidia.com/labs/sil/projects/instant-nurec/",
+            "https://github.com/nvidia/instant-nurec"
+          ]
+        },
+        {
+          "id": "2605-12625",
+          "name": "DIAL",
+          "submitted": "2026-05-12",
+          "paper": "https://arxiv.org/abs/2605.12625",
+          "discovery": "Official company/team or author resource",
+          "discoveryUrl": "https://mind-omni.github.io/projects/dial/index.html",
+          "datasetEvidence": "https://arxiv.org/html/2605.12625",
+          "datasetVerification": "Section 4.1 uses WOD-E2E: the Waymo training split for SFT and a deterministic 338/100 sequence partition of the RFS validation pool for RL and held-out evaluation.",
+          "primaryEvidence": [
+            "https://arxiv.org/abs/2605.12625",
+            "https://arxiv.org/html/2605.12625",
+            "https://mind-omni.github.io/projects/dial/index.html"
+          ]
+        },
+        {
+          "id": "2605-12624",
+          "name": "MindVLA-U1",
+          "submitted": "2026-05-12",
+          "paper": "https://arxiv.org/abs/2605.12624",
+          "discovery": "Official company/team or author resource",
+          "discoveryUrl": "https://mind-omni.github.io/projects/u1/index.html",
+          "datasetEvidence": "https://arxiv.org/html/2605.12624",
+          "datasetVerification": "Section 3.1 trains and evaluates on WOD-E2E and uses scene-grounded VQA generated from its training frames. Richer unused MindLabel outputs are not counted as additional datasets.",
+          "primaryEvidence": [
+            "https://arxiv.org/abs/2605.12624",
+            "https://arxiv.org/html/2605.12624",
+            "https://mind-omni.github.io/projects/u1/index.html"
+          ]
+        },
+        {
+          "id": "2605-12622",
+          "name": "Streaming Intent",
+          "submitted": "2026-05-12",
+          "paper": "https://arxiv.org/abs/2605.12622",
+          "discovery": "Official company/team or author resource",
+          "discoveryUrl": "https://mind-omni.github.io/projects/intent/index.html",
+          "datasetEvidence": "https://arxiv.org/html/2605.12622",
+          "datasetVerification": "Section 3.1 trains on public WOD E2E Camera v1.0.0; Sections 3.2-3.4 evaluate Waymo E2E validation and test planning and human-rated trajectory alternatives.",
+          "primaryEvidence": [
+            "https://arxiv.org/abs/2605.12622",
+            "https://arxiv.org/html/2605.12622",
+            "https://mind-omni.github.io/projects/intent/index.html"
+          ]
+        }
+      ],
+      "updatedPapers": [
+        {
+          "id": "2610-30340",
+          "reason": "Verify the official NVIDIA project and first-submission date; select the existing research report in News without duplicating the paper."
+        }
+      ],
+      "alreadyCataloged": [
+        "eponax-horizon-2026",
+        "2605-14696",
+        "2609-20377",
+        "2611-01677",
+        "2611-12382"
+      ],
+      "notAdded": [
+        {
+          "title": "NIO NWM 3.0",
+          "source": "https://www.nio.com/news/20261125001",
+          "reason": "Official announcement verified, standalone research report not verified."
+        },
+        {
+          "title": "HoloMotion-2 Technical Report",
+          "paper": "https://arxiv.org/abs/2611.41643",
+          "reason": "Humanoid whole-body control, not directly autonomous-driving research."
+        },
+        {
+          "title": "MachEmbodied-World",
+          "source": "https://www.jintiankansha.com/column/KoaJGso2E0",
+          "reason": "Account-attributed headline found, primary driving report not uniquely resolved."
+        }
+      ],
+      "limitations": [
+        "This is a targeted daily update, not exhaustive coverage of all recent submissions or every 2026 company report.",
+        "The ADFeed public archive still begins with May 2026 papers; no recent account article was verified from it.",
+        "The Physical AI public index was accessible via direct HTTP and exposed recent headlines with relative date labels, not verified absolute publication timestamps or article URLs. No date was inferred from those labels.",
+        "The recent public indexes of Zhijia Embodied Data Mining and AI Era were not comprehensively covered; targeted searches did not establish additional eligible account-attributed papers.",
+        "MachEmbodied-World could not be uniquely matched to a verified primary driving report. NIO NWM 3.0 remains an announcement without a verified full report.",
+        "DriveEL, LandV, GWMDriveVLA, CoMeT-VLA, GenOne and GeoSCope have company-affiliated authors but lack verified formal company-report ownership in the inspected sources; they are catalog papers only.",
+        "Instant NuRec, Foundation4D and the Mind-Omni papers are 2026 backfills, not December first submissions. GeoSCope first submitted November 25 and appeared in the current recent-submission listing.",
+        "Apollo Go project retrieval failed certificate verification; its author-linked URL is retained and the team-signed arXiv report supplies the verified facts."
       ]
     }
   ]

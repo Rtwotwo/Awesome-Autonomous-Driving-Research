@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-01",
+  "checkedAt": "2026-12-02",
   "policy": "Company-team autonomous-driving technical reports selected from the five-track catalog. Require primary evidence of an official team report or company release; affiliations alone, individual/intern-led projects, sponsorships and backbone usage do not qualify. Do not infer internship or employment status. Dates are first arXiv submission dates, not media dates or revisions. Reuse catalog resource links and release status. Non-arXiv team reports use verified official release dates. Explicitly approved previews use company announcement dates and stay outside the paper catalog until a report is available. Documented series papers within the News window have separate rows with a series label. Corporate safety, compliance, and operations white papers are excluded from both News and the paper catalog. Research papers and research technical reports remain eligible under the criteria above.",
   "watchlist": [
     "Xiaomi",
@@ -13,7 +13,9 @@
     "Zhuoyu Technology (ZYT)",
     "NVIDIA",
     "Tesla",
-    "Motional"
+    "Motional",
+    "Baidu",
+    "Valeo"
   ],
   "coverage": [
     {
@@ -42,9 +44,94 @@
         "https://www.tesla.com/fsd-evidence-dashboard",
         "https://ir.tesla.com/_flysystem/s3/sec/000162828026026551/tsla-20260422-gen.pdf"
       ]
+    },
+    {
+      "company": "NIO",
+      "checkedAt": "2026-12-02",
+      "status": "watching",
+      "note": "NWM 3.0 is verified in the November 25 official NIO IN announcement, but a standalone research report was not found in the inspected sources. MM-Future is already cataloged; its company affiliation and media coverage alone do not establish an official system-report release.",
+      "sources": [
+        "https://www.nio.com/news/20261125001",
+        "https://arxiv.org/abs/2609.20377",
+        "https://www.qbitai.com/2026/09/496834.html"
+      ]
+    },
+    {
+      "company": "Horizon Robotics",
+      "checkedAt": "2026-12-02",
+      "status": "reviewed",
+      "note": "EponaX and EponaV2 already appear in News and their original track. Newly cataloged DriveEL has Horizon coauthors but no verified official company-report release. HoloMotion-2 is humanoid control, outside the driving catalog.",
+      "sources": [
+        "https://garlicba.github.io/EponaX/",
+        "https://arxiv.org/abs/2612.01252",
+        "https://arxiv.org/abs/2611.41643"
+      ]
+    },
+    {
+      "company": "Li Auto",
+      "checkedAt": "2026-12-02",
+      "status": "reviewed",
+      "note": "Backfilled the three May Mind-Omni team reports with original submission dates. LandV is a verified recent driving paper with Li Auto affiliations, but formal company-report ownership was not established; it remains in the world-model track only. The MachEmbodied-World media headline remains unresolved.",
+      "sources": [
+        "https://mind-omni.github.io/",
+        "https://landv-wm.github.io/",
+        "https://www.jintiankansha.com/column/KoaJGso2E0"
+      ]
     }
   ],
   "entries": [
+    {
+      "paperId": "2611-37876",
+      "date": "2026-11-27",
+      "dateType": "arxiv-first-submission",
+      "companies": [
+        "Valeo"
+      ],
+      "highlight": "Raster-camera self-play transfers to image-based driving through encoder alignment and a retained driving head.",
+      "checkedAt": "2026-12-02",
+      "dateSource": "https://arxiv.org/abs/2611.37876",
+      "publicationType": "company-technical-report",
+      "affiliationEvidence": [
+        {
+          "company": "Valeo",
+          "url": "https://valeoai.github.io/Argus/",
+          "note": "The original report and linked official team resource identify Valeo as the publishing team."
+        }
+      ],
+      "reportEvidence": [
+        {
+          "company": "Valeo",
+          "url": "https://github.com/valeoai/Argus",
+          "note": "The official valeo.ai organization publishes the Argus system report, project and demonstrations. All authors list valeo.ai; the repository is documentation-only, not an implementation release."
+        }
+      ]
+    },
+    {
+      "paperId": "2611-36445",
+      "date": "2026-11-26",
+      "dateType": "arxiv-first-submission",
+      "companies": [
+        "Baidu"
+      ],
+      "highlight": "Agentic traffic simulation with jointly generated camera/LiDAR observations and Gaussian scene reconstruction.",
+      "checkedAt": "2026-12-02",
+      "dateSource": "https://arxiv.org/abs/2611.36445",
+      "publicationType": "company-technical-report",
+      "affiliationEvidence": [
+        {
+          "company": "Baidu",
+          "url": "https://apollogo.com/apolloworld",
+          "note": "The original report and linked official team resource identify Baidu as the publishing team."
+        }
+      ],
+      "reportEvidence": [
+        {
+          "company": "Baidu",
+          "url": "https://arxiv.org/html/2611.36445",
+          "note": "The report is explicitly signed World Model Team, Baidu, and links the official Apollo Go system project. The report itself establishes team ownership; project retrieval failed certificate verification in this pass."
+        }
+      ]
+    },
     {
       "paperId": "eponax-horizon-2026",
       "date": "2026-11-25",
@@ -228,6 +315,32 @@
       ]
     },
     {
+      "paperId": "2610-30340",
+      "date": "2026-10-21",
+      "dateType": "arxiv-first-submission",
+      "companies": [
+        "NVIDIA"
+      ],
+      "highlight": "Unified geometry, detection, occupancy and Gaussian reconstruction, with a PAI-Foundation4D benchmark.",
+      "checkedAt": "2026-12-02",
+      "dateSource": "https://arxiv.org/abs/2610.30340",
+      "publicationType": "company-technical-report",
+      "affiliationEvidence": [
+        {
+          "company": "NVIDIA",
+          "url": "https://research.nvidia.com/labs/sil/projects/foundation4d/",
+          "note": "The original report and linked official team resource identify NVIDIA as the publishing team."
+        }
+      ],
+      "reportEvidence": [
+        {
+          "company": "NVIDIA",
+          "url": "https://research.nvidia.com/labs/sil/projects/foundation4d/",
+          "note": "Official NVIDIA Research system-report page and NVIDIA-signed arXiv manuscript describe the model and experiments. This is a research report, not a corporate safety, compliance or operations white paper."
+        }
+      ]
+    },
+    {
       "paperId": "2609-21712",
       "date": "2026-09-18",
       "dateType": "arxiv-first-submission",
@@ -338,6 +451,32 @@
           "company": "XPeng",
           "url": "https://arxiv.org/html/2608.10976",
           "note": "The report is signed Foundation Model Team, XPeng Inc. The company technical-research page also announces XCoT as the team technical report."
+        }
+      ]
+    },
+    {
+      "paperId": "2607-14203",
+      "date": "2026-07-15",
+      "dateType": "arxiv-first-submission",
+      "companies": [
+        "NVIDIA"
+      ],
+      "highlight": "Feed-forward Gaussian driving-scene reconstruction for neural simulation, with a scoped public implementation.",
+      "checkedAt": "2026-12-02",
+      "dateSource": "https://arxiv.org/abs/2607.14203",
+      "publicationType": "company-technical-report",
+      "affiliationEvidence": [
+        {
+          "company": "NVIDIA",
+          "url": "https://research.nvidia.com/labs/sil/projects/instant-nurec/",
+          "note": "The original report and linked official team resource identify NVIDIA as the publishing team."
+        }
+      ],
+      "reportEvidence": [
+        {
+          "company": "NVIDIA",
+          "url": "https://research.nvidia.com/labs/sil/projects/instant-nurec/",
+          "note": "NVIDIA Spatial Intelligence Lab publishes the system report with named research, engineering and leadership teams. The arXiv report is signed NVIDIA."
         }
       ]
     },
@@ -506,6 +645,84 @@
       "publicationType": "company-series-paper",
       "seriesReportId": "eponax-horizon-2026",
       "seriesSource": "https://garlicba.github.io/EponaX/paper/EponaX_Tech_Report.pdf"
+    },
+    {
+      "paperId": "2605-12624",
+      "date": "2026-05-12",
+      "dateType": "arxiv-first-submission",
+      "companies": [
+        "Li Auto"
+      ],
+      "highlight": "Draft report: shared streaming language/action backbone, temporal memory and intent-guided driving on Waymo E2E.",
+      "checkedAt": "2026-12-02",
+      "dateSource": "https://arxiv.org/abs/2605.12624",
+      "publicationType": "company-technical-report",
+      "affiliationEvidence": [
+        {
+          "company": "Li Auto",
+          "url": "https://mind-omni.github.io/projects/u1/index.html",
+          "note": "The original report and linked official team resource identify Li Auto as the publishing team."
+        }
+      ],
+      "reportEvidence": [
+        {
+          "company": "Li Auto",
+          "url": "https://mind-omni.github.io/",
+          "note": "The author-linked Mind-Omni portal explicitly identifies itself as Physical Intelligence @ Li Auto and releases this system through its team project and report links. Company affiliation alone is not the evidence. MindVLA-U1 remains work in progress."
+        }
+      ]
+    },
+    {
+      "paperId": "2605-12622",
+      "date": "2026-05-12",
+      "dateType": "arxiv-first-submission",
+      "companies": [
+        "Li Auto"
+      ],
+      "highlight": "Streaming intent links autoregressive reasoning to continuous action generation through classifier-free guidance.",
+      "checkedAt": "2026-12-02",
+      "dateSource": "https://arxiv.org/abs/2605.12622",
+      "publicationType": "company-technical-report",
+      "affiliationEvidence": [
+        {
+          "company": "Li Auto",
+          "url": "https://mind-omni.github.io/projects/intent/index.html",
+          "note": "The original report and linked official team resource identify Li Auto as the publishing team."
+        }
+      ],
+      "reportEvidence": [
+        {
+          "company": "Li Auto",
+          "url": "https://mind-omni.github.io/",
+          "note": "The author-linked Mind-Omni portal explicitly identifies itself as Physical Intelligence @ Li Auto and releases this system through its team project and report links. Company affiliation alone is not the evidence. MindVLA-U1 remains work in progress."
+        }
+      ]
+    },
+    {
+      "paperId": "2605-12625",
+      "date": "2026-05-12",
+      "dateType": "arxiv-first-submission",
+      "companies": [
+        "Li Auto"
+      ],
+      "highlight": "Intent-balanced proposals and preference optimization improve continuous driving plans under held-out Waymo evaluation.",
+      "checkedAt": "2026-12-02",
+      "dateSource": "https://arxiv.org/abs/2605.12625",
+      "publicationType": "company-technical-report",
+      "affiliationEvidence": [
+        {
+          "company": "Li Auto",
+          "url": "https://mind-omni.github.io/projects/dial/index.html",
+          "note": "The original report and linked official team resource identify Li Auto as the publishing team."
+        }
+      ],
+      "reportEvidence": [
+        {
+          "company": "Li Auto",
+          "url": "https://mind-omni.github.io/",
+          "note": "The author-linked Mind-Omni portal explicitly identifies itself as Physical Intelligence @ Li Auto and releases this system through its team project and report links. Company affiliation alone is not the evidence. MindVLA-U1 remains work in progress."
+        }
+      ]
     },
     {
       "paperId": "2604-20289",
@@ -902,6 +1119,62 @@
       "limitations": [
         "WALT has verified Horizon Robotics affiliations, but the inspected sources do not establish an official company-team technical-report release. It is included only in the Driving World Models track. This targeted author review is not an exhaustive company-report backfill."
       ]
+    },
+    {
+      "checkedAt": "2026-12-02",
+      "fromDate": "2026-01-01",
+      "throughDate": "2026-12-02",
+      "scope": "Recent seven-day driving discovery plus targeted 2026 company-report backfill for Horizon Robotics, Li Auto, NIO, Baidu, Valeo and NVIDIA. Corporate safety/compliance white papers remain excluded.",
+      "addedNewsIds": [
+        "2611-36445",
+        "2611-37876",
+        "2607-14203",
+        "2610-30340",
+        "2605-12624",
+        "2605-12622",
+        "2605-12625"
+      ],
+      "addedPaperIds": [
+        "2612-01806",
+        "2612-01597",
+        "2612-01352",
+        "2612-01252",
+        "2611-41524",
+        "2611-40897",
+        "2611-38945",
+        "2611-38920",
+        "2611-38219",
+        "2611-37876",
+        "2611-36445",
+        "2611-35682",
+        "2611-41463",
+        "2607-14203",
+        "2605-12625",
+        "2605-12624",
+        "2605-12622"
+      ],
+      "updatedPaperIds": [
+        "2610-30340"
+      ],
+      "sources": [
+        "https://mind-omni.github.io/",
+        "https://www.nio.com/news/20261125001",
+        "https://arxiv.org/abs/2611.36445",
+        "https://valeoai.github.io/Argus/",
+        "https://shengyuh.github.io/",
+        "https://research.nvidia.com/labs/sil/projects/instant-nurec/",
+        "https://research.nvidia.com/labs/sil/projects/foundation4d/"
+      ],
+      "limitations": [
+        "This is a targeted daily update, not exhaustive coverage of all recent submissions or every 2026 company report.",
+        "The ADFeed public archive still begins with May 2026 papers; no recent account article was verified from it.",
+        "The Physical AI public index was accessible via direct HTTP and exposed recent headlines with relative date labels, not verified absolute publication timestamps or article URLs. No date was inferred from those labels.",
+        "The recent public indexes of Zhijia Embodied Data Mining and AI Era were not comprehensively covered; targeted searches did not establish additional eligible account-attributed papers.",
+        "MachEmbodied-World could not be uniquely matched to a verified primary driving report. NIO NWM 3.0 remains an announcement without a verified full report.",
+        "DriveEL, LandV, GWMDriveVLA, CoMeT-VLA, GenOne and GeoSCope have company-affiliated authors but lack verified formal company-report ownership in the inspected sources; they are catalog papers only.",
+        "Instant NuRec, Foundation4D and the Mind-Omni papers are 2026 backfills, not December first submissions. GeoSCope first submitted November 25 and appeared in the current recent-submission listing.",
+        "Apollo Go project retrieval failed certificate verification; its author-linked URL is retained and the team-signed arXiv report supplies the verified facts."
+      ]
     }
   ],
   "projectPreviews": [
@@ -913,7 +1186,7 @@
         "XPeng"
       ],
       "highlight": "Cross-embodiment world-action model with driving evaluation and demonstrations.",
-      "checkedAt": "2026-11-27",
+      "checkedAt": "2026-12-02",
       "dateSource": "https://www.xiaopeng.com/tech_research/5624.html",
       "publicationType": "company-project-preview",
       "reportStatus": "pending",
