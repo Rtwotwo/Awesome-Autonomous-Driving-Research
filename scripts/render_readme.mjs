@@ -71,6 +71,7 @@ readme += `<p align="center"><strong>${papers.length}</strong> papers &nbsp;·&n
 readme += '<p align="center"><a href="#industry-research-news">News</a> &nbsp;/&nbsp; <a href="#papers">Papers</a> &nbsp;/&nbsp; <a href="#public-datasets">Datasets</a> &nbsp;/&nbsp; <a href="#public-evaluation-benchmarks">Benchmarks</a> &nbsp;/&nbsp; <a href="#leaderboard">Leaderboard</a> &nbsp;/&nbsp; <a href="CONTRIBUTING.md">Contribute</a></p>\n\n';
 readme += '> **Community** · [Join our WeChat group](assets/branding/wechat-group-20261124.png) for paper discussions and research exchange.\n>\n> <sub>Open the invitation image and scan it in WeChat. Valid before December 1, 2026.</sub>\n\n';
 readme += '## Industry Research News\n\n';
+readme += '[Daily paper updates & source audit](News/README.md) · Blogs are excluded.\n\n';
 const projectPreviews = industryNews.projectPreviews ?? [];
 const previewCount = projectPreviews.length ? ` · ${projectPreviews.length} project preview${projectPreviews.length === 1 ? '' : 's'}` : '';
 const reportCount = industryNews.entries.filter(item => item.publicationType === 'company-technical-report').length;

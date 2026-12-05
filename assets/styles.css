@@ -188,3 +188,9 @@ footer { border-top: 1px solid var(--line); padding: 44px 0; }footer .shell { di
   :root { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
+
+.news-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr)); gap:20px; }
+.news-card { border:1px solid var(--line); padding:24px; background:var(--surface); }
+.news-card h3 { font-size:18px; line-height:1.5; overflow-wrap:anywhere; }
+.news-card p,.news-card small { color:var(--muted); font-size:13px; line-height:1.8; }
+.news-card a:hover { text-decoration:underline; }

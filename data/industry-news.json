@@ -1177,7 +1177,7 @@
       ]
     }
   ],
-  "projectPreviews": [
+  "excludedProjectPreviews": [
     {
       "name": "WorldGPT",
       "date": "2026-11-24",
@@ -1190,7 +1190,8 @@
       "dateSource": "https://www.xiaopeng.com/tech_research/5624.html",
       "publicationType": "company-project-preview",
       "reportStatus": "pending",
-      "project": "https://worldgpt-1.github.io/"
+      "project": "https://worldgpt-1.github.io/",
+      "exclusionReason": "User requires papers and formal reports only; pending-report announcements are not News entries."
     }
   ]
 }

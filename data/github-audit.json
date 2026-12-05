@@ -2,7 +2,7 @@
   "checkedAt": "2026-10-09",
   "scope": "Per-paper repository identity and release-availability audit. Repository roots and README release statements were inspected; implementations were not executed. A no-match result is not proof that no public implementation exists. Third-party paper lists and same-name repositories were not treated as author code.",
   "coverage": {
-    "papers": 412,
+    "papers": 540,
     "repositoryNameSearches": 85,
     "identifierFileSearches": 78,
     "repositoryRootChecks": 166,
@@ -12809,6 +12809,318 @@
       "readmeMatch": null,
       "rootFiles": [],
       "searches": []
+    },
+    "2612-04460": {
+      "checkedAt": "2026-12-05",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "Official implementation not verified in this metadata pass; absence of code is not established.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.04460"
+      ]
+    },
+    "2612-05069": {
+      "checkedAt": "2026-12-05",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "Official implementation not verified in this metadata pass; absence of code is not established.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.05069"
+      ]
+    },
+    "2612-06316": {
+      "checkedAt": "2026-12-05",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "Official implementation not verified in this metadata pass; absence of code is not established.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.06316"
+      ]
+    },
+    "2612-05215": {
+      "checkedAt": "2026-12-05",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "Official implementation not verified in this metadata pass; absence of code is not established.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.05215"
+      ]
+    },
+    "2611-30022": {
+      "checkedAt": "2026-12-05",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "Official implementation not verified in this source review; missing link does not establish absence of code.",
+      "evidence": [
+        "https://arxiv.org/abs/2611.30022"
+      ]
+    },
+    "2612-04922": {
+      "checkedAt": "2026-12-05",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "Official implementation not verified in this metadata pass; absence of code is not established.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.04922"
+      ]
+    },
+    "2612-05634": {
+      "checkedAt": "2026-12-05",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "Official implementation not verified in this metadata pass; absence of code is not established.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.05634"
+      ]
+    },
+    "2612-06007": {
+      "checkedAt": "2026-12-05",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "arXiv abstract checked; no official repository verified. Full-text/code follow-up remains open.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.06007"
+      ]
+    },
+    "2612-03708": {
+      "checkedAt": "2026-12-05",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "Official implementation not verified in this metadata pass; absence of code is not established.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.03708"
+      ]
+    },
+    "2612-05501": {
+      "checkedAt": "2026-12-05",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "Official implementation not verified in this metadata pass; absence of code is not established.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.05501"
+      ]
+    },
+    "2612-05187": {
+      "checkedAt": "2026-12-05",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "Official implementation not verified in this metadata pass; absence of code is not established.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.05187"
+      ]
+    },
+    "2612-05243": {
+      "checkedAt": "2026-12-05",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "Official implementation not verified in this metadata pass; absence of code is not established.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.05243"
+      ]
+    },
+    "2612-05381": {
+      "checkedAt": "2026-12-05",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "Official implementation not verified in this metadata pass; absence of code is not established.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.05381"
+      ]
+    },
+    "2612-03058": {
+      "checkedAt": "2026-12-05",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "arXiv abstract checked; no official repository verified. Full-text/code follow-up remains open.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.03058"
+      ]
+    },
+    "2611-34698": {
+      "checkedAt": "2026-12-05",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "Official implementation not verified in this source review; missing link does not establish absence of code.",
+      "evidence": [
+        "https://arxiv.org/abs/2611.34698"
+      ]
+    },
+    "2612-03793": {
+      "checkedAt": "2026-12-05",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "Official implementation not verified in this metadata pass; absence of code is not established.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.03793"
+      ]
+    },
+    "2612-03962": {
+      "checkedAt": "2026-12-05",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "Official implementation not verified in this metadata pass; absence of code is not established.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.03962"
+      ]
+    },
+    "2612-04347": {
+      "checkedAt": "2026-12-05",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "Official implementation not verified in this metadata pass; absence of code is not established.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.04347"
+      ]
+    },
+    "2612-05038": {
+      "checkedAt": "2026-12-05",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "Official implementation not verified in this metadata pass; absence of code is not established.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.05038"
+      ]
+    },
+    "2612-05079": {
+      "checkedAt": "2026-12-05",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "Official implementation not verified in this metadata pass; absence of code is not established.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.05079"
+      ]
+    },
+    "2612-05887": {
+      "checkedAt": "2026-12-05",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "Official implementation not verified in this metadata pass; absence of code is not established.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.05887"
+      ]
+    },
+    "2612-05393": {
+      "checkedAt": "2026-12-05",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "Official implementation not verified in this metadata pass; absence of code is not established.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.05393"
+      ]
+    },
+    "2612-05416": {
+      "checkedAt": "2026-12-05",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "Official implementation not verified in this metadata pass; absence of code is not established.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.05416"
+      ]
+    },
+    "2612-05727": {
+      "checkedAt": "2026-12-05",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "Official implementation not verified in this metadata pass; absence of code is not established.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.05727"
+      ]
+    },
+    "2611-37689": {
+      "checkedAt": "2026-12-05",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "Repository release not verified in this pass; this is not proof of absence.",
+      "evidence": [
+        "https://arxiv.org/abs/2611.37689"
+      ]
+    },
+    "2611-35159": {
+      "checkedAt": "2026-12-05",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "Official implementation not verified in this source review; missing link does not establish absence of code.",
+      "evidence": [
+        "https://arxiv.org/abs/2611.35159"
+      ]
     }
   },
   "lastIncrementalUpdate": {

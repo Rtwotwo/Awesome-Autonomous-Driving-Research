@@ -7419,6 +7419,214 @@
       "status": "unavailable",
       "matchedTitle": null,
       "note": "Citation count was not checked during primary-source catalog verification."
+    },
+    "2612-04460": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-05",
+      "status": "unavailable",
+      "note": "Not queried during this literature catch-up; count unknown."
+    },
+    "2612-05069": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-05",
+      "status": "unavailable",
+      "note": "Not queried during this literature catch-up; count unknown."
+    },
+    "2612-06316": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-05",
+      "status": "unavailable",
+      "note": "Not queried during this literature catch-up; count unknown."
+    },
+    "2612-05215": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-05",
+      "status": "unavailable",
+      "note": "Not queried during this literature catch-up; count unknown."
+    },
+    "2611-30022": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-05",
+      "status": "unavailable",
+      "note": "Not queried during this literature catch-up; count unknown."
+    },
+    "2612-04922": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-05",
+      "status": "unavailable",
+      "note": "Not queried during this literature catch-up; count unknown."
+    },
+    "2612-05634": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-05",
+      "status": "unavailable",
+      "note": "Not queried during this literature catch-up; count unknown."
+    },
+    "2612-06007": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-05",
+      "status": "unavailable",
+      "note": "Not queried in this discovery pass; count unknown."
+    },
+    "2612-03708": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-05",
+      "status": "unavailable",
+      "note": "Not queried during this literature catch-up; count unknown."
+    },
+    "2612-05501": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-05",
+      "status": "unavailable",
+      "note": "Not queried during this literature catch-up; count unknown."
+    },
+    "2612-05187": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-05",
+      "status": "unavailable",
+      "note": "Not queried during this literature catch-up; count unknown."
+    },
+    "2612-05243": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-05",
+      "status": "unavailable",
+      "note": "Not queried during this literature catch-up; count unknown."
+    },
+    "2612-05381": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-05",
+      "status": "unavailable",
+      "note": "Not queried during this literature catch-up; count unknown."
+    },
+    "2612-03058": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-05",
+      "status": "unavailable",
+      "note": "Not queried in this discovery pass; count unknown."
+    },
+    "2611-34698": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-05",
+      "status": "unavailable",
+      "note": "Not queried during this literature catch-up; count unknown."
+    },
+    "2612-03793": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-05",
+      "status": "unavailable",
+      "note": "Not queried during this literature catch-up; count unknown."
+    },
+    "2612-03962": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-05",
+      "status": "unavailable",
+      "note": "Not queried during this literature catch-up; count unknown."
+    },
+    "2612-04347": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-05",
+      "status": "unavailable",
+      "note": "Not queried during this literature catch-up; count unknown."
+    },
+    "2612-05038": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-05",
+      "status": "unavailable",
+      "note": "Not queried during this literature catch-up; count unknown."
+    },
+    "2612-05079": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-05",
+      "status": "unavailable",
+      "note": "Not queried during this literature catch-up; count unknown."
+    },
+    "2612-05887": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-05",
+      "status": "unavailable",
+      "note": "Not queried during this literature catch-up; count unknown."
+    },
+    "2612-05393": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-05",
+      "status": "unavailable",
+      "note": "Not queried during this literature catch-up; count unknown."
+    },
+    "2612-05416": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-05",
+      "status": "unavailable",
+      "note": "Not queried during this literature catch-up; count unknown."
+    },
+    "2612-05727": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-05",
+      "status": "unavailable",
+      "note": "Not queried during this literature catch-up; count unknown."
+    },
+    "2611-37689": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-05",
+      "status": "unavailable",
+      "note": "Not queried during this literature catch-up; count unknown."
+    },
+    "2611-35159": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-05",
+      "status": "unavailable",
+      "note": "Not queried during this literature catch-up; count unknown."
     }
   },
   "failures": []
