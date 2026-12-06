@@ -2,7 +2,7 @@
 
 <p align="center"><strong>A research map for autonomous driving.</strong><br><sub>Explore papers, implementations, datasets, and evaluation benchmarks.</sub></p>
 
-<p align="center"><strong>540</strong> papers &nbsp;·&nbsp; <strong>46</strong> datasets &nbsp;·&nbsp; <strong>8</strong> benchmarks<br><sub>Updated 2026-12-05 · Verified paper &amp; author links</sub></p>
+<p align="center"><strong>565</strong> papers &nbsp;·&nbsp; <strong>46</strong> datasets &nbsp;·&nbsp; <strong>8</strong> benchmarks<br><sub>Updated 2026-12-06 · Verified paper &amp; author links</sub></p>
 
 <p align="center"><a href="#industry-research-news">News</a> &nbsp;/&nbsp; <a href="#papers">Papers</a> &nbsp;/&nbsp; <a href="#public-datasets">Datasets</a> &nbsp;/&nbsp; <a href="#public-evaluation-benchmarks">Benchmarks</a> &nbsp;/&nbsp; <a href="#leaderboard">Leaderboard</a> &nbsp;/&nbsp; <a href="CONTRIBUTING.md">Contribute</a></p>
 
@@ -59,7 +59,7 @@
 
 | [**E2E**](#end-to-end-autonomous-driving) | [**VLA**](#vision-language-action-models) | [**World Models**](#driving-world-models) | [**RSI**](#recursive-self-improvement-for-autonomous-driving) | [**Perception**](#perception--other-driving-research) |
 |:---:|:---:|:---:|:---:|:---:|
-| 132 papers | 149 papers | 152 papers | 42 papers | 65 papers |
+| 133 papers | 152 papers | 152 papers | 44 papers | 84 papers |
 
 <details>
 <summary><strong>Resource Guide</strong> · Datasets, evaluation protocols, and tools</summary>
@@ -84,13 +84,14 @@ E2E: end-to-end driving. VLA: vision-language-action models. RSI: explicit itera
 
 ### End-to-End Autonomous Driving
 
-_132 papers; 62 with a verified public code link._
+_133 papers; 62 with a verified public code link._
 
 <details open>
-<summary><strong>2026</strong> · 77 papers</summary>
+<summary><strong>2026</strong> · 78 papers</summary>
 
 | **Method / Paper** | **Venue** | **Focus** | **Datasets** | **Links** |
 |---|---|---|---|:---:|
+| **PACR**<br><sub>PACR: Physics-Aware Constraint Regularization for Bridging the Planning-to-Execution Gap in End-to-End Autonomous Driving</sub> | arXiv 2026 | <sub>Physical Feasibility · Constraint Regularization · Planning-to-Control</sub> | Bench2Drive-PACR, NAVSIM | <a href="https://arxiv.org/abs/2612.03194" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
 | **GaussPilot**<br><sub>GaussPilot: Querying Gaussian Futures for End-to-End Autonomous Driving</sub> | arXiv 2026 | <sub>e2e · Autonomous Driving</sub> | NAVSIM v1, NAVSIM v2, NavSafe-∞ | <a href="https://arxiv.org/abs/2612.05215" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
 | **LoopDrive**<br><sub>LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers</sub> | arXiv 2026 | <sub>e2e · Autonomous Driving</sub> |  | <a href="https://arxiv.org/abs/2612.06316" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
 | **CAMEO**<br><sub>CAMEO: Context-Aware Multimodal End-to-End Optimal Control</sub> | arXiv 2026 | <sub>e2e · Autonomous Driving</sub> | Waymo Open Dataset, LIBERO | <a href="https://arxiv.org/abs/2612.05069" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
@@ -244,13 +245,16 @@ _132 papers; 62 with a verified public code link._
 
 ### Vision-Language-Action Models
 
-_149 papers; 65 with a verified public code link._
+_152 papers; 65 with a verified public code link._
 
 <details open>
-<summary><strong>2026</strong> · 98 papers</summary>
+<summary><strong>2026</strong> · 101 papers</summary>
 
 | **Method / Paper** | **Venue** | **Focus** | **Datasets** | **Links** |
 |---|---|---|---|:---:|
+| **Look or Wait**<br><sub>Look or Wait: Dispersion-Gated Sensor Acquisition for Driving Vision-Language-Action Models</sub> | arXiv 2026 | <sub>Sensor Acquisition · Uncertainty · Driving VLA</sub> | NAVSIM | <a href="https://arxiv.org/abs/2612.04672" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
+| **READ**<br><sub>Used Is Not READ: Testing LiDAR and Radar Grounding in Driving VLMs</sub> | arXiv 2026 | <sub>Sensor Grounding · LiDAR-Radar VLM · Robustness Evaluation</sub> | Unboxed | <a href="https://arxiv.org/abs/2612.01612" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
+| **SafeRoute-MoE**<br><sub>SafeRoute-MoE: Safety-Criticality-Aware Deterministic Routing for Real-Time Driving Vision-Language-Action Models</sub> | arXiv 2026 | <sub>Safety-Aware Routing · Mixture-of-Experts · Real-Time VLA</sub> |  | <a href="https://arxiv.org/abs/2612.03080" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
 | **DriveZip**<br><sub>DriveZip: Geometry- and Semantics-Guided Visual Token Compression for Driving Vision-Language-Action Models</sub> | arXiv 2026 | <sub>Token Compression · Driving VLA · Efficient Inference</sub> | nuScenes, NAVSIM, NeuroNCAP | <a href="https://arxiv.org/abs/2612.06007" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
 | **DriveSink**<br><sub>DriveSink: Visual Token Compression with Attention-Sink Compensation for Driving MLLMs</sub> | AAAI 2027 | <sub>vla · Autonomous Driving</sub> |  | <a href="https://arxiv.org/abs/2612.05634" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
 | **C2R**<br><sub>Coarse-to-Refine: Trajectory Self-Refinement in Single Autoregressive Pass for Driving VLA</sub> | arXiv 2026 | <sub>vla · Autonomous Driving</sub> | NAVSIM v1, NAVSIM v2, NavHard | <a href="https://arxiv.org/abs/2612.04922" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
@@ -601,13 +605,15 @@ _152 papers; 70 with a verified public code link._
 
 ### Recursive Self-Improvement for Autonomous Driving
 
-_42 papers; 17 with a verified public code link._
+_44 papers; 17 with a verified public code link._
 
 <details open>
-<summary><strong>2026</strong> · 30 papers</summary>
+<summary><strong>2026</strong> · 32 papers</summary>
 
 | **Method / Paper** | **Venue** | **Focus** | **Datasets** | **Links** |
 |---|---|---|---|:---:|
+| **CritiqueWheel**<br><sub>Learning from Failures via Privileged Self-Distillation in VLAs for Autonomous Driving</sub> | arXiv 2026 | <sub>Failure Mining · Privileged Self-Distillation · Driving VLA</sub> | WOD-E2E, NAVSIM | <a href="https://arxiv.org/abs/2612.02720" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
+| **Adversa-Plan**<br><sub>Abductive Real-Crash Elicitation for Egocentric Safe Planning</sub> | arXiv 2026 | <sub>Crash Memory · Counterfactual Planning · Self-Improvement</sub> |  | <a href="https://arxiv.org/abs/2612.03231" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
 | **DriveEL**<br><sub>DriveEL: Learning to Drive from Experience</sub> | arXiv 2026 | <sub>Experience Learning · Policy Distillation</sub> | Senna-2, NAVSIM v2, HUGSIM | <a href="https://arxiv.org/abs/2612.01252" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
 | **Failure-Driven Data Flywheel**<br><sub>A Failure-Driven Data Flywheel for Post-Training Vision-Language-Action Models</sub> | arXiv 2026 | <sub>Data Flywheel · VLA Post-Training</sub> | nuScenes | <a href="https://arxiv.org/abs/2611.34698" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
 | **SealedLoop**<br><sub>Keep or Roll Back? Out-of-Loop Judges for Self-Improving VLA and End-to-End Embodied Policies</sub> | arXiv 2026 | <sub>Independent Evaluation · Sequential Testing · Policy Rollback</sub> | NAVSIM, LIBERO-Object | <a href="https://arxiv.org/abs/2611.33794" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a>&nbsp;<a href="https://github.com/zilin-huang/SealedLoop" title="GitHub — partial code release"><img src="assets/icons/github-partial.svg" alt="GitHub — partial code release" width="28" height="24"></a>&nbsp;<a href="https://zilin-huang.github.io/SealedLoop/" title="Official project page"><img src="assets/icons/project.svg" alt="Official project page" width="28" height="24"></a> |
@@ -671,13 +677,32 @@ _42 papers; 17 with a verified public code link._
 
 ### Perception & Other Driving Research
 
-_65 papers; 17 with a verified public code link._
+_84 papers; 17 with a verified public code link._
 
 <details open>
-<summary><strong>2026</strong> · 35 papers</summary>
+<summary><strong>2026</strong> · 54 papers</summary>
 
 | **Method / Paper** | **Venue** | **Focus** | **Datasets** | **Links** |
 |---|---|---|---|:---:|
+| **AV-Sim**<br><sub>AV-Sim: a fully customizable Audio-Visual Simulator</sub> | arXiv 2026 | <sub>Audio-Visual Simulation · Multimodal Perception · Emergency Vehicle Detection</sub> |  | <a href="https://arxiv.org/abs/2612.01479" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
+| **Safety Barrier Attack**<br><sub>When Safety Certificates Become Attack Guides: Visual Attacks on Perception-Based Controllers</sub> | arXiv 2026 | <sub>Safety-Critical Control · Adversarial Robustness · Autonomous Racing</sub> |  | <a href="https://arxiv.org/abs/2612.01619" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
+| **Boxes or Features?**<br><sub>Boxes or Features? Heterogeneous Collaborative Perception with a Partner That Trains Only on Its Own Data</sub> | arXiv 2026 | <sub>Collaborative Perception · Heterogeneous Agents · Late Fusion</sub> | V2X-Real, UrbanIng-V2X | <a href="https://arxiv.org/abs/2612.01965" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
+| **LCEM**<br><sub>Can Policy Structure Compensate for Simplified Training Environments in Autonomous Driving?</sub> | arXiv 2026 | <sub>Privileged Planning · Sim-to-Sim Transfer · Learned Trajectory Optimization</sub> | CARLA, Longest6 v2 | <a href="https://arxiv.org/abs/2612.02001" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
+| **Velocity Re-estimation under Tracking Noise**<br><sub>Velocity Re-estimation Amplifies Motion Forecasting Errors under Tracking Noise</sub> | arXiv 2026 | <sub>Motion Forecasting · Tracking Noise · Robustness</sub> | Waymo Open Motion Dataset | <a href="https://arxiv.org/abs/2612.02303" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
+| **Coherent GP Risk-Aware MPPI**<br><sub>Risk-Aware Off-Road Obstacle Avoidance With Coherent Gaussian-Process Sampling</sub> | arXiv 2026 | <sub>Off-Road Driving · Risk-Aware Control · Gaussian Process</sub> |  | <a href="https://arxiv.org/abs/2612.02311" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
+| **ARC3D**<br><sub>ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments</sub> | arXiv 2026 | <sub>Agentic Reconstruction · Decomposable Scenes · Simulation</sub> | nuScenes, KITTI-360, SS3DM | <a href="https://arxiv.org/abs/2612.02599" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
+| **Joint Physical Patch**<br><sub>Investigating the Robustness of Multi-Model Driving Perception to a Joint Physical Patch</sub> | arXiv 2026 | <sub>Physical Adversarial Robustness · Multi-Task Perception · Safety Evaluation</sub> |  | <a href="https://arxiv.org/abs/2612.02676" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
+| **STRIDE**<br><sub>Towards Self-Supervised, Generalizable and Decomposable 4D Driving Scene Reconstruction</sub> | arXiv 2026 | <sub>4D Reconstruction · Self-Supervised Learning · Scene Decomposition</sub> |  | <a href="https://arxiv.org/abs/2612.02742" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
+| **CuLaG-Net**<br><sub>CuLaG-Net: An Ultra Fast, Physically Grounded Network for Joint Curb, Lane, and Ground Detection from LiDAR</sub> | arXiv 2026 | <sub>LiDAR Perception · Joint Detection · Efficient Inference</sub> | K-Lane, 3D-Curb, SemanticKITTI | <a href="https://arxiv.org/abs/2612.02816" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
+| **Loop2Scenic**<br><sub>Loop2Scenic: A Self-Refining Agentic Framework with Closed-Loop Visual Feedback for Multimodal Safety-Critical Driving Scenario Generation</sub> | arXiv 2026 | <sub>Scenario Generation · Multimodal Agents · Closed-Loop Testing</sub> | CARLA, Loop2Scenic multimodal benchmark | <a href="https://arxiv.org/abs/2612.02878" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
+| **ExRaGS**<br><sub>ExRaGS: Explaining Radar Observations with Gaussian Splatting for Scene Reconstruction and Synthesis</sub> | arXiv 2026 | <sub>Radar Reconstruction · Gaussian Splatting · Sensor Simulation</sub> | Boreas, Oxford Radar RobotCar | <a href="https://arxiv.org/abs/2612.02961" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
+| **Interaction-Aware Parking Assignment**<br><sub>Interaction-Aware Parking Spot Assignment for Automated Vehicle Fleets via Direct Policy Search</sub> | arXiv 2026 | <sub>Automated Parking · Fleet Coordination · Direct Policy Search</sub> |  | <a href="https://arxiv.org/abs/2612.02973" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
+| **ROI-Local 3D Forecasting**<br><sub>Forecasting ROI-Local Sparse 3D Geometry with Rigid Annotation Proxies</sub> | arXiv 2026 | <sub>Sparse 3D Forecasting · Rigid Proxy · LiDAR Prediction</sub> | nuScenes | <a href="https://arxiv.org/abs/2612.03161" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
+| **KOS**<br><sub>Keeping Objects in Step: Coherent Query-State Advancement for Temporal Camera-Only 3D Detection</sub> | arXiv 2026 | <sub>Temporal 3D Detection · Query Propagation · Camera-Only</sub> | nuScenes | <a href="https://arxiv.org/abs/2612.03417" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
+| **DLS3D**<br><sub>Efficient Multi-View 3D Perception by Dynamic Layer Selection (DLS3D)</sub> | arXiv 2026 | <sub>Dynamic Layer Selection · Multi-View 3D Perception · Efficient Inference</sub> | nuScenes, Argoverse 2 | <a href="https://arxiv.org/abs/2612.03469" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
+| **STAR**<br><sub>STAR: Seeing Through Any Rig for Camera-to-LiDAR Rectification</sub> | arXiv 2026 | <sub>Camera-to-LiDAR · Range Rectification · Sensor Simulation</sub> | PhysicalAI-Autonomous-Vehicles, nuScenes | <a href="https://arxiv.org/abs/2612.03675" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
+| **MDGS**<br><sub>MDGS: Leveraging Temporal Consistency through Motion Dictionary Learning for Dynamic Gaussian Splatting</sub> | arXiv 2026 | <sub>Dynamic Gaussian Splatting · Motion Dictionary · Self-Supervised Reconstruction</sub> |  | <a href="https://arxiv.org/abs/2612.05465" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
+| **FIRA Hybrid Vision**<br><sub>A Hybrid Vision Framework for Autonomous Driving in the FIRA Urban Challenge</sub> | arXiv 2026 | <sub>Embedded Driving · Hybrid Vision · Finite State Machine</sub> | FIRA Urban Challenge | <a href="https://arxiv.org/abs/2612.06035" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
 | **A2O**<br><sub>A2O: Asset-to-Occupancy for Vision-Only Semantic 3D Occupancy Auto-Labeling</sub> | arXiv 2026 | <sub>perception-other · Autonomous Driving</sub> | Occ3D-nuScenes | <a href="https://arxiv.org/abs/2612.05727" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
 | **UniCORN**<br><sub>UniCORN: Unified Vision-Centric 4D Occupancy Forecasting and ReasoNing for Autonomous Driving</sub> | arXiv 2026 | <sub>perception-other · Autonomous Driving</sub> | nuScenes, OpenOccupancy, DriveReason-4D | <a href="https://arxiv.org/abs/2612.05416" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
 | **UC-SLAM**<br><sub>UC-SLAM: A Multimodal SLAM Framework Integrating 4-D Millimeter-Wave Radar and LiDAR for Adverse Weather and Complex Road Conditions</sub> | arXiv 2026 | <sub>perception-other · Autonomous Driving</sub> | DIDLM, NTU4DRadLM | <a href="https://arxiv.org/abs/2612.05393" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |

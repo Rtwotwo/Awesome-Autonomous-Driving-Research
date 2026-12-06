@@ -1,0 +1,774 @@
+{
+  "checkedAt": "2026-12-06",
+  "windowStart": "2026-11-21",
+  "coverageComplete": false,
+  "sourceCoverage": [
+    {
+      "source": "ADFeed",
+      "queries": [
+        "\"ADFeed\" 自动驾驶 论文 2026 12",
+        "\"ADFeed\" \"12月\" \"2026\" 论文",
+        "\"ADFeed\" 自动驾驶 arxiv"
+      ],
+      "pages": [
+        "https://www.jintiankansha.me/column/HW4Hx23mHq?page=1"
+      ],
+      "status": "inaccessible",
+      "note": "Archive unavailable; searches did not establish a reliable recent article list."
+    },
+    {
+      "source": "具身智能之心",
+      "queries": [
+        "\"具身智能之心\" 自动驾驶 论文",
+        "\"具身智能之心\" \"自动驾驶\" after:2026-11-21"
+      ],
+      "pages": [],
+      "status": "incomplete",
+      "note": "Searches returned non-driving robotics, author pages and older reposts; no complete account archive."
+    },
+    {
+      "source": "物理AI之心",
+      "queries": [
+        "\"物理AI之心\" 自动驾驶 论文",
+        "\"物理AI之心\" 论文 12月"
+      ],
+      "pages": [
+        "https://www.jintiankansha.com/column/KoaJGso2E0",
+        "https://www.jintiankansha.com/column/SRQSJLMVTf?type=recent"
+      ],
+      "status": "incomplete",
+      "note": "New archive inaccessible; old account explicitly permanently stopped after migration."
+    },
+    {
+      "source": "量子位",
+      "queries": [
+        "site.qbitai.com 自动驾驶 论文 2026 12"
+      ],
+      "pages": [
+        "https://tech.sinsc.com/media/rss-mp-lzl",
+        "https://tech.sinsc.com/media/rss-mp-lzl/page/2",
+        "https://tech.sinsc.com/media/rss-mp-lzl/page/3"
+      ],
+      "status": "partial-archive",
+      "note": "Three archive pages expose 60 slots reaching Nov 21 and earlier, but mismatched cache snapshots and latest Dec 4 timestamp prevent complete-account coverage claims. DriveFoundry is already indexed. ReMind is pending driving relevance verification."
+    },
+    {
+      "source": "智驾数据挖掘",
+      "queries": [
+        "\"智驾具身数据挖掘\" 论文",
+        "\"智驾数据挖掘\" \"2026\" \"12\"",
+        "\"智驾数据挖掘\" 自动驾驶 论文 after:2026-11-21"
+      ],
+      "pages": [],
+      "status": "incomplete",
+      "note": "Search results insufficient to establish recent account coverage."
+    }
+  ],
+  "catalogBefore": 540,
+  "catalogAfter": 565,
+  "candidateCount": 25,
+  "addedIds": [
+    "2612-06035",
+    "2612-05465",
+    "2612-03675",
+    "2612-03469",
+    "2612-03417",
+    "2612-03231",
+    "2612-03194",
+    "2612-03161",
+    "2612-03080",
+    "2612-02973",
+    "2612-02961",
+    "2612-02878",
+    "2612-02816",
+    "2612-02742",
+    "2612-02720",
+    "2612-02676",
+    "2612-02599",
+    "2612-02311",
+    "2612-02303",
+    "2612-02001",
+    "2612-01965",
+    "2612-01619",
+    "2612-01612",
+    "2612-01479",
+    "2612-04672"
+  ],
+  "added": 25,
+  "revised": 0,
+  "newFormalCompanyReports": 0,
+  "duplicates": [],
+  "knownDuplicateLead": "DriveFoundry 2611.11532 already indexed",
+  "excluded": [
+    {
+      "title": "Waymo selects AMD",
+      "url": "https://waymo.com/blog/2026/12/waymoxamd/",
+      "reason": "Company blog/partnership announcement, not formal research report."
+    },
+    {
+      "title": "CoreWeave to power Wayve training",
+      "url": "https://www.coreweave.com/news/coreweave-to-power-wayves-ai-driver-training-in-multi-year-agreement",
+      "reason": "Business announcement; no qualifying standalone report."
+    }
+  ],
+  "pending": [
+    {
+      "name": "ReMind",
+      "reason": "Media lead only; direct driving relevance and original paper not yet verified."
+    }
+  ],
+  "entries": [
+    {
+      "id": "2612-06035",
+      "name": "FIRA Hybrid Vision",
+      "title": "A Hybrid Vision Framework for Autonomous Driving in the FIRA Urban Challenge",
+      "authors": [
+        "Walter Iran Amador Valenzuela",
+        "Bo Zhou",
+        "Meng Cheng Lau"
+      ],
+      "submitted": "2026-12-03",
+      "track": "perception-other",
+      "tags": [
+        "Embedded Driving",
+        "Hybrid Vision",
+        "Finite State Machine"
+      ],
+      "datasets": [
+        "FIRA Urban Challenge"
+      ],
+      "summary": "在AGILEX LIMO小型平台上结合传统车道与障碍检测、YOLO交通标志识别、分层状态机和PD控制，实现CPU上的竞赛驾驶导航；证据限于FIRA式环境。",
+      "paper": "https://arxiv.org/abs/2612.06035",
+      "verification": "Official arXiv abstract and metadata opened on 2026-12-06; full text, experimental reproducibility and code release not audited."
+    },
+    {
+      "id": "2612-05465",
+      "name": "MDGS",
+      "title": "MDGS: Leveraging Temporal Consistency through Motion Dictionary Learning for Dynamic Gaussian Splatting",
+      "authors": [
+        "The Hiep Nguyen",
+        "Thanh Trieu Le Vo",
+        "Minh Phuc Nguyen",
+        "Duc Dung Nguyen"
+      ],
+      "submitted": "2026-12-03",
+      "track": "perception-other",
+      "tags": [
+        "Dynamic Gaussian Splatting",
+        "Motion Dictionary",
+        "Self-Supervised Reconstruction"
+      ],
+      "datasets": [],
+      "summary": "以共享的分段三次贝塞尔运动字典表达动态物体，每个Gaussian稀疏选择运动基元；结合可学习时间节点和几何伪视图增强，减少驾驶场景重建对人工三维标注的依赖。",
+      "paper": "https://arxiv.org/abs/2612.05465",
+      "verification": "Official arXiv abstract and metadata opened on 2026-12-06; full text, experimental reproducibility and code release not audited."
+    },
+    {
+      "id": "2612-03675",
+      "name": "STAR",
+      "title": "STAR: Seeing Through Any Rig for Camera-to-LiDAR Rectification",
+      "authors": [
+        "Zishen Wang",
+        "Runyi Huang",
+        "Lei He"
+      ],
+      "submitted": "2026-12-02",
+      "track": "perception-other",
+      "tags": [
+        "Camera-to-LiDAR",
+        "Range Rectification",
+        "Sensor Simulation"
+      ],
+      "datasets": [
+        "PhysicalAI-Autonomous-Vehicles",
+        "nuScenes"
+      ],
+      "summary": "利用额外相机与时序观测修正生成激光雷达的距离误差，沿每条射线提出候选距离并核验可靠性，再结合局部几何风险选择；保持原有射线方向和回波掩码。",
+      "paper": "https://arxiv.org/abs/2612.03675",
+      "verification": "Official arXiv abstract and metadata opened on 2026-12-06; full text, experimental reproducibility and code release not audited."
+    },
+    {
+      "id": "2612-03469",
+      "name": "DLS3D",
+      "title": "Efficient Multi-View 3D Perception by Dynamic Layer Selection (DLS3D)",
+      "authors": [
+        "Danish Nazir",
+        "Muhammad Haris Bin Amir",
+        "Lucas Görnhardt",
+        "Jan Piewek",
+        "Thorsten Bagdonat",
+        "Tim Fingscheidt"
+      ],
+      "submitted": "2026-12-02",
+      "track": "perception-other",
+      "tags": [
+        "Dynamic Layer Selection",
+        "Multi-View 3D Perception",
+        "Efficient Inference"
+      ],
+      "datasets": [
+        "nuScenes",
+        "Argoverse 2"
+      ],
+      "summary": "分析视觉Transformer骨干的层间冗余，依据表征相似性动态选择任务相关层，减少多视角三维检测和BEV分割的推理开销，补充仅压缩token的效率优化。",
+      "paper": "https://arxiv.org/abs/2612.03469",
+      "verification": "Official arXiv abstract and metadata opened on 2026-12-06; full text, experimental reproducibility and code release not audited."
+    },
+    {
+      "id": "2612-03417",
+      "name": "KOS",
+      "title": "Keeping Objects in Step: Coherent Query-State Advancement for Temporal Camera-Only 3D Detection",
+      "authors": [
+        "Li Han",
+        "Chen Yiang",
+        "Liu Shiyu",
+        "Song Binbin",
+        "Jiang Kui"
+      ],
+      "submitted": "2026-12-02",
+      "track": "perception-other",
+      "tags": [
+        "Temporal 3D Detection",
+        "Query Propagation",
+        "Camera-Only"
+      ],
+      "datasets": [
+        "nuScenes"
+      ],
+      "summary": "针对历史目标查询与当前帧参考点不一致的问题，结合速度时间先验、残差和不确定性估计状态转移，并同步更新几何锚点、位置编码及回归参考。",
+      "paper": "https://arxiv.org/abs/2612.03417",
+      "verification": "Official arXiv abstract and metadata opened on 2026-12-06; full text, experimental reproducibility and code release not audited."
+    },
+    {
+      "id": "2612-03231",
+      "name": "Adversa-Plan",
+      "title": "Abductive Real-Crash Elicitation for Egocentric Safe Planning",
+      "authors": [
+        "Lei-lei Li",
+        "Yibo Yuan",
+        "Xu Zhang",
+        "Haojie Wei",
+        "Haitao Qian",
+        "Hao-wen Wang",
+        "Liting Jiang",
+        "Xuefeng Jiang",
+        "Ke Wang",
+        "Junbin Xiao",
+        "Jianwu Fang"
+      ],
+      "submitted": "2026-12-02",
+      "track": "rsi",
+      "tags": [
+        "Crash Memory",
+        "Counterfactual Planning",
+        "Self-Improvement"
+      ],
+      "datasets": [],
+      "summary": "从真实自车事故视频提取原因假设及预防描述，构建规划引导的事故记忆；通过溯因修订产生风险动作，支持反事实闭环优化及跨场景测试时记忆更新。",
+      "paper": "https://arxiv.org/abs/2612.03231",
+      "verification": "Official arXiv abstract and metadata opened on 2026-12-06; full text, experimental reproducibility and code release not audited."
+    },
+    {
+      "id": "2612-03194",
+      "name": "PACR",
+      "title": "PACR: Physics-Aware Constraint Regularization for Bridging the Planning-to-Execution Gap in End-to-End Autonomous Driving",
+      "authors": [
+        "Zhuding Liang",
+        "Tianyi Yan",
+        "Xingtai Gui",
+        "Jikai Wang",
+        "Jiahao Gong",
+        "Feiyang Tan",
+        "Cheng-zhong Xu",
+        "Jianbing Shen"
+      ],
+      "submitted": "2026-12-02",
+      "track": "e2e",
+      "tags": [
+        "Physical Feasibility",
+        "Constraint Regularization",
+        "Planning-to-Control"
+      ],
+      "datasets": [
+        "Bench2Drive-PACR",
+        "NAVSIM"
+      ],
+      "summary": "将轨迹所需运动和执行器动作按目标车辆及道路能力归一化，仅惩罚局部物理越界；构建多车型和摩擦条件闭环基准，研究规划可行性对跟踪执行的影响。",
+      "paper": "https://arxiv.org/abs/2612.03194",
+      "verification": "Official arXiv abstract and metadata opened on 2026-12-06; full text, experimental reproducibility and code release not audited."
+    },
+    {
+      "id": "2612-03161",
+      "name": "ROI-Local 3D Forecasting",
+      "title": "Forecasting ROI-Local Sparse 3D Geometry with Rigid Annotation Proxies",
+      "authors": [
+        "Shaokai Wu",
+        "Xunchu Zhou",
+        "Pinzhi Wang",
+        "Bo Dong",
+        "Yanbiao Ji",
+        "Qiuchang Li",
+        "Qi Kong",
+        "Xiao Cui",
+        "Hongtao Lu",
+        "Yue Ding"
+      ],
+      "submitted": "2026-12-02",
+      "track": "perception-other",
+      "tags": [
+        "Sparse 3D Forecasting",
+        "Rigid Proxy",
+        "LiDAR Prediction"
+      ],
+      "datasets": [
+        "nuScenes"
+      ],
+      "summary": "研究给定目标ROI当前激光点的短时未来位置预测，用未来标注框刚体变换构造可复现代理目标，并训练轻量恒速残差基线；代理标签不等同于真实点级未来运动。",
+      "paper": "https://arxiv.org/abs/2612.03161",
+      "verification": "Official arXiv abstract and metadata opened on 2026-12-06; full text, experimental reproducibility and code release not audited."
+    },
+    {
+      "id": "2612-03080",
+      "name": "SafeRoute-MoE",
+      "title": "SafeRoute-MoE: Safety-Criticality-Aware Deterministic Routing for Real-Time Driving Vision-Language-Action Models",
+      "authors": [
+        "Zikun Guo",
+        "Chongchong Song",
+        "Minglan Chen",
+        "Jinyou Zhai",
+        "Rongjin Zou"
+      ],
+      "submitted": "2026-12-02",
+      "track": "vla",
+      "tags": [
+        "Safety-Aware Routing",
+        "Mixture-of-Experts",
+        "Real-Time VLA"
+      ],
+      "datasets": [],
+      "summary": "将空间注意力风险判定与语义技能路由解耦，遇到紧急危险时确定性切换到独立安全专家，并校准风险概率，评估不同计算预算下驾驶VLA的路由与碰撞表现。",
+      "paper": "https://arxiv.org/abs/2612.03080",
+      "verification": "Official arXiv abstract and metadata opened on 2026-12-06; full text, experimental reproducibility and code release not audited."
+    },
+    {
+      "id": "2612-02973",
+      "name": "Interaction-Aware Parking Assignment",
+      "title": "Interaction-Aware Parking Spot Assignment for Automated Vehicle Fleets via Direct Policy Search",
+      "authors": [
+        "Haewoo Lee",
+        "Seungtaek Kim",
+        "Chaeho Lim",
+        "Seibum Ben Choi"
+      ],
+      "submitted": "2026-12-02",
+      "track": "perception-other",
+      "tags": [
+        "Automated Parking",
+        "Fleet Coordination",
+        "Direct Policy Search"
+      ],
+      "datasets": [],
+      "summary": "为自动车队停车位分配设计可解释状态反馈代价，同时考虑路径距离与车辆间阻塞，通过直接策略搜索优化车队级目标，并在真实布局的闭环多车仿真中评估。",
+      "paper": "https://arxiv.org/abs/2612.02973",
+      "verification": "Official arXiv abstract and metadata opened on 2026-12-06; full text, experimental reproducibility and code release not audited."
+    },
+    {
+      "id": "2612-02961",
+      "name": "ExRaGS",
+      "title": "ExRaGS: Explaining Radar Observations with Gaussian Splatting for Scene Reconstruction and Synthesis",
+      "authors": [
+        "Shuocheng Yang",
+        "Zikun Xu",
+        "Jiahao Wang",
+        "Jianqiang Wang",
+        "Shaobing Xu"
+      ],
+      "submitted": "2026-12-02",
+      "track": "perception-other",
+      "tags": [
+        "Radar Reconstruction",
+        "Gaussian Splatting",
+        "Sensor Simulation"
+      ],
+      "datasets": [
+        "Boreas",
+        "Oxford Radar RobotCar"
+      ],
+      "summary": "通过统一前向模型解释雷达直接回波和结构伪影，在可微Gaussian光栅化中考虑扫描运动与FMCW距离偏移，支持跨轨迹和速度复用雷达场景几何。",
+      "paper": "https://arxiv.org/abs/2612.02961",
+      "verification": "Official arXiv abstract and metadata opened on 2026-12-06; full text, experimental reproducibility and code release not audited."
+    },
+    {
+      "id": "2612-02878",
+      "name": "Loop2Scenic",
+      "title": "Loop2Scenic: A Self-Refining Agentic Framework with Closed-Loop Visual Feedback for Multimodal Safety-Critical Driving Scenario Generation",
+      "authors": [
+        "Yuan Gao",
+        "Chen Li",
+        "Lim Yung Loon",
+        "Finn Rasmus Schäfer",
+        "Felix Jahncke",
+        "Mattia Piccinini",
+        "Qunying Song",
+        "Sebastian Schmidt",
+        "Johannes Betz"
+      ],
+      "submitted": "2026-12-01",
+      "track": "perception-other",
+      "tags": [
+        "Scenario Generation",
+        "Multimodal Agents",
+        "Closed-Loop Testing"
+      ],
+      "datasets": [
+        "CARLA",
+        "Loop2Scenic multimodal benchmark"
+      ],
+      "summary": "根据文本、图像或视频检索并生成Scenic场景，在CARLA执行后由视觉语言评审器检查画面和参与者轨迹，迭代修复或重生成，并构建多模态安全场景查询基准。",
+      "paper": "https://arxiv.org/abs/2612.02878",
+      "verification": "Official arXiv abstract and metadata opened on 2026-12-06; full text, experimental reproducibility and code release not audited."
+    },
+    {
+      "id": "2612-02816",
+      "title": "CuLaG-Net: An Ultra Fast, Physically Grounded Network for Joint Curb, Lane, and Ground Detection from LiDAR",
+      "authors": [
+        "Si Tan",
+        "Zihan Yang",
+        "Nanjie Yu",
+        "Yuhang Wu",
+        "Zhoujia Li",
+        "Xi Cheng"
+      ],
+      "submitted": "2026-12-01",
+      "paper": "https://arxiv.org/abs/2612.02816",
+      "name": "CuLaG-Net",
+      "track": "perception-other",
+      "tags": [
+        "LiDAR Perception",
+        "Joint Detection",
+        "Efficient Inference"
+      ],
+      "datasets": [
+        "K-Lane",
+        "3D-Curb",
+        "SemanticKITTI"
+      ],
+      "summary": "利用路缘、车道线与可行驶地面的物理结构关联，以无解码器一维编码器配合轻量跨线细化器，在单次激光雷达输入上联合完成三项检测，比较精度与运行成本。",
+      "verification": "已打开官方arXiv摘要页，核验标题、完整作者与首次提交日期；技术摘要仅依据摘要，不代表全文审读或实验复现；datasets仅填摘要明确命名者。"
+    },
+    {
+      "id": "2612-02742",
+      "title": "Towards Self-Supervised, Generalizable and Decomposable 4D Driving Scene Reconstruction",
+      "authors": [
+        "James Tu",
+        "Anqi Joyce Yang",
+        "Jingkang Wang",
+        "Siva Manivasagam",
+        "Raquel Urtasun"
+      ],
+      "submitted": "2026-12-01",
+      "paper": "https://arxiv.org/abs/2612.02742",
+      "name": "STRIDE",
+      "track": "perception-other",
+      "tags": [
+        "4D Reconstruction",
+        "Self-Supervised Learning",
+        "Scene Decomposition"
+      ],
+      "datasets": [],
+      "summary": "将相机和激光雷达观测放入统一三维空间，以点Transformer学习时空对应和场景流，再用潜在实例token实现无需人工标注的前馈重建及对象分解，支持可控驾驶仿真。",
+      "verification": "已打开官方arXiv摘要页，核验标题、完整作者与首次提交日期；技术摘要仅依据摘要，不代表全文审读或实验复现；datasets仅填摘要明确命名者。"
+    },
+    {
+      "id": "2612-02720",
+      "title": "Learning from Failures via Privileged Self-Distillation in VLAs for Autonomous Driving",
+      "authors": [
+        "Milan Ganai",
+        "Brett Barkley",
+        "Katie Luo",
+        "Dragomir Anguelov",
+        "Mingxing Tan",
+        "Payam Nikdel",
+        "Kaylee Burns"
+      ],
+      "submitted": "2026-12-01",
+      "paper": "https://arxiv.org/abs/2612.02720",
+      "name": "CritiqueWheel",
+      "track": "rsi",
+      "tags": [
+        "Failure Mining",
+        "Privileged Self-Distillation",
+        "Driving VLA"
+      ],
+      "datasets": [
+        "WOD-E2E",
+        "NAVSIM"
+      ],
+      "summary": "挖掘驾驶VLA失败轨迹，并利用真实轨迹生成文字批评作为教师特权信息，再蒸馏到只接收部署输入的学生；通过信息瓶颈限制教师依赖，支持反复失败挖掘后的策略改进。",
+      "verification": "已打开官方arXiv摘要页，核验标题、完整作者与首次提交日期；技术摘要仅依据摘要，不代表全文审读或实验复现；datasets仅填摘要明确命名者。"
+    },
+    {
+      "id": "2612-02676",
+      "title": "Investigating the Robustness of Multi-Model Driving Perception to a Joint Physical Patch",
+      "authors": [
+        "Sergey Muravlev",
+        "Sergey Lavrushkin",
+        "Daniel Kanta",
+        "Georgii Bychkov",
+        "Dmitriy Vatolin"
+      ],
+      "submitted": "2026-12-01",
+      "paper": "https://arxiv.org/abs/2612.02676",
+      "name": "Joint Physical Patch",
+      "track": "perception-other",
+      "tags": [
+        "Physical Adversarial Robustness",
+        "Multi-Task Perception",
+        "Safety Evaluation"
+      ],
+      "datasets": [],
+      "summary": "通过微型道路中的机器人车演示单个可打印物理补丁同时影响光流、单目深度与语义分割，强调应联合评估多任务感知管线的物理对抗鲁棒性；证据范围为演示系统。",
+      "verification": "已打开官方arXiv摘要页，核验标题、完整作者与首次提交日期；技术摘要仅依据摘要，不代表全文审读或实验复现；datasets仅填摘要明确命名者。"
+    },
+    {
+      "id": "2612-02599",
+      "title": "ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments",
+      "authors": [
+        "Nicolás Ugrinovic",
+        "Xiaoxuan Ma",
+        "Takaaki Shiratori",
+        "Kris Kitani"
+      ],
+      "submitted": "2026-12-01",
+      "paper": "https://arxiv.org/abs/2612.02599",
+      "name": "ARC3D",
+      "track": "perception-other",
+      "tags": [
+        "Agentic Reconstruction",
+        "Decomposable Scenes",
+        "Simulation"
+      ],
+      "datasets": [
+        "nuScenes",
+        "KITTI-360",
+        "SS3DM"
+      ],
+      "summary": "使用语言模型智能体和预定义工具从驾驶视频及激光雷达估计对象参数，经确定性构建器生成独立完整网格，再循环审计和修复几何及物理错误，构建可分解道路环境。",
+      "verification": "已打开官方arXiv摘要页，核验标题、完整作者与首次提交日期；技术摘要仅依据摘要，不代表全文审读或实验复现；datasets仅填摘要明确命名者。"
+    },
+    {
+      "id": "2612-02311",
+      "title": "Risk-Aware Off-Road Obstacle Avoidance With Coherent Gaussian-Process Sampling",
+      "authors": [
+        "Nobuaki Aoki",
+        "Hojin Lee",
+        "Stefan Sosnowski",
+        "Sandra Hirche"
+      ],
+      "submitted": "2026-12-01",
+      "paper": "https://arxiv.org/abs/2612.02311",
+      "name": "Coherent GP Risk-Aware MPPI",
+      "track": "perception-other",
+      "tags": [
+        "Off-Road Driving",
+        "Risk-Aware Control",
+        "Gaussian Process"
+      ],
+      "datasets": [],
+      "summary": "在越野车辆模型预测控制中沿整个预测时域保持高斯过程残差函数采样一致，以条件风险价值聚合避障间距损失，并通过高保真车辆仿真评估不确定性传播与导航效果。",
+      "verification": "已打开官方arXiv摘要页，核验标题、完整作者与首次提交日期；技术摘要仅依据摘要，不代表全文审读或实验复现；datasets仅填摘要明确命名者。"
+    },
+    {
+      "id": "2612-02303",
+      "title": "Velocity Re-estimation Amplifies Motion Forecasting Errors under Tracking Noise",
+      "authors": [
+        "Shaoyue Feng",
+        "Menglu Wang",
+        "Xinyu Chen",
+        "HanQin Cai"
+      ],
+      "submitted": "2026-12-01",
+      "paper": "https://arxiv.org/abs/2612.02303",
+      "name": "Velocity Re-estimation under Tracking Noise",
+      "track": "perception-other",
+      "tags": [
+        "Motion Forecasting",
+        "Tracking Noise",
+        "Robustness"
+      ],
+      "datasets": [
+        "Waymo Open Motion Dataset"
+      ],
+      "summary": "研究在线跟踪误差经速度重估和加速度推导后如何放大运动预测偏差，在Waymo数据上对MTR施加时间相关合成扰动，并以混合干净及受扰历史训练改善鲁棒性。",
+      "verification": "已打开官方arXiv摘要页，核验标题、完整作者与首次提交日期；技术摘要仅依据摘要，不代表全文审读或实验复现；datasets仅填摘要明确命名者。"
+    },
+    {
+      "id": "2612-02001",
+      "title": "Can Policy Structure Compensate for Simplified Training Environments in Autonomous Driving?",
+      "authors": [
+        "Simon Idoko",
+        "Arun Kumar Singh"
+      ],
+      "submitted": "2026-12-01",
+      "paper": "https://arxiv.org/abs/2612.02001",
+      "name": "LCEM",
+      "track": "perception-other",
+      "tags": [
+        "Privileged Planning",
+        "Sim-to-Sim Transfer",
+        "Learned Trajectory Optimization"
+      ],
+      "datasets": [
+        "CARLA",
+        "Longest6 v2"
+      ],
+      "summary": "将连续动作策略设计为学习式交叉熵轨迹优化器，仅在直道轻量环境中训练后迁移到CARLA；输入为参与者状态和车道边界等特权信息，不属于原始传感器端到端驾驶。",
+      "verification": "已打开官方arXiv摘要页，核验标题、完整作者与首次提交日期；技术摘要仅依据摘要，不代表全文审读或实验复现；datasets仅填摘要明确命名者。"
+    },
+    {
+      "id": "2612-01965",
+      "title": "Boxes or Features? Heterogeneous Collaborative Perception with a Partner That Trains Only on Its Own Data",
+      "authors": [
+        "Kang Yang",
+        "Deying Li",
+        "Yongcai Wang"
+      ],
+      "submitted": "2026-12-01",
+      "paper": "https://arxiv.org/abs/2612.01965",
+      "name": "Boxes or Features?",
+      "track": "perception-other",
+      "tags": [
+        "Collaborative Perception",
+        "Heterogeneous Agents",
+        "Late Fusion"
+      ],
+      "datasets": [
+        "V2X-Real",
+        "UrbanIng-V2X"
+      ],
+      "summary": "研究新协作车辆仅用自身数据训练时，检测框后融合与特征级融合各能保留多少信息；按不同车辆可见性分组评估，并分析坐标对齐和融合排序造成的性能损失。",
+      "verification": "已打开官方arXiv摘要页，核验标题、完整作者与首次提交日期；技术摘要仅依据摘要，不代表全文审读或实验复现；datasets仅填摘要明确命名者。"
+    },
+    {
+      "id": "2612-01619",
+      "title": "When Safety Certificates Become Attack Guides: Visual Attacks on Perception-Based Controllers",
+      "authors": [
+        "Shuqi Wang",
+        "Zhuoting Cai",
+        "Yu Chen",
+        "Ruijia Liu",
+        "Yue Gao",
+        "Xiaolin Huang",
+        "Xiang Yin"
+      ],
+      "submitted": "2026-12-01",
+      "paper": "https://arxiv.org/abs/2612.01619",
+      "name": "Safety Barrier Attack",
+      "track": "perception-other",
+      "tags": [
+        "Safety-Critical Control",
+        "Adversarial Robustness",
+        "Autonomous Racing"
+      ],
+      "datasets": [],
+      "summary": "研究由控制屏障函数专家蒸馏得到的视觉控制器，发现安全证书也可能暴露影响安全余量的方向；在自主赛车与避障实验中评估有界图像扰动引发的安全违反。",
+      "verification": "已打开官方arXiv摘要页，核验标题、完整作者与首次提交日期；技术摘要仅依据摘要，不代表全文审读或实验复现；datasets仅填摘要明确命名者。"
+    },
+    {
+      "id": "2612-01612",
+      "title": "Used Is Not READ: Testing LiDAR and Radar Grounding in Driving VLMs",
+      "authors": [
+        "Finn Rasmus Schäfer",
+        "Kaan Becker",
+        "Yuan Gao",
+        "Dingrui Wang",
+        "Mattia Piccinini",
+        "Stephan Günnemann",
+        "Sebastian Schmidt",
+        "Johannes Betz"
+      ],
+      "submitted": "2026-12-01",
+      "paper": "https://arxiv.org/abs/2612.01612",
+      "name": "READ",
+      "track": "vla",
+      "tags": [
+        "Sensor Grounding",
+        "LiDAR-Radar VLM",
+        "Robustness Evaluation"
+      ],
+      "datasets": [
+        "Unboxed"
+      ],
+      "summary": "提出替换、擦除、锚定和退化测试，区分驾驶VLM是否使用传感器信息与是否正确读取距离和运动测量，并以Unboxed基准检查检测框遗漏区域中的障碍物理解。",
+      "verification": "已打开官方arXiv摘要页，核验标题、完整作者与首次提交日期；技术摘要仅依据摘要，不代表全文审读或实验复现；datasets仅填摘要明确命名者。"
+    },
+    {
+      "id": "2612-01479",
+      "title": "AV-Sim: a fully customizable Audio-Visual Simulator",
+      "authors": [
+        "Alberto Dionigi",
+        "Katerina Vinciguerra",
+        "Letizia Marchegiani",
+        "Gabriele Costante"
+      ],
+      "submitted": "2026-12-01",
+      "paper": "https://arxiv.org/abs/2612.01479",
+      "name": "AV-Sim",
+      "track": "perception-other",
+      "tags": [
+        "Audio-Visual Simulation",
+        "Multimodal Perception",
+        "Emergency Vehicle Detection"
+      ],
+      "datasets": [],
+      "summary": "构建同步逼真视觉与声学模拟的平台，支持传感器和环境配置；以自动驾驶汽车探测定位救护车为案例，并检验仅用合成音频训练的表征向真实车辆感知任务迁移。",
+      "verification": "已打开官方arXiv摘要页，核验标题、完整作者与首次提交日期；技术摘要仅依据摘要，不代表全文审读或实验复现；datasets仅填摘要明确命名者。"
+    },
+    {
+      "id": "2612-04672",
+      "name": "Look or Wait",
+      "title": "Look or Wait: Dispersion-Gated Sensor Acquisition for Driving Vision-Language-Action Models",
+      "authors": [
+        "Cigdem Kokenoz",
+        "Alkim Domeke",
+        "Christopher Salas",
+        "Long Cheng",
+        "Mert D. Pesé",
+        "Bing Li"
+      ],
+      "submitted": "2026-12-02",
+      "track": "vla",
+      "tags": [
+        "Sensor Acquisition",
+        "Uncertainty",
+        "Driving VLA"
+      ],
+      "datasets": [
+        "NAVSIM"
+      ],
+      "paper": "https://arxiv.org/abs/2612.04672",
+      "summary": "利用驾驶模型采样轨迹的分歧程度判断当前感知信息是否充分，并据此选择开启额外相机、获取激光雷达或延迟决策；在受限传感输入下评估获取信息与规划收益的关系。",
+      "verification": "Official arXiv abstract, authors and first-submission date verified; full text, code and experiments not independently audited."
+    }
+  ],
+  "academicDiscoveryPages": [
+    "https://arxivsignals.io/explore?date=all&keywords=autonomous-driving"
+  ],
+  "academicSearches": [
+    "site.arxiv.org/abs/2612 autonomous driving planning world model",
+    "site.arxiv.org/abs/2612 driving perception prediction VLA",
+    "site.arxiv.org \"4 Dec 2026\" \"driving\"",
+    "site.arxiv.org \"4 Dec 2026\" \"autonomous\" prediction"
+  ],
+  "limitations": [
+    "Academic index snapshot ends at Dec 4 announcements; original submission dates were checked separately.",
+    "Second academic discovery page did not provide a usable recent list.",
+    "No claim of exhaustive Nov 21-Dec 6 coverage; carry unresolved source windows forward."
+  ],
+  "companySearches": [
+    "autonomous driving technical report December 2026 NVIDIA Waymo Wayve",
+    "site.waymo.com/research December 2026 autonomous driving",
+    "site.research.nvidia.com autonomous driving December 2026 technical report",
+    "site.wayve.ai \"2026\" \"December\" paper"
+  ]
+}
