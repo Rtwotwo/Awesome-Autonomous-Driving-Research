@@ -266,6 +266,20 @@
     "companyEvidence": null
   },
   {
+    "id": "2612-04834",
+    "title": "HiDi: Long-Horizon World Model Pretraining in High-Dimensional Semantic Space",
+    "type": "paper",
+    "company": null,
+    "published": "2026-12-03",
+    "discovered": "2026-12-07",
+    "url": "https://arxiv.org/abs/2612.04834",
+    "summary": "直接在冻结DINOv2高维语义特征中用流匹配预测驾驶视频，联合生成多帧并进行自回放微调以缓解长时误差；同时检验生成质量及特征的分割和深度信息，代码权重尚为发布承诺。",
+    "status": "verified-primary-metadata",
+    "verification": "Official arXiv abstract and complete author/date metadata verified; no full-text review or experiment replication.",
+    "backfill": true,
+    "paperId": "2612-04834"
+  },
+  {
     "id": "2612-04672",
     "title": "Look or Wait: Dispersion-Gated Sensor Acquisition for Driving Vision-Language-Action Models",
     "type": "paper",
@@ -278,6 +292,20 @@
     "verification": "Official arXiv abstract, authors and first-submission date verified; full text, code and experiments not independently audited.",
     "backfill": true,
     "paperId": "2612-04672"
+  },
+  {
+    "id": "2612-04466",
+    "title": "CASC: Cross-Attention Safety Critic for Failure Prediction and Mitigation",
+    "type": "paper",
+    "company": null,
+    "published": "2026-12-02",
+    "discovered": "2026-12-07",
+    "url": "https://arxiv.org/abs/2612.04466",
+    "summary": "从视觉语言模型的键值缓存预测动作专家的失败分布及候选轨迹安全价值，通过交叉注意力安全评价器筛选驾驶动作；摘要比较失败预测和候选选择效果，未完成全文实验审计。",
+    "status": "verified-primary-metadata",
+    "verification": "Official arXiv abstract and complete author/date metadata verified; no full-text review or experiment replication.",
+    "backfill": true,
+    "paperId": "2612-04466"
   },
   {
     "id": "2612-04460",
@@ -308,6 +336,34 @@
     "backfill": false,
     "paperId": "2612-04347",
     "companyEvidence": null
+  },
+  {
+    "id": "2612-04169",
+    "title": "DriveBlox: Driving Video Generation from Code-Defined Blocks World with Instance-Level Memory",
+    "type": "paper",
+    "company": null,
+    "published": "2026-12-02",
+    "discovered": "2026-12-07",
+    "url": "https://arxiv.org/abs/2612.04169",
+    "summary": "以代码定义的块状世界同时约束车辆实例和自车运动，利用实例级键值缓存保持车辆再次出现时的身份一致性；评估驾驶视频生成中的实例放置、运动控制与视觉质量。",
+    "status": "verified-primary-metadata",
+    "verification": "Official arXiv abstract and complete author/date metadata verified; no full-text review or experiment replication.",
+    "backfill": true,
+    "paperId": "2612-04169"
+  },
+  {
+    "id": "2612-04146",
+    "title": "GazeAhead: Future Gaze Anticipation in Driving Scenes",
+    "type": "paper",
+    "company": null,
+    "published": "2026-12-02",
+    "discovered": "2026-12-07",
+    "url": "https://arxiv.org/abs/2612.04146",
+    "summary": "仅用当前及历史自车视频预测多个未来时刻的驾驶员注视分布，结合时序注意力与循环潜变量预测；在BDD-A、TrafficGaze和DR(eye)VE上评估0.5至1.8秒的注意预测。",
+    "status": "verified-primary-metadata",
+    "verification": "Official arXiv abstract and complete author/date metadata verified; no full-text review or experiment replication.",
+    "backfill": true,
+    "paperId": "2612-04146"
   },
   {
     "id": "2612-03962",
@@ -494,6 +550,20 @@
     "paperId": "2612-02961"
   },
   {
+    "id": "2612-04397",
+    "title": "AI-Driven ADAS in Software-Defined Vehicles: Architectures, Safety Assurance, and Lifecycle Challenges",
+    "type": "paper",
+    "company": null,
+    "published": "2026-12-01",
+    "discovered": "2026-12-07",
+    "url": "https://arxiv.org/abs/2612.04397",
+    "summary": "定性综述2018至2025年的ADAS论文、标准及行业报告，梳理深度感知、多传感融合、集中与区域计算和全生命周期安全治理；属于综述，不作为新的实车安全验证结果。",
+    "status": "verified-primary-metadata",
+    "verification": "Official arXiv abstract and complete author/date metadata verified; no full-text review or experiment replication.",
+    "backfill": true,
+    "paperId": "2612-04397"
+  },
+  {
     "id": "2612-02878",
     "title": "Loop2Scenic: A Self-Refining Agentic Framework with Closed-Loop Visual Feedback for Multimodal Safety-Critical Driving Scenario Generation",
     "type": "paper",
@@ -506,6 +576,20 @@
     "verification": "Official arXiv abstract and metadata opened on 2026-12-06; full text, experimental reproducibility and code release not audited.",
     "backfill": true,
     "paperId": "2612-02878"
+  },
+  {
+    "id": "2612-02825",
+    "title": "You Better Be Sure: Evaluating Corrective Input Text on Driving-Based VLA Models",
+    "type": "paper",
+    "company": null,
+    "published": "2026-12-01",
+    "discovered": "2026-12-07",
+    "url": "https://arxiv.org/abs/2612.02825",
+    "summary": "固定驾驶观测，仅改变含撤回与纠正的导航指令，检查四种驾驶VLA是否仍受已撤回转向影响；采用200个接近转弯场景和23种文本条件，证据限于开环轨迹分析。",
+    "status": "verified-primary-metadata",
+    "verification": "Official arXiv abstract and complete author/date metadata verified; no full-text review or experiment replication.",
+    "backfill": true,
+    "paperId": "2612-02825"
   },
   {
     "id": "2612-02816",
@@ -734,6 +818,48 @@
     "paperId": "2612-01252"
   },
   {
+    "id": "2612-01195",
+    "title": "Joint Adversarial-Reactive Diffusion for Safety-Critical Scenario Generation",
+    "type": "paper",
+    "company": null,
+    "published": "2026-12-01",
+    "discovered": "2026-12-07",
+    "url": "https://arxiv.org/abs/2612.01195",
+    "summary": "联合扩散生成对抗驾驶动作及可实现的避让响应，通过角色引导构造安全关键交互；比较规划器在生成场景中的碰撞表现，并用生成场景微调后评估真实危险场景上的迁移。",
+    "status": "verified-primary-metadata",
+    "verification": "Official arXiv abstract and complete author/date metadata verified; no full-text review or experiment replication.",
+    "backfill": true,
+    "paperId": "2612-01195"
+  },
+  {
+    "id": "2612-00943",
+    "title": "Spike and Stop Early: Neuromorphic-Friendly End-to-End Driving with Risk-Aware Adaptive Ticks",
+    "type": "paper",
+    "company": null,
+    "published": "2026-12-01",
+    "discovered": "2026-12-07",
+    "url": "https://arxiv.org/abs/2612.00943",
+    "summary": "提出脉冲相机与激光雷达融合网络，按规划路径风险决定提前退出或增加脉冲计算步；在CARLA Longest6中比较闭环驾驶和估算计算能耗，能耗结果并非实车硬件测量。",
+    "status": "verified-primary-metadata",
+    "verification": "Official arXiv abstract and complete author/date metadata verified; no full-text review or experiment replication.",
+    "backfill": true,
+    "paperId": "2612-00943"
+  },
+  {
+    "id": "2612-04395",
+    "title": "A Five-Era Taxonomy and Benchmark Framework for Lane Detection: From Classical Heuristics to Vision Foundation Models in Autonomous Driving",
+    "type": "paper",
+    "company": null,
+    "published": "2026-11-30",
+    "discovered": "2026-12-07",
+    "url": "https://arxiv.org/abs/2612.04395",
+    "summary": "按经典视觉、特征几何、卷积分割、锚点曲线与Transformer以及基础模型五个阶段梳理车道检测，比较鲁棒性、泛化和实时性问题；属于文献综述而非新模型闭环评测。",
+    "status": "verified-primary-metadata",
+    "verification": "Official arXiv abstract and complete author/date metadata verified; no full-text review or experiment replication.",
+    "backfill": true,
+    "paperId": "2612-04395"
+  },
+  {
     "id": "2611-41524",
     "title": "GenOne: Generate Once, Render Multiple Views for Multi-Camera Driving Video Generation",
     "type": "paper",
@@ -747,6 +873,20 @@
     "backfill": false,
     "paperId": "2611-41524",
     "companyEvidence": null
+  },
+  {
+    "id": "2611-41523",
+    "title": "Interpreting Driving World Models with Spatial Block-Sparse Features",
+    "type": "paper",
+    "company": null,
+    "published": "2026-11-30",
+    "discovered": "2026-12-07",
+    "url": "https://arxiv.org/abs/2611.41523",
+    "summary": "用自车坐标道路场景图关联驾驶世界模型的空间语义概念，并通过空间块稀疏特征分解解释内部表示；在NAVSIM的三个冻结模型上评估，碰撞干预证据仅涉及两个选定拟合场景。",
+    "status": "verified-primary-metadata",
+    "verification": "Official arXiv abstract and complete author/date metadata verified; no full-text review or experiment replication.",
+    "backfill": true,
+    "paperId": "2611-41523"
   },
   {
     "id": "2611-40897",
@@ -837,6 +977,20 @@
     "backfill": false,
     "paperId": "2611-37689",
     "companyEvidence": null
+  },
+  {
+    "id": "2611-37062",
+    "title": "AETHER: An Autonomous-driving Evaluation Testbed with High-fidelity Environment Reconstruction",
+    "type": "paper",
+    "company": null,
+    "published": "2026-11-27",
+    "discovered": "2026-12-07",
+    "url": "https://arxiv.org/abs/2611.37062",
+    "summary": "将真实驾驶日志重建为可交互高斯环境，统一渲染相机与激光雷达并恢复偏离日志后的视角；在nuScenes和PandaSet评估四类规划器，分析交通参与者日志回放对碰撞归因的影响。",
+    "status": "verified-primary-metadata",
+    "verification": "Official arXiv abstract and complete author/date metadata verified; no full-text review or experiment replication.",
+    "backfill": true,
+    "paperId": "2611-37062"
   },
   {
     "id": "2611-36445",

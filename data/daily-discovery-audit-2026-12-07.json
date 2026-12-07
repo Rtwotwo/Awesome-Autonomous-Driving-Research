@@ -1,0 +1,650 @@
+{
+  "checkedAt": "2026-12-07",
+  "windowStart": "2026-11-21",
+  "coverageComplete": false,
+  "queries": [
+    "ADFeed 自动驾驶 论文 2026 12月",
+    "\"具身智能之心\" \"自动驾驶\" 论文 12月",
+    "\"物理AI之心\" 自动驾驶 论文 12月",
+    "\"智驾具身数据挖掘\" 论文 12月",
+    "\"智驾数据挖掘\" 自动驾驶 论文 after:2026-11-21",
+    "量子位 自动驾驶 论文 2026 12月",
+    "site.arxiv.org/abs/2612 autonomous driving Dec",
+    "site.arxiv.org/abs/2612 driving world model",
+    "site.arxiv.org/abs/2612 driving data mining",
+    "site.arxiv.org/abs/2612 driving perception prediction",
+    "site.arxiv.org/abs/2612 driving vision-language-action",
+    "site.arxiv.org \"5 Dec 2026\" driving",
+    "site.arxiv.org \"4 Dec 2026\" driving",
+    "site.arxiv.org/abs/2612 autonomous driving data mining closed loop",
+    "site.arxiv.org/abs/2611 autonomous driving after:2026-11-21",
+    "autonomous driving technical report December 2026 Waymo NVIDIA Wayve",
+    "site.waymo.com/research December 2026",
+    "site.research.nvidia.com autonomous driving December 2026 technical report",
+    "site.wayve.ai research December 2026 paper",
+    "A Five-Era Taxonomy lane detection"
+  ],
+  "sourceCoverage": [
+    {
+      "source": "ADFeed",
+      "pagesRead": 0,
+      "status": "incomplete",
+      "retryFrom": "2026-11-21"
+    },
+    {
+      "source": "具身智能之心",
+      "pagesRead": 0,
+      "status": "incomplete",
+      "retryFrom": "2026-11-21"
+    },
+    {
+      "source": "物理AI之心",
+      "pagesRead": 0,
+      "status": "incomplete",
+      "retryFrom": "2026-11-21"
+    },
+    {
+      "source": "量子位",
+      "pagesRead": 3,
+      "status": "partial-archive",
+      "retryFrom": "2026-11-21"
+    },
+    {
+      "source": "智驾数据挖掘",
+      "pagesRead": 0,
+      "status": "incomplete",
+      "retryFrom": "2026-11-21"
+    }
+  ],
+  "catalogBefore": 565,
+  "catalogAfter": 576,
+  "candidateCount": 20,
+  "added": 11,
+  "revised": 0,
+  "newFormalCompanyReports": 0,
+  "addedIds": [
+    "2612-01195",
+    "2612-04169",
+    "2612-00943",
+    "2612-02825",
+    "2612-04834",
+    "2612-04466",
+    "2612-04397",
+    "2612-04395",
+    "2612-04146",
+    "2611-37062",
+    "2611-41523"
+  ],
+  "duplicates": [
+    "2611-24876",
+    "2611-26294"
+  ],
+  "excluded": [
+    {
+      "id": "2612.00695",
+      "title": "Same Goal, Wrong Plan-Goal-Image Attacks on World-Model Planning",
+      "reason": "No direct autonomous-driving task established in original abstract; excluded from driving catalog."
+    },
+    {
+      "id": "2612.00249",
+      "title": "Recoverability-Constrained Reach-Avoid Reinforcement Learning (R3L)",
+      "reason": "No direct autonomous-driving task established in original abstract; excluded from driving catalog."
+    },
+    {
+      "id": "2612.05673",
+      "title": "The optimal rates of sequential testing and bandit identification",
+      "reason": "No direct autonomous-driving task established in original abstract; excluded from driving catalog."
+    },
+    {
+      "id": "2612.05470",
+      "title": "Minimax-Optimal Kernel Two-sample Testing in Sub-quadratic Time",
+      "reason": "No direct autonomous-driving task established in original abstract; excluded from driving catalog."
+    },
+    {
+      "id": "2612.06003",
+      "title": "Towards Training Your Language Flow Model from Scratch",
+      "reason": "No direct autonomous-driving task established in original abstract; excluded from driving catalog."
+    },
+    {
+      "id": "2612.05870",
+      "title": "The Erasure Index: Your Model Still Remembers What It Unlearned",
+      "reason": "No direct autonomous-driving task established in original abstract; excluded from driving catalog."
+    },
+    {
+      "id": "2612.05628",
+      "title": "FirePFN: Fast In-Context Representation Encoding For Scaling Tabular PFNs",
+      "reason": "No direct autonomous-driving task established in original abstract; excluded from driving catalog."
+    }
+  ],
+  "entries": [
+    {
+      "id": "2612-01195",
+      "name": "JARD",
+      "title": "Joint Adversarial-Reactive Diffusion for Safety-Critical Scenario Generation",
+      "authors": [
+        "Sung-Hyun Kim",
+        "Hyeon-Chang Jeon",
+        "Yujin Kim",
+        "Seung-Hun Lee",
+        "Kyung-Joong Kim"
+      ],
+      "submitted": "2026-12-01",
+      "track": "perception-other",
+      "summary": "联合扩散生成对抗驾驶动作及可实现的避让响应，通过角色引导构造安全关键交互；比较规划器在生成场景中的碰撞表现，并用生成场景微调后评估真实危险场景上的迁移。",
+      "paper": "https://arxiv.org/abs/2612.01195",
+      "verification": "Official arXiv abstract and complete author/date metadata verified; no full-text review or experiment replication.",
+      "revisionDates": [
+        "2026-12-04"
+      ]
+    },
+    {
+      "id": "2612-04169",
+      "name": "DriveBlox",
+      "title": "DriveBlox: Driving Video Generation from Code-Defined Blocks World with Instance-Level Memory",
+      "authors": [
+        "Min-Seop Kwak",
+        "Hyelin Nam",
+        "Yunhao Luo",
+        "Praveen Abbaraju",
+        "Subrata Kumar Kundu",
+        "Seungryong Kim",
+        "Jeong Joon Park"
+      ],
+      "submitted": "2026-12-02",
+      "track": "world-model",
+      "summary": "以代码定义的块状世界同时约束车辆实例和自车运动，利用实例级键值缓存保持车辆再次出现时的身份一致性；评估驾驶视频生成中的实例放置、运动控制与视觉质量。",
+      "paper": "https://arxiv.org/abs/2612.04169",
+      "verification": "Official arXiv abstract and complete author/date metadata verified; no full-text review or experiment replication.",
+      "revisionDates": []
+    },
+    {
+      "id": "2612-00943",
+      "name": "SpikeFuser",
+      "title": "Spike and Stop Early: Neuromorphic-Friendly End-to-End Driving with Risk-Aware Adaptive Ticks",
+      "authors": [
+        "Aref Ghoreishee",
+        "Lifeng Zhou",
+        "John Walsh",
+        "Nagarajan Kandasamy"
+      ],
+      "submitted": "2026-12-01",
+      "track": "e2e",
+      "summary": "提出脉冲相机与激光雷达融合网络，按规划路径风险决定提前退出或增加脉冲计算步；在CARLA Longest6中比较闭环驾驶和估算计算能耗，能耗结果并非实车硬件测量。",
+      "paper": "https://arxiv.org/abs/2612.00943",
+      "verification": "Official arXiv abstract and complete author/date metadata verified; no full-text review or experiment replication.",
+      "revisionDates": []
+    },
+    {
+      "id": "2612-02825",
+      "name": "You Better Be Sure",
+      "title": "You Better Be Sure: Evaluating Corrective Input Text on Driving-Based VLA Models",
+      "authors": [
+        "Christopher Salas",
+        "Alkim Domeke",
+        "Arpan Bansal",
+        "Cigdem Kokenoz",
+        "Bing Li",
+        "Mert D. Pesé",
+        "Long Cheng"
+      ],
+      "submitted": "2026-12-01",
+      "track": "vla",
+      "summary": "固定驾驶观测，仅改变含撤回与纠正的导航指令，检查四种驾驶VLA是否仍受已撤回转向影响；采用200个接近转弯场景和23种文本条件，证据限于开环轨迹分析。",
+      "paper": "https://arxiv.org/abs/2612.02825",
+      "verification": "Official arXiv abstract and complete author/date metadata verified; no full-text review or experiment replication.",
+      "revisionDates": []
+    },
+    {
+      "id": "2612-04834",
+      "name": "HiDi",
+      "title": "HiDi: Long-Horizon World Model Pretraining in High-Dimensional Semantic Space",
+      "authors": [
+        "Mirlan Karimov",
+        "Boyang Zheng",
+        "Julian Wiederer",
+        "Marc Pollefeys"
+      ],
+      "submitted": "2026-12-03",
+      "track": "world-model",
+      "summary": "直接在冻结DINOv2高维语义特征中用流匹配预测驾驶视频，联合生成多帧并进行自回放微调以缓解长时误差；同时检验生成质量及特征的分割和深度信息，代码权重尚为发布承诺。",
+      "paper": "https://arxiv.org/abs/2612.04834",
+      "verification": "Official arXiv abstract and complete author/date metadata verified; no full-text review or experiment replication.",
+      "revisionDates": []
+    },
+    {
+      "id": "2612-04466",
+      "name": "CASC",
+      "title": "CASC: Cross-Attention Safety Critic for Failure Prediction and Mitigation",
+      "authors": [
+        "William Sharpless",
+        "Apoorva Sharma",
+        "Edward Schmerling",
+        "Karen Leung",
+        "Asher James Hancock",
+        "Maximilian Igl",
+        "Sushant Veer",
+        "Thomas Tian",
+        "Sylvia Lee Herbert",
+        "Boris Ivanovic",
+        "Marco Pavone"
+      ],
+      "submitted": "2026-12-02",
+      "track": "vla",
+      "summary": "从视觉语言模型的键值缓存预测动作专家的失败分布及候选轨迹安全价值，通过交叉注意力安全评价器筛选驾驶动作；摘要比较失败预测和候选选择效果，未完成全文实验审计。",
+      "paper": "https://arxiv.org/abs/2612.04466",
+      "verification": "Official arXiv abstract and complete author/date metadata verified; no full-text review or experiment replication.",
+      "revisionDates": []
+    },
+    {
+      "id": "2612-04397",
+      "name": "AI-Driven ADAS",
+      "title": "AI-Driven ADAS in Software-Defined Vehicles: Architectures, Safety Assurance, and Lifecycle Challenges",
+      "authors": [
+        "Nitin Vishnoi",
+        "Rama Kiran Kumar Indrakanti",
+        "K V S R P Varma"
+      ],
+      "submitted": "2026-12-01",
+      "track": "perception-other",
+      "summary": "定性综述2018至2025年的ADAS论文、标准及行业报告，梳理深度感知、多传感融合、集中与区域计算和全生命周期安全治理；属于综述，不作为新的实车安全验证结果。",
+      "paper": "https://arxiv.org/abs/2612.04397",
+      "verification": "Official arXiv abstract and complete author/date metadata verified; no full-text review or experiment replication.",
+      "revisionDates": []
+    },
+    {
+      "id": "2612-04395",
+      "name": "Five-Era Lane Detection",
+      "title": "A Five-Era Taxonomy and Benchmark Framework for Lane Detection: From Classical Heuristics to Vision Foundation Models in Autonomous Driving",
+      "authors": [
+        "Nitin Vishnoi"
+      ],
+      "submitted": "2026-11-30",
+      "track": "perception-other",
+      "summary": "按经典视觉、特征几何、卷积分割、锚点曲线与Transformer以及基础模型五个阶段梳理车道检测，比较鲁棒性、泛化和实时性问题；属于文献综述而非新模型闭环评测。",
+      "paper": "https://arxiv.org/abs/2612.04395",
+      "verification": "Official arXiv abstract and complete author/date metadata verified; no full-text review or experiment replication.",
+      "revisionDates": []
+    },
+    {
+      "id": "2612-04146",
+      "name": "GazeAhead",
+      "title": "GazeAhead: Future Gaze Anticipation in Driving Scenes",
+      "authors": [
+        "Dionysios Kritharoulas",
+        "Arkady Zgonnikov",
+        "Ville Kyrki",
+        "Farzeen Munir"
+      ],
+      "submitted": "2026-12-02",
+      "track": "perception-other",
+      "summary": "仅用当前及历史自车视频预测多个未来时刻的驾驶员注视分布，结合时序注意力与循环潜变量预测；在BDD-A、TrafficGaze和DR(eye)VE上评估0.5至1.8秒的注意预测。",
+      "paper": "https://arxiv.org/abs/2612.04146",
+      "verification": "Official arXiv abstract and complete author/date metadata verified; no full-text review or experiment replication.",
+      "revisionDates": [
+        "2026-12-03"
+      ]
+    },
+    {
+      "id": "2611-37062",
+      "name": "AETHER",
+      "title": "AETHER: An Autonomous-driving Evaluation Testbed with High-fidelity Environment Reconstruction",
+      "authors": [
+        "Siying Li",
+        "Yujia Zhao",
+        "Yuanbiao Cao",
+        "An Xie",
+        "Yuhang Chen",
+        "Jie Sun",
+        "Jian Sun",
+        "Ying Ni",
+        "Haotian Shi"
+      ],
+      "submitted": "2026-11-27",
+      "track": "perception-other",
+      "summary": "将真实驾驶日志重建为可交互高斯环境，统一渲染相机与激光雷达并恢复偏离日志后的视角；在nuScenes和PandaSet评估四类规划器，分析交通参与者日志回放对碰撞归因的影响。",
+      "paper": "https://arxiv.org/abs/2611.37062",
+      "verification": "Official arXiv abstract and complete author/date metadata verified; no full-text review or experiment replication.",
+      "revisionDates": []
+    },
+    {
+      "id": "2611-41523",
+      "name": "Spatial BSF",
+      "title": "Interpreting Driving World Models with Spatial Block-Sparse Features",
+      "authors": [
+        "Yide Tao",
+        "Yichen Liu",
+        "Weize Cai",
+        "Maple Shao",
+        "Matthew Willaton",
+        "Mehrtash Harandi",
+        "Hai L. Vu",
+        "Yongqi Dong"
+      ],
+      "submitted": "2026-11-30",
+      "track": "world-model",
+      "summary": "用自车坐标道路场景图关联驾驶世界模型的空间语义概念，并通过空间块稀疏特征分解解释内部表示；在NAVSIM的三个冻结模型上评估，碰撞干预证据仅涉及两个选定拟合场景。",
+      "paper": "https://arxiv.org/abs/2611.41523",
+      "verification": "Official arXiv abstract and complete author/date metadata verified; no full-text review or experiment replication.",
+      "revisionDates": []
+    },
+    {
+      "id": "2611-24876",
+      "name": "Agent-relative Self-play",
+      "title": "Learning to Interact in Multi-Agent Self-Play for Controllable Autonomous Driving Scenario Generation",
+      "authors": [
+        "Beyazit Yalcinkaya",
+        "Ethan Pronovost",
+        "Maximilian Naumann",
+        "Marcell Vazquez-Chanlatte"
+      ],
+      "submitted": "2026-11-18",
+      "track": "perception-other",
+      "summary": "为多智能体自博弈加入相对于其他车辆的动态目标，使场景生成能够定向产生跟车和对抗切入等交互；与静态地图目标比较，服务自动驾驶长尾测试，作为窗口外历史补录。",
+      "paper": "https://arxiv.org/abs/2611.24876",
+      "verification": "Official arXiv abstract and complete author/date metadata verified; no full-text review or experiment replication.",
+      "revisionDates": []
+    },
+    {
+      "id": "2611-26294",
+      "name": "BADAS-3.0",
+      "title": "BADAS-3.0: Real-Time Driving Perception and Planning from One Camera",
+      "authors": [
+        "Roni Goldshmidt",
+        "Hamish Scott",
+        "Lorenzo Niccolini"
+      ],
+      "submitted": "2026-11-19",
+      "track": "e2e",
+      "summary": "以单前向相机视频和轻量预测头估计速度、历史路径、碰撞风险与多条未来轨迹；比较多种轨迹基准和开环安全场景上的性能，未将开环指标解读为闭环安全保证。",
+      "paper": "https://arxiv.org/abs/2611.26294",
+      "verification": "Official arXiv abstract and complete author/date metadata verified; no full-text review or experiment replication.",
+      "revisionDates": []
+    }
+  ],
+  "academicIndexIdsScanned": 53,
+  "academicIndexExistingIds": 43,
+  "academicPagesAttempted": [
+    "https://arxivsignals.io/explore?date=all&keywords=autonomous-driving",
+    "https://arxivsignals.io/explore?keywords=autonomous-driving&page=2",
+    "https://xoult.onrender.com/papers/cs.CV/2026-12-04"
+  ],
+  "companyPages": [
+    "https://waymo.com/research/",
+    "https://research.nvidia.com/index.php/research-area/autonomous-vehicles"
+  ],
+  "companyDuplicate": "OmniDreams / Cosmos-Dreams already represented in papers and industry-news.",
+  "pending": [
+    {
+      "title": "NVIDIA Autonomous Vehicles Safety Report",
+      "url": "https://images.nvidia.com/aem-dam/en-zz/Solutions/auto-self-driving-safety-report.pdf",
+      "reason": "Historical lead: edition, original date and existing report identity require verification."
+    },
+    {
+      "title": "ReMind",
+      "reason": "Carry-forward media lead: driving relevance not established."
+    }
+  ],
+  "limitations": [
+    "ADFeed and new Physical AI archive inaccessible; no reliable recent account archive for embodied/data-mining accounts.",
+    "Qbit mirror pages have mismatched cached snapshots; first page updated Dec 6, third page reaches Nov 21 and earlier; no complete coverage claim.",
+    "Academic page 2 has no usable list; xoult page inaccessible. Index includes unrelated recommended papers: seven non-driving candidates excluded after original abstract check.",
+    "Newest original submissions found in this run are Dec 3; no claim that Dec 4-7 contains no papers.",
+    "Abstract/metadata-only verification; company affiliation and implementations not audited."
+  ],
+  "primaryMetadata": [
+    {
+      "id": "2612.01195",
+      "title": "Title: Joint Adversarial-Reactive Diffusion for Safety-Critical Scenario Generation",
+      "authors": [
+        "Sung-Hyun Kim",
+        "Hyeon-Chang Jeon",
+        "Yujin Kim",
+        "Seung-Hun Lee",
+        "Kyung-Joong Kim"
+      ],
+      "abstract": "Abstract: Safety-critical scenarios are essential for evaluating and improving autonomous driving systems, yet they are scarce in real-world driving data. Existing scenario generation methods often emphasize inducing adversarial behaviors without explicitly accounting for corresponding evasive responses, resulting in interactions that may not require evasive action or allow feasible collision avoidance. To address this limitation, we propose Joint Adversarial-Reactive Diffusion (JARD), which jointly generates adversarial maneuvers and corresponding evasive responses within designated temporal chunks. JARD combines role-aware sampling guidance with joint diffusion to induce threats that make the reactive agent's nominal driving unsafe while enabling collision avoidance. In evaluating the generated adversarial maneuvers and their corresponding evasive responses, JARD generates successful evasive responses in approximately 77% of valid conflicts, while achieving the lowest inter-agent collision rate among the compared generators. To examine whether generated safety-critical interactions expose planner limitations, JARD-generated scenarios produce the highest collision rates with physically feasible adversarial agents among the compared methods (20.3% and 19.0% for IDM and Diffusion Planner), highlighting planner failures under physically feasible adversarial maneuvers. To investigate whether these planner limitations can be mitigated through fine-tuning, we train a planner on JARD-generated scenarios and demonstrate reduced collisions on held-out real-world safety-critical scenarios while largely preserving nominal driving performance.",
+      "history": "Submission history From: Sung-Hyun Kim [ view email ] [v1] Tue, 1 Dec 2026 07:42:06 UTC (5,568 KB) [v2] Fri, 4 Dec 2026 05:18:19 UTC (5,568 KB)"
+    },
+    {
+      "id": "2612.04169",
+      "title": "Title: DriveBlox: Driving Video Generation from Code-Defined Blocks World with Instance-Level Memory",
+      "authors": [
+        "Min-Seop Kwak",
+        "Hyelin Nam",
+        "Yunhao Luo",
+        "Praveen Abbaraju",
+        "Subrata Kumar Kundu",
+        "Seungryong Kim",
+        "Jeong Joon Park"
+      ],
+      "abstract": "Abstract: Video generative models promise driving simulators that can render arbitrary traffic scenarios, but this requires both precise control over the scene and consistency across long rollouts. Existing driving generators condition only on traffic participants and road layout, leaving the static world, and with it the ego motion, underspecified, while frame-level memories grow quickly and cannot tell which cached tokens belong to which instance. We present DriveBlox, a driving video diffusion model conditioned on a code-defined blocks world, a controllable abstraction of the world defined in code that a closed-loop coding agent builds from a single image or video. This representation densely specifies both instance motion and the ego trajectory, and enables instance-level KV caching: each instance's tokens are cached from its most complete observations and re-embedded where its block projects when it reappears, attending to far fewer tokens than frame-level caching. DriveBlox achieves the most accurate instance placement and ego-motion control among driving generators with competitive visual quality, faithfully places vehicles performing unseen maneuvers such as spin-outs, and substantially improves the identity consistency of returning vehicles. Project page: this https URL .",
+      "history": "Submission history From: Min-Seop Kwak [ view email ] [v1] Wed, 2 Dec 2026 17:01:22 UTC (10,892 KB)"
+    },
+    {
+      "id": "2612.00943",
+      "title": "Title: Spike and Stop Early: Neuromorphic-Friendly End-to-End Driving with Risk-Aware Adaptive Ticks",
+      "authors": [
+        "Aref Ghoreishee",
+        "Lifeng Zhou",
+        "John Walsh",
+        "Nagarajan Kandasamy"
+      ],
+      "abstract": "Abstract: Camera-LiDAR fusion transformers run at every control cycle in end-to-end autonomous driving, where onboard compute energy is limited. Spiking neural networks can reduce energy use on neuromorphic hardware by replacing multiply-accumulate operations with sparse accumulations. However, fixed-tick spiking transformers use the same number of synchronous updates for every frame, whether the road ahead is empty or a vehicle cuts in. We present SpikeFuser, a spiking camera-LiDAR fusion transformer for end-to-end driving, and evaluate it in closed loop. Its encoders, multi-scale fusion transformers, and perception decoders are spike-driven. Its attention mechanism replaces softmax with base-2 weights derived from integer spike scores and requires no exponential operations, divisions, or layer normalization. SpikeFuser also adapts the number of ticks per frame without retraining its backbone. An exit head reads the frozen backbone after two of four ticks. A geometric rule uses the planned path and the controller's brake decision to determine whether to run the remaining two ticks. On the CARLA Longest6 benchmark, the four-tick model achieves a driving score of 44.8 at an estimated 28.4 mJ per frame, using about 18% of the compute energy of its dense counterpart. Its driving score is comparable to that of the released TransFuser checkpoint evaluated in the same pipeline (42.0) and to the reported TransFuser scores (42.5 for a single model and 47.3 +/- 5.7 for an ensemble). Adaptive ticks reduce estimated compute energy by a further 27% while achieving a driving score of 44.1. Code is available at this https URL .",
+      "history": "Submission history From: Aref Ghoreishee [ view email ] [v1] Tue, 1 Dec 2026 04:35:10 UTC (2,672 KB)"
+    },
+    {
+      "id": "2612.02825",
+      "title": "Title: You Better Be Sure: Evaluating Corrective Input Text on Driving-Based VLA Models",
+      "authors": [
+        "Christopher Salas",
+        "Alkim Domeke",
+        "Arpan Bansal",
+        "Cigdem Kokenoz",
+        "Bing Li",
+        "Mert D. Pesé",
+        "Long Cheng"
+      ],
+      "abstract": "Abstract: Driving Vision-Language-Action (VLA) models predict trajectories or actions from visuals and navigation instructions. However, users may state wrong commands and correct them. We study whether driving VLAs discard superseded commands or exhibit residual trajectory shifts toward withdrawn maneuvers. Using fixed-observation open-loop protocols, we evaluate Alpamayo1.5, Alpamayo2, AutoVLA, and LMDrive on 200 turn-approaching scenes across 23 navigation-text conditions covering directional repairs, timing and distance corrections, and wording controls. First, explicit corrections fail to eliminate motion toward withdrawn turns: predicted motion toward withdrawn directions rises above clean-instruction baselines across Alpamayo1.5, Alpamayo2, and AutoVLA, and significantly exceeds no-text controls in Alpamayo1.5 and AutoVLA. Second, corrective wording frequently erases the benefit of language guidance altogether. Third, low perturbation sensitivity can mask weak instruction following rather than genuine repair resolution. These findings motivate accounting for speech self-repair when designing and testing language-guided driving systems so withdrawn commands no longer influence planned maneuvers.",
+      "history": "Submission history From: Alkim Domeke [ view email ] [v1] Tue, 1 Dec 2026 22:00:59 UTC (849 KB)"
+    },
+    {
+      "id": "2612.00695",
+      "title": "Title: Same Goal, Wrong Plan-Goal-Image Attacks on World-Model Planning",
+      "authors": [
+        "Hyungmin Kim",
+        "Jinhyeok Jang",
+        "Min-Gyu Kim"
+      ],
+      "abstract": "Abstract: Why would a robot reject a plan that would reach its target? A visual world-model planner scores plans by comparing their predicted outcomes with a goal image. A successful plan can lead a failing one by only a small margin. A barely noticeable change to the goal image can reverse that choice, but the final outcome does not reveal the plan left behind. We replay recorded candidates to find which ones reach the target. Using their predictions and replay outcomes, we perturb only the goal used for scoring. With the same plans and predictions, the planner chooses a failure in about two thirds of decisions where the clean choice succeeds and a failing alternative is available. We then attack full episodes using only the goal encoder. The image changes once, before the first action. The robot keeps observing and replanning, but judges new plans against the same altered goal. Success falls for DINO-WM and LeWM on all four simulated tasks. On Push-T, LeWM reaches the target in 46 of 50 clean episodes and none under attack. Most runs still fail when only the background changes and every pixel of the block and pusher remains intact.",
+      "history": "Submission history From: Hyungmin Kim [ view email ] [v1] Tue, 1 Dec 2026 01:35:00 UTC (4,228 KB)"
+    },
+    {
+      "id": "2612.00249",
+      "title": "Title: Recoverability-Constrained Reach-Avoid Reinforcement Learning (R3L)",
+      "authors": [
+        "George Nehma",
+        "Madhur Tiwari"
+      ],
+      "abstract": "Abstract: Reinforcement learning (RL) control systems have experienced tremendous success in application and problem complexity in the last few years, as such safe RL is an integral part of moving these control systems further toward real-time, trusted deployment. A state-of-the-art method for achieving trusted and theoretically guaranteed safety is Hamilton-Jacobi reachability analysis. Its application within reach-avoid (RA) games have enabled RL agents to learn recoverable sets from which the agent is able to both avoid unsafe regions, and reach the desired target region, a higher, global level of safety. RA safety however, is not immune to the unfavorable tradeoff between performance and safety as the policy behavior cannot be strictly enforced during training, like reward-based RL does. We propose to alleviate this issue by coupling constrained RL (CRL) and Hamilton-Jacobi RA safety to develop Recoverability-Constrained Reach-Avoid RL (R3L). R3L retains the high performance control of traditional RL whilst remaining within the learned recoverable set, all without the need for safety filtering. We demonstrate the ability of R3L to learn and execute a near-optimal control policy whilst reliably maintaining the superior, state space-wise notion of reach-avoid safety. R3L also takes advantage of a two-stage learning process to enhance the accuracy and efficiency of constraint satisfaction within the constrained problem. In the evaluation simulations, R3L is able to robustly achieve a success rate of 98.86% under an adversary capable of disturbances up to 20% of the maximum control authority. Furthermore, the two-stage learning procedure means that the safety value function learned in stage one is decoupled from the controller and hence, we can utilize the safety value function as a constraint within any controller design not just specifically RL.",
+      "history": "Submission history From: George Nehma [ view email ] [v1] Mon, 30 Nov 2026 19:28:56 UTC (3,618 KB)"
+    },
+    {
+      "id": "2612.04834",
+      "title": "Title: HiDi: Long-Horizon World Model Pretraining in High-Dimensional Semantic Space",
+      "authors": [
+        "Mirlan Karimov",
+        "Boyang Zheng",
+        "Julian Wiederer",
+        "Marc Pollefeys"
+      ],
+      "abstract": "Abstract: Driving world models typically operate in highly compressed latent spaces learned with a reconstruction objective, trading away semantic structure for compactness. The high-dimensional features of frozen foundation encoders carry strong semantics, and representation autoencoders have shown that they can be generated directly for images. However, they are widely believed to be unsuited to long-horizon autoregressive generation, as rollouts degrade rapidly. In this work, we challenge this belief. We introduce HiDi, the first world model to generate long-horizon driving video autoregressively in the uncompressed 768-dimensional feature space of a frozen DINOv2-B encoder, with a single flow matching transformer and no feature compression. High dimensionality does not preclude long-horizon generation: short-chunk rollouts deteriorate in both 768- and 16-dimensional spaces. Predicting chunks of frames jointly lowers FVD at 16 s about eightfold over single-frame targets, and self-rollout fine-tuning reduces the remaining exposure bias. On four driving evaluation sets, HiDi is on par with the strongest prior model, Orbis 2, and surpasses it after self-rollout fine-tuning with a single predictor, 2.4x fewer parameters, about 40% less training data, and 2.1x faster generation. Its internal features retain the semantics of the encoder, reaching 61.6 mIoU on Cityscapes and 3.67 RMSE on KITTI depth, outperforming Orbis 2. Code and model weights will be released.",
+      "history": "Submission history From: Mirlan Karimov [ view email ] [v1] Thu, 3 Dec 2026 02:13:18 UTC (18,316 KB)"
+    },
+    {
+      "id": "2612.04466",
+      "title": "Title: CASC: Cross-Attention Safety Critic for Failure Prediction and Mitigation",
+      "authors": [
+        "William Sharpless",
+        "Apoorva Sharma",
+        "Edward Schmerling",
+        "Karen Leung",
+        "Asher James Hancock",
+        "Maximilian Igl",
+        "Sushant Veer",
+        "Thomas Tian",
+        "Sylvia Lee Herbert",
+        "Boris Ivanovic",
+        "Marco Pavone"
+      ],
+      "abstract": "Abstract: A generalist policy must continuously navigate a diverse range of hazards under uncertainty and latency. Yet, state-of-the-art driving foundation models exhibit collision rates that are orders of magnitude higher than those of humans. Moreover, existing methods treat failure as the binary complement of success, obscuring differences in severity and frequency. We investigate whether a VLA forecasts its own safety failures from the latent state of its underlying VLM, enabling proactive failure prediction and mitigation. To investigate this, we introduce the Cross-Attention Safety Critic (CASC), which predicts (a) the distribution of downstream action-expert (AE) failures and (b) the safety values of candidate trajectories. We demonstrate the CASC achieves the strongest failure prediction compared to foundation-model baselines, probing methods, and the VLA's own VLM. Furthermore, using the CASC to rank AE actions for selection reduces failures by 15% with only one additional candidate draw. Together, these results establish the VLM's key-value cache as a resource for predicting and mitigating unsafe behavior.",
+      "history": "Submission history From: William Sharpless [ view email ] [v1] Wed, 2 Dec 2026 17:44:01 UTC (47,490 KB)"
+    },
+    {
+      "id": "2612.04397",
+      "title": "Title: AI-Driven ADAS in Software-Defined Vehicles: Architectures, Safety Assurance, and Lifecycle Challenges",
+      "authors": [
+        "Nitin Vishnoi",
+        "Rama Kiran Kumar Indrakanti",
+        "K V S R P Varma"
+      ],
+      "abstract": "Abstract: Advanced Driver Assistance Systems (ADAS) are rapidly evolving toward AI-driven, software-defined vehicle (SDV) architectures. Despite significant advances, ensuring robust safety, validation, cybersecurity, and driver trust remains a critical challenge. This paper presents a structured review of recent developments in ADAS, focusing on deep learning-based perception, multimodal sensor fusion, centralized and zonal computing, and lifecycle-oriented safety governance. A qualitative review methodology is adopted, analyzing peer-reviewed literature, international standards, and industry reports published between 2018 and 2025. The results indicate a clear shift from rule-based systems to data-driven architectures using Bird's Eye View representations, transformer-based models, and over-the-air software updates. The study concludes that a holistic lifecycle approach integrating AI performance monitoring, SOTIF, cybersecurity, and human-centered design is essential for the safe and trustworthy deployment of ADAS in software-defined vehicles.",
+      "history": "Submission history From: Nitin Vishnoi [ view email ] [v1] Tue, 1 Dec 2026 01:41:01 UTC (1,140 KB)"
+    },
+    {
+      "id": "2612.04395",
+      "title": "Title: A Five-Era Taxonomy and Benchmark Framework for Lane Detection: From Classical Heuristics to Vision Foundation Models in Autonomous Driving",
+      "authors": [
+        "Nitin Vishnoi"
+      ],
+      "abstract": "Abstract: This survey paper traces the technological history of lane detection systems over the last quarter century, discussing paradigm shifts from classical computer vision methods to modern foundation models. The evolution is divided into five eras: Classical Vision-based (2000-2010), Feature + Geometry (2006-2014), CNN Segmentation (2015-2019), Anchor/Curve-based and Transformer Methods (2020-2022), and the Foundation Model generation (2023-present). Each phase is discussed based on methodological developments, pivotal contributions, performance attributes, and shortcomings. The survey synthesizes the original literature, showing how machine learning, deep learning, and scale-based pre-training have tackled robustness, generalization and real-time issues. We identify research gaps in edge cases, system integration, and suggest future directions towards cohesive perception models achieving optimal accuracy, efficiency, and interpretability.",
+      "history": "Submission history From: Nitin Vishnoi [ view email ] [v1] Mon, 30 Nov 2026 23:27:35 UTC (901 KB)"
+    },
+    {
+      "id": "2612.04146",
+      "title": "Title: GazeAhead: Future Gaze Anticipation in Driving Scenes",
+      "authors": [
+        "Dionysios Kritharoulas",
+        "Arkady Zgonnikov",
+        "Ville Kyrki",
+        "Farzeen Munir"
+      ],
+      "abstract": "Abstract: Driver gaze models can provide cues about which parts of a driving scene are relevant to the ongoing task by estimating where drivers direct their visual attention. Recent work has made substantial progress in estimating gaze within observed scenes, while anticipating future driver attention from observed video remains comparatively underexplored. Such anticipation could provide driver-assistance systems with an earlier indication of scene regions that may become relevant before the driver attends to them. To address this gap, we propose GazeAhead, a multi-horizon model that predicts future spatial gaze distributions from egocentric video observed only up to the present, without access to future frames, gaze history, or auxiliary driving signals. GazeAhead adapts driving-pretrained predictive video representations and combines temporal self-attention with recurrent latent forecasting to model gaze across successive future horizons within a single network. Evaluation on BDD-A, TrafficGaze, and DR(eye)VE shows a 9-16% reduction in KL divergence relative to the strongest baseline, alongside best or tied-best correlation and similarity across anticipation horizons (0.5s to 1.8s). Stratifying test samples by Jensen--Shannon divergence between current and future gaze distributions shows that these improvements persist across gaze-change levels, with larger relative gains in correlation and similarity when gaze changes substantially.",
+      "history": "Submission history From: Dionysios Kritharoulas [ view email ] [v1] Wed, 2 Dec 2026 16:45:33 UTC (42,480 KB) [v2] Thu, 3 Dec 2026 12:39:36 UTC (42,480 KB)"
+    },
+    {
+      "id": "2612.05673",
+      "title": "Title: The optimal rates of sequential testing and bandit identification",
+      "authors": [
+        "Rémy Degenne",
+        "Gaëtan Serré"
+      ],
+      "abstract": "Abstract: In sequential testing with independent observations from an alternative $Q$ and a composite null $\\mathcal{P}$, the classical constant is the smallest relative entropy $\\mathrm{KL}_{\\inf}(Q, \\mathcal{P})$. The constants of best-arm identification are also built from it. That constant is the min-max value of a game between e-variables and null laws. Ram and Ramdas (2026) showed that the best growth rate of e-processes is instead the bipolar rate $d_\\star(Q, \\mathcal{P})$, which is the limit of the normalized max-min values of the same game. We show that beyond that growth rate, the max-min constants govern sequential statistics in two settings. For one stream of observations, the expected logarithm of any e-process at a stopping time $\\tau$ with finite mean is at most $d_\\star\\,\\mathbb{E}_Q[\\tau]$, and $d_\\star$ is the exponent of Stein's lemma for a composite null. When the statistician chooses which of $K$ sources to observe (bandit identification), the constant is the best rate $D^\\star$ over designs that sample in fixed blocks. No adaptive sampling rule can beat that rate, which can be smaller than the constant $1/T^\\star$ of bandit theory. A single algorithm attains it at all the instances of any dominated model on a countably generated space. In each setting, we give conditions under which the two constants are equal, and explicit models in which they differ. All the results of the main text are proved in Lean.",
+      "history": "Submission history From: Rémy Degenne [ view email ] [v1] Thu, 3 Dec 2026 13:24:32 UTC (97 KB)"
+    },
+    {
+      "id": "2612.05470",
+      "title": "Title: Minimax-Optimal Kernel Two-sample Testing in Sub-quadratic Time",
+      "authors": [
+        "Ikjun Choi",
+        "Shourya Pandey",
+        "Purnamrita Sarkar"
+      ],
+      "abstract": "Abstract: Kernel two-sample tests based on Maximum Mean Discrepancy (MMD) are widely used, but the standard quadratic time MMD statistic requires evaluating $\\Theta(N^2)$ kernel pairs where $N$ is the pooled sample size. Several subquadratic-time approximated MMD tests have been proposed to alleviate this issue, but the existing methods either compromise the test power or assume additional distributional constraints to achieve power comparable to the quadratic-time MMD test. Motivated by this gap, we propose a sub-quadratic time computational method to approximate the MMD test, achieving minimax rate-optimal power with minimal distributional assumptions. Building on ideas in fast kernel density estimation and exponentially convergent trapezoidal rule in numerical analysis, our approximation reduces all-pairs kernel summation to fast Fenwick-tree prefix-sum queries. For fixed dimension, this yields subquadratic-time algorithms for product kernels on $\\mathbb R^d$ constructed from common characteristic kernels, including Laplace, Matérn, Gaussian, and inverse multiquadric kernels. The approximation error is controlled tightly enough to have the same power as the minimax-optimal quadratic-time unapproximated MMD test. The same implementation remains subquadratic for the dimension $d=o(\\log N/\\log\\log N)$, and can be paired with dimensionality-reduction algorithms when the signal is low-dimensional.",
+      "history": "Submission history From: Ikjun Choi [ view email ] [v1] Thu, 3 Dec 2026 10:59:37 UTC (257 KB)"
+    },
+    {
+      "id": "2612.06003",
+      "title": "Title: Towards Training Your Language Flow Model from Scratch",
+      "authors": [
+        "Adnen Abdessaied",
+        "Ravichandra Addanki",
+        "Axel Sauer",
+        "Dustin Podell",
+        "Robin Rombach"
+      ],
+      "abstract": "Abstract: We give a scalable recipe for training language flow models from scratch, geared toward the discrete nature of language and guided by an analysis of the noise level at which a token becomes decodable from its noisy embedding. With this recipe, we train FLUNG 8B with variational flow matching on roughly 1T text tokens and on open-source data only. In a controlled comparison at 1B scale, with identical data, tokenizer and training budget, the flow model keeps its quality under parallel decoding far better than discrete diffusion. Our 8B model is competitive with open-source discrete diffusion baselines in mathematical reasoning, code generation and instruction following, while preserving its quality under aggressive parallel decoding. Furthermore, it can be distilled to reach speed-ups of up to 13x compared to the full model. The aim of this work is to take language flow beyond the proof-of-concept stage and demonstrate that it is a viable option for general-purpose language modeling.",
+      "history": "Submission history From: Adnen Abdessaied [ view email ] [v1] Thu, 3 Dec 2026 16:17:19 UTC (239 KB)"
+    },
+    {
+      "id": "2612.05870",
+      "title": "Title: The Erasure Index: Your Model Still Remembers What It Unlearned",
+      "authors": [
+        "Anna Borisiuk",
+        "Andrey Savchenko",
+        "Alexander Panchenko",
+        "Elena Tutubalina"
+      ],
+      "abstract": "Abstract: Unlearning benchmarks check whether a model stops producing target facts, which cannot separate removed from hidden knowledge. We show that the cost of relearning can tell them apart. The Erasure Index (EI) divides the steps to relearn forgotten facts by the steps the model needed before unlearning to learn invented facts. We audit three model families (4B to 8B), six methods and three factual question-answering benchmarks, after fine-tuning each model to answer the forget and retain facts. Where this can be settled, facts are hidden, not removed. On TOFU, checkpoints that forget cleanly relearn facts in 16-31% of the steps a model trained without them needs. Training on half the forgotten facts restores some of the other half, and repeating the question lifts one checkpoint's forget recall from 0.08 to 0.78. Of the 24 configurations that forget cleanly at every seed, 15 relearn faster than a small invented set is learned, at all seeds. The others relearn more slowly at some or all seeds, but none shows removal: their cost comes with factors such as instability under data shuffling or a diverging optimizer. On RWKU, all four single-seed results that look like erasure come with broken generation, so high relearning cost alone does not show erasure.",
+      "history": "Submission history From: Anna Borisiuk [ view email ] [v1] Thu, 3 Dec 2026 15:07:10 UTC (603 KB)"
+    },
+    {
+      "id": "2612.05628",
+      "title": "Title: FirePFN: Fast In-Context Representation Encoding For Scaling Tabular PFNs",
+      "authors": [
+        "Felix Koch",
+        "Sasa Mladenovic",
+        "Marius Lindauer",
+        "Benjamin Tischler",
+        "Marcel Wever"
+      ],
+      "abstract": "Abstract: Tabular foundation models (TFMs) have largely superseded boosted trees on predictive tabular machine learning (ML) tasks. However, their improved predictive performance has come with slower inference times, limiting their scalability to larger datasets. Most proposed approaches to mitigate this issue fail to address its root cause, i.e., the underlying transformer-induced quadratic complexity in the number of rows. Meanwhile, those that tackle row-wise complexity suffer a significant performance drop. This paper introduces FirePFN, the first state-of-the-art open-source TFM that scales linearly in the size of training data. Pre-trained solely on synthetic data, FirePFN performs competitively with alternatives such as TabICLv2 or LightPFN, while yielding the lowest end-to-end inference times and scaling to datasets of up to 450M training rows. FirePFN lands on the Pareto-optimality front of major tabular benchmarks: TabArena, TALENT, BeyondArena, and RamanBench. Its scaling capabilities allow it to conduct inference on more than 10 million training rows in a minute.",
+      "history": "Submission history From: Marcel Wever [ view email ] [v1] Thu, 3 Dec 2026 12:59:25 UTC (2,398 KB)"
+    },
+    {
+      "id": "2611.37062",
+      "title": "Title: AETHER: An Autonomous-driving Evaluation Testbed with High-fidelity Environment Reconstruction",
+      "authors": [
+        "Siying Li",
+        "Yujia Zhao",
+        "Yuanbiao Cao",
+        "An Xie",
+        "Yuhang Chen",
+        "Jie Sun",
+        "Jian Sun",
+        "Ying Ni",
+        "Haotian Shi"
+      ],
+      "abstract": "Abstract: Closed-loop evaluation of end-to-end driving requires sensor observations that remain faithful once the policy departs from the recorded trajectory, and road users that respond to the ego rather than replay the log. We present AETHER, a testbed that turns real driving logs into interactive Gaussian environments for camera-LiDAR closed-loop evaluation of off-the-shelf end-to-end planners. AETHER renders both sensors from shared Gaussian geometry, restores novel views with a learned restorer, and flags each step by whether perception fidelity is preserved at the current deviation from the log. Vehicles move on a route-anchored ground with consistent attitude, while pedestrians and riders are driven by an online model that couples crossing intent, root motion, full-body pose, and ground contact. Across nuScenes and PandaSet with four representative planners, AETHER sustains high-fidelity camera and LiDAR observations under policy-induced viewpoint shifts, outperforming existing view restoration and matching dedicated LiDAR reconstruction at a fraction of its training cost, while its pedestrians and riders are behaviorally realistic and physically consistent. Our closed-loop study further reveals that replaying logged traffic inflates collision rates while under-counting collisions caused by the ego itself. Code is available at this https URL .",
+      "history": "Submission history From: Siying Li [ view email ] [v1] Fri, 27 Nov 2026 08:23:38 UTC (18,714 KB)"
+    },
+    {
+      "id": "2611.41523",
+      "title": "Title: Interpreting Driving World Models with Spatial Block-Sparse Features",
+      "authors": [
+        "Yide Tao",
+        "Yichen Liu",
+        "Weize Cai",
+        "Maple Shao",
+        "Matthew Willaton",
+        "Mehrtash Harandi",
+        "Hai L. Vu",
+        "Yongqi Dong"
+      ],
+      "abstract": "Abstract: Driving world models (DWMs) unify scene prediction and action generation, but their internal representations remain opaque. Dictionary-based mechanistic interpretability (MI), including Sparse Autoencoders (SAEs), can disentangle language-model activations into interpretable concepts. However, visual driving scenes lack standardised object and relational descriptions that can be linked consistently to dictionary units. We introduce Ego-centric Attributed Road Scene Graph (EARS-Graph), a traceable scene graph representation that grounds dictionary units in spatial entities and quantifies relational fidelity. Extracting spatially coherent concepts remains challenging: Block-Sparse Featurisers (BSFs) group correlated directions into multi-dimensional blocks, but reconstruct tokens independently without coupling object representations across neighbouring tokens. We therefore propose Spatial Block-Sparse Featurisers (spatialBSF), which pairs spatial decoding across neighbouring tokens with residual refinement, updating block selection and coefficients from reconstruction error. We evaluate spatialBSF on NAVSIM across three frozen DWMs: DriveWAM, SimWAM, and DriveLaW. We also contribute multi-layer activation datasets and trained SAE and BSF checkpoints, paired with EARS-Graph semantic references and evaluation code, to support future research on mechanistic interpretability of DWMs. Our eleven-task EARS benchmark evaluates dictionary-unit localisation and the accessibility of relations and object states. spatialBSF achieves the highest mean activation reconstruction fidelity, while EARS rankings vary by dataset and readout. Finally, interventions on spatialBSF blocks shortlisted using EARS-Graph prevent simulated at-fault collisions in two selected SimWAM fitting scenes.",
+      "history": "Submission history From: Yongqi Dong [ view email ] [v1] Mon, 30 Nov 2026 16:15:12 UTC (15,157 KB)"
+    },
+    {
+      "id": "2611.24876",
+      "title": "Title: Learning to Interact in Multi-Agent Self-Play for Controllable Autonomous Driving Scenario Generation",
+      "authors": [
+        "Beyazit Yalcinkaya",
+        "Ethan Pronovost",
+        "Maximilian Naumann",
+        "Marcell Vazquez-Chanlatte"
+      ],
+      "abstract": "Abstract: Large-scale, multi-agent self-play trains robust driving policies effectively in simulation, but controlling these models to generate specific, safety-critical edge cases remains a key challenge. Existing goal-conditioned self-play frameworks rely primarily on static map-location goals and fail to reliably produce complex agent interactions such as aggressive tailgating or adversarial cut-offs. These agent interactions are necessary for rigorous autonomous vehicle (AV) testing. To address this, we present an extended multi-agent self-play framework that introduces agent-relative dynamic goals. By conditioning policies on this extended goal representation, our framework enables targeted, controllable scenario synthesis. We demonstrate that our approach successfully generates interactive driving behaviors that static-goal baselines cannot simulate, providing a flexible tool for long-tail scenario generation in AV testing.",
+      "history": "Submission history From: Ethan Pronovost [ view email ] [v1] Wed, 18 Nov 2026 18:23:29 UTC (2,339 KB)"
+    },
+    {
+      "id": "2611.26294",
+      "title": "Title: BADAS-3.0: Real-Time Driving Perception and Planning from One Camera",
+      "authors": [
+        "Roni Goldshmidt",
+        "Hamish Scott",
+        "Lorenzo Niccolini"
+      ],
+      "abstract": "Abstract: We ask how far a driving model can get with one camera and real-time latency. BADAS-3.0 is a 1B-parameter video encoder with four small heads. From two seconds of one forward camera, it predicts the current speed, the metric path just driven, a collision-risk score and six candidate futures over 6.4 seconds, in under 50 ms. Given the car's current speed, BADAS-3.0 has 44% lower minADE$_6$ over five trajectory benchmarks than the 34B Alpamayo 2 Super, which reads six cameras and runs over 100x slower. The gain comes from camera rigs that neither model was trained on. On the rig they share, the two are on par. Existing benchmarks are mostly nominal driving, so we add two open-loop safety benchmarks, one of real dashcam collisions and near-misses and one of Euro NCAP scenarios. On both, BADAS-3.0 has a higher pass rate than every published planner we tested.",
+      "history": "Submission history From: Roni Goldshmidt [ view email ] [v1] Thu, 19 Nov 2026 15:49:40 UTC (2,386 KB)"
+    }
+  ]
+}

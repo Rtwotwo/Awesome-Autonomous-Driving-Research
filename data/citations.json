@@ -7827,6 +7827,94 @@
       "checkedAt": "2026-12-06",
       "status": "unavailable",
       "note": "Not queried this pass; count unknown."
+    },
+    "2612-01195": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-07",
+      "status": "unavailable",
+      "note": "Not queried this pass; count unknown."
+    },
+    "2612-04169": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-07",
+      "status": "unavailable",
+      "note": "Not queried this pass; count unknown."
+    },
+    "2612-00943": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-07",
+      "status": "unavailable",
+      "note": "Not queried this pass; count unknown."
+    },
+    "2612-02825": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-07",
+      "status": "unavailable",
+      "note": "Not queried this pass; count unknown."
+    },
+    "2612-04834": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-07",
+      "status": "unavailable",
+      "note": "Not queried this pass; count unknown."
+    },
+    "2612-04466": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-07",
+      "status": "unavailable",
+      "note": "Not queried this pass; count unknown."
+    },
+    "2612-04397": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-07",
+      "status": "unavailable",
+      "note": "Not queried this pass; count unknown."
+    },
+    "2612-04395": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-07",
+      "status": "unavailable",
+      "note": "Not queried this pass; count unknown."
+    },
+    "2612-04146": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-07",
+      "status": "unavailable",
+      "note": "Not queried this pass; count unknown."
+    },
+    "2611-37062": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-07",
+      "status": "unavailable",
+      "note": "Not queried this pass; count unknown."
+    },
+    "2611-41523": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-07",
+      "status": "unavailable",
+      "note": "Not queried this pass; count unknown."
     }
   },
   "failures": []
