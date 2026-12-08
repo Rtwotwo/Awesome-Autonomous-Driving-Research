@@ -1,0 +1,3731 @@
+{
+  "checkedAt": "2026-12-08",
+  "coverageComplete": false,
+  "windowStart": "2026-11-21",
+  "catalogBefore": 576,
+  "catalogAfter": 658,
+  "candidateCount": 119,
+  "added": 82,
+  "revised": 1,
+  "newFormalCompanyReports": 0,
+  "duplicates": [],
+  "excluded": [
+    {
+      "id": "2612.07642",
+      "reason": "Not established as direct autonomous-driving research in abstract."
+    },
+    {
+      "id": "2612.07630",
+      "reason": "Not established as direct autonomous-driving research in abstract."
+    },
+    {
+      "id": "2612.07429",
+      "reason": "Not established as direct autonomous-driving research in abstract."
+    },
+    {
+      "id": "2612.07098",
+      "reason": "Not established as direct autonomous-driving research in abstract."
+    },
+    {
+      "id": "2612.06928",
+      "reason": "Not established as direct autonomous-driving research in abstract."
+    }
+  ],
+  "pending": [
+    {
+      "id": "2611.37974",
+      "title": "How Many Futures Are Enough? Redundancy-Aware Effective Multimodality for End-to-End Autonomous Driving",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.35165",
+      "title": "J3PA: A Predictive Approach to Self-Supervised 3D Representation Learning on Point Clouds",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.33772",
+      "title": "Triage Before Fine-Tuning: Feasibility-Gated Selection and Monitored Adaptation of Embodied Foundation Models for a Fixed Physical Platform",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.33159",
+      "title": "Conditional Work Bounds and Timing Evidence for an Industrial NDT Scan Matcher: Cross-Language Work-Trace Conformance",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.28191",
+      "title": "BReD: BEV Residual Diffusion for Feed-Forward Road Gaussian Reconstruction",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.28129",
+      "title": "Urban State Representation for Autonomous Mobility: A Survey of Multimodal Perception, Architectures, Datasets, and Benchmarks",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.28122",
+      "title": "RALC: Risk-Controlled Local Adoption of Segmentation Updates with Few Calibration Images",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.28119",
+      "title": "Seeing Beyond Pixels: Radar Feature Generation from Images and Sparse Returns",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.28079",
+      "title": "Vision-Language Truck Driving Advisories Grounded in Provincial Rules and Forecast Risks",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.28007",
+      "title": "The Agent Is Not Your Driver: Clarifying the Implied Capabilities of In-Vehicle Anthropomorphic Agents",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.27932",
+      "title": "Interactive Semi-Parametric On-Track Learning for Vehicle Dynamics in Autonomous Racing",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.27667",
+      "title": "GeoScaffold: From Latent to Realized Geometry in Collaborative Detection",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.27379",
+      "title": "A Lightweight Method for Validating Simulated LiDAR Configurations Based on Point Density over Distance",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.27330",
+      "title": "GGDriver: Glance at What Is Shared, Gaze at What Differs for Perception-Free Planning",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.27097",
+      "title": "UDA-Restoration: Bridging Unsupervised Domain Adaptation and Multi-Degradation Denoising for Enhanced AV Semantic Segmentation",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.27003",
+      "title": "S2D-Splat: Static-First Gaussian Reconstruction of Dynamic Driving Scenes with Layer-Wise Feature Guidance",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.26842",
+      "title": "3D Open-Vocabulary Detection via Visual Alignment and Generative Captions",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.26191",
+      "title": "Backbone Matters: Benchmarking Encoder-Decoder Networks for Semantic Segmentation of Driving Scenes on BDD100K",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.26035",
+      "title": "Fixing the Twin, Not the Detector: Sim-to-Real Roadside LiDAR Detection from Digital-Twin Data",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.25873",
+      "title": "WHU-Road3D: A dataset and benchmark towards fine-grained road surface mapping",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.25868",
+      "title": "Generalist Meets Specialists: An Evolving Multimodal Agent with Persistent Tool Orchestration for Traffic Scenario Understanding",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.25787",
+      "title": "GeoPillars: A Large-Kernel Pillar Detector for Single-Sweep LiDAR Under Point Sparsity, and a Decomposition of Its Gain",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.25771",
+      "title": "Driver Gaze Target Identification via Gaze Estimation and Structured Driving Scene Understanding",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.25665",
+      "title": "GNetSS: Towards Learning GNSS Corrections without Ground Truth",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.25578",
+      "title": "QFT-Based Hybrid PointNet-Quantum Neural Networks for LiDAR Point-Cloud Classification",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.25568",
+      "title": "AeroBelief: Budgeted First-Action Verification for Evidence-Guided Aerial Sensing",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.25197",
+      "title": "From Self-Play RL to Constrained Control: Distilling DiffMPC Students with DAgger",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.24800",
+      "title": "Planner-Controller Interaction for Ackermann Navigation: A Matched Simulation and Hardware Benchmark",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.24747",
+      "title": "Cross-Vehicle Transferability of Lateral Velocity Estimation on Production Vehicles through Input Selection and Data Augmentation",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.24646",
+      "title": "Conceptual full-vehicle modeling of a modular all-wheel-drive robotic ADS test platform as a foundation for a digital twin architecture",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.24457",
+      "title": "ShoWorld: Shape-Faithful Multi-Hypothesis Occupancy World Model",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    }
+  ],
+  "entries": [
+    {
+      "id": "2612-07925",
+      "name": "Learning Stunt Driving for Safe Autonomous Agile Maneuvers",
+      "title": "Learning Stunt Driving for Safe Autonomous Agile Maneuvers",
+      "authors": [
+        "Aliasghar Arab",
+        "Mohammad Rahimi Goloujeh",
+        "Kiruthiga Shekar",
+        "Jingang Yi"
+      ],
+      "submitted": "2026-12-04",
+      "revised": null,
+      "track": "perception-other",
+      "summary": "将教练动作约束与分阶段强化学习结合，研究车辆漂移泊车等极限操纵；包含CARLA与实车实验，安全结论受建模摩擦范围限制。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2612.07925",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2612-07716",
+      "name": "LExUS",
+      "title": "LExUS: LiDAR Outlier Exposure for 3D Unknown Segmentation in Autonomous Driving",
+      "authors": [
+        "Alessandro Marinai",
+        "Shyam Nandan Rai",
+        "Carlo Masone",
+        "Tatiana Tommasi"
+      ],
+      "submitted": "2026-12-04",
+      "revised": null,
+      "track": "perception-other",
+      "summary": "通过保持点密度和反射强度合理的外来点云注入训练，结合困难点挖掘改善驾驶场景中未知类别实例的激光雷达分割。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2612.07716",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2612-07348",
+      "name": "Multi-Evidence Attention for Autonomous Driving Planners",
+      "title": "Multi-Evidence Attention for Autonomous Driving Planners",
+      "authors": [
+        "Lechen Hu",
+        "Zhengxian Chen",
+        "Maolin Wang",
+        "Yuhang Cheng",
+        "Zhirong Liang",
+        "Chaosheng Huang",
+        "Mingxuan Zhang",
+        "Jun Li"
+      ],
+      "submitted": "2026-12-04",
+      "revised": null,
+      "track": "perception-other",
+      "summary": "以归一化sigmoid注意力缓解安全关键弱证据在竞争中的遗漏，并加入加权协方差；在NAVSIM比较驾驶规划表现。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2612.07348",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2612-07278",
+      "name": "SwiftCrafter",
+      "title": "SwiftCrafter: Convergence-Aware Token Routing for Efficient LiDAR-Guided Driving Scene Reconstruction",
+      "authors": [
+        "Zheng Fang",
+        "Hongyang He",
+        "Daizong Liu",
+        "Yundi Hong",
+        "Xuanyu Liu",
+        "Zehua Du",
+        "Ruohan Zhang"
+      ],
+      "submitted": "2026-12-04",
+      "revised": null,
+      "track": "perception-other",
+      "summary": "按视觉token去噪收敛状态动态跳过或恢复计算，结合激光雷达几何先验和缓存，研究驾驶场景新视角重建的效率。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2612.07278",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2612-07204",
+      "name": "CS-WAM",
+      "title": "CS-WAM: Conformal Safety-Shielded Latent World-Action Models for Real-Time Out-of-Distribution Autonomous Driving",
+      "authors": [
+        "Jianxun Cui",
+        "Ping Wu",
+        "Tianhao Yang"
+      ],
+      "submitted": "2026-12-04",
+      "revised": null,
+      "track": "world-model",
+      "summary": "结合在线自适应共形推断与闭式纵向安全约束投影，为潜在世界动作模型处理分布外风险；以占据数据和MetaDrive闭环仿真评估。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2612.07204",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2612-07060",
+      "name": "Reason Slowly, Drive Fast",
+      "title": "Reason Slowly, Drive Fast: Distilling Explicit Reasoning into Latent Tokens for End-to-End Driving",
+      "authors": [
+        "Yifeng Xiong",
+        "Chenxi Lin",
+        "Feng Qiao",
+        "Wei Liu",
+        "Yikai Wang",
+        "Xiaohui Xie",
+        "Xianming Liu",
+        "Hang Zhang"
+      ],
+      "submitted": "2026-12-04",
+      "revised": null,
+      "track": "e2e",
+      "summary": "通过双路径自蒸馏将显式驾驶推理压入潜在决策token，推理阶段单次骨干计算即可规划；在WOD-E2E评估效率与轨迹表现。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2612.07060",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2612-07032",
+      "name": "NaviDrive",
+      "title": "NaviDrive: Navigation Reasoning with Intent-Specific Experts for End-to-End Autonomous Driving",
+      "authors": [
+        "Jungho Kim",
+        "Jiyong Oh",
+        "Seunghoon Yu",
+        "Heecheol Yoo",
+        "Jeongseok Moon",
+        "Geonho Bang",
+        "Sungoh Jeong",
+        "Soonmin Hwang",
+        "Jun Won Choi"
+      ],
+      "submitted": "2026-12-04",
+      "revised": null,
+      "track": "e2e",
+      "summary": "先根据导航路线与观测判断驾驶意图，再调用专门轨迹专家执行；通过反事实导航增强补足变道转弯数据，比较闭环与开环结果。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2612.07032",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2612-06961",
+      "name": "Traffic Light Detection using Ensemble Learning by Boosting with Color-Based Data Augmentation",
+      "title": "Traffic Light Detection using Ensemble Learning by Boosting with Color-Based Data Augmentation",
+      "authors": [
+        "Huei-Yung Lin",
+        "Yong-Ci Chen"
+      ],
+      "submitted": "2026-12-04",
+      "revised": null,
+      "track": "perception-other",
+      "summary": "直接识别交通灯的单个信号灯，结合颜色数据增强和集成学习，研究不同灯组排列下ADAS交通信号检测与分类。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2612.06961",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2612-06910",
+      "name": "Physics-Aware Generative Trajectory Planning at the Limits of Vehicle Handling",
+      "title": "Physics-Aware Generative Trajectory Planning at the Limits of Vehicle Handling",
+      "authors": [
+        "Seokjun Lee",
+        "Seung-Hyun Kong"
+      ],
+      "submitted": "2026-12-04",
+      "revised": null,
+      "track": "perception-other",
+      "summary": "以物理可行性模型约束流匹配轨迹生成，并投影修正轮胎力和执行器限制；用闭环赛车及漂移检验规划认证与执行之间的差别。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2612.06910",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2612-06901",
+      "name": "Clutch",
+      "title": "Clutch: Reasoning by Consequence with Selective Chain-of-Thought for Driving VLAs",
+      "authors": [
+        "Jacob Yeung",
+        "Wenyuan Zhang",
+        "Nadine Chang",
+        "Michael J. Tarr",
+        "Deva Ramanan",
+        "Jose M. Alvarez",
+        "Pichao Wang",
+        "Ke Chen"
+      ],
+      "submitted": "2026-12-04",
+      "revised": null,
+      "track": "vla",
+      "summary": "学习选择使用或跳过思维链的驾驶路由器，并通过反事实指令与轨迹配对训练减少动作忽略正确推理的问题。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2612.06901",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2612-06674",
+      "name": "PhyMulti3D",
+      "title": "PhyMulti3D: Physics-Guided Multimodal 3D Reconstruction via Explicit Radar-Camera Geometric Association",
+      "authors": [
+        "Chi-Shiang Gau",
+        "Konstantinos D. Polyzos",
+        "Amirhosein Javadi",
+        "Tara Javidi"
+      ],
+      "submitted": "2026-12-04",
+      "revised": null,
+      "track": "perception-other",
+      "summary": "以显式雷达相机几何关联重建稠密深度，结合类别几何先验和局部高斯过程；在View of Delft驾驶场景评估深度及新视角合成。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2612.06674",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2612-06583",
+      "name": "CarlAnomaly",
+      "title": "CarlAnomaly: A Large-Scale Multimodal Anomaly Detection Benchmark for Autonomous Driving",
+      "authors": [
+        "Konstantin Kirchheim",
+        "Theo Langer",
+        "Max Peter Ronecker",
+        "Benjamin Noack",
+        "Daniel Watzenig",
+        "Frank Ortmeier"
+      ],
+      "submitted": "2026-12-03",
+      "revised": null,
+      "track": "perception-other",
+      "summary": "发布CARLA合成多模态异常检测基准，覆盖未知物体、上下文和时序异常；以同步传感器与控制数据比较不同层级的检测能力。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2612.06583",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2612-06581",
+      "name": "AGI-Coop",
+      "title": "AGI-Coop: A Real-World Air-Ground-Infrastructure Cooperative Perception Dataset",
+      "authors": [
+        "Tianheng Zhu",
+        "Yumeng Bai",
+        "Zhenhao Wang",
+        "Ismaila A. Olaniyi",
+        "Zichong Yang",
+        "Juntong Peng",
+        "Vamsi K. Bandaru",
+        "Mario A. Romero",
+        "Jiayu Zhu",
+        "Wangzhi Li",
+        "Gengyue Han",
+        "Yongkang Li",
+        "Yilin Wang",
+        "Jinha Jung",
+        "Andrew Tarko",
+        "Ziran Wang",
+        "Yiheng Feng"
+      ],
+      "submitted": "2026-12-03",
+      "revised": null,
+      "track": "perception-other",
+      "summary": "构建车辆、路侧和无人机协同感知数据，统一多源观测坐标并比较融合配置；摘要仅声明样例可用，完整数据和代码仍待发布。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2612.06581",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2612-06567",
+      "name": "SirenScene",
+      "title": "SirenScene: Evaluating Video World Models in Emergency-Vehicle Scenarios",
+      "authors": [
+        "Yang Chen",
+        "Yicheng Zhu",
+        "Tianmu Zhao",
+        "Fan Zuo",
+        "Zhenning Li",
+        "Tao Li",
+        "Zilin Bian"
+      ],
+      "submitted": "2026-12-03",
+      "revised": null,
+      "track": "world-model",
+      "summary": "用受控应急车辆情境检验视频世界模型是否生成正确让行反应；结合道路几何评估视觉可信度、交通行为与物理一致性。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2612.06567",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2612-00716",
+      "name": "EvoGauss",
+      "title": "EvoGauss: A Multimodal Structured Gaussian Evolution World Model For Occupancy Forecasting and Planning",
+      "authors": [
+        "Kanglin Ning",
+        "Xingtao Wang",
+        "Wenrui Li",
+        "Kaiyuan Dong",
+        "Yu Gong",
+        "Xiaopeng Fan"
+      ],
+      "submitted": "2026-12-01",
+      "revised": null,
+      "track": "world-model",
+      "summary": "以多模态结构化高斯演化表示连接驾驶场景初始化、占据预测和规划，针对感知不完整与预测中物体结构漂移进行建模。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2612.00716",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2612-00592",
+      "name": "Modeling Human Highway-Merging Decisions as Gaze-Dependent Evidence Accumulation",
+      "title": "Modeling Human Highway-Merging Decisions as Gaze-Dependent Evidence Accumulation",
+      "authors": [
+        "Muhammad Akmal Mohammed Zaffir",
+        "Takahiro Wada",
+        "Arkady Zgonnikov"
+      ],
+      "submitted": "2026-12-01",
+      "revised": null,
+      "track": "perception-other",
+      "summary": "研究人类高速公路汇入决策，将注视相关证据积累纳入驾驶行为建模，用于交互规划与自动驾驶安全仿真。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2612.00592",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2612-00358",
+      "name": "StealthDrift",
+      "title": "StealthDrift: Stealthy Physical Mislocation Attack against Vision-based Autonomous Driving Systems",
+      "authors": [
+        "Jiarui Li",
+        "Joseph Brewington",
+        "Qingzhao Zhang",
+        "Z. Morley Mao"
+      ],
+      "submitted": "2026-11-30",
+      "revised": null,
+      "track": "perception-other",
+      "summary": "研究渐进物理贴片造成的视觉目标定位漂移，分析依赖正常驾驶数据阈值的时空一致性防御在缓慢变化下的局限。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2612.00358",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2611-41687",
+      "name": "DELTA",
+      "title": "DELTA: Online Disturbance Learning for Cross-Track Vehicle Dynamics Prediction in Autonomous Racing",
+      "authors": [
+        "Niklas Holle"
+      ],
+      "submitted": "2026-11-30",
+      "revised": null,
+      "track": "perception-other",
+      "summary": "比较在道路赛道拟合的车辆动力学模型向倾斜椭圆赛道迁移时的误差，研究在线扰动学习与跨赛道车辆状态预测。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2611.41687",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2611-41178",
+      "name": "IGGLoop",
+      "title": "IGGLoop: Instance-Grounded Gaussian Looped Transformer for Feed-Forward 4D Driving Scene Reconstruction",
+      "authors": [
+        "Guanfeng Tang",
+        "Renkai Luo",
+        "Cheng Dai",
+        "Siming Li",
+        "Hao Zhao"
+      ],
+      "submitted": "2026-11-30",
+      "revised": "2026-12-01",
+      "track": "perception-other",
+      "summary": "利用跨帧持续实例关联和循环Transformer重建动态驾驶场景，强调单独交通参与者的几何、运动与可编辑性。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2611.41178",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2611-41058",
+      "name": "GestureFuse",
+      "title": "GestureFuse: Exploiting Graph-Transformer Complementarity for Traffic-Control Gesture Recognition",
+      "authors": [
+        "Cheng Li",
+        "Renjun Gao",
+        "Chenhao Guan",
+        "Boyi Fu",
+        "Xiaolei Ren"
+      ],
+      "submitted": "2026-11-30",
+      "revised": null,
+      "track": "perception-other",
+      "summary": "融合骨骼图网络与Transformer的互补归纳偏置，研究短时、频繁切换的交通指挥手势识别，服务无人驾驶交互感知。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2611.41058",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2611-41044",
+      "name": "Is Endpoint Matching All You Need for Lane Topology Reasoning?",
+      "title": "Is Endpoint Matching All You Need for Lane Topology Reasoning?",
+      "authors": [
+        "Kyungmin Kim",
+        "Sumin Lee",
+        "Sungoh Jeong",
+        "Hyunseok Choi",
+        "Geonyeong Park",
+        "Soonmin Hwang"
+      ],
+      "submitted": "2026-11-30",
+      "revised": null,
+      "track": "perception-other",
+      "summary": "揭示车道拓扑评测中的端点匹配捷径，通过修改交叉路口中心线连接构造Reachability设置，重新检验车道连通关系推理。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2611.41044",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2611-40836",
+      "name": "MotionPatch",
+      "title": "MotionPatch: Motion-Aware Adversarial Patch Optimization in 4D Driving Scenes",
+      "authors": [
+        "Jinlei Wang",
+        "Jiahuan Long",
+        "Jiacheng Hou",
+        "Yuanhao Huang",
+        "Mingkai Sun",
+        "Ming Wang",
+        "Yang Yang",
+        "Wei Peng",
+        "Xu Liu",
+        "Chengyin Hu",
+        "Tingsong Jiang",
+        "Hongbo Chen",
+        "Wen Yao"
+      ],
+      "submitted": "2026-11-30",
+      "revised": null,
+      "track": "perception-other",
+      "summary": "将行人运动与遮挡纳入物理贴片优化，研究动态驾驶场景中感知系统的鲁棒性；此条仅概述研究目标与方法。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2611.40836",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2611-40697",
+      "name": "Will it stop? Comparing AEBS and ACC Effectiveness in Commercial Passenger Vehicles",
+      "title": "Will it stop? Comparing AEBS and ACC Effectiveness in Commercial Passenger Vehicles",
+      "authors": [
+        "Marcello Cellina",
+        "Riccardo Donà",
+        "Stefano Favelli",
+        "Fabrizio Re",
+        "Davide Maggi",
+        "Jessica Leoni",
+        "Espedito Rusciano",
+        "Akos Kriston"
+      ],
+      "submitted": "2026-11-30",
+      "revised": null,
+      "track": "perception-other",
+      "summary": "比较量产乘用车自动紧急制动和自适应巡航在静止前车场景中的反应，关注标准化测试以外的纵向辅助驾驶行为。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2611.40697",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2611-40556",
+      "name": "DriveRender",
+      "title": "DriveRender: Geometry-Grounded Autoregressive Generative Rendering for Driving Scenes",
+      "authors": [
+        "Jiayi Xu",
+        "Zekai Gu",
+        "Yingshuang Zou",
+        "Jiahao Lu",
+        "Ziang Li",
+        "Tianyu Liu",
+        "Haiping Wang",
+        "Wei Wu",
+        "Sai-Kit Yeung",
+        "Maosheng Ye",
+        "Tongyi Cao",
+        "Yuan Liu"
+      ],
+      "submitted": "2026-11-30",
+      "revised": "2026-12-02",
+      "track": "perception-other",
+      "summary": "研究几何约束的自回归驾驶场景渲染，针对扩散去噪成本及长序列外观漂移，支持替代相机轨迹下的仿真观察。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2611.40556",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2611-40275",
+      "name": "Guarded Latent TransFuser with a Risk-Aware Decision Layer",
+      "title": "Guarded Latent TransFuser with a Risk-Aware Decision Layer: AlpaSim E2E Closed Loop Challenge Technical Report",
+      "authors": [
+        "Jiahao Shu",
+        "Zhiqing Hong",
+        "Baoshen Guo"
+      ],
+      "submitted": "2026-11-30",
+      "revised": null,
+      "track": "e2e",
+      "summary": "报告相机输入的GuardLTF规划器与风险决策层，分析AlpaSim挑战nuPlan赛道中道路边界感知误差及闭环风险。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2611.40275",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2611-40178",
+      "name": "Supervised End-to-End Driving on Public Roads",
+      "title": "Supervised End-to-End Driving on Public Roads: Data, Reproducible Validation, and Human Supervision",
+      "authors": [
+        "Julie Stephany Berrio-Perez",
+        "Eduardo Nebot",
+        "Javier Ibanez-Guzman",
+        "Nick Reed",
+        "Miguel Angel Sotelo",
+        "Cristina Olaverri-Monreal",
+        "Zuduo Zheng",
+        "Prathyush P Menon",
+        "Walter Zimmer",
+        "Juan Medina-Lee",
+        "Mona Mirzaie",
+        "Tyson Phillips",
+        "Mao Shan"
+      ],
+      "submitted": "2026-11-29",
+      "revised": null,
+      "track": "e2e",
+      "summary": "讨论公共道路上受人类监督的端到端驾驶所需验证证据，包括日志、接管及可复现评估；属于观点论文而非系统安全证明。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2611.40178",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2611-40139",
+      "name": "GAMMA",
+      "title": "GAMMA: Gaussian Mixture Model Autoencoder for LiDAR Reconstruction",
+      "authors": [
+        "Davide Possenti",
+        "Stefano Arrigoni",
+        "Jia Hu",
+        "Francesco Braghin"
+      ],
+      "submitted": "2026-11-29",
+      "revised": null,
+      "track": "perception-other",
+      "summary": "以高斯混合自编码器将稀疏激光点云编码为潜在体积并恢复连续亚体素几何，研究轻量前馈激光雷达重建。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2611.40139",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2611-39878",
+      "name": "Semantically Disentangled Attention for Multi-Camera Road Segmentation under Missing Camera Conditio",
+      "title": "Semantically Disentangled Attention for Multi-Camera Road Segmentation under Missing Camera Conditions",
+      "authors": [
+        "Vijay John",
+        "Chan-Jin Chung"
+      ],
+      "submitted": "2026-11-29",
+      "revised": null,
+      "track": "perception-other",
+      "summary": "针对赛车相机失效或缺失条件，研究语义解耦注意力与多相机道路分割，关注精度、内存和延迟的共同约束。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2611.39878",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2611-39573",
+      "name": "RigRecast",
+      "title": "RigRecast: Large-Baseline Re-observation of Dynamic Driving Scenes",
+      "authors": [
+        "Yizhao Han",
+        "Xuan Yang",
+        "Kai Liu",
+        "Yifei Tong",
+        "Tianxing Shi",
+        "Ziyang Huang",
+        "Hao Zhu",
+        "Xiao-Xiao Long"
+      ],
+      "submitted": "2026-11-29",
+      "revised": null,
+      "track": "perception-other",
+      "summary": "在投影前补全车辆和人体几何，将其放入共享四维高斯世界，研究大视角变化下驾驶场景重观察的一致性。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2611.39573",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2611-38965",
+      "name": "GenLPO",
+      "title": "GenLPO: Generation-Informed Local Preference Optimization for Driving World Models",
+      "authors": [
+        "Xunheng Kuang",
+        "Zongshun Tian",
+        "Mengfan Yuan",
+        "Congqi Cao",
+        "Yating Yu",
+        "Changfeng Liu",
+        "Lei He"
+      ],
+      "submitted": "2026-11-28",
+      "revised": null,
+      "track": "world-model",
+      "summary": "针对驾驶世界模型中动态物体不匹配和静态几何不一致，研究生成结果引导的局部偏好优化，细化需要改进的区域。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2611.38965",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2611-38897",
+      "name": "TriLICT",
+      "title": "TriLICT: Native LiDAR Image and Camera Fusion for Robust Semantic Segmentation",
+      "authors": [
+        "Haizhou Zhang",
+        "Ha Sier",
+        "Jiaqiang Zhang",
+        "Ali Salmasi",
+        "Xianjia Yu",
+        "Tomi Westerlund"
+      ],
+      "submitted": "2026-11-28",
+      "revised": null,
+      "track": "perception-other",
+      "summary": "利用原生激光雷达图像多通道信息与相机融合进行语义分割，研究夜间视觉退化时主动传感器的互补作用。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2611.38897",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2611-38776",
+      "name": "RiskStage",
+      "title": "RiskStage: Low-Cost Scene-Adaptive Generation of Safety-Critical Driving Scenarios with Semantic Feed-Forward Gaussians",
+      "authors": [
+        "An Xie",
+        "Haotian Shi",
+        "Siying Li",
+        "Yujia Zhao",
+        "Jie Sun",
+        "Jian Sun"
+      ],
+      "submitted": "2026-11-28",
+      "revised": null,
+      "track": "perception-other",
+      "summary": "通过语义前馈高斯构造可编辑驾驶场景，研究低成本安全关键场景生成，同时关注外观真实性与自车避险可解性。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2611.38776",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2611-38675",
+      "name": "Zero-shot Instance-decomposed 3D Gaussian Splatting using a Parametric Body Model for Pedestrians",
+      "title": "Zero-shot Instance-decomposed 3D Gaussian Splatting using a Parametric Body Model for Pedestrians",
+      "authors": [
+        "Mahan Rafidashti",
+        "Maryam Fatemi",
+        "Lars Hammarstrand"
+      ],
+      "submitted": "2026-11-28",
+      "revised": null,
+      "track": "perception-other",
+      "summary": "用参数化人体模型表达可摆姿行人，研究零样本实例分解高斯重建，支持驾驶仿真中对行人动作的独立控制。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2611.38675",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2611-38619",
+      "name": "InterScenes",
+      "title": "InterScenes: A Multimodal Interaction-Evolution Dataset for VLA Evaluation and Safety Validation in Automated Driving",
+      "authors": [
+        "Mengjie Tian",
+        "Xinrui Zhang",
+        "Peizhi Zhang",
+        "Guirong Zhuo",
+        "Zhuoren Li",
+        "Qixiang Zhang",
+        "Junpeng Huang",
+        "Haojie Feng",
+        "Lu Xiong"
+      ],
+      "submitted": "2026-11-28",
+      "revised": null,
+      "track": "vla",
+      "summary": "构建多模态交互演化数据集，记录冲突形成、风险升级与解决过程，为驾驶VLA评估及自动驾驶安全验证提供输入。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2611.38619",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2611-38516",
+      "name": "Learning Capability Boundaries of Vehicle Perception under Adverse Weather",
+      "title": "Learning Capability Boundaries of Vehicle Perception under Adverse Weather",
+      "authors": [
+        "Hangyu Li",
+        "Bofeng Cao",
+        "Keke Long",
+        "Hang Zhou",
+        "Shu Han",
+        "Zheng Li",
+        "Xiaopeng Li"
+      ],
+      "submitted": "2026-11-28",
+      "revised": null,
+      "track": "perception-other",
+      "summary": "研究车辆感知模型在天气与环境条件组合下的能力边界，区分输出置信度与实际满足任务要求的范围。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2611.38516",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2611-38400",
+      "name": "Patronus",
+      "title": "Patronus: A Hybrid-Modular Neuro-Symbolic Architecture for Agentic Driving in Long-Tail Scenarios",
+      "authors": [
+        "Meghna Pal"
+      ],
+      "submitted": "2026-11-28",
+      "revised": null,
+      "track": "perception-other",
+      "summary": "将确定性规划和安全层与异步VLA结合，提出面向罕见模糊驾驶场景的混合神经符号体系，缓解保守停滞与规则冲突。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2611.38400",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2611-38072",
+      "name": "A Paired RGB-Thermal Benchmark and the MaxSPD-YOLO Detector for Small Road-User Detection",
+      "title": "A Paired RGB-Thermal Benchmark and the MaxSPD-YOLO Detector for Small Road-User Detection",
+      "authors": [
+        "Muhammad Rizwan",
+        "Muhammad Awais Khan",
+        "Muhammad Ahmad Kamran"
+      ],
+      "submitted": "2026-11-26",
+      "revised": null,
+      "track": "perception-other",
+      "summary": "基于FLIR ADAS构造配对RGB与热成像小目标基准，比较轻量检测器对远距离行人、骑行者和车辆的识别。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2611.38072",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2611-38061",
+      "name": "CoHiD",
+      "title": "CoHiD: Confidence-Aware Hyperbolic Image-to-LiDAR Distillation for LiDAR Representation Learning",
+      "authors": [
+        "Kaushik Roy",
+        "Saimunur Rahman",
+        "Sutharsan Mahendran",
+        "David Hall",
+        "Sagun Singh Shrestha",
+        "Peyman Moghadam"
+      ],
+      "submitted": "2026-11-26",
+      "revised": null,
+      "track": "perception-other",
+      "summary": "研究置信度感知的双曲空间图像到激光雷达蒸馏，从视觉基础模型迁移语义信息，减少三维稠密标注依赖。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2611.38061",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2611-38009",
+      "name": "Hidden Hazards",
+      "title": "Hidden Hazards: Placement-Controlled Camera Degradation and Training-Free Temporal Repair for Driving VLA Models",
+      "authors": [
+        "Zikun Guo",
+        "Chongchong Song"
+      ],
+      "submitted": "2026-11-23",
+      "revised": null,
+      "track": "vla",
+      "summary": "对相机局部眩光和镜头遮挡进行位置受控评测，区分画质退化与关键道路参与者遮蔽，并研究无需训练的时序修复。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2611.38009",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2611-37909",
+      "name": "Pisco Sour",
+      "title": "Pisco Sour: Blending Distillation and Demonstrations for End-to-End Driving",
+      "authors": [
+        "Daniel Dauner",
+        "Maximilian Igl",
+        "Peter Karkus",
+        "Kashyap Chitta",
+        "Lan Feng",
+        "Yuxiao Chen",
+        "Alexander Naumann",
+        "Jef Packer",
+        "Andreas Geiger",
+        "Boris Ivanovic",
+        "Marco Pavone"
+      ],
+      "submitted": "2026-11-27",
+      "revised": null,
+      "track": "e2e",
+      "summary": "结合示范数据与策略蒸馏训练端到端驾驶，针对日志行为克隆的状态覆盖不足和闭环误差累积进行研究。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2611.37909",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2611-37512",
+      "name": "GLANCE-LT",
+      "title": "GLANCE-LT: Human Planning-Aware Modelling for Long-Term Pedestrian Crossing Prediction",
+      "authors": [
+        "Leonardo Vinkestijn",
+        "Shaodi You"
+      ],
+      "submitted": "2026-11-27",
+      "revised": null,
+      "track": "perception-other",
+      "summary": "引入人类规划感知建模研究超过两秒的行人过街预测，强调长时预测与短时轨迹外推的区别及提前避险需求。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2611.37512",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2611-37501",
+      "name": "CoptV2X",
+      "title": "CoptV2X: Coupling-Aware Bilevel Optimization for V2X Perception Model Compression and Backend Scheduling",
+      "authors": [
+        "Chengzhi Ji",
+        "Yuming Ge",
+        "ChengZhong Xu",
+        "Ziyuan Pu"
+      ],
+      "submitted": "2026-11-27",
+      "revised": null,
+      "track": "perception-other",
+      "summary": "联合考虑V2X感知模型压缩与后端调度，通过双层优化处理剪枝量化和硬件执行之间的耦合，平衡延迟与准确率。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2611.37501",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2611-37459",
+      "name": "PseudoWorld",
+      "title": "PseudoWorld: 3D Pseudo-Supervision for Semantic Occupancy World Models",
+      "authors": [
+        "Nicolas Schischka",
+        "Rohit Mohan",
+        "Abhinav Valada"
+      ],
+      "submitted": "2026-11-27",
+      "revised": null,
+      "track": "world-model",
+      "summary": "从有位姿的多视角图像生成三维语义伪标签，研究无需人工三维标注和激光雷达监督的占据世界模型训练。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2611.37459",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2611-37301",
+      "name": "What Transfers in Navigation? Scaling Across Embodiments with Shared and Corrective Experience",
+      "title": "What Transfers in Navigation? Scaling Across Embodiments with Shared and Corrective Experience",
+      "authors": [
+        "Jintao Kong",
+        "Yingnan Guo",
+        "Zedong Chu",
+        "Mu Xu",
+        "Weihuang Chen",
+        "Hongbin Sun"
+      ],
+      "submitted": "2026-11-27",
+      "revised": null,
+      "track": "perception-other",
+      "summary": "统一预测未来观测与动作，比较室内外、飞行和驾驶导航间共享经验的迁移与纠错需求；驾驶评估包含NAVSIM。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2611.37301",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2611-37251",
+      "name": "Agent-OBJ",
+      "title": "Agent-OBJ: Prompt-Driven 3D Adversaries for Multi-modal Perception",
+      "authors": [
+        "Bing Li",
+        "Sean Du",
+        "Xuhong Ren",
+        "Luqi Gong",
+        "Wee Peng Tay",
+        "Qing Guo"
+      ],
+      "submitted": "2026-11-27",
+      "revised": null,
+      "track": "perception-other",
+      "summary": "用提示驱动生成三维对抗物体，研究相机与激光雷达融合感知对同一物理对象同时误导多传感器的脆弱性。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2611.37251",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2611-37227",
+      "name": "KROMA",
+      "title": "KROMA: Knowledge-Retaining Online Multimodal Adaptation for 3D Object Detection in Changing Driving Conditions",
+      "authors": [
+        "Ye Tian",
+        "Md Mizanur Rahaman Nayan",
+        "Quanling Zhao",
+        "Tianqi Zhang",
+        "Flavio Ponzina",
+        "Azad Naeemi",
+        "Tajana Rosing"
+      ],
+      "submitted": "2026-11-27",
+      "revised": null,
+      "track": "perception-other",
+      "summary": "按语义环境属性组织历史检测器状态，结合知识检索与保留进行监督式在线多模态三维检测适应，关注遗忘问题。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2611.37227",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2611-37103",
+      "name": "Events as Roots",
+      "title": "Events as Roots: Error-Controlled Continuous-Time Event Simulation in Gaussian Driving Scenes",
+      "authors": [
+        "Siying Li",
+        "Yuhang Chen",
+        "An Xie",
+        "Yujia Zhao",
+        "Yuanbiao Cao",
+        "Ying Ni",
+        "Jie Sun",
+        "Jian Sun",
+        "Haotian Shi"
+      ],
+      "submitted": "2026-11-27",
+      "revised": null,
+      "track": "perception-other",
+      "summary": "将高斯驾驶场景中的事件生成写为亮度阈值方程求根，以显式误差控制研究连续时间事件传感器仿真。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2611.37103",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2611-36881",
+      "name": "WorldOcc",
+      "title": "WorldOcc: A Real-Time Occupancy Simulator Towards Closed-Loop Evaluation with Diverse and Learnable Traffic Behaviors",
+      "authors": [
+        "Cong Feng",
+        "Jiakai Wang",
+        "Haozheng Wang",
+        "Pu Feng",
+        "Xuesong Bai",
+        "Hui He",
+        "Xianglong Liu"
+      ],
+      "submitted": "2026-11-27",
+      "revised": null,
+      "track": "perception-other",
+      "summary": "将交通参与者决策与占据环境演化解耦，研究无需学习式世界模型的实时长时占据仿真和多样交通闭环评估。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2611.36881",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2611-36561",
+      "name": "Fresh, Not Full",
+      "title": "Fresh, Not Full: Closed-Loop Latent Prediction for Cooperative Perception over Real C-V2X Links",
+      "authors": [
+        "Yunxiang Yang",
+        "Ningning Xu",
+        "Jidong J. Yang"
+      ],
+      "submitted": "2026-11-26",
+      "revised": null,
+      "track": "perception-other",
+      "summary": "在真实C-V2X链路上研究只发送接收端状态缺失的特征增量，通过闭环潜在状态预测减少通信延迟带来的感知损失。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2611.36561",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2611-36334",
+      "name": "BoschDreams-7V",
+      "title": "BoschDreams-7V: Controllable Surround-View Video World Model for Long-Horizon Autonomous Driving",
+      "authors": [
+        "Chaokang Jiang",
+        "Yucai Bai",
+        "Peng Zhou",
+        "Frank Zhang"
+      ],
+      "submitted": "2026-11-26",
+      "revised": null,
+      "track": "world-model",
+      "summary": "通过显式三维仿真推进物理状态，再用因果扩散网络渲染七相机视频，研究长时环视驾驶世界模型的可控性与一致性。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2611.36334",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2611-35994",
+      "name": "Exploring the Temporal Design of Olfactory-Auditory Takeover Reminders in SAE Level 3 Automated Driv",
+      "title": "Exploring the Temporal Design of Olfactory-Auditory Takeover Reminders in SAE Level 3 Automated Driving",
+      "authors": [
+        "Jiuyi Wang",
+        "Liang Luo",
+        "Yu Gu",
+        "Fuji Ren"
+      ],
+      "submitted": "2026-11-26",
+      "revised": null,
+      "track": "perception-other",
+      "summary": "在CARLA实验中比较气味与声音接管提示的时序，区分软件发令、实际释放和感知检测时间；属于探索性人机交互研究。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2611.35994",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2611-35887",
+      "name": "Scent for Vent",
+      "title": "Scent for Vent: Exploring Traditional Chinese Medicine Scents on Driving Fatigue in Autonomous Vehicles",
+      "authors": [
+        "Liang Luo",
+        "Nengyue Su",
+        "Yu Gu",
+        "Jiuyi Wang",
+        "Fuji Ren"
+      ],
+      "submitted": "2026-11-26",
+      "revised": null,
+      "track": "perception-other",
+      "summary": "通过情绪映射和驾驶模拟器实验研究气味对自动驾驶监督场景疲劳与警觉性的影响，结果限于论文实验设计。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2611.35887",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2611-35809",
+      "name": "Changing Environments, Grounded Decisions",
+      "title": "Changing Environments, Grounded Decisions: SADrive, A Real-World Driving Dataset for Scene-Action Association Learning",
+      "authors": [
+        "Peiwei Chen",
+        "Yuanpeng Chen",
+        "Hui Song",
+        "Shanhui Mo",
+        "Shuang Zhang",
+        "Tiankun Zhao",
+        "Xiangjing An",
+        "Zhigang Ling",
+        "Yaonan Wang"
+      ],
+      "submitted": "2026-11-26",
+      "revised": null,
+      "track": "perception-other",
+      "summary": "提出SADrive真实驾驶数据与场景动作关联评估，比较跨环境条件变化下的动作响应，而不仅依赖整体轨迹误差。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2611.35809",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2611-35802",
+      "name": "A 360 Vision Dataset for Two-Wheeler-Centric Autonomous Driving in Mixed Traffic",
+      "title": "A 360 Vision Dataset for Two-Wheeler-Centric Autonomous Driving in Mixed Traffic",
+      "authors": [
+        "Aditya Akhouri",
+        "Monalisa Ray",
+        "Kumar J. Jyothish",
+        "Subhankar Mishra"
+      ],
+      "submitted": "2026-11-26",
+      "revised": "2026-12-02",
+      "track": "perception-other",
+      "summary": "以六相机电动踏板车采集印度混合交通，提供环视图像、标定和自车位姿，用于低视角两轮车驾驶研究。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2611.35802",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2611-35713",
+      "name": "PERSTAT",
+      "title": "PERSTAT: Training-Free Statistical Denoising for Vehicle Cameras with the Smallest Worst-Case Gap across Noise Types",
+      "authors": [
+        "Hiroki Hasegawa",
+        "Hasuka Katano"
+      ],
+      "submitted": "2026-11-26",
+      "revised": "2026-12-02",
+      "track": "perception-other",
+      "summary": "提出无需训练的时序统计去噪方法，针对车辆相机中噪声类型变化，比较跨条件鲁棒性而非单一噪声最优性能。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2611.35713",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2611-35487",
+      "name": "APLaW-V2X",
+      "title": "APLaW-V2X: Asynchronous Persistent Latent Worlds for Cooperative Generative Planning",
+      "authors": [
+        "Zhiguo Zhao",
+        "Siyi Yan",
+        "Peitong Wu",
+        "Xiaoxi Hu",
+        "Kun Chen",
+        "Cong Zhao",
+        "Cairong Zhao",
+        "Yuchuan Du",
+        "Yuxiong Ji"
+      ],
+      "submitted": "2026-11-26",
+      "revised": null,
+      "track": "rsi",
+      "summary": "维护共享潜在世界并按源时间回放延迟路侧证据，研究有限带宽下异步协作信息对当前驾驶规划的价值。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2611.35487",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2611-35484",
+      "name": "Gap2Co",
+      "title": "Gap2Co: Learning Residual Collaboration Demand for Temporal 3D Semantic Occupancy Prediction",
+      "authors": [
+        "Zhiguo Zhao",
+        "Peitong Wu",
+        "Siyi Yan",
+        "Xiaoxi Hu",
+        "Kun Chen",
+        "Cong Zhao",
+        "Cairong Zhao",
+        "Yuchuan Du",
+        "Yuxiong Ji"
+      ],
+      "submitted": "2026-11-26",
+      "revised": null,
+      "track": "perception-other",
+      "summary": "利用历史观测补全场景后再估计残余协作需求，以需求引导获取和融合邻车信息，研究时序三维语义占据预测。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2611.35484",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2611-35184",
+      "name": "DhakaSense",
+      "title": "DhakaSense: A Multimodal Driving Dataset and Benchmark for Dense, Heterogeneous Traffic in Dhaka",
+      "authors": [
+        "Mollah Md Saif",
+        "Hironmoy Roy Rudra",
+        "Zamiul Rashid",
+        "Debjoty Bhowmik",
+        "MD Rafid Khan",
+        "Md Golam Rabiul Alam",
+        "Md. Khalilur Rhaman"
+      ],
+      "submitted": "2026-11-25",
+      "revised": null,
+      "track": "perception-other",
+      "summary": "提供达卡密集混合交通的多模态驾驶数据，补充非结构化道路及多类型车辆交互，为三维感知与规划提供基准。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2611.35184",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2611-35146",
+      "name": "HESTIA",
+      "title": "HESTIA: Temporally Consistent 3D Annotation of Dense Urban Traffic with Vision Language Verification",
+      "authors": [
+        "Zamiul Rashid",
+        "Mollah Md Saif",
+        "Hironmoy Roy Rudra",
+        "Debjoty Bhowmik",
+        "Md. Rafid Khan",
+        "Shahriar Hossain",
+        "Md Khalilur Rhaman",
+        "Md. Golam Rabiul Alam"
+      ],
+      "submitted": "2026-11-25",
+      "revised": null,
+      "track": "perception-other",
+      "summary": "结合二维检测、分割跟踪和视觉语言核验确定对象，再由激光雷达和时序融合生成三维标注，研究密集城市交通自动标注。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2611.35146",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2611-35065",
+      "name": "Vehicle-Dynamics-Aware Motion Planning for Pothole-Hazard Mitigation",
+      "title": "Vehicle-Dynamics-Aware Motion Planning for Pothole-Hazard Mitigation",
+      "authors": [
+        "Xiang Wang",
+        "Scott Piersall",
+        "Zihang Zou",
+        "Liqiang Wang",
+        "Rongjie Yu"
+      ],
+      "submitted": "2026-11-25",
+      "revised": null,
+      "track": "perception-other",
+      "summary": "根据V2X提供的坑洞预览信息规划车道内横向避让，结合车辆动力学考虑结构冲击、舒适性和多车冲突风险。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2611.35065",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2611-34453",
+      "name": "DynaRC",
+      "title": "DynaRC: Dynamics-Robust 4-D Radar Relocalization with Rate-Adaptive Sequence Matching",
+      "authors": [
+        "Chuan Cao",
+        "Xingyi Li",
+        "Tianchen Deng",
+        "Jingchuan Wang"
+      ],
+      "submitted": "2026-11-25",
+      "revised": null,
+      "track": "perception-other",
+      "summary": "利用毫米波雷达多普勒信息抑制动态回波，并结合速率自适应序列匹配，研究恶劣条件下定位与地点重识别。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2611.34453",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2611-34202",
+      "name": "SimFusion",
+      "title": "SimFusion: Multi-Fidelity Simulation-based Testing of Automated Driving Systems",
+      "authors": [
+        "Lev Sorokin",
+        "Berfin Dinler",
+        "Alessio Gambi",
+        "Andrea Stocco"
+      ],
+      "submitted": "2026-11-25",
+      "revised": null,
+      "track": "perception-other",
+      "summary": "学习低保真与高保真仿真是否会对同一场景给出一致结果，据此分配测试平台，提高自动驾驶搜索式验证效率。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2611.34202",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2611-33964",
+      "name": "Embodied-VGGT",
+      "title": "Embodied-VGGT: Preserving Reliable Local Geometry for Long-Sequence Reconstruction",
+      "authors": [
+        "Yiheng Han",
+        "Ziang Chen",
+        "Zhuyong Fu",
+        "Yiqing Yin",
+        "Nan Ma"
+      ],
+      "submitted": "2026-11-25",
+      "revised": null,
+      "track": "perception-other",
+      "summary": "利用移动平台的重复观测与地面几何线索保持可靠局部关系，在长序列全局优化中控制漂移与局部结构破坏。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2611.33964",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2611-33693",
+      "name": "GeoTex",
+      "title": "GeoTex: Geometry-as-Texture Encoding and History-Grounded 4D Occupancy Forecasting",
+      "authors": [
+        "Shijun Guo",
+        "Yaming Yang",
+        "Haoran Xu",
+        "Wei Zhao",
+        "Ziyu Guan",
+        "Cai Xu",
+        "Peixi Peng"
+      ],
+      "submitted": "2026-11-25",
+      "revised": null,
+      "track": "world-model",
+      "summary": "联合编码占据体素列内高度与列间关系，并保持跨观测记忆，研究历史信息支持的四维占据预测和几何恢复。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2611.33693",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2611-33581",
+      "name": "Evaluating Strategies for Multimodal Bidirectional Interactions between Pedestrians and AVs",
+      "title": "Evaluating Strategies for Multimodal Bidirectional Interactions between Pedestrians and AVs",
+      "authors": [
+        "André Clérigo",
+        "Maximilian Schrapel",
+        "Pedro Rito",
+        "Susana Sargento",
+        "Alexey Vinel"
+      ],
+      "submitted": "2026-11-25",
+      "revised": null,
+      "track": "perception-other",
+      "summary": "通过问卷和原型实验比较增强现实、语音和手势的行人与自动车双向交互，研究意图表达、识别与车辆反馈闭环。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2611.33581",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2611-33020",
+      "name": "GRAPE-Bench",
+      "title": "GRAPE-Bench: When Vision Degrades, Does Video Reasoning Hold?",
+      "authors": [
+        "Ce Zhang",
+        "Junyi He",
+        "Tianshi Ming",
+        "Jinxi He",
+        "Jianshu Zhang",
+        "Xiyuan Yang",
+        "Jianuo Zhu",
+        "Yicheng Tao",
+        "Xiyu Luo",
+        "Minghao Fu",
+        "Jiahui Zhu",
+        "Kehan Guo",
+        "Yunzhong Xiao",
+        "Jingyang Lin",
+        "Wei Chow",
+        "Lingdong Kong",
+        "Katia Sycara",
+        "Yaqi Xie"
+      ],
+      "submitted": "2026-11-24",
+      "revised": null,
+      "track": "perception-other",
+      "summary": "构建合成退化及真实恶劣天气驾驶视频问答，联合分析视觉退化和问题难度，检验安全相关简单判断与复杂推理。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2611.33020",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2611-32588",
+      "name": "CoReQ",
+      "title": "CoReQ: Condition-Aware Cross-Modal Repair and Quality-Guided Robust Collaborative Perception",
+      "authors": [
+        "Ziwei Guo",
+        "Lingzhi Li",
+        "Jin Wang",
+        "Yunjiang Xu",
+        "Yupeng Ouyang",
+        "Benyuan Yang",
+        "Yujun Shi"
+      ],
+      "submitted": "2026-11-24",
+      "revised": null,
+      "track": "perception-other",
+      "summary": "结合激光雷达与四维雷达互补性进行条件感知修复，再按质量融合多车特征，研究恶劣天气下协作感知鲁棒性。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2611.32588",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2611-32496",
+      "name": "Assessing Robustness to Catastrophic Forgetting in Continual Deep Reinforcement Learning for Cyber-P",
+      "title": "Assessing Robustness to Catastrophic Forgetting in Continual Deep Reinforcement Learning for Cyber-Physical Systems",
+      "authors": [
+        "Kim N. Nolle",
+        "Ivana Dusparic",
+        "Rhodri Cusack",
+        "Vinny Cahill"
+      ],
+      "submitted": "2026-11-24",
+      "revised": null,
+      "track": "perception-other",
+      "summary": "在非平稳自主泊车环境比较多类持续强化学习算法对灾难性遗忘的鲁棒性，关注已学驾驶行为的保持能力。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2611.32496",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2611-32042",
+      "name": "Instant LiDAR",
+      "title": "Instant LiDAR: Feed-Forward Gaussian Reconstruction for LiDAR Simulation",
+      "authors": [
+        "Xin Kang",
+        "Jiahui Huang",
+        "Jiawei Ren",
+        "Sipeng Zhang",
+        "Yu Chen",
+        "Weihua Zhang",
+        "Junjie Lai"
+      ],
+      "submitted": "2026-11-24",
+      "revised": null,
+      "track": "perception-other",
+      "summary": "通过前馈高斯重建将多帧激光雷达观测转为可复用仿真资产，减少逐场景优化成本及稀疏观测造成的几何缺失。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2611.32042",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2611-31797",
+      "name": "A Generative AI Agent to Emulate Interactive Human-driven Vehicles for Automated Driving Testing in ",
+      "title": "A Generative AI Agent to Emulate Interactive Human-driven Vehicles for Automated Driving Testing in Urban Areas",
+      "authors": [
+        "Jia Hu",
+        "Changjian Yu",
+        "Panqu Wang",
+        "Jaehyun So",
+        "Yang Chang",
+        "Xuerun Yan",
+        "Jintao Lai"
+      ],
+      "submitted": "2026-11-24",
+      "revised": null,
+      "track": "perception-other",
+      "summary": "生成模拟人类驾驶车辆的交互行为，针对城市遮挡、驾驶风格和危险交互学习信号不足，支持自动驾驶安全测试。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2611.31797",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2611-30840",
+      "name": "Certified Defense against Adversarial Patches on Traffic Signs via Mask-Aware Training",
+      "title": "Certified Defense against Adversarial Patches on Traffic Signs via Mask-Aware Training",
+      "authors": [
+        "Rudra Saxena",
+        "Vishal Dev Verma",
+        "Rohan Sharma",
+        "Palani Thanaraj K"
+      ],
+      "submitted": "2026-11-23",
+      "revised": null,
+      "track": "perception-other",
+      "summary": "按防御器的掩码分布训练交通标志分类器，研究遮挡中心符号时的认证精度，检验物理贴片防御与训练方式的关系。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2611.30840",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2611-30741",
+      "name": "Place-Revisit Consistency Evaluation of Reference Poses",
+      "title": "Place-Revisit Consistency Evaluation of Reference Poses",
+      "authors": [
+        "Jianzhu Huai",
+        "Yujia Zhang",
+        "Grzegorz Jozkow"
+      ],
+      "submitted": "2026-11-23",
+      "revised": null,
+      "track": "perception-other",
+      "summary": "比较重访地点时参考轨迹与激光及双目传感器估计的相对位姿，检查KITTI和雷达数据中的参考定位一致性。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2611.30741",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2611-30671",
+      "name": "DriveDreamer-RSI",
+      "title": "DriveDreamer-RSI: Recursive Self-Improvement of Driving Perception and Agentic Data Generation",
+      "authors": [
+        "Dingyi Yao",
+        "Tingdong Yu",
+        "Guosheng Zhao",
+        "Chaojun Ni",
+        "Xiaofeng Wang",
+        "Jiming Mao",
+        "Guan Huang",
+        "Lihui Peng",
+        "Zheng Zhu"
+      ],
+      "submitted": "2026-11-23",
+      "revised": "2026-11-26",
+      "track": "rsi",
+      "summary": "以感知模型当前能力缺口指导视频数据生成，再用视觉语言智能体迭代编辑场景，研究数据生成与驾驶感知的递归改进。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2611.30671",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2611-30307",
+      "name": "Robust Lateral String Stability and Error Attenuation for Heterogeneous Vehicle Platoons",
+      "title": "Robust Lateral String Stability and Error Attenuation for Heterogeneous Vehicle Platoons",
+      "authors": [
+        "Sixu Li",
+        "Swaroop Darbha",
+        "Yang Zhou"
+      ],
+      "submitted": "2026-11-23",
+      "revised": null,
+      "track": "perception-other",
+      "summary": "通过弧长反馈线性化研究异构车队横向误差传播，在参数扰动和纵向运动变化下分析稳定性及下游误差衰减。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2611.30307",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2611-30283",
+      "name": "AdvMTO",
+      "title": "AdvMTO: Multimodal and Temporal Adversarial Object Attacks via 2D Gaussian Splatting for BEV-Based 3D Object Detection",
+      "authors": [
+        "Zhiyang Cui",
+        "Hao Tan",
+        "Ruonan Li",
+        "Shibin Wu",
+        "Junjian Zhang",
+        "Hong'an Lin",
+        "Zhaoquan Gu"
+      ],
+      "submitted": "2026-11-23",
+      "revised": null,
+      "track": "perception-other",
+      "summary": "用二维高斯表面统一描述对抗物体外观几何和透明度，研究当前与历史多模态观察共同作用下三维检测的鲁棒性。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2611.30283",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2611-30078",
+      "name": "RadarOSV",
+      "title": "RadarOSV: Unified 3D Scene and Motion Perception from mmWave Radars",
+      "authors": [
+        "Yuan Fang",
+        "Long Zhuang",
+        "Xijia Wei",
+        "Jingqi Jiang",
+        "Fangzhan Shi",
+        "Simon Julier",
+        "Kevin Chetty"
+      ],
+      "submitted": "2026-11-23",
+      "revised": null,
+      "track": "perception-other",
+      "summary": "融合不同雷达的空间和速度分辨率优势，在统一体素内预测占据、动态目标语义和地面相对速度。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2611.30078",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2611-30023",
+      "name": "QSRadar",
+      "title": "QSRadar: Query-Conditioned Sparse Radar-Camera Fusion for Efficient 3D Object Detection",
+      "authors": [
+        "Chenhao Yan",
+        "Hongyu Liu",
+        "Xiang Cai",
+        "Yifei Sun",
+        "Zhe Zhang"
+      ],
+      "submitted": "2026-11-23",
+      "revised": null,
+      "track": "perception-other",
+      "summary": "按检测查询提取少量原始雷达点并融合视觉时序特征，研究自动卡车远距离三维检测的计算与存储效率。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2611.30023",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2611-29125",
+      "name": "SilentWAM",
+      "title": "SilentWAM: Planning in the Masked State of a Diffusion World Model",
+      "authors": [
+        "Ziyu Zhao",
+        "Casey Sun",
+        "Zeyu Wang",
+        "Shicong Ma",
+        "Emily T Zhang",
+        "Cheng Lu"
+      ],
+      "submitted": "2026-11-22",
+      "revised": null,
+      "track": "world-model",
+      "summary": "直接读取扩散世界模型中被掩码未来token的隐状态进行规划，避免推理时解码完整未来帧，研究未来表征利用效率。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2611.29125",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2611-28710",
+      "name": "CoopOcc",
+      "title": "CoopOcc: Cooperative 3D Semantic Occupancy Perception via Multi-Agent and Cross-Modal Fusion",
+      "authors": [
+        "Zengle Zhu",
+        "Zhen Li",
+        "Tianyi Huai",
+        "Xinhu Zheng",
+        "Liuqing Yang",
+        "Rongqing Zhang"
+      ],
+      "submitted": "2026-11-21",
+      "revised": null,
+      "track": "perception-other",
+      "summary": "结合多智能体与跨模态融合改善三维语义占据，研究遮挡、传感范围和不同区域协作信息价值之间的关系。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2611.28710",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2611-28629",
+      "name": "Seeing 3D Occupancy Through Scene-Adaptive Projection",
+      "title": "Seeing 3D Occupancy Through Scene-Adaptive Projection",
+      "authors": [
+        "Yuan Wu",
+        "Zhiqiang Yan",
+        "Zhengxue Wang",
+        "Guangfa Wang",
+        "Jun Li",
+        "Jian Yang"
+      ],
+      "submitted": "2026-11-21",
+      "revised": null,
+      "track": "perception-other",
+      "summary": "利用深度几何先验自适应选择三维参考点，改善多视角占据预测中的投影与采样效率，减少空空间计算浪费。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2611.28629",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2611-28545",
+      "name": "Reconstruction-Guided Dual-Branch Learning for LiDAR Anomalous Object Detection",
+      "title": "Reconstruction-Guided Dual-Branch Learning for LiDAR Anomalous Object Detection",
+      "authors": [
+        "Guanyu Jiang",
+        "Junjie Cao",
+        "Jinshan Pan",
+        "Zhixun Su"
+      ],
+      "submitted": "2026-11-21",
+      "revised": null,
+      "track": "perception-other",
+      "summary": "通过特征通道、时间和几何结构中的重建残差识别激光雷达异常对象，补充单纯语义判别及逐点误差的不足。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2611.28545",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    },
+    {
+      "id": "2605-06264",
+      "name": "Can Attribution Predict Planning Errors? From Multi-View Attribution to Error Indicators in Trajecto",
+      "title": "Can Attribution Predict Planning Errors? From Multi-View Attribution to Error Indicators in Trajectory Planners",
+      "authors": [
+        "Le Yang",
+        "Ruoyu Chen",
+        "Haijun Liu",
+        "Jiawei Liang",
+        "Wenshuo Chen",
+        "Sijie Mai",
+        "Shangquan Sun",
+        "Xiaochun Cao"
+      ],
+      "submitted": "2026-05-07",
+      "revised": "2026-12-04",
+      "track": "perception-other",
+      "summary": "从多视角轨迹归因提取熵、空间方差与相机间不均衡指标，检验其对规划误差和碰撞风险的预测信息；本次补录近期修订。 仅核验原始摘要与元数据，未复现实验。",
+      "paper": "https://arxiv.org/abs/2605.06264",
+      "verification": "Primary abstract/metadata checked; no full-text review, code audit or replication."
+    }
+  ],
+  "indexPages": [
+    {
+      "url": "https://arxivsignals.io/explore?date=all&keywords=autonomous-driving&page=1",
+      "ids": [
+        "2612.07925",
+        "2612.07716",
+        "2612.07348",
+        "2612.07278",
+        "2612.07204",
+        "2612.07060",
+        "2612.07032",
+        "2612.06961",
+        "2612.06910",
+        "2612.06901",
+        "2612.06674",
+        "2612.06583",
+        "2612.06581",
+        "2612.06567",
+        "2612.06316",
+        "2612.06035",
+        "2612.06007",
+        "2612.05887",
+        "2612.05727",
+        "2612.05634",
+        "2612.05501",
+        "2612.05465",
+        "2612.05416",
+        "2612.05393",
+        "2612.05381",
+        "2612.05243",
+        "2612.05215",
+        "2612.05187",
+        "2612.05079",
+        "2612.05069",
+        "2612.05038",
+        "2612.04922",
+        "2612.04834",
+        "2612.04672",
+        "2612.04466",
+        "2612.04460",
+        "2612.04397",
+        "2612.04395",
+        "2612.04347",
+        "2612.04146",
+        "2612.03962",
+        "2612.03793",
+        "2612.03708",
+        "2612.03675",
+        "2612.03469",
+        "2612.03417",
+        "2612.03231",
+        "2612.03194",
+        "2612.07642",
+        "2612.07630",
+        "2612.07429",
+        "2612.07098",
+        "2612.06928"
+      ],
+      "new": [
+        "2612.07925",
+        "2612.07716",
+        "2612.07348",
+        "2612.07278",
+        "2612.07204",
+        "2612.07060",
+        "2612.07032",
+        "2612.06961",
+        "2612.06910",
+        "2612.06901",
+        "2612.06674",
+        "2612.06583",
+        "2612.06581",
+        "2612.06567",
+        "2612.07642",
+        "2612.07630",
+        "2612.07429",
+        "2612.07098",
+        "2612.06928"
+      ]
+    },
+    {
+      "url": "https://arxivsignals.io/explore?date=all&keywords=autonomous-driving&page=2",
+      "ids": [
+        "2612.03161",
+        "2612.03080",
+        "2612.03058",
+        "2612.02973",
+        "2612.02961",
+        "2612.02878",
+        "2612.02816",
+        "2612.02742",
+        "2612.02720",
+        "2612.02676",
+        "2612.02599",
+        "2612.02311",
+        "2612.02303",
+        "2612.02001",
+        "2612.01965",
+        "2612.01806",
+        "2612.01619",
+        "2612.01612",
+        "2612.01597",
+        "2612.01479",
+        "2612.01352",
+        "2612.01252",
+        "2612.01195",
+        "2612.00943",
+        "2612.00716",
+        "2612.00592",
+        "2612.00358",
+        "2611.41687",
+        "2611.41524",
+        "2611.41523",
+        "2611.41463",
+        "2611.41178",
+        "2611.41058",
+        "2611.41044",
+        "2611.40897",
+        "2611.40836",
+        "2611.40697",
+        "2611.40556",
+        "2611.40275",
+        "2611.40178",
+        "2611.40139",
+        "2611.39878",
+        "2611.39573",
+        "2611.38965",
+        "2611.38920",
+        "2611.38897",
+        "2611.38776",
+        "2611.38675",
+        "2612.07642",
+        "2612.07630",
+        "2612.07429",
+        "2612.07098",
+        "2612.06928"
+      ],
+      "new": [
+        "2612.00716",
+        "2612.00592",
+        "2612.00358",
+        "2611.41687",
+        "2611.41178",
+        "2611.41058",
+        "2611.41044",
+        "2611.40836",
+        "2611.40697",
+        "2611.40556",
+        "2611.40275",
+        "2611.40178",
+        "2611.40139",
+        "2611.39878",
+        "2611.39573",
+        "2611.38965",
+        "2611.38897",
+        "2611.38776",
+        "2611.38675",
+        "2612.07642",
+        "2612.07630",
+        "2612.07429",
+        "2612.07098",
+        "2612.06928"
+      ]
+    },
+    {
+      "url": "https://arxivsignals.io/explore?date=all&keywords=autonomous-driving&page=3",
+      "ids": [
+        "2611.38619",
+        "2611.38516",
+        "2611.38400",
+        "2611.38219",
+        "2611.38072",
+        "2611.38061",
+        "2611.38009",
+        "2611.37974",
+        "2611.37909",
+        "2611.37876",
+        "2611.37689",
+        "2611.37512",
+        "2611.37501",
+        "2611.37459",
+        "2611.37301",
+        "2611.37251",
+        "2611.37227",
+        "2611.37103",
+        "2611.37062",
+        "2611.36881",
+        "2611.36561",
+        "2611.36445",
+        "2611.36334",
+        "2611.35994",
+        "2611.35887",
+        "2611.35809",
+        "2611.35802",
+        "2611.35713",
+        "2611.35682",
+        "2611.35487",
+        "2611.35484",
+        "2611.35184",
+        "2611.35165",
+        "2611.35159",
+        "2611.35146",
+        "2611.35065",
+        "2611.34698",
+        "2611.34658",
+        "2611.34614",
+        "2611.34453",
+        "2611.34403",
+        "2611.34202",
+        "2611.33964",
+        "2611.33878",
+        "2611.33794",
+        "2611.33772",
+        "2611.33693",
+        "2611.33654",
+        "2612.07642",
+        "2612.07630",
+        "2612.07429",
+        "2612.07098",
+        "2612.06928"
+      ],
+      "new": [
+        "2611.38619",
+        "2611.38516",
+        "2611.38400",
+        "2611.38072",
+        "2611.38061",
+        "2611.38009",
+        "2611.37974",
+        "2611.37909",
+        "2611.37512",
+        "2611.37501",
+        "2611.37459",
+        "2611.37301",
+        "2611.37251",
+        "2611.37227",
+        "2611.37103",
+        "2611.36881",
+        "2611.36561",
+        "2611.36334",
+        "2611.35994",
+        "2611.35887",
+        "2611.35809",
+        "2611.35802",
+        "2611.35713",
+        "2611.35487",
+        "2611.35484",
+        "2611.35184",
+        "2611.35165",
+        "2611.35146",
+        "2611.35065",
+        "2611.34453",
+        "2611.34202",
+        "2611.33964",
+        "2611.33772",
+        "2611.33693",
+        "2612.07642",
+        "2612.07630",
+        "2612.07429",
+        "2612.07098",
+        "2612.06928"
+      ]
+    },
+    {
+      "url": "https://arxivsignals.io/explore?date=all&keywords=autonomous-driving&page=4",
+      "ids": [
+        "2611.33621",
+        "2611.33581",
+        "2611.33439",
+        "2611.33255",
+        "2611.33159",
+        "2611.33040",
+        "2611.33020",
+        "2611.32964",
+        "2611.32960",
+        "2611.32745",
+        "2611.32650",
+        "2611.32588",
+        "2611.32529",
+        "2611.32510",
+        "2611.32496",
+        "2611.32483",
+        "2611.32216",
+        "2611.32209",
+        "2611.32042",
+        "2611.32029",
+        "2611.31952",
+        "2611.31814",
+        "2611.31797",
+        "2611.31667",
+        "2611.31240",
+        "2611.30918",
+        "2611.30840",
+        "2611.30741",
+        "2611.30739",
+        "2611.30671",
+        "2611.30511",
+        "2611.30438",
+        "2611.30389",
+        "2611.30307",
+        "2611.30283",
+        "2611.30078",
+        "2611.30023",
+        "2611.30022",
+        "2611.30007",
+        "2611.29947",
+        "2611.29800",
+        "2611.29753",
+        "2611.29294",
+        "2611.29275",
+        "2611.29205",
+        "2611.29125",
+        "2611.29123",
+        "2611.28779",
+        "2612.07642",
+        "2612.07630",
+        "2612.07429",
+        "2612.07098",
+        "2612.06928"
+      ],
+      "new": [
+        "2611.33581",
+        "2611.33159",
+        "2611.33020",
+        "2611.32588",
+        "2611.32496",
+        "2611.32042",
+        "2611.31797",
+        "2611.30840",
+        "2611.30741",
+        "2611.30671",
+        "2611.30307",
+        "2611.30283",
+        "2611.30078",
+        "2611.30023",
+        "2611.29125",
+        "2612.07642",
+        "2612.07630",
+        "2612.07429",
+        "2612.07098",
+        "2612.06928"
+      ]
+    },
+    {
+      "url": "https://arxivsignals.io/explore?date=all&keywords=autonomous-driving&page=5",
+      "ids": [
+        "2611.28720",
+        "2611.28710",
+        "2611.28629",
+        "2611.28545",
+        "2611.28509",
+        "2611.28191",
+        "2611.28177",
+        "2611.28129",
+        "2611.28128",
+        "2611.28122",
+        "2611.28119",
+        "2611.28079",
+        "2611.28007",
+        "2611.27932",
+        "2611.27804",
+        "2611.27667",
+        "2611.27638",
+        "2611.27515",
+        "2611.27447",
+        "2611.27379",
+        "2611.27330",
+        "2611.27226",
+        "2611.27097",
+        "2611.27024",
+        "2611.27003",
+        "2611.26842",
+        "2611.26294",
+        "2611.26242",
+        "2611.26191",
+        "2611.26035",
+        "2611.25873",
+        "2611.25868",
+        "2611.25787",
+        "2611.25771",
+        "2611.25665",
+        "2611.25604",
+        "2611.25578",
+        "2611.25568",
+        "2611.25474",
+        "2611.25197",
+        "2611.25138",
+        "2611.24876",
+        "2611.24840",
+        "2611.24800",
+        "2611.24747",
+        "2611.24719",
+        "2611.24646",
+        "2611.24457",
+        "2612.07642",
+        "2612.07630",
+        "2612.07429",
+        "2612.07098",
+        "2612.06928"
+      ],
+      "new": [
+        "2611.28710",
+        "2611.28629",
+        "2611.28545",
+        "2611.28191",
+        "2611.28129",
+        "2611.28122",
+        "2611.28119",
+        "2611.28079",
+        "2611.28007",
+        "2611.27932",
+        "2611.27667",
+        "2611.27379",
+        "2611.27330",
+        "2611.27097",
+        "2611.27003",
+        "2611.26842",
+        "2611.26191",
+        "2611.26035",
+        "2611.25873",
+        "2611.25868",
+        "2611.25787",
+        "2611.25771",
+        "2611.25665",
+        "2611.25578",
+        "2611.25568",
+        "2611.25197",
+        "2611.24800",
+        "2611.24747",
+        "2611.24646",
+        "2611.24457",
+        "2612.07642",
+        "2612.07630",
+        "2612.07429",
+        "2612.07098",
+        "2612.06928"
+      ]
+    }
+  ],
+  "primaryMetadata": [
+    {
+      "id": "2612.07925",
+      "title": "Learning Stunt Driving for Safe Autonomous Agile Maneuvers",
+      "authors": [
+        "Aliasghar Arab",
+        "Mohammad Rahimi Goloujeh",
+        "Kiruthiga Shekar",
+        "Jingang Yi"
+      ],
+      "history": "Submission history From: Aliasghar Arab [ view email ] [v1] Fri, 4 Dec 2026 18:29:34 UTC (3,346 KB)"
+    },
+    {
+      "id": "2612.07716",
+      "title": "LExUS: LiDAR Outlier Exposure for 3D Unknown Segmentation in Autonomous Driving",
+      "authors": [
+        "Alessandro Marinai",
+        "Shyam Nandan Rai",
+        "Carlo Masone",
+        "Tatiana Tommasi"
+      ],
+      "history": "Submission history From: Alessandro Marinai [ view email ] [v1] Fri, 4 Dec 2026 15:59:31 UTC (3,957 KB)"
+    },
+    {
+      "id": "2612.07348",
+      "title": "Multi-Evidence Attention for Autonomous Driving Planners",
+      "authors": [
+        "Lechen Hu",
+        "Zhengxian Chen",
+        "Maolin Wang",
+        "Yuhang Cheng",
+        "Zhirong Liang",
+        "Chaosheng Huang",
+        "Mingxuan Zhang",
+        "Jun Li"
+      ],
+      "history": "Submission history From: Zhengxian Chen [ view email ] [v1] Fri, 4 Dec 2026 11:51:24 UTC (8,087 KB)"
+    },
+    {
+      "id": "2612.07278",
+      "title": "SwiftCrafter: Convergence-Aware Token Routing for Efficient LiDAR-Guided Driving Scene Reconstruction",
+      "authors": [
+        "Zheng Fang",
+        "Hongyang He",
+        "Daizong Liu",
+        "Yundi Hong",
+        "Xuanyu Liu",
+        "Zehua Du",
+        "Ruohan Zhang"
+      ],
+      "history": "Submission history From: Hongyang He [ view email ] [v1] Fri, 4 Dec 2026 10:57:11 UTC (8,390 KB)"
+    },
+    {
+      "id": "2612.07204",
+      "title": "CS-WAM: Conformal Safety-Shielded Latent World-Action Models for Real-Time Out-of-Distribution Autonomous Driving",
+      "authors": [
+        "Jianxun Cui",
+        "Ping Wu",
+        "Tianhao Yang"
+      ],
+      "history": "Submission history From: Jianxun Cui Prof. [ view email ] [v1] Fri, 4 Dec 2026 10:11:00 UTC (118 KB)"
+    },
+    {
+      "id": "2612.07060",
+      "title": "Reason Slowly, Drive Fast: Distilling Explicit Reasoning into Latent Tokens for End-to-End Driving",
+      "authors": [
+        "Yifeng Xiong",
+        "Chenxi Lin",
+        "Feng Qiao",
+        "Wei Liu",
+        "Yikai Wang",
+        "Xiaohui Xie",
+        "Xianming Liu",
+        "Hang Zhang"
+      ],
+      "history": "Submission history From: Yifeng Xiong [ view email ] [v1] Fri, 4 Dec 2026 08:21:41 UTC (7,441 KB)"
+    },
+    {
+      "id": "2612.07032",
+      "title": "NaviDrive: Navigation Reasoning with Intent-Specific Experts for End-to-End Autonomous Driving",
+      "authors": [
+        "Jungho Kim",
+        "Jiyong Oh",
+        "Seunghoon Yu",
+        "Heecheol Yoo",
+        "Jeongseok Moon",
+        "Geonho Bang",
+        "Sungoh Jeong",
+        "Soonmin Hwang",
+        "Jun Won Choi"
+      ],
+      "history": "Submission history From: Jiyong Oh [ view email ] [v1] Fri, 4 Dec 2026 08:02:27 UTC (3,727 KB)"
+    },
+    {
+      "id": "2612.06961",
+      "title": "Traffic Light Detection using Ensemble Learning by Boosting with Color-Based Data Augmentation",
+      "authors": [
+        "Huei-Yung Lin",
+        "Yong-Ci Chen"
+      ],
+      "history": "Submission history From: Huei-Yung Lin [ view email ] [v1] Fri, 4 Dec 2026 06:50:46 UTC (18,935 KB)"
+    },
+    {
+      "id": "2612.06910",
+      "title": "Physics-Aware Generative Trajectory Planning at the Limits of Vehicle Handling",
+      "authors": [
+        "Seokjun Lee",
+        "Seung-Hyun Kong"
+      ],
+      "history": "Submission history From: Seokjun Lee [ view email ] [v1] Fri, 4 Dec 2026 05:48:42 UTC (2,850 KB)"
+    },
+    {
+      "id": "2612.06901",
+      "title": "Clutch: Reasoning by Consequence with Selective Chain-of-Thought for Driving VLAs",
+      "authors": [
+        "Jacob Yeung",
+        "Wenyuan Zhang",
+        "Nadine Chang",
+        "Michael J. Tarr",
+        "Deva Ramanan",
+        "Jose M. Alvarez",
+        "Pichao Wang",
+        "Ke Chen"
+      ],
+      "history": "Submission history From: Jacob Yeung [ view email ] [v1] Fri, 4 Dec 2026 05:39:16 UTC (3,035 KB)"
+    },
+    {
+      "id": "2612.06674",
+      "title": "PhyMulti3D: Physics-Guided Multimodal 3D Reconstruction via Explicit Radar-Camera Geometric Association",
+      "authors": [
+        "Chi-Shiang Gau",
+        "Konstantinos D. Polyzos",
+        "Amirhosein Javadi",
+        "Tara Javidi"
+      ],
+      "history": "Submission history From: Konstantinos D. Polyzos [ view email ] [v1] Fri, 4 Dec 2026 00:57:25 UTC (8,908 KB)"
+    },
+    {
+      "id": "2612.06583",
+      "title": "CarlAnomaly: A Large-Scale Multimodal Anomaly Detection Benchmark for Autonomous Driving",
+      "authors": [
+        "Konstantin Kirchheim",
+        "Theo Langer",
+        "Max Peter Ronecker",
+        "Benjamin Noack",
+        "Daniel Watzenig",
+        "Frank Ortmeier"
+      ],
+      "history": "Submission history From: Konstantin Kirchheim [ view email ] [v1] Thu, 3 Dec 2026 22:11:13 UTC (4,703 KB)"
+    },
+    {
+      "id": "2612.06581",
+      "title": "AGI-Coop: A Real-World Air-Ground-Infrastructure Cooperative Perception Dataset",
+      "authors": [
+        "Tianheng Zhu",
+        "Yumeng Bai",
+        "Zhenhao Wang",
+        "Ismaila A. Olaniyi",
+        "Zichong Yang",
+        "Juntong Peng",
+        "Vamsi K. Bandaru",
+        "Mario A. Romero",
+        "Jiayu Zhu",
+        "Wangzhi Li",
+        "Gengyue Han",
+        "Yongkang Li",
+        "Yilin Wang",
+        "Jinha Jung",
+        "Andrew Tarko",
+        "Ziran Wang",
+        "Yiheng Feng"
+      ],
+      "history": "Submission history From: Tianheng Zhu [ view email ] [v1] Thu, 3 Dec 2026 22:08:12 UTC (11,927 KB)"
+    },
+    {
+      "id": "2612.06567",
+      "title": "SirenScene: Evaluating Video World Models in Emergency-Vehicle Scenarios",
+      "authors": [
+        "Yang Chen",
+        "Yicheng Zhu",
+        "Tianmu Zhao",
+        "Fan Zuo",
+        "Zhenning Li",
+        "Tao Li",
+        "Zilin Bian"
+      ],
+      "history": "Submission history From: Yang Chen [ view email ] [v1] Thu, 3 Dec 2026 21:53:53 UTC (1,979 KB)"
+    },
+    {
+      "id": "2612.07642",
+      "title": "Logarithmic Interventions Suffice for Nonlinear Causal Representation Learning",
+      "authors": [
+        "Haofan Cao",
+        "Zichen Hao",
+        "Zhichao You",
+        "Liang Guo",
+        "Tianrui Li"
+      ],
+      "history": "Submission history From: Haofan Cao [ view email ] [v1] Fri, 4 Dec 2026 15:24:16 UTC (679 KB)"
+    },
+    {
+      "id": "2612.07630",
+      "title": "Minimal Sharpness of Linear Networks",
+      "authors": [
+        "Yinghao Fang",
+        "Vince D Calhoun",
+        "Yuda Bi"
+      ],
+      "history": "Submission history From: Yuda Bi [ view email ] [v1] Fri, 4 Dec 2026 15:17:49 UTC (355 KB)"
+    },
+    {
+      "id": "2612.07429",
+      "title": "Hessian-Dependent Sample Complexity in Zeroth-Order Stochastic Optimization: Suboptimality of Convex-Support Sampling and Optimal Sample Complexity",
+      "authors": [
+        "Mengtian Hong",
+        "Jason D. Lee",
+        "Qian Yu"
+      ],
+      "history": "Submission history From: Mengtian Hong [ view email ] [v1] Fri, 4 Dec 2026 13:06:44 UTC (1,611 KB)"
+    },
+    {
+      "id": "2612.07098",
+      "title": "Isaac 0.5: Percepts Scale Control",
+      "authors": [
+        "Perceptron Team"
+      ],
+      "history": "Submission history From: Davit Shadunts [ view email ] [v1] Thu, 3 Dec 2026 03:14:49 UTC (7,444 KB)"
+    },
+    {
+      "id": "2612.06928",
+      "title": "Fast and Slow Thinking in AI",
+      "authors": [
+        "GuangYang Wu"
+      ],
+      "history": "Submission history From: Guangyang Wu [ view email ] [v1] Fri, 4 Dec 2026 06:11:38 UTC (298 KB)"
+    },
+    {
+      "id": "2612.00716",
+      "title": "EvoGauss: A Multimodal Structured Gaussian Evolution World Model For Occupancy Forecasting and Planning",
+      "authors": [
+        "Kanglin Ning",
+        "Xingtao Wang",
+        "Wenrui Li",
+        "Kaiyuan Dong",
+        "Yu Gong",
+        "Xiaopeng Fan"
+      ],
+      "history": "Submission history From: Kanglin Ning [ view email ] [v1] Tue, 1 Dec 2026 01:55:28 UTC (21,574 KB)"
+    },
+    {
+      "id": "2612.00592",
+      "title": "Modeling Human Highway-Merging Decisions as Gaze-Dependent Evidence Accumulation",
+      "authors": [
+        "Muhammad Akmal Mohammed Zaffir",
+        "Takahiro Wada",
+        "Arkady Zgonnikov"
+      ],
+      "history": "Submission history From: Muhammad Akmal Mohammed Zaffir [ view email ] [v1] Tue, 1 Dec 2026 00:11:30 UTC (639 KB)"
+    },
+    {
+      "id": "2612.00358",
+      "title": "StealthDrift: Stealthy Physical Mislocation Attack against Vision-based Autonomous Driving Systems",
+      "authors": [
+        "Jiarui Li",
+        "Joseph Brewington",
+        "Qingzhao Zhang",
+        "Z. Morley Mao"
+      ],
+      "history": "Submission history From: Jiarui Li [ view email ] [v1] Mon, 30 Nov 2026 21:00:29 UTC (3,725 KB)"
+    },
+    {
+      "id": "2611.41687",
+      "title": "DELTA: Online Disturbance Learning for Cross-Track Vehicle Dynamics Prediction in Autonomous Racing",
+      "authors": [
+        "Niklas Holle"
+      ],
+      "history": "Submission history From: Niklas Holle [ view email ] [v1] Mon, 30 Nov 2026 17:27:31 UTC (77 KB)"
+    },
+    {
+      "id": "2611.41178",
+      "title": "IGGLoop: Instance-Grounded Gaussian Looped Transformer for Feed-Forward 4D Driving Scene Reconstruction",
+      "authors": [
+        "Guanfeng Tang",
+        "Renkai Luo",
+        "Cheng Dai",
+        "Siming Li",
+        "Hao Zhao"
+      ],
+      "history": "Submission history From: Guanfeng Tang [ view email ] [v1] Mon, 30 Nov 2026 13:35:20 UTC (3,206 KB) [v2] Tue, 1 Dec 2026 08:15:26 UTC (3,206 KB)"
+    },
+    {
+      "id": "2611.41058",
+      "title": "GestureFuse: Exploiting Graph-Transformer Complementarity for Traffic-Control Gesture Recognition",
+      "authors": [
+        "Cheng Li",
+        "Renjun Gao",
+        "Chenhao Guan",
+        "Boyi Fu",
+        "Xiaolei Ren"
+      ],
+      "history": "Submission history From: Renjun Gao [ view email ] [v1] Mon, 30 Nov 2026 12:35:25 UTC (2,131 KB)"
+    },
+    {
+      "id": "2611.41044",
+      "title": "Is Endpoint Matching All You Need for Lane Topology Reasoning?",
+      "authors": [
+        "Kyungmin Kim",
+        "Sumin Lee",
+        "Sungoh Jeong",
+        "Hyunseok Choi",
+        "Geonyeong Park",
+        "Soonmin Hwang"
+      ],
+      "history": "Submission history From: Kyungmin Kim [ view email ] [v1] Mon, 30 Nov 2026 12:31:03 UTC (23,538 KB)"
+    },
+    {
+      "id": "2611.40836",
+      "title": "MotionPatch: Motion-Aware Adversarial Patch Optimization in 4D Driving Scenes",
+      "authors": [
+        "Jinlei Wang",
+        "Jiahuan Long",
+        "Jiacheng Hou",
+        "Yuanhao Huang",
+        "Mingkai Sun",
+        "Ming Wang",
+        "Yang Yang",
+        "Wei Peng",
+        "Xu Liu",
+        "Chengyin Hu",
+        "Tingsong Jiang",
+        "Hongbo Chen",
+        "Wen Yao"
+      ],
+      "history": "Submission history From: Jinlei Wang [ view email ] [v1] Mon, 30 Nov 2026 10:02:33 UTC (7,380 KB)"
+    },
+    {
+      "id": "2611.40697",
+      "title": "Will it stop? Comparing AEBS and ACC Effectiveness in Commercial Passenger Vehicles",
+      "authors": [
+        "Marcello Cellina",
+        "Riccardo Donà",
+        "Stefano Favelli",
+        "Fabrizio Re",
+        "Davide Maggi",
+        "Jessica Leoni",
+        "Espedito Rusciano",
+        "Akos Kriston"
+      ],
+      "history": "Submission history From: Marcello Cellina [ view email ] [v1] Mon, 30 Nov 2026 08:43:59 UTC (2,224 KB)"
+    },
+    {
+      "id": "2611.40556",
+      "title": "DriveRender: Geometry-Grounded Autoregressive Generative Rendering for Driving Scenes",
+      "authors": [
+        "Jiayi Xu",
+        "Zekai Gu",
+        "Yingshuang Zou",
+        "Jiahao Lu",
+        "Ziang Li",
+        "Tianyu Liu",
+        "Haiping Wang",
+        "Wei Wu",
+        "Sai-Kit Yeung",
+        "Maosheng Ye",
+        "Tongyi Cao",
+        "Yuan Liu"
+      ],
+      "history": "Submission history From: Jiayi Xu [ view email ] [v1] Mon, 30 Nov 2026 06:35:14 UTC (18,854 KB) [v2] Tue, 1 Dec 2026 14:58:30 UTC (22,283 KB) [v3] Wed, 2 Dec 2026 16:47:03 UTC (22,283 KB)"
+    },
+    {
+      "id": "2611.40275",
+      "title": "Guarded Latent TransFuser with a Risk-Aware Decision Layer: AlpaSim E2E Closed Loop Challenge Technical Report",
+      "authors": [
+        "Jiahao Shu",
+        "Zhiqing Hong",
+        "Baoshen Guo"
+      ],
+      "history": "Submission history From: Jiahao Shu [ view email ] [v1] Mon, 30 Nov 2026 02:08:11 UTC (3,614 KB)"
+    },
+    {
+      "id": "2611.40178",
+      "title": "Supervised End-to-End Driving on Public Roads: Data, Reproducible Validation, and Human Supervision",
+      "authors": [
+        "Julie Stephany Berrio-Perez",
+        "Eduardo Nebot",
+        "Javier Ibanez-Guzman",
+        "Nick Reed",
+        "Miguel Angel Sotelo",
+        "Cristina Olaverri-Monreal",
+        "Zuduo Zheng",
+        "Prathyush P Menon",
+        "Walter Zimmer",
+        "Juan Medina-Lee",
+        "Mona Mirzaie",
+        "Tyson Phillips",
+        "Mao Shan"
+      ],
+      "history": "Submission history From: Julie Stephany Berrio Perez [ view email ] [v1] Sun, 29 Nov 2026 23:57:30 UTC (6,247 KB)"
+    },
+    {
+      "id": "2611.40139",
+      "title": "GAMMA: Gaussian Mixture Model Autoencoder for LiDAR Reconstruction",
+      "authors": [
+        "Davide Possenti",
+        "Stefano Arrigoni",
+        "Jia Hu",
+        "Francesco Braghin"
+      ],
+      "history": "Submission history From: Davide Possenti [ view email ] [v1] Sun, 29 Nov 2026 22:59:07 UTC (2,130 KB)"
+    },
+    {
+      "id": "2611.39878",
+      "title": "Semantically Disentangled Attention for Multi-Camera Road Segmentation under Missing Camera Conditions",
+      "authors": [
+        "Vijay John",
+        "Chan-Jin Chung"
+      ],
+      "history": "Submission history From: Vijay John Dr [ view email ] [v1] Sun, 29 Nov 2026 16:59:50 UTC (2,271 KB)"
+    },
+    {
+      "id": "2611.39573",
+      "title": "RigRecast: Large-Baseline Re-observation of Dynamic Driving Scenes",
+      "authors": [
+        "Yizhao Han",
+        "Xuan Yang",
+        "Kai Liu",
+        "Yifei Tong",
+        "Tianxing Shi",
+        "Ziyang Huang",
+        "Hao Zhu",
+        "Xiao-Xiao Long"
+      ],
+      "history": "Submission history From: Yizhao Han [ view email ] [v1] Sun, 29 Nov 2026 11:44:57 UTC (56,889 KB)"
+    },
+    {
+      "id": "2611.38965",
+      "title": "GenLPO: Generation-Informed Local Preference Optimization for Driving World Models",
+      "authors": [
+        "Xunheng Kuang",
+        "Zongshun Tian",
+        "Mengfan Yuan",
+        "Congqi Cao",
+        "Yating Yu",
+        "Changfeng Liu",
+        "Lei He"
+      ],
+      "history": "Submission history From: Xunheng Kuang [ view email ] [v1] Sat, 28 Nov 2026 16:41:53 UTC (5,128 KB)"
+    },
+    {
+      "id": "2611.38897",
+      "title": "TriLICT: Native LiDAR Image and Camera Fusion for Robust Semantic Segmentation",
+      "authors": [
+        "Haizhou Zhang",
+        "Ha Sier",
+        "Jiaqiang Zhang",
+        "Ali Salmasi",
+        "Xianjia Yu",
+        "Tomi Westerlund"
+      ],
+      "history": "Submission history From: Haizhou Zhang [ view email ] [v1] Sat, 28 Nov 2026 15:14:49 UTC (10,773 KB)"
+    },
+    {
+      "id": "2611.38776",
+      "title": "RiskStage: Low-Cost Scene-Adaptive Generation of Safety-Critical Driving Scenarios with Semantic Feed-Forward Gaussians",
+      "authors": [
+        "An Xie",
+        "Haotian Shi",
+        "Siying Li",
+        "Yujia Zhao",
+        "Jie Sun",
+        "Jian Sun"
+      ],
+      "history": "Submission history From: An Xie [ view email ] [v1] Sat, 28 Nov 2026 12:18:29 UTC (22,749 KB)"
+    },
+    {
+      "id": "2611.38675",
+      "title": "Zero-shot Instance-decomposed 3D Gaussian Splatting using a Parametric Body Model for Pedestrians",
+      "authors": [
+        "Mahan Rafidashti",
+        "Maryam Fatemi",
+        "Lars Hammarstrand"
+      ],
+      "history": "Submission history From: Mahan Rafidashti [ view email ] [v1] Sat, 28 Nov 2026 09:16:22 UTC (30,400 KB)"
+    },
+    {
+      "id": "2611.38619",
+      "title": "InterScenes: A Multimodal Interaction-Evolution Dataset for VLA Evaluation and Safety Validation in Automated Driving",
+      "authors": [
+        "Mengjie Tian",
+        "Xinrui Zhang",
+        "Peizhi Zhang",
+        "Guirong Zhuo",
+        "Zhuoren Li",
+        "Qixiang Zhang",
+        "Junpeng Huang",
+        "Haojie Feng",
+        "Lu Xiong"
+      ],
+      "history": "Submission history From: Mengjie Tian [ view email ] [v1] Sat, 28 Nov 2026 07:55:48 UTC (3,263 KB)"
+    },
+    {
+      "id": "2611.38516",
+      "title": "Learning Capability Boundaries of Vehicle Perception under Adverse Weather",
+      "authors": [
+        "Hangyu Li",
+        "Bofeng Cao",
+        "Keke Long",
+        "Hang Zhou",
+        "Shu Han",
+        "Zheng Li",
+        "Xiaopeng Li"
+      ],
+      "history": "Submission history From: Hangyu Li [ view email ] [v1] Sat, 28 Nov 2026 04:39:52 UTC (8,499 KB)"
+    },
+    {
+      "id": "2611.38400",
+      "title": "Patronus: A Hybrid-Modular Neuro-Symbolic Architecture for Agentic Driving in Long-Tail Scenarios",
+      "authors": [
+        "Meghna Pal"
+      ],
+      "history": "Submission history From: Meghna Pal [ view email ] [v1] Sat, 28 Nov 2026 00:52:10 UTC (235 KB)"
+    },
+    {
+      "id": "2611.38072",
+      "title": "A Paired RGB-Thermal Benchmark and the MaxSPD-YOLO Detector for Small Road-User Detection",
+      "authors": [
+        "Muhammad Rizwan",
+        "Muhammad Awais Khan",
+        "Muhammad Ahmad Kamran"
+      ],
+      "history": "Submission history From: Muhammad Rizwan [ view email ] [v1] Thu, 26 Nov 2026 09:44:00 UTC (387 KB)"
+    },
+    {
+      "id": "2611.38061",
+      "title": "CoHiD: Confidence-Aware Hyperbolic Image-to-LiDAR Distillation for LiDAR Representation Learning",
+      "authors": [
+        "Kaushik Roy",
+        "Saimunur Rahman",
+        "Sutharsan Mahendran",
+        "David Hall",
+        "Sagun Singh Shrestha",
+        "Peyman Moghadam"
+      ],
+      "history": "Submission history From: Kaushik Roy [ view email ] [v1] Thu, 26 Nov 2026 04:01:17 UTC (7,740 KB)"
+    },
+    {
+      "id": "2611.38009",
+      "title": "Hidden Hazards: Placement-Controlled Camera Degradation and Training-Free Temporal Repair for Driving VLA Models",
+      "authors": [
+        "Zikun Guo",
+        "Chongchong Song"
+      ],
+      "history": "Submission history From: Zikun Guo [ view email ] [v1] Mon, 23 Nov 2026 07:02:58 UTC (3,178 KB)"
+    },
+    {
+      "id": "2611.37974",
+      "title": "How Many Futures Are Enough? Redundancy-Aware Effective Multimodality for End-to-End Autonomous Driving",
+      "authors": [
+        "Yongzhi Liu",
+        "Xiao Yang",
+        "Yushu Qiu",
+        "Dian Zhou",
+        "Jinchang Xu",
+        "Zibo Ku",
+        "Dehui Chen",
+        "Guodong Yin",
+        "Weichao Zhuang"
+      ],
+      "history": "Submission history From: Yongzhi Liu [ view email ] [v1] Wed, 30 Sep 2026 05:36:59 UTC (9,826 KB)"
+    },
+    {
+      "id": "2611.37909",
+      "title": "Pisco Sour: Blending Distillation and Demonstrations for End-to-End Driving",
+      "authors": [
+        "Daniel Dauner",
+        "Maximilian Igl",
+        "Peter Karkus",
+        "Kashyap Chitta",
+        "Lan Feng",
+        "Yuxiao Chen",
+        "Alexander Naumann",
+        "Jef Packer",
+        "Andreas Geiger",
+        "Boris Ivanovic",
+        "Marco Pavone"
+      ],
+      "history": "Submission history From: Daniel Dauner [ view email ] [v1] Fri, 27 Nov 2026 18:50:21 UTC (3,424 KB)"
+    },
+    {
+      "id": "2611.37512",
+      "title": "GLANCE-LT: Human Planning-Aware Modelling for Long-Term Pedestrian Crossing Prediction",
+      "authors": [
+        "Leonardo Vinkestijn",
+        "Shaodi You"
+      ],
+      "history": "Submission history From: Leonardo Vinkestijn [ view email ] [v1] Fri, 27 Nov 2026 14:20:17 UTC (4,067 KB)"
+    },
+    {
+      "id": "2611.37501",
+      "title": "CoptV2X: Coupling-Aware Bilevel Optimization for V2X Perception Model Compression and Backend Scheduling",
+      "authors": [
+        "Chengzhi Ji",
+        "Yuming Ge",
+        "ChengZhong Xu",
+        "Ziyuan Pu"
+      ],
+      "history": "Submission history From: Chengzhi Ji [ view email ] [v1] Fri, 27 Nov 2026 14:12:35 UTC (3,745 KB)"
+    },
+    {
+      "id": "2611.37459",
+      "title": "PseudoWorld: 3D Pseudo-Supervision for Semantic Occupancy World Models",
+      "authors": [
+        "Nicolas Schischka",
+        "Rohit Mohan",
+        "Abhinav Valada"
+      ],
+      "history": "Submission history From: Nicolas Schischka [ view email ] [v1] Fri, 27 Nov 2026 13:44:43 UTC (16,960 KB)"
+    },
+    {
+      "id": "2611.37301",
+      "title": "What Transfers in Navigation? Scaling Across Embodiments with Shared and Corrective Experience",
+      "authors": [
+        "Jintao Kong",
+        "Yingnan Guo",
+        "Zedong Chu",
+        "Mu Xu",
+        "Weihuang Chen",
+        "Hongbin Sun"
+      ],
+      "history": "Submission history From: Jintao Kong [ view email ] [v1] Fri, 27 Nov 2026 11:33:06 UTC (29,458 KB)"
+    },
+    {
+      "id": "2611.37251",
+      "title": "Agent-OBJ: Prompt-Driven 3D Adversaries for Multi-modal Perception",
+      "authors": [
+        "Bing Li",
+        "Sean Du",
+        "Xuhong Ren",
+        "Luqi Gong",
+        "Wee Peng Tay",
+        "Qing Guo"
+      ],
+      "history": "Submission history From: Bing Li [ view email ] [v1] Fri, 27 Nov 2026 10:58:49 UTC (16,621 KB)"
+    },
+    {
+      "id": "2611.37227",
+      "title": "KROMA: Knowledge-Retaining Online Multimodal Adaptation for 3D Object Detection in Changing Driving Conditions",
+      "authors": [
+        "Ye Tian",
+        "Md Mizanur Rahaman Nayan",
+        "Quanling Zhao",
+        "Tianqi Zhang",
+        "Flavio Ponzina",
+        "Azad Naeemi",
+        "Tajana Rosing"
+      ],
+      "history": "Submission history From: Ye Tian [ view email ] [v1] Fri, 27 Nov 2026 10:43:39 UTC (482 KB)"
+    },
+    {
+      "id": "2611.37103",
+      "title": "Events as Roots: Error-Controlled Continuous-Time Event Simulation in Gaussian Driving Scenes",
+      "authors": [
+        "Siying Li",
+        "Yuhang Chen",
+        "An Xie",
+        "Yujia Zhao",
+        "Yuanbiao Cao",
+        "Ying Ni",
+        "Jie Sun",
+        "Jian Sun",
+        "Haotian Shi"
+      ],
+      "history": "Submission history From: Siying Li [ view email ] [v1] Fri, 27 Nov 2026 08:59:44 UTC (8,282 KB)"
+    },
+    {
+      "id": "2611.36881",
+      "title": "WorldOcc: A Real-Time Occupancy Simulator Towards Closed-Loop Evaluation with Diverse and Learnable Traffic Behaviors",
+      "authors": [
+        "Cong Feng",
+        "Jiakai Wang",
+        "Haozheng Wang",
+        "Pu Feng",
+        "Xuesong Bai",
+        "Hui He",
+        "Xianglong Liu"
+      ],
+      "history": "Submission history From: Cong Feng [ view email ] [v1] Fri, 27 Nov 2026 04:27:21 UTC (4,759 KB)"
+    },
+    {
+      "id": "2611.36561",
+      "title": "Fresh, Not Full: Closed-Loop Latent Prediction for Cooperative Perception over Real C-V2X Links",
+      "authors": [
+        "Yunxiang Yang",
+        "Ningning Xu",
+        "Jidong J. Yang"
+      ],
+      "history": "Submission history From: Jidong Yang [ view email ] [v1] Thu, 26 Nov 2026 18:56:02 UTC (3,207 KB)"
+    },
+    {
+      "id": "2611.36334",
+      "title": "BoschDreams-7V: Controllable Surround-View Video World Model for Long-Horizon Autonomous Driving",
+      "authors": [
+        "Chaokang Jiang",
+        "Yucai Bai",
+        "Peng Zhou",
+        "Frank Zhang"
+      ],
+      "history": "Submission history From: Chaokang Jiang [ view email ] [v1] Thu, 26 Nov 2026 16:15:40 UTC (13,954 KB)"
+    },
+    {
+      "id": "2611.35994",
+      "title": "Exploring the Temporal Design of Olfactory-Auditory Takeover Reminders in SAE Level 3 Automated Driving",
+      "authors": [
+        "Jiuyi Wang",
+        "Liang Luo",
+        "Yu Gu",
+        "Fuji Ren"
+      ],
+      "history": "Submission history From: Jiuyi Wang [ view email ] [v1] Thu, 26 Nov 2026 12:17:28 UTC (1,730 KB)"
+    },
+    {
+      "id": "2611.35887",
+      "title": "Scent for Vent: Exploring Traditional Chinese Medicine Scents on Driving Fatigue in Autonomous Vehicles",
+      "authors": [
+        "Liang Luo",
+        "Nengyue Su",
+        "Yu Gu",
+        "Jiuyi Wang",
+        "Fuji Ren"
+      ],
+      "history": "Submission history From: Jiuyi Wang [ view email ] [v1] Thu, 26 Nov 2026 10:46:10 UTC (5,533 KB)"
+    },
+    {
+      "id": "2611.35809",
+      "title": "Changing Environments, Grounded Decisions: SADrive, A Real-World Driving Dataset for Scene-Action Association Learning",
+      "authors": [
+        "Peiwei Chen",
+        "Yuanpeng Chen",
+        "Hui Song",
+        "Shanhui Mo",
+        "Shuang Zhang",
+        "Tiankun Zhao",
+        "Xiangjing An",
+        "Zhigang Ling",
+        "Yaonan Wang"
+      ],
+      "history": "Submission history From: Yuanpeng Chen [ view email ] [v1] Thu, 26 Nov 2026 09:31:15 UTC (2,934 KB)"
+    },
+    {
+      "id": "2611.35802",
+      "title": "A 360 Vision Dataset for Two-Wheeler-Centric Autonomous Driving in Mixed Traffic",
+      "authors": [
+        "Aditya Akhouri",
+        "Monalisa Ray",
+        "Kumar J. Jyothish",
+        "Subhankar Mishra"
+      ],
+      "history": "Submission history From: Aditya Akhouri [ view email ] [v1] Thu, 26 Nov 2026 09:21:50 UTC (17,544 KB) [v2] Wed, 2 Dec 2026 18:42:09 UTC (17,544 KB)"
+    },
+    {
+      "id": "2611.35713",
+      "title": "PERSTAT: Training-Free Statistical Denoising for Vehicle Cameras with the Smallest Worst-Case Gap across Noise Types",
+      "authors": [
+        "Hiroki Hasegawa",
+        "Hasuka Katano"
+      ],
+      "history": "Submission history From: Hiroki Hasegawa [ view email ] [v1] Thu, 26 Nov 2026 07:53:57 UTC (9,695 KB) [v2] Wed, 2 Dec 2026 04:51:28 UTC (9,695 KB)"
+    },
+    {
+      "id": "2611.35487",
+      "title": "APLaW-V2X: Asynchronous Persistent Latent Worlds for Cooperative Generative Planning",
+      "authors": [
+        "Zhiguo Zhao",
+        "Siyi Yan",
+        "Peitong Wu",
+        "Xiaoxi Hu",
+        "Kun Chen",
+        "Cong Zhao",
+        "Cairong Zhao",
+        "Yuchuan Du",
+        "Yuxiong Ji"
+      ],
+      "history": "Submission history From: Zhiguo Zhao [ view email ] [v1] Thu, 26 Nov 2026 03:50:36 UTC (10,153 KB)"
+    },
+    {
+      "id": "2611.35484",
+      "title": "Gap2Co: Learning Residual Collaboration Demand for Temporal 3D Semantic Occupancy Prediction",
+      "authors": [
+        "Zhiguo Zhao",
+        "Peitong Wu",
+        "Siyi Yan",
+        "Xiaoxi Hu",
+        "Kun Chen",
+        "Cong Zhao",
+        "Cairong Zhao",
+        "Yuchuan Du",
+        "Yuxiong Ji"
+      ],
+      "history": "Submission history From: Zhiguo Zhao [ view email ] [v1] Thu, 26 Nov 2026 03:43:50 UTC (12,129 KB)"
+    },
+    {
+      "id": "2611.35184",
+      "title": "DhakaSense: A Multimodal Driving Dataset and Benchmark for Dense, Heterogeneous Traffic in Dhaka",
+      "authors": [
+        "Mollah Md Saif",
+        "Hironmoy Roy Rudra",
+        "Zamiul Rashid",
+        "Debjoty Bhowmik",
+        "MD Rafid Khan",
+        "Md Golam Rabiul Alam",
+        "Md. Khalilur Rhaman"
+      ],
+      "history": "Submission history From: Mollah Md Saif [ view email ] [v1] Wed, 25 Nov 2026 20:16:38 UTC (8,584 KB)"
+    },
+    {
+      "id": "2611.35165",
+      "title": "J3PA: A Predictive Approach to Self-Supervised 3D Representation Learning on Point Clouds",
+      "authors": [
+        "Pauline Nässlander",
+        "Willem Verbeke",
+        "Adam Lilja",
+        "Fredrik Kahl",
+        "Lars Hammarstrand"
+      ],
+      "history": "Submission history From: Pauline Nässlander [ view email ] [v1] Wed, 25 Nov 2026 19:49:17 UTC (9,384 KB)"
+    },
+    {
+      "id": "2611.35146",
+      "title": "HESTIA: Temporally Consistent 3D Annotation of Dense Urban Traffic with Vision Language Verification",
+      "authors": [
+        "Zamiul Rashid",
+        "Mollah Md Saif",
+        "Hironmoy Roy Rudra",
+        "Debjoty Bhowmik",
+        "Md. Rafid Khan",
+        "Shahriar Hossain",
+        "Md Khalilur Rhaman",
+        "Md. Golam Rabiul Alam"
+      ],
+      "history": "Submission history From: Mollah Md Saif [ view email ] [v1] Wed, 25 Nov 2026 19:35:23 UTC (5,638 KB)"
+    },
+    {
+      "id": "2611.35065",
+      "title": "Vehicle-Dynamics-Aware Motion Planning for Pothole-Hazard Mitigation",
+      "authors": [
+        "Xiang Wang",
+        "Scott Piersall",
+        "Zihang Zou",
+        "Liqiang Wang",
+        "Rongjie Yu"
+      ],
+      "history": "Submission history From: Scott Piersall [ view email ] [v1] Wed, 25 Nov 2026 16:30:05 UTC (4,312 KB)"
+    },
+    {
+      "id": "2611.34453",
+      "title": "DynaRC: Dynamics-Robust 4-D Radar Relocalization with Rate-Adaptive Sequence Matching",
+      "authors": [
+        "Chuan Cao",
+        "Xingyi Li",
+        "Tianchen Deng",
+        "Jingchuan Wang"
+      ],
+      "history": "Submission history From: Chuan Cao [ view email ] [v1] Wed, 25 Nov 2026 14:29:45 UTC (11,736 KB)"
+    },
+    {
+      "id": "2611.34202",
+      "title": "SimFusion: Multi-Fidelity Simulation-based Testing of Automated Driving Systems",
+      "authors": [
+        "Lev Sorokin",
+        "Berfin Dinler",
+        "Alessio Gambi",
+        "Andrea Stocco"
+      ],
+      "history": "Submission history From: Andrea Stocco [ view email ] [v1] Wed, 25 Nov 2026 11:28:04 UTC (1,070 KB)"
+    },
+    {
+      "id": "2611.33964",
+      "title": "Embodied-VGGT: Preserving Reliable Local Geometry for Long-Sequence Reconstruction",
+      "authors": [
+        "Yiheng Han",
+        "Ziang Chen",
+        "Zhuyong Fu",
+        "Yiqing Yin",
+        "Nan Ma"
+      ],
+      "history": "Submission history From: Yiheng Han [ view email ] [v1] Wed, 25 Nov 2026 08:28:45 UTC (6,527 KB)"
+    },
+    {
+      "id": "2611.33772",
+      "title": "Triage Before Fine-Tuning: Feasibility-Gated Selection and Monitored Adaptation of Embodied Foundation Models for a Fixed Physical Platform",
+      "authors": [
+        "Zilin Huang",
+        "Zhengyang Wan",
+        "Zihao Sheng",
+        "Boyue Wang",
+        "Ruolin Yang",
+        "Yuhao Luo",
+        "Sikai Chen"
+      ],
+      "history": "Submission history From: Zilin Huang [ view email ] [v1] Wed, 25 Nov 2026 04:57:52 UTC (21,072 KB)"
+    },
+    {
+      "id": "2611.33693",
+      "title": "GeoTex: Geometry-as-Texture Encoding and History-Grounded 4D Occupancy Forecasting",
+      "authors": [
+        "Shijun Guo",
+        "Yaming Yang",
+        "Haoran Xu",
+        "Wei Zhao",
+        "Ziyu Guan",
+        "Cai Xu",
+        "Peixi Peng"
+      ],
+      "history": "Submission history From: Shijun Guo [ view email ] [v1] Wed, 25 Nov 2026 02:58:48 UTC (9,735 KB)"
+    },
+    {
+      "id": "2611.33581",
+      "title": "Evaluating Strategies for Multimodal Bidirectional Interactions between Pedestrians and AVs",
+      "authors": [
+        "André Clérigo",
+        "Maximilian Schrapel",
+        "Pedro Rito",
+        "Susana Sargento",
+        "Alexey Vinel"
+      ],
+      "history": "Submission history From: Pedro Rito PhD [ view email ] [v1] Wed, 25 Nov 2026 00:46:57 UTC (11,155 KB)"
+    },
+    {
+      "id": "2611.33159",
+      "title": "Conditional Work Bounds and Timing Evidence for an Industrial NDT Scan Matcher: Cross-Language Work-Trace Conformance",
+      "authors": [
+        "Yuuki Takano"
+      ],
+      "history": "Submission history From: Yuuki Takano Dr. [ view email ] [v1] Thu, 6 Aug 2026 08:29:51 UTC (45 KB)"
+    },
+    {
+      "id": "2611.33020",
+      "title": "GRAPE-Bench: When Vision Degrades, Does Video Reasoning Hold?",
+      "authors": [
+        "Ce Zhang",
+        "Junyi He",
+        "Tianshi Ming",
+        "Jinxi He",
+        "Jianshu Zhang",
+        "Xiyuan Yang",
+        "Jianuo Zhu",
+        "Yicheng Tao",
+        "Xiyu Luo",
+        "Minghao Fu",
+        "Jiahui Zhu",
+        "Kehan Guo",
+        "Yunzhong Xiao",
+        "Jingyang Lin",
+        "Wei Chow",
+        "Lingdong Kong",
+        "Katia Sycara",
+        "Yaqi Xie"
+      ],
+      "history": "Submission history From: Ce Zhang [ view email ] [v1] Tue, 24 Nov 2026 17:35:38 UTC (2,805 KB)"
+    },
+    {
+      "id": "2611.32588",
+      "title": "CoReQ: Condition-Aware Cross-Modal Repair and Quality-Guided Robust Collaborative Perception",
+      "authors": [
+        "Ziwei Guo",
+        "Lingzhi Li",
+        "Jin Wang",
+        "Yunjiang Xu",
+        "Yupeng Ouyang",
+        "Benyuan Yang",
+        "Yujun Shi"
+      ],
+      "history": "Submission history From: Ziwei Guo [ view email ] [v1] Tue, 24 Nov 2026 13:26:48 UTC (3,153 KB)"
+    },
+    {
+      "id": "2611.32496",
+      "title": "Assessing Robustness to Catastrophic Forgetting in Continual Deep Reinforcement Learning for Cyber-Physical Systems",
+      "authors": [
+        "Kim N. Nolle",
+        "Ivana Dusparic",
+        "Rhodri Cusack",
+        "Vinny Cahill"
+      ],
+      "history": "Submission history From: Kim N. Nolle [ view email ] [v1] Tue, 24 Nov 2026 12:27:52 UTC (1,111 KB)"
+    },
+    {
+      "id": "2611.32042",
+      "title": "Instant LiDAR: Feed-Forward Gaussian Reconstruction for LiDAR Simulation",
+      "authors": [
+        "Xin Kang",
+        "Jiahui Huang",
+        "Jiawei Ren",
+        "Sipeng Zhang",
+        "Yu Chen",
+        "Weihua Zhang",
+        "Junjie Lai"
+      ],
+      "history": "Submission history From: Xin Kang [ view email ] [v1] Tue, 24 Nov 2026 06:27:32 UTC (11,552 KB)"
+    },
+    {
+      "id": "2611.31797",
+      "title": "A Generative AI Agent to Emulate Interactive Human-driven Vehicles for Automated Driving Testing in Urban Areas",
+      "authors": [
+        "Jia Hu",
+        "Changjian Yu",
+        "Panqu Wang",
+        "Jaehyun So",
+        "Yang Chang",
+        "Xuerun Yan",
+        "Jintao Lai"
+      ],
+      "history": "Submission history From: Yang Chang [ view email ] [v1] Tue, 24 Nov 2026 01:51:31 UTC (3,298 KB)"
+    },
+    {
+      "id": "2611.30840",
+      "title": "Certified Defense against Adversarial Patches on Traffic Signs via Mask-Aware Training",
+      "authors": [
+        "Rudra Saxena",
+        "Vishal Dev Verma",
+        "Rohan Sharma",
+        "Palani Thanaraj K"
+      ],
+      "history": "Submission history From: Palani Thanaraj Krishnan [ view email ] [v1] Mon, 23 Nov 2026 15:24:41 UTC (154 KB)"
+    },
+    {
+      "id": "2611.30741",
+      "title": "Place-Revisit Consistency Evaluation of Reference Poses",
+      "authors": [
+        "Jianzhu Huai",
+        "Yujia Zhang",
+        "Grzegorz Jozkow"
+      ],
+      "history": "Submission history From: Jianzhu Huai [ view email ] [v1] Mon, 23 Nov 2026 14:19:47 UTC (5,571 KB)"
+    },
+    {
+      "id": "2611.30671",
+      "title": "DriveDreamer-RSI: Recursive Self-Improvement of Driving Perception and Agentic Data Generation",
+      "authors": [
+        "Dingyi Yao",
+        "Tingdong Yu",
+        "Guosheng Zhao",
+        "Chaojun Ni",
+        "Xiaofeng Wang",
+        "Jiming Mao",
+        "Guan Huang",
+        "Lihui Peng",
+        "Zheng Zhu"
+      ],
+      "history": "Submission history From: Dingyi Yao [ view email ] [v1] Mon, 23 Nov 2026 13:28:20 UTC (4,740 KB) [v2] Thu, 26 Nov 2026 02:13:17 UTC (4,740 KB)"
+    },
+    {
+      "id": "2611.30307",
+      "title": "Robust Lateral String Stability and Error Attenuation for Heterogeneous Vehicle Platoons",
+      "authors": [
+        "Sixu Li",
+        "Swaroop Darbha",
+        "Yang Zhou"
+      ],
+      "history": "Submission history From: Sixu Li [ view email ] [v1] Mon, 23 Nov 2026 08:57:43 UTC (6,009 KB)"
+    },
+    {
+      "id": "2611.30283",
+      "title": "AdvMTO: Multimodal and Temporal Adversarial Object Attacks via 2D Gaussian Splatting for BEV-Based 3D Object Detection",
+      "authors": [
+        "Zhiyang Cui",
+        "Hao Tan",
+        "Ruonan Li",
+        "Shibin Wu",
+        "Junjian Zhang",
+        "Hong'an Lin",
+        "Zhaoquan Gu"
+      ],
+      "history": "Submission history From: Zhiyang Cui [ view email ] [v1] Mon, 23 Nov 2026 08:40:14 UTC (6,289 KB)"
+    },
+    {
+      "id": "2611.30078",
+      "title": "RadarOSV: Unified 3D Scene and Motion Perception from mmWave Radars",
+      "authors": [
+        "Yuan Fang",
+        "Long Zhuang",
+        "Xijia Wei",
+        "Jingqi Jiang",
+        "Fangzhan Shi",
+        "Simon Julier",
+        "Kevin Chetty"
+      ],
+      "history": "Submission history From: Yuan Fang [ view email ] [v1] Mon, 23 Nov 2026 05:37:46 UTC (44,733 KB)"
+    },
+    {
+      "id": "2611.30023",
+      "title": "QSRadar: Query-Conditioned Sparse Radar-Camera Fusion for Efficient 3D Object Detection",
+      "authors": [
+        "Chenhao Yan",
+        "Hongyu Liu",
+        "Xiang Cai",
+        "Yifei Sun",
+        "Zhe Zhang"
+      ],
+      "history": "Submission history From: Chenhao Yan [ view email ] [v1] Mon, 23 Nov 2026 04:25:05 UTC (927 KB)"
+    },
+    {
+      "id": "2611.29125",
+      "title": "SilentWAM: Planning in the Masked State of a Diffusion World Model",
+      "authors": [
+        "Ziyu Zhao",
+        "Casey Sun",
+        "Zeyu Wang",
+        "Shicong Ma",
+        "Emily T Zhang",
+        "Cheng Lu"
+      ],
+      "history": "Submission history From: Ziyu Zhao [ view email ] [v1] Sun, 22 Nov 2026 01:16:00 UTC (2,043 KB)"
+    },
+    {
+      "id": "2611.28710",
+      "title": "CoopOcc: Cooperative 3D Semantic Occupancy Perception via Multi-Agent and Cross-Modal Fusion",
+      "authors": [
+        "Zengle Zhu",
+        "Zhen Li",
+        "Tianyi Huai",
+        "Xinhu Zheng",
+        "Liuqing Yang",
+        "Rongqing Zhang"
+      ],
+      "history": "Submission history From: Zhen Li [ view email ] [v1] Sat, 21 Nov 2026 10:11:11 UTC (2,377 KB)"
+    },
+    {
+      "id": "2611.28629",
+      "title": "Seeing 3D Occupancy Through Scene-Adaptive Projection",
+      "authors": [
+        "Yuan Wu",
+        "Zhiqiang Yan",
+        "Zhengxue Wang",
+        "Guangfa Wang",
+        "Jun Li",
+        "Jian Yang"
+      ],
+      "history": "Submission history From: Yuan Wu [ view email ] [v1] Sat, 21 Nov 2026 07:33:13 UTC (4,789 KB)"
+    },
+    {
+      "id": "2611.28545",
+      "title": "Reconstruction-Guided Dual-Branch Learning for LiDAR Anomalous Object Detection",
+      "authors": [
+        "Guanyu Jiang",
+        "Junjie Cao",
+        "Jinshan Pan",
+        "Zhixun Su"
+      ],
+      "history": "Submission history From: Junjie Cao [ view email ] [v1] Sat, 21 Nov 2026 04:08:06 UTC (10,846 KB)"
+    },
+    {
+      "id": "2611.28191",
+      "title": "BReD: BEV Residual Diffusion for Feed-Forward Road Gaussian Reconstruction",
+      "authors": [
+        "Baizhi Wang",
+        "Peng Tu"
+      ],
+      "history": "Submission history From: Baizhi Wang [ view email ] [v1] Fri, 20 Nov 2026 14:13:08 UTC (3,149 KB) [v2] Fri, 4 Dec 2026 10:26:34 UTC (3,149 KB)"
+    },
+    {
+      "id": "2611.28129",
+      "title": "Urban State Representation for Autonomous Mobility: A Survey of Multimodal Perception, Architectures, Datasets, and Benchmarks",
+      "authors": [
+        "Binay Kumar Singh",
+        "Niels Da Vitoria Lobo"
+      ],
+      "history": "Submission history From: Binay Singh [ view email ] [v1] Wed, 18 Nov 2026 15:53:58 UTC (53 KB)"
+    },
+    {
+      "id": "2611.28122",
+      "title": "RALC: Risk-Controlled Local Adoption of Segmentation Updates with Few Calibration Images",
+      "authors": [
+        "Shize Yin"
+      ],
+      "history": "Submission history From: Shize Yin [ view email ] [v1] Wed, 18 Nov 2026 11:36:34 UTC (1,463 KB)"
+    },
+    {
+      "id": "2611.28119",
+      "title": "Seeing Beyond Pixels: Radar Feature Generation from Images and Sparse Returns",
+      "authors": [
+        "Hongyu Zhou",
+        "Yubo Peng",
+        "Luping Xiang",
+        "Kun Yang"
+      ],
+      "history": "Submission history From: Yubo Peng [ view email ] [v1] Wed, 18 Nov 2026 07:54:36 UTC (5,362 KB)"
+    },
+    {
+      "id": "2611.28079",
+      "title": "Vision-Language Truck Driving Advisories Grounded in Provincial Rules and Forecast Risks",
+      "authors": [
+        "Xintong Jiang",
+        "Shucheng Huang",
+        "Qiaoxuan Zhang",
+        "Jincheng Xu",
+        "Yukun Lu"
+      ],
+      "history": "Submission history From: Yukun Lu [ view email ] [v1] Mon, 16 Nov 2026 00:35:07 UTC (2,662 KB)"
+    },
+    {
+      "id": "2611.28007",
+      "title": "The Agent Is Not Your Driver: Clarifying the Implied Capabilities of In-Vehicle Anthropomorphic Agents",
+      "authors": [
+        "Benjamin Hardin"
+      ],
+      "history": "Submission history From: Benjamin Hardin [ view email ] [v1] Mon, 7 Sep 2026 10:38:53 UTC (62 KB) [v2] Fri, 27 Nov 2026 12:24:04 UTC (63 KB)"
+    },
+    {
+      "id": "2611.27932",
+      "title": "Interactive Semi-Parametric On-Track Learning for Vehicle Dynamics in Autonomous Racing",
+      "authors": [
+        "Jungbin Kim",
+        "Youngim Nam",
+        "Cheolhyeon Kwon"
+      ],
+      "history": "Submission history From: Youngim Nam [ view email ] [v1] Fri, 20 Nov 2026 18:08:14 UTC (1,133 KB)"
+    },
+    {
+      "id": "2611.27667",
+      "title": "GeoScaffold: From Latent to Realized Geometry in Collaborative Detection",
+      "authors": [
+        "Kang Yang",
+        "Yance Fang",
+        "Gaochen Cui",
+        "Xiaoqiang Jin",
+        "Deying Li",
+        "Yongcai Wang"
+      ],
+      "history": "Submission history From: Kang Yang [ view email ] [v1] Fri, 20 Nov 2026 14:35:45 UTC (6,168 KB)"
+    },
+    {
+      "id": "2611.27379",
+      "title": "A Lightweight Method for Validating Simulated LiDAR Configurations Based on Point Density over Distance",
+      "authors": [
+        "Benedikt Degenstein",
+        "Michael Spengler",
+        "Julian Stähler",
+        "Carsten Markgraf"
+      ],
+      "history": "Submission history From: Benedikt Degenstein [ view email ] [v1] Fri, 20 Nov 2026 09:43:57 UTC (7,641 KB)"
+    },
+    {
+      "id": "2611.27330",
+      "title": "GGDriver: Glance at What Is Shared, Gaze at What Differs for Perception-Free Planning",
+      "authors": [
+        "Jiawei Sun",
+        "Maosen Li",
+        "Jiamin Shi",
+        "Xiaoxu Zheng",
+        "Jiun Tian Hoe",
+        "Yechao Bai",
+        "Michael Bi Mi"
+      ],
+      "history": "Submission history From: Jiamin Shi [ view email ] [v1] Fri, 20 Nov 2026 09:09:39 UTC (20,909 KB)"
+    },
+    {
+      "id": "2611.27097",
+      "title": "UDA-Restoration: Bridging Unsupervised Domain Adaptation and Multi-Degradation Denoising for Enhanced AV Semantic Segmentation",
+      "authors": [
+        "Zainab Bibi",
+        "Mohsin Kamal"
+      ],
+      "history": "Submission history From: Mohsin Kamal Dr. [ view email ] [v1] Fri, 20 Nov 2026 04:16:30 UTC (5,457 KB)"
+    },
+    {
+      "id": "2611.27003",
+      "title": "S2D-Splat: Static-First Gaussian Reconstruction of Dynamic Driving Scenes with Layer-Wise Feature Guidance",
+      "authors": [
+        "Jinheng Li",
+        "Tianchen Deng",
+        "Bufan Zhang",
+        "Qu Chen",
+        "Jianwu Fang"
+      ],
+      "history": "Submission history From: Jinheng Li [ view email ] [v1] Fri, 20 Nov 2026 02:33:36 UTC (7,974 KB)"
+    },
+    {
+      "id": "2611.26842",
+      "title": "3D Open-Vocabulary Detection via Visual Alignment and Generative Captions",
+      "authors": [
+        "Thomas E. Huang",
+        "Alex Zihao Zhu",
+        "Hao Xiang",
+        "Tianyi Cai",
+        "Jingwei Ji",
+        "Yuliang Zou",
+        "Jiafan Yu",
+        "Xin Huang",
+        "Mingxing Tan"
+      ],
+      "history": "Submission history From: Thomas Huang [ view email ] [v1] Thu, 19 Nov 2026 21:53:41 UTC (2,465 KB)"
+    },
+    {
+      "id": "2611.26191",
+      "title": "Backbone Matters: Benchmarking Encoder-Decoder Networks for Semantic Segmentation of Driving Scenes on BDD100K",
+      "authors": [
+        "Ehsan Rassekh"
+      ],
+      "history": "Submission history From: Ehsan Rassekh [ view email ] [v1] Thu, 19 Nov 2026 14:39:40 UTC (43 KB)"
+    },
+    {
+      "id": "2611.26035",
+      "title": "Fixing the Twin, Not the Detector: Sim-to-Real Roadside LiDAR Detection from Digital-Twin Data",
+      "authors": [
+        "KuanLin Chen",
+        "Feng-jui Kuo"
+      ],
+      "history": "Submission history From: Kuanlin Chen [ view email ] [v1] Thu, 19 Nov 2026 12:45:33 UTC (331 KB)"
+    },
+    {
+      "id": "2611.25873",
+      "title": "WHU-Road3D: A dataset and benchmark towards fine-grained road surface mapping",
+      "authors": [
+        "Xiaoxin Mi",
+        "Zhen Cao",
+        "Chong Liu",
+        "Yuhao Li",
+        "Zhen Dong",
+        "Bisheng Yang",
+        "Yang Jia",
+        "Shengwu Xiong"
+      ],
+      "history": "Submission history From: Xiaoxin Mi [ view email ] [v1] Thu, 19 Nov 2026 10:30:10 UTC (20,466 KB)"
+    },
+    {
+      "id": "2611.25868",
+      "title": "Generalist Meets Specialists: An Evolving Multimodal Agent with Persistent Tool Orchestration for Traffic Scenario Understanding",
+      "authors": [
+        "Linjia Kang",
+        "Binhan Jiang",
+        "Juan Yang",
+        "Zhiqin Song",
+        "Xiangsen Wu",
+        "Qionglin Ren",
+        "Jiang Liu",
+        "Zhongjiang He",
+        "Hao Sun"
+      ],
+      "history": "Submission history From: Linjia Kang [ view email ] [v1] Thu, 19 Nov 2026 10:20:37 UTC (2,052 KB)"
+    },
+    {
+      "id": "2611.25787",
+      "title": "GeoPillars: A Large-Kernel Pillar Detector for Single-Sweep LiDAR Under Point Sparsity, and a Decomposition of Its Gain",
+      "authors": [
+        "Chaitanya Dumbre",
+        "Shubham Sarkar",
+        "Akash Mohapatra",
+        "Ghanasham Patil",
+        "Sheetal Girase"
+      ],
+      "history": "Submission history From: Sheetal Girase Pravin [ view email ] [v1] Thu, 19 Nov 2026 09:16:52 UTC (3,500 KB)"
+    },
+    {
+      "id": "2611.25771",
+      "title": "Driver Gaze Target Identification via Gaze Estimation and Structured Driving Scene Understanding",
+      "authors": [
+        "Xinze Cao",
+        "Ke Wang",
+        "Deyong Guan",
+        "Yuanquan Li",
+        "Ke Zhang"
+      ],
+      "history": "Submission history From: Ke Wang [ view email ] [v1] Thu, 19 Nov 2026 09:09:04 UTC (24,319 KB)"
+    },
+    {
+      "id": "2611.25665",
+      "title": "GNetSS: Towards Learning GNSS Corrections without Ground Truth",
+      "authors": [
+        "JiaXu Chee",
+        "Simon Denman",
+        "Fahira Afzal Maken",
+        "Qingqing Cheng",
+        "Amir Khodabandeh",
+        "Milad Ramezani"
+      ],
+      "history": "Submission history From: Milad Ramezani [ view email ] [v1] Thu, 19 Nov 2026 07:44:20 UTC (15,764 KB)"
+    },
+    {
+      "id": "2611.25578",
+      "title": "QFT-Based Hybrid PointNet-Quantum Neural Networks for LiDAR Point-Cloud Classification",
+      "authors": [
+        "Anurag Kulkarni",
+        "Nouhaila Innan",
+        "Muhammad Shafique"
+      ],
+      "history": "Submission history From: Anurag Kulkarni Mr [ view email ] [v1] Thu, 19 Nov 2026 06:20:34 UTC (399 KB)"
+    },
+    {
+      "id": "2611.25568",
+      "title": "AeroBelief: Budgeted First-Action Verification for Evidence-Guided Aerial Sensing",
+      "authors": [
+        "Tianren Li",
+        "Dongbo Li",
+        "Hongkai Chen",
+        "Jie Liu",
+        "Guoliang Xing"
+      ],
+      "history": "Submission history From: Tianren Li [ view email ] [v1] Thu, 19 Nov 2026 06:09:28 UTC (8,524 KB)"
+    },
+    {
+      "id": "2611.25197",
+      "title": "From Self-Play RL to Constrained Control: Distilling DiffMPC Students with DAgger",
+      "authors": [
+        "Luca M. Hartmann",
+        "Parinaz Naghizadeh"
+      ],
+      "history": "Submission history From: Luca M. Hartmann [ view email ] [v1] Wed, 18 Nov 2026 21:17:04 UTC (87 KB)"
+    },
+    {
+      "id": "2611.24800",
+      "title": "Planner-Controller Interaction for Ackermann Navigation: A Matched Simulation and Hardware Benchmark",
+      "authors": [
+        "Moaiz Saeed",
+        "Marah Saleh",
+        "Mounis Shawgi",
+        "Mohamed Al Musleh"
+      ],
+      "history": "Submission history From: Moaiz Saeed Akhtar [ view email ] [v1] Wed, 18 Nov 2026 17:42:24 UTC (6,556 KB)"
+    },
+    {
+      "id": "2611.24747",
+      "title": "Cross-Vehicle Transferability of Lateral Velocity Estimation on Production Vehicles through Input Selection and Data Augmentation",
+      "authors": [
+        "Hendrik Schäfke",
+        "Simon F. G. Ehlers",
+        "Thomas Seel",
+        "Askar Vagapov",
+        "Christoph Schweers",
+        "Ahmed Trabelsi",
+        "Daniel O. M. Weber"
+      ],
+      "history": "Submission history From: Hendrik Schäfke [ view email ] [v1] Wed, 18 Nov 2026 17:06:26 UTC (2,198 KB)"
+    },
+    {
+      "id": "2611.24646",
+      "title": "Conceptual full-vehicle modeling of a modular all-wheel-drive robotic ADS test platform as a foundation for a digital twin architecture",
+      "authors": [
+        "Felix Florian Schwald",
+        "Martin Meiners",
+        "Michael Viehof",
+        "Erik Hultman",
+        "Edwin Kamau"
+      ],
+      "history": "Submission history From: Martin Meiners [ view email ] [v1] Wed, 18 Nov 2026 15:51:19 UTC (2,113 KB)"
+    },
+    {
+      "id": "2611.24457",
+      "title": "ShoWorld: Shape-Faithful Multi-Hypothesis Occupancy World Model",
+      "authors": [
+        "Zhiqiang Yan",
+        "Guangfa Wang",
+        "Yuan Wu",
+        "Jian Yang",
+        "Gim Hee Lee"
+      ],
+      "history": "Submission history From: Zhiqiang Yan [ view email ] [v1] Wed, 18 Nov 2026 14:02:31 UTC (2,297 KB)"
+    },
+    {
+      "id": "2605.06264",
+      "title": "Can Attribution Predict Planning Errors? From Multi-View Attribution to Error Indicators in Trajectory Planners",
+      "authors": [
+        "Le Yang",
+        "Ruoyu Chen",
+        "Haijun Liu",
+        "Jiawei Liang",
+        "Wenshuo Chen",
+        "Sijie Mai",
+        "Shangquan Sun",
+        "Xiaochun Cao"
+      ],
+      "history": "Submission history From: Ruoyu Chen [ view email ] [v1] Thu, 7 May 2026 13:38:18 UTC (26,560 KB) [v2] Sat, 15 Aug 2026 00:53:04 UTC (26,560 KB) [v3] Fri, 4 Dec 2026 10:07:23 UTC (32,483 KB)"
+    },
+    {
+      "id": "2609.18623",
+      "title": "FIVE-VLA: Fast and EffectIVE Autonomous Driving with Recurrent Action Memory",
+      "authors": [
+        "Kemal Oksuz",
+        "Alexandru Buburuzan",
+        "Yuhan Yao",
+        "Puneet K. Dokania"
+      ],
+      "history": "Submission history From: Kemal Oksuz [ view email ] [v1] Wed, 16 Sep 2026 13:13:18 UTC (4,422 KB) [v2] Fri, 4 Dec 2026 17:23:42 UTC (4,480 KB)"
+    }
+  ],
+  "sourceCoverage": [
+    {
+      "source": "ADFeed",
+      "pagesRead": 0,
+      "status": "incomplete",
+      "retryFrom": "2026-11-21"
+    },
+    {
+      "source": "具身智能之心",
+      "pagesRead": 0,
+      "status": "incomplete",
+      "retryFrom": "2026-11-21"
+    },
+    {
+      "source": "物理AI之心",
+      "pagesRead": 0,
+      "status": "incomplete",
+      "retryFrom": "2026-11-21"
+    },
+    {
+      "source": "量子位",
+      "pagesRead": 3,
+      "status": "incomplete",
+      "retryFrom": "2026-11-21"
+    },
+    {
+      "source": "智驾数据挖掘",
+      "pagesRead": 0,
+      "status": "incomplete",
+      "retryFrom": "2026-11-21"
+    }
+  ],
+  "queries": [
+    "ADFeed 自动驾驶 论文 2026 12月",
+    "具身智能之心 自动驾驶 论文 12月",
+    "物理AI之心 自动驾驶 论文 12月",
+    "智驾具身数据挖掘 论文 12月",
+    "智驾数据挖掘 论文 2026 12月",
+    "量子位 自动驾驶 论文 2026 12月8日",
+    "site.arxiv.org 7 Dec 2026 driving",
+    "site.arxiv.org 4 Dec 2026 driving",
+    "site.arxiv.org/abs/2612 driving world model December 2026",
+    "site.arxiv.org/abs/2612 driving perception prediction planning December 2026",
+    "site.arxiv.org/abs/2612 driving VLA data mining",
+    "autonomous driving technical report December 2026 NVIDIA Waymo Wayve"
+  ],
+  "companyPages": [
+    "https://waymo.com/research/",
+    "https://research.nvidia.com/index.php/research-area/autonomous-vehicles"
+  ],
+  "limitations": [
+    "Academic pagination became accessible: five pages inspected through dates earlier than Nov 21. This is not an exhaustive arXiv query.",
+    "ADFeed and Physical AI archives inaccessible; other account searches incomplete. Qbit three-page mirror has mixed cache dates (latest Dec 7).",
+    "LoopDrive media lead already in catalog; media and blogs not ingested.",
+    "Company affiliations not inferred from names; existing formal report collection retained.",
+    "Primary abstract and metadata only, not full-text reading or experimental replication."
+  ]
+}
