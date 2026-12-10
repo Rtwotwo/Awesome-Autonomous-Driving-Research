@@ -2,7 +2,7 @@
 
 <p align="center"><strong>A research map for autonomous driving.</strong><br><sub>Explore papers, implementations, datasets, and evaluation benchmarks.</sub></p>
 
-<p align="center"><strong>697</strong> papers &nbsp;·&nbsp; <strong>46</strong> datasets &nbsp;·&nbsp; <strong>8</strong> benchmarks<br><sub>Updated 2026-12-09 · Verified paper &amp; author links</sub></p>
+<p align="center"><strong>714</strong> papers &nbsp;·&nbsp; <strong>46</strong> datasets &nbsp;·&nbsp; <strong>8</strong> benchmarks<br><sub>Updated 2026-12-10 · Verified paper &amp; author links</sub></p>
 
 <p align="center"><a href="#industry-research-news">News</a> &nbsp;/&nbsp; <a href="#papers">Papers</a> &nbsp;/&nbsp; <a href="#public-datasets">Datasets</a> &nbsp;/&nbsp; <a href="#public-evaluation-benchmarks">Benchmarks</a> &nbsp;/&nbsp; <a href="#leaderboard">Leaderboard</a> &nbsp;/&nbsp; <a href="CONTRIBUTING.md">Contribute</a></p>
 
@@ -59,7 +59,7 @@
 
 | [**E2E**](#end-to-end-autonomous-driving) | [**VLA**](#vision-language-action-models) | [**World Models**](#driving-world-models) | [**RSI**](#recursive-self-improvement-for-autonomous-driving) | [**Perception**](#perception--other-driving-research) |
 |:---:|:---:|:---:|:---:|:---:|
-| 141 papers | 160 papers | 165 papers | 46 papers | 185 papers |
+| 142 papers | 163 papers | 166 papers | 46 papers | 197 papers |
 
 <details>
 <summary><strong>Resource Guide</strong> · Datasets, evaluation protocols, and tools</summary>
@@ -84,13 +84,14 @@ E2E: end-to-end driving. VLA: vision-language-action models. RSI: explicit itera
 
 ### End-to-End Autonomous Driving
 
-_141 papers; 62 with a verified public code link._
+_142 papers; 62 with a verified public code link._
 
 <details open>
-<summary><strong>2026</strong> · 86 papers</summary>
+<summary><strong>2026</strong> · 87 papers</summary>
 
 | **Method / Paper** | **Venue** | **Focus** | **Datasets** | **Links** |
 |---|---|---|---|:---:|
+| **BATPriors**<br><sub>BATPriors: Learning Behavior-Aware Trajectory Priors for End-to-End Autonomous Driving</sub> | arXiv 2026 | <sub>Autonomous Driving</sub> |  | <a href="https://arxiv.org/abs/2612.13257" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
 | **Self-Regulated Online Adaptation for End-to-End Driving** | arXiv 2026 | <sub>Autonomous Driving</sub> |  | <a href="https://arxiv.org/abs/2612.09568" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
 | **Learn to Drive, Then Drive to Learn**<br><sub>Learn to Drive, Then Drive to Learn: Re-Querying World-Model Experts for One Closed-Loop Policy</sub> | arXiv 2026 | <sub>Autonomous Driving</sub> |  | <a href="https://arxiv.org/abs/2612.11204" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
 | **NaviDrive**<br><sub>NaviDrive: Navigation Reasoning with Intent-Specific Experts for End-to-End Autonomous Driving</sub> | arXiv 2026 | <sub>Autonomous Driving</sub> |  | <a href="https://arxiv.org/abs/2612.07032" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
@@ -253,13 +254,16 @@ _141 papers; 62 with a verified public code link._
 
 ### Vision-Language-Action Models
 
-_160 papers; 65 with a verified public code link._
+_163 papers; 65 with a verified public code link._
 
 <details open>
-<summary><strong>2026</strong> · 109 papers</summary>
+<summary><strong>2026</strong> · 112 papers</summary>
 
 | **Method / Paper** | **Venue** | **Focus** | **Datasets** | **Links** |
 |---|---|---|---|:---:|
+| **Glance to Update, One Pass to Decide**<br><sub>Glance to Update, One Pass to Decide: Real-Time Vision-Language-Action Models for Autonomous Driving</sub> | arXiv 2026 | <sub>Autonomous Driving</sub> |  | <a href="https://arxiv.org/abs/2612.12009" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
+| **OverDrive**<br><sub>OverDrive: Fast and Fresh Serving of Vision-Language Driving Programs on Camera Streams</sub> | arXiv 2026 | <sub>Autonomous Driving</sub> |  | <a href="https://arxiv.org/abs/2612.13518" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
+| **EventPilot**<br><sub>EventPilot: Event Cameras for Dynamic Driving Reasoning and Planning</sub> | arXiv 2026 | <sub>Autonomous Driving</sub> |  | <a href="https://arxiv.org/abs/2612.13599" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
 | **Fail to See or Fail to Reason? Probing VLMs on Driving VQA with Tool-Derived Scene Text** | arXiv 2026 | <sub>Autonomous Driving</sub> |  | <a href="https://arxiv.org/abs/2612.08390" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
 | **CoDriveD2T**<br><sub>CoDriveD2T: A Decision-to-Trajectory Grounding Framework for LLM-Based Cooperative Autonomous Driving</sub> | arXiv 2026 | <sub>Autonomous Driving</sub> |  | <a href="https://arxiv.org/abs/2612.09397" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
 | **Clutch**<br><sub>Clutch: Reasoning by Consequence with Selective Chain-of-Thought for Driving VLAs</sub> | arXiv 2026 | <sub>Autonomous Driving</sub> |  | <a href="https://arxiv.org/abs/2612.06901" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
@@ -441,13 +445,14 @@ _160 papers; 65 with a verified public code link._
 
 ### Driving World Models
 
-_165 papers; 70 with a verified public code link._
+_166 papers; 70 with a verified public code link._
 
 <details open>
-<summary><strong>2026</strong> · 121 papers</summary>
+<summary><strong>2026</strong> · 122 papers</summary>
 
 | **Method / Paper** | **Venue** | **Focus** | **Datasets** | **Links** |
 |---|---|---|---|:---:|
+| **DriveMoT**<br><sub>DriveMoT: A Mixture of Transformers with Plug-in Visual Experts for Driving World Action Modeling</sub> | arXiv 2026 | <sub>Autonomous Driving</sub> |  | <a href="https://arxiv.org/abs/2612.12541" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
 | **TASC**<br><sub>TASC: Trajectory-Aware Spatiotemporally Coherent Scene Evolution in Plan-Conditioned Driving World Models</sub> | arXiv 2026 | <sub>Autonomous Driving</sub> |  | <a href="https://arxiv.org/abs/2612.08782" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
 | **Seoul Drive Model**<br><sub>Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds</sub> | arXiv 2026 | <sub>Autonomous Driving</sub> |  | <a href="https://arxiv.org/abs/2612.11222" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
 | **EvoGauss**<br><sub>EvoGauss: A Multimodal Structured Gaussian Evolution World Model For Occupancy Forecasting and Planning</sub> | arXiv 2026 | <sub>Autonomous Driving</sub> |  | <a href="https://arxiv.org/abs/2612.00716" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
@@ -708,13 +713,25 @@ _46 papers; 17 with a verified public code link._
 
 ### Perception & Other Driving Research
 
-_185 papers; 17 with a verified public code link._
+_197 papers; 17 with a verified public code link._
 
 <details open>
-<summary><strong>2026</strong> · 155 papers</summary>
+<summary><strong>2026</strong> · 167 papers</summary>
 
 | **Method / Paper** | **Venue** | **Focus** | **Datasets** | **Links** |
 |---|---|---|---|:---:|
+| **Safety and Scalability**<br><sub>The safety and scalability trade-off over 20 years of autonomous driving</sub> | Nature 2026 · Perspective | <sub>Autonomous Driving</sub> |  | <a href="https://www.nature.com/articles/s41586-026-11374-x" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
+| **YoJo**<br><sub>YoJo: Low-Cost Verification and Correction of Road Map Attributes from Driving Video</sub> | arXiv 2026 | <sub>Autonomous Driving</sub> |  | <a href="https://arxiv.org/abs/2612.13112" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
+| **AGT**<br><sub>AGT: Amodal 4D Reconstruction from Obstructed Driving Videos</sub> | arXiv 2026 | <sub>Autonomous Driving</sub> |  | <a href="https://arxiv.org/abs/2612.12136" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
+| **Lane Detection and Tracking Datasets**<br><sub>Lane Detection and Tracking Datasets: Efficient Investigation and New Measurement by a Novel "Dataset Scenario Detector" Application</sub> | arXiv 2026 | <sub>Autonomous Driving</sub> |  | <a href="https://arxiv.org/abs/2612.12175" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
+| **Unified Hypothesis-Driven Multi-Object Tracking and Point Cloud Segmentation for Asynchronous Automo**<br><sub>Unified Hypothesis-Driven Multi-Object Tracking and Point Cloud Segmentation for Asynchronous Automotive Radars</sub> | arXiv 2026 | <sub>Autonomous Driving</sub> |  | <a href="https://arxiv.org/abs/2612.12224" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
+| **Inferring GNSS Spoofing Parameters from Estimator Residual Sequences** | arXiv 2026 | <sub>Autonomous Driving</sub> |  | <a href="https://arxiv.org/abs/2612.12256" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
+| **RAPID**<br><sub>RAPID: Route-Conditioned Diffusion for Controllable Motion Generation</sub> | arXiv 2026 | <sub>Autonomous Driving</sub> |  | <a href="https://arxiv.org/abs/2612.12293" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
+| **Scene-Level Conformal Guarantees for Bird's-Eye-View Object Detection with Per-Axis Uncertainty Scal**<br><sub>Scene-Level Conformal Guarantees for Bird's-Eye-View Object Detection with Per-Axis Uncertainty Scales</sub> | arXiv 2026 | <sub>Autonomous Driving</sub> |  | <a href="https://arxiv.org/abs/2612.12332" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
+| **VectorReLoc**<br><sub>VectorReLoc: Reliable Vectorized SD Map Visual Re-localization with Contrastive Feature Alignment</sub> | arXiv 2026 | <sub>Autonomous Driving</sub> |  | <a href="https://arxiv.org/abs/2612.12930" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
+| **A robust and efficient vehicle velocity estimation pipeline based on short-term memory with object s**<br><sub>A robust and efficient vehicle velocity estimation pipeline based on short-term memory with object simplification</sub> | arXiv 2026 | <sub>Autonomous Driving</sub> |  | <a href="https://arxiv.org/abs/2612.13143" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
+| **Beyond Endpoint Error**<br><sub>Beyond Endpoint Error: Evaluating Event-Based Optical Flow by Driving Outcomes</sub> | arXiv 2026 | <sub>Autonomous Driving</sub> |  | <a href="https://arxiv.org/abs/2612.13148" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
+| **A Taxonomy of Remote Support Functions for Passenger Road Vehicle Fleets** | arXiv 2026 | <sub>Autonomous Driving</sub> |  | <a href="https://arxiv.org/abs/2612.13616" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
 | **Cross-View Predictive Uncertainty Alignment for Bird's-Eye-View Segmentation from Multi-Camera Image**<br><sub>Cross-View Predictive Uncertainty Alignment for Bird's-Eye-View Segmentation from Multi-Camera Images</sub> | arXiv 2026 | <sub>Autonomous Driving</sub> |  | <a href="https://arxiv.org/abs/2612.08529" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
 | **Robust Advisory Autonomy for Traffic Optimization via Hierarchical Adversarial Reinforcement Learnin**<br><sub>Robust Advisory Autonomy for Traffic Optimization via Hierarchical Adversarial Reinforcement Learning</sub> | arXiv 2026 | <sub>Autonomous Driving</sub> |  | <a href="https://arxiv.org/abs/2612.08707" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
 | **PAMR**<br><sub>PAMR: Precedence-Aware Mode Repair for Multimodal Trajectory Forecasting</sub> | arXiv 2026 | <sub>Autonomous Driving</sub> |  | <a href="https://arxiv.org/abs/2612.09020" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
