@@ -21,9 +21,14 @@
     "submitted": "2026-12-08",
     "venue": "arXiv 2026",
     "tags": [
-      "Autonomous Driving"
+      "End-to-End Planning",
+      "Behavior-Conditioned Trajectory Priors",
+      "BEV Refinement"
     ],
-    "datasets": [],
+    "datasets": [
+      "NAVSIM v1",
+      "NAVSIM v2"
+    ],
     "paper": "https://arxiv.org/abs/2612.13257",
     "openSource": false,
     "codeStatus": "not-found",
@@ -38,7 +43,12 @@
     "citationSource": "OpenAlex",
     "citationStatus": "unavailable",
     "citationCheckedAt": "2026-12-10",
-    "citationURL": null
+    "citationURL": null,
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/html/2612.13257v1",
+      "note": "§4.1、表1–2。NAVSIM驾驶轨迹提供监督，分别在v1和v2的navtest评估。"
+    }
   },
   {
     "id": "2612-09568",
@@ -5139,9 +5149,15 @@
     "submitted": "2026-12-07",
     "venue": "arXiv 2026",
     "tags": [
-      "Autonomous Driving"
+      "Driving VLA Acceleration",
+      "Incremental Visual Updates",
+      "Real-Time Closed-Loop Evaluation"
     ],
-    "datasets": [],
+    "datasets": [
+      "PhysicalAI-AV",
+      "nuReasoning",
+      "AlpaSim public scenes"
+    ],
     "paper": "https://arxiv.org/abs/2612.12009",
     "openSource": false,
     "codeStatus": "not-found",
@@ -5156,7 +5172,12 @@
     "citationSource": "OpenAlex",
     "citationStatus": "unavailable",
     "citationCheckedAt": "2026-12-10",
-    "citationURL": null
+    "citationURL": null,
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/html/2612.12009v1",
+      "note": "§4.1及附录 B。PhysicalAI-AV和nuReasoning分别用于训练及开环验证，AlpaSim公开场景用于离线与真实推理时延下的闭环评测。"
+    }
   },
   {
     "id": "2612-13518",
@@ -5176,9 +5197,17 @@
     "submitted": "2026-12-08",
     "venue": "arXiv 2026",
     "tags": [
-      "Autonomous Driving"
+      "Driving VLM Serving",
+      "Streaming Inference",
+      "Trajectory Freshness"
     ],
-    "datasets": [],
+    "datasets": [
+      "CARLA routes",
+      "Bench2Drive",
+      "nuScenes",
+      "BDD-X",
+      "PhysicalAI-AV"
+    ],
     "paper": "https://arxiv.org/abs/2612.13518",
     "openSource": false,
     "codeStatus": "not-found",
@@ -5193,7 +5222,12 @@
     "citationSource": "OpenAlex",
     "citationStatus": "unavailable",
     "citationCheckedAt": "2026-12-10",
-    "citationURL": null
+    "citationURL": null,
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/html/2612.13518v1",
+      "note": "Workloads and data。SimLingo使用CARLA路线，MindDrive使用CARLA上的Bench2Drive，Impromptu使用nuScenes前相机，SafeAuto使用BDD-X，Alpamayo使用PhysicalAI-AV。"
+    }
   },
   {
     "id": "2612-13599",
@@ -5214,9 +5248,25 @@
     "submitted": "2026-12-08",
     "venue": "arXiv 2026",
     "tags": [
-      "Autonomous Driving"
+      "Event Cameras",
+      "Driving VLM",
+      "Dynamic Reasoning and Planning"
     ],
-    "datasets": [],
+    "datasets": [
+      "EventPilot",
+      "DSEC",
+      "DSEC-3DOD",
+      "M3ED",
+      "Pi3DET",
+      "PEOD",
+      "EvTTC",
+      "DDD20",
+      "CoSEC",
+      "nuScenes",
+      "Argoverse 2",
+      "EventDrive",
+      "PKU-DAVIS-SOD"
+    ],
     "paper": "https://arxiv.org/abs/2612.13599",
     "openSource": false,
     "codeStatus": "not-found",
@@ -5231,7 +5281,12 @@
     "citationSource": "OpenAlex",
     "citationStatus": "unavailable",
     "citationCheckedAt": "2026-12-10",
-    "citationURL": null
+    "citationURL": null,
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/html/2612.13599v1",
+      "note": "附录 A.3、C.3–C.4、表 S2/S12。EventPilot训练与测试由六路真实事件来源构建（DSEC含3DOD标注，M3ED使用Pi3DET标注）并加入nuScenes、Argoverse 2的仿真事件；在EventDrive微调后做外部评测，PKU-DAVIS-SOD为其感知子集。"
+    }
   },
   {
     "id": "2612-08390",
@@ -7853,12 +7908,26 @@
     "published": "2026-08",
     "venue": "2026",
     "tags": [
-      "Reinforcement Learning with Verifiable Rewards",
-      "Reasoning Supervision"
+      "Verifiable Driving Reasoning",
+      "Trajectory Anchoring Bias",
+      "Reinforcement Learning with Verifiable Rewards"
     ],
     "datasets": [
+      "AD-MCQ",
       "AD-MCQ-500",
-      "nuScenes"
+      "Waymo Open E2E",
+      "Internal driving corpus",
+      "nuScenes",
+      "CV-Bench-2D",
+      "CV-Bench-3D",
+      "DA-2K",
+      "EmbSpatialBench",
+      "RoboSpatialHome",
+      "ERQA",
+      "3DSRBench",
+      "MMSIBench",
+      "ViewSpatialBench",
+      "RefSpatial-Bench"
     ],
     "paper": "https://arxiv.org/abs/2608.01755",
     "openSource": true,
@@ -7889,7 +7958,12 @@
       "Deqing Wang"
     ],
     "submitted": "2026-08-03",
-    "updated": "2026-12-08"
+    "updated": "2026-12-08",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/html/2608.01755v3",
+      "note": "v3 §3、Data and benchmark、附录 D/H。Waymo Open E2E与内部语料用于构建AD-MCQ和训练，AD-MCQ-500用于主评测，nuScenes提供外部域验证；另做通用视觉评测，RefSpatial-Bench包含三个子划分。"
+    }
   },
   {
     "id": "2608-10976",
@@ -11069,9 +11143,18 @@
     "submitted": "2026-12-08",
     "venue": "arXiv 2026",
     "tags": [
-      "Autonomous Driving"
+      "Driving World Action Models",
+      "Future Feature Supervision",
+      "Video and Trajectory Denoising"
     ],
-    "datasets": [],
+    "datasets": [
+      "NAVSIM v1",
+      "NAVSIM v2",
+      "PhysicalAI-AV",
+      "nuScenes",
+      "HUGSIM",
+      "KITTI-360"
+    ],
     "paper": "https://arxiv.org/abs/2612.12541",
     "openSource": false,
     "codeStatus": "not-found",
@@ -11086,7 +11169,12 @@
     "citationSource": "OpenAlex",
     "citationStatus": "unavailable",
     "citationCheckedAt": "2026-12-10",
-    "citationURL": null
+    "citationURL": null,
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/html/2612.12541v1",
+      "note": "§4.1、附录 B.1/C。NAVSIM navtrain训练，v1/v2 navtest和v2 navhard评估；PhysicalAI-AV扩充视觉适应训练；nuScenes开环与HUGSIM闭环用于零样本评测，HUGSIM场景来源含KITTI-360。"
+    }
   },
   {
     "id": "2612-08782",
@@ -18843,7 +18931,9 @@
     "published": "2026-12",
     "venue": "Nature 2026 · Perspective",
     "tags": [
-      "Autonomous Driving"
+      "Autonomous Driving Safety",
+      "Deployment Scalability",
+      "Long-Tail Generalization"
     ],
     "datasets": [],
     "paper": "https://www.nature.com/articles/s41586-026-11374-x",
@@ -18862,7 +18952,12 @@
     "citationCheckedAt": "2026-12-10",
     "citationURL": null,
     "doi": "10.1038/s41586-026-11374-x",
-    "publicationDate": "2026-12-09"
+    "publicationDate": "2026-12-09",
+    "datasetVerification": {
+      "status": "unconfirmed",
+      "source": "https://www.nature.com/articles/s41586-026-11374-x",
+      "note": "Nature公开摘要和文章类型可见，全文受订阅限制。公开页面未披露该观点论文使用的独立训练或评测数据，保留待全文复核。"
+    }
   },
   {
     "id": "2612-13112",
@@ -18880,9 +18975,15 @@
     "submitted": "2026-12-08",
     "venue": "arXiv 2026",
     "tags": [
-      "Autonomous Driving"
+      "Road Map Attribute Verification",
+      "Speed Limit Recognition",
+      "VLM and OCR"
     ],
-    "datasets": [],
+    "datasets": [
+      "Abu Dhabi self-recorded drives C–F",
+      "Public driving videos A–B",
+      "OpenStreetMap"
+    ],
     "paper": "https://arxiv.org/abs/2612.13112",
     "openSource": false,
     "codeStatus": "not-found",
@@ -18897,7 +18998,12 @@
     "citationSource": "OpenAlex",
     "citationStatus": "unavailable",
     "citationCheckedAt": "2026-12-10",
-    "citationURL": null
+    "citationURL": null,
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/html/2612.13112v1",
+      "note": "表3及§6。四段自采带GPS驾驶记录用于主要验证，两段公开驾驶视频用于额外测试；OpenStreetMap是被核验的地图数据源。"
+    }
   },
   {
     "id": "2612-12136",
@@ -18919,9 +19025,19 @@
     "submitted": "2026-12-07",
     "venue": "arXiv 2026",
     "tags": [
-      "Autonomous Driving"
+      "4D Driving Scene Reconstruction",
+      "Gaussian Splatting",
+      "Occlusion Completion"
     ],
-    "datasets": [],
+    "datasets": [
+      "AmodalDrive",
+      "Waymo Open Dataset",
+      "nuScenes",
+      "Argoverse 2",
+      "MM-AU",
+      "BDD100K",
+      "AlpaSim NuRec scenes"
+    ],
     "paper": "https://arxiv.org/abs/2612.12136",
     "openSource": false,
     "codeStatus": "not-found",
@@ -18936,7 +19052,12 @@
     "citationSource": "OpenAlex",
     "citationStatus": "unavailable",
     "citationCheckedAt": "2026-12-10",
-    "citationURL": null
+    "citationURL": null,
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/html/2612.12136v1",
+      "note": "§3、§5.1及附录 §10。AmodalDrive的Waymo来源用于训练和测试，nuScenes与Argoverse 2派生片段用于零样本；MM-AU供遮挡层，MM-AU与BDD100K供真实视频定性测试；闭环使用AlpaSim配套NuRec场景。"
+    }
   },
   {
     "id": "2612-12175",
@@ -18953,9 +19074,30 @@
     "submitted": "2026-12-07",
     "venue": "arXiv 2026",
     "tags": [
-      "Autonomous Driving"
+      "Lane Detection Data",
+      "Scenario Coverage",
+      "Robustness KPI Measurement"
     ],
-    "datasets": [],
+    "datasets": [
+      "Caltech Lanes",
+      "ROMA",
+      "Road Marking",
+      "KITTI Road",
+      "iROAD",
+      "DIML Lane",
+      "JUJU1006s",
+      "TROM",
+      "TuSimple",
+      "DSDLDE",
+      "CULane",
+      "Jiqing-Expressway",
+      "Gemy",
+      "TVTLane",
+      "Real-Life",
+      "VIL-100",
+      "Comma2k19-LD",
+      "SDLane"
+    ],
     "paper": "https://arxiv.org/abs/2612.12175",
     "openSource": false,
     "codeStatus": "not-found",
@@ -18970,7 +19112,12 @@
     "citationSource": "OpenAlex",
     "citationStatus": "unavailable",
     "citationCheckedAt": "2026-12-10",
-    "citationURL": null
+    "citationURL": null,
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/html/2612.12175v1",
+      "note": "§IV与表 I、IV–VI、IX–X。清单涵盖实际用于场景分类器训练或测试、运行性能评测或运行DSD场景统计的数据；其余仅在综述中列举的数据见表 VII–VIII。"
+    }
   },
   {
     "id": "2612-12224",
@@ -18986,9 +19133,14 @@
     "submitted": "2026-12-08",
     "venue": "arXiv 2026",
     "tags": [
-      "Autonomous Driving"
+      "Automotive Radar",
+      "Asynchronous Multi-Object Tracking",
+      "Point-Level Instance Segmentation"
     ],
-    "datasets": [],
+    "datasets": [
+      "RadarScenes",
+      "TruckScenes"
+    ],
     "paper": "https://arxiv.org/abs/2612.12224",
     "openSource": false,
     "codeStatus": "not-found",
@@ -19003,7 +19155,12 @@
     "citationSource": "OpenAlex",
     "citationStatus": "unavailable",
     "citationCheckedAt": "2026-12-10",
-    "citationURL": null
+    "citationURL": null,
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/html/2612.12224v1",
+      "note": "Data and protocol与Cross-platform transfer。RadarScenes提供训练、验证和测试，TruckScenes验证场景用于跨平台迁移。"
+    }
   },
   {
     "id": "2612-12256",
@@ -19024,9 +19181,14 @@
     "submitted": "2026-12-08",
     "venue": "arXiv 2026",
     "tags": [
-      "Autonomous Driving"
+      "GNSS Localization Integrity",
+      "Residual-Based Diagnosis",
+      "Parameter Identifiability"
     ],
-    "datasets": [],
+    "datasets": [
+      "KITTI Raw",
+      "KITTI-derived synthetic GNSS evaluation set"
+    ],
     "paper": "https://arxiv.org/abs/2612.12256",
     "openSource": false,
     "codeStatus": "not-found",
@@ -19041,7 +19203,12 @@
     "citationSource": "OpenAlex",
     "citationStatus": "unavailable",
     "citationCheckedAt": "2026-12-10",
-    "citationURL": null
+    "citationURL": null,
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/html/2612.12256v1",
+      "note": "原文实验设置。KITTI原始轨迹提供位置参考，自建派生受扰测量数据用于诊断方法的训练、验证及测试。"
+    }
   },
   {
     "id": "2612-12293",
@@ -19061,9 +19228,14 @@
     "submitted": "2026-12-08",
     "venue": "arXiv 2026",
     "tags": [
-      "Autonomous Driving"
+      "Traffic Simulation",
+      "Route-Conditioned Diffusion",
+      "Multi-Vehicle Trajectory Generation"
     ],
-    "datasets": [],
+    "datasets": [
+      "Argoverse 2 Motion Forecasting",
+      "Waymo Open Motion Dataset"
+    ],
     "paper": "https://arxiv.org/abs/2612.12293",
     "openSource": false,
     "codeStatus": "not-found",
@@ -19078,7 +19250,12 @@
     "citationSource": "OpenAlex",
     "citationStatus": "unavailable",
     "citationCheckedAt": "2026-12-10",
-    "citationURL": null
+    "citationURL": null,
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/html/2612.12293v1",
+      "note": "Experiment Setup与RQ2。使用两套运动数据进行生成评估，从Argoverse 2训练迁移到Waymo验证集；闭环试验使用Argoverse 2验证场景。"
+    }
   },
   {
     "id": "2612-12332",
@@ -19094,9 +19271,14 @@
     "submitted": "2026-12-08",
     "venue": "arXiv 2026",
     "tags": [
-      "Autonomous Driving"
+      "BEV Object Detection",
+      "Scene-Level Conformal Prediction",
+      "Localization Uncertainty"
     ],
-    "datasets": [],
+    "datasets": [
+      "nuScenes",
+      "Waymo Open Dataset v2.0.1"
+    ],
     "paper": "https://arxiv.org/abs/2612.12332",
     "openSource": false,
     "codeStatus": "not-found",
@@ -19111,7 +19293,12 @@
     "citationSource": "OpenAlex",
     "citationStatus": "unavailable",
     "citationCheckedAt": "2026-12-10",
-    "citationURL": null
+    "citationURL": null,
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/html/2612.12332v1",
+      "note": "Dataset and evaluation protocol。两个数据集的验证场景分别进一步划分开发、校准和测试；对已匹配的检测框验证场景级覆盖。"
+    }
   },
   {
     "id": "2612-12930",
@@ -19134,9 +19321,16 @@
     "submitted": "2026-12-08",
     "venue": "arXiv 2026",
     "tags": [
-      "Autonomous Driving"
+      "Visual Re-localization",
+      "Vectorized SD Maps",
+      "GNSS Offset Reliability"
     ],
-    "datasets": [],
+    "datasets": [
+      "VectorReLoc Dataset",
+      "nuScenes",
+      "Argoverse 2",
+      "OpenStreetMap"
+    ],
     "paper": "https://arxiv.org/abs/2612.12930",
     "openSource": false,
     "codeStatus": "not-found",
@@ -19151,7 +19345,12 @@
     "citationSource": "OpenAlex",
     "citationStatus": "unavailable",
     "citationCheckedAt": "2026-12-10",
-    "citationURL": null
+    "citationURL": null,
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/html/2612.12930v1",
+      "note": "§4、§5。自建VectorReLoc配对数据用于训练和评估；nuScenes与Argoverse 2用于对比和迁移，Argoverse 2的标准地图取自OpenStreetMap，nuScenes参考地图由其高精地图构造。"
+    }
   },
   {
     "id": "2612-13143",
@@ -19168,9 +19367,16 @@
     "submitted": "2026-12-08",
     "venue": "arXiv 2026",
     "tags": [
-      "Autonomous Driving"
+      "Vehicle Velocity Estimation",
+      "Neuromorphic Motion Encoding",
+      "Illumination Robustness"
     ],
-    "datasets": [],
+    "datasets": [
+      "Moving-MNIST-style task suite",
+      "BDD100K",
+      "Blender14k",
+      "Real driving demonstration clip"
+    ],
     "paper": "https://arxiv.org/abs/2612.13143",
     "openSource": false,
     "codeStatus": "not-found",
@@ -19185,7 +19391,12 @@
     "citationSource": "OpenAlex",
     "citationStatus": "unavailable",
     "citationCheckedAt": "2026-12-10",
-    "citationURL": null
+    "citationURL": null,
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/html/2612.13143v1",
+      "note": "§2.4、§3.4。作者构造Moving-MNIST式短时记忆验证任务，用BDD100K训练检测器，以Blender14k做速度回归和光照、噪声评估，另以无公开名称的真实驾驶片段做定性演示。"
+    }
   },
   {
     "id": "2612-13148",
@@ -19202,9 +19413,14 @@
     "submitted": "2026-12-08",
     "venue": "arXiv 2026",
     "tags": [
-      "Autonomous Driving"
+      "Event-Based Optical Flow",
+      "Downstream Safety Evaluation",
+      "Collision Risk"
     ],
-    "datasets": [],
+    "datasets": [
+      "CARLA synthetic hazard dataset",
+      "DSEC"
+    ],
     "paper": "https://arxiv.org/abs/2612.13148",
     "openSource": false,
     "codeStatus": "not-found",
@@ -19219,7 +19435,12 @@
     "citationSource": "OpenAlex",
     "citationStatus": "unavailable",
     "citationCheckedAt": "2026-12-10",
-    "citationURL": null
+    "citationURL": null,
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/html/2612.13148v1",
+      "note": "§II–III及补充训练说明。自建CARLA合成危险场景集用于下游评测；DSEC用于光流基线的原始训练、复训及精度复核。"
+    }
   },
   {
     "id": "2612-13616",
@@ -19238,9 +19459,13 @@
     "submitted": "2026-12-08",
     "venue": "arXiv 2026",
     "tags": [
-      "Autonomous Driving"
+      "Remote Fleet Support",
+      "Operational Safety",
+      "Functional Taxonomy"
     ],
-    "datasets": [],
+    "datasets": [
+      "Remote Support Situation Inventory"
+    ],
     "paper": "https://arxiv.org/abs/2612.13616",
     "openSource": false,
     "codeStatus": "not-found",
@@ -19255,7 +19480,12 @@
     "citationSource": "OpenAlex",
     "citationStatus": "unavailable",
     "citationCheckedAt": "2026-12-10",
-    "citationURL": null
+    "citationURL": null,
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/html/2612.13616v1",
+      "note": "Methods and Supplementary_material.xlsx。基于22项原始文件收集38种远程支持情形，其中37种纳入分类分析。语料含标准、监管及运营文件等。"
+    }
   },
   {
     "id": "2612-08529",

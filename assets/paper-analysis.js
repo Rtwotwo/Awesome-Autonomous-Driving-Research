@@ -152,6 +152,11 @@ function analysisMarkup(paper) {
   const steps = sentences.map((part, index) => '<li class="analysis-step"><span>' + String(index + 1).padStart(2, '0') + '</span><p>' + escapeHTML(part) + '</p></li>').join('');
   const tags = (paper.tags || []).map((tag) => '<span class="detail-chip">' + escapeHTML(tag) + '</span>').join('');
   const datasets = (paper.datasets || []).map((item) => '<span class="detail-chip">' + escapeHTML(item) + '</span>').join('');
+  const datasetEvidence = paper.datasetVerification;
+  const datasetNote = datasetEvidence
+    ? '<p class="analysis-footnote">' + escapeHTML(datasetEvidence.note) + '</p>' +
+      externalLink(datasetEvidence.source, 'Dataset evidence ↗', 'detail-resource-link')
+    : '';
   const questions = (prompts[paper.track] || prompts.e2e).concat([
     'Do ablations isolate the claimed contribution, and are comparison settings consistent?',
     'Which assumptions, failure cases, and compute costs are discussed, and how do they limit transfer?'
@@ -190,8 +195,10 @@ function analysisMarkup(paper) {
       '</div><aside class="analysis-aside">' +
         '<section class="analysis-card fact-card"><div class="analysis-section-label"><span>04</span> PAPER FACTS</div>' +
           '<dl class="paper-facts"><div><dt>Research track</dt><dd>' + escapeHTML(track) + '</dd></div><div><dt>Year / Venue</dt><dd>' + escapeHTML(paper.venue || paper.year) + '</dd></div><div><dt>Catalog ID</dt><dd>' + escapeHTML(paper.id) + '</dd></div></dl>' +
-          '<h3>Topics</h3><div class="detail-chip-list">' + (tags || '<span class="muted-copy">No topic tags recorded</span>') + '</div>' +
-          '<h3>Datasets and evaluation</h3><div class="detail-chip-list">' + (datasets || '<span class="muted-copy">No datasets recorded in this catalog</span>') + '</div></section>' +
+          '<h3>Research focus</h3><div class="detail-chip-list">' + (tags || '<span class="muted-copy">No topic tags recorded</span>') + '</div>' +
+          '<h3>Datasets and evaluation</h3>' +
+          (datasets ? '<div class="detail-chip-list">' + datasets + '</div>' : '') +
+          (datasetNote || (datasets ? '' : '<p class="muted-copy">No datasets recorded in this catalog</p>')) + '</section>' +
         '<section class="analysis-card evidence-card"><div class="analysis-section-label"><span>05</span> EVIDENCE AND REPRODUCTION</div><h2>What the catalog records</h2>' +
           '<p>' + escapeHTML(paper.summary || 'A summary is not yet available in this catalog.') + '</p><div class="resource-status"><strong>Public implementation</strong>' + code + (paper.codeNote ? '<span class="resource-state">' + escapeHTML(paper.codeNote) + '</span>' : '') + '</div>' +
           '<p class="analysis-footnote">Open the original paper to verify specific metrics, limitations, ablations, and page references.</p></section>' +

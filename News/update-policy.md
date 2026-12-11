@@ -8,6 +8,10 @@
 
 论文更新 data/papers.json 及 github-audit/citations 配套数据，保留现有顺序，未知星标和引用量为 null。代码链接须官方来源；仓库仅文档或承诺发布不能标 released。company 需原文作者单位或作者官方页证据。公司论文同时入 News，正式技术报告按实际类型标记；技术报告草稿保留草稿状态。
 
+每篇新增或修订论文都要标注核心 Focus 和使用的数据集。按论文的方法、实验、数据可用性声明和附录核对，必要时查作者官方项目页。使用 `tags` 写具体任务和核心方法，使用 `datasets` 列出实际使用的训练、验证、测试、辅助监督、仿真和自建数据及基准。综述文献语料、地图来源和模拟环境需说明实际用途。只在相关工作中提及的数据集不可算作实际使用。
+
+同时填写 `datasetVerification`，包含 `status`、原文或作者官方来源链接 `source`、章节及用途说明 `note`。已核实且列出了数据集时用 `verified`。原文确认不涉及独立实验数据时用 `not-applicable` 并说明原因。原文未披露或尚未取得完整证据时用 `unconfirmed`，保留已核实的数据集（如有），在说明和检索审计记录待补查的部分。发布前逐条对照本轮论文 ID，日报显示 Focus、数据集或核验状态，并链接证据。
+
 data/news.json 仅允许 paper、technical-report、whitepaper。论文必须有 paperId；每条含 title、published、discovered、url、summary、verification、backfill。未核验线索仅进审计待核验区。News/YYYY-MM-DD.md 与 News/README.md 同步更新，保留历史。
 
 运行 npm run readme、npm run validate、node scripts/validate_news.mjs；完成写入与校验后再推进成功状态。只读过摘要就明确标注摘要核验，不声称全文审读或实验复现。用户已授权每次自动提交并推送 origin/main。校验通过后仅暂存本轮论文、News、审计与必要展示修改；提交并正常推送，核对远端提交 SHA。远端前进则先合并并重新验证，禁止强推。工作区有无关修改时使用隔离工作树保留用户工作。没有变化不创建空提交，失败明确报告。

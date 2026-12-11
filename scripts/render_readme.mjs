@@ -137,7 +137,13 @@ for (const [track, title] of tracks) {
       const methodTitle = `**${esc(paper.name)}**` + (paper.name === paper.title ? '' : `<br><sub>${html(paper.title)}</sub>`);
       const tags = `<sub>${paper.tags.map(html).join(' · ')}</sub>`;
       const datasetNames = (paper.datasets ?? []).map(html).join(', ');
-      readme += `| ${methodTitle} | ${yearVenue} | ${tags} | ${datasetNames} | ${paperResources(paper)} |\n`;
+      const datasetStatus = paper.datasetVerification?.status;
+      const datasetLabel = [
+        datasetNames,
+        datasetStatus === 'unconfirmed' ? '<sub>Further verification needed</sub>' : '',
+        datasetStatus === 'not-applicable' ? '<sub>No experimental dataset</sub>' : ''
+      ].filter(Boolean).join('<br>');
+      readme += `| ${methodTitle} | ${yearVenue} | ${tags} | ${datasetLabel} | ${paperResources(paper)} |\n`;
     }
     readme += '\n</details>\n\n';
   }

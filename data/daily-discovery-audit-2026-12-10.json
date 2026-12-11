@@ -327,7 +327,20 @@
       "submitted": "2026-12-08",
       "track": "perception-other",
       "summary": "依据远程人员的行为、作用对象和传递方式，将运营中的乘用车车队远程支持划分为五类；以范围内37种情形建立边界规则与交互关系，属于分类研究。 仅摘要及元数据核验，未复现实验。",
-      "paper": "https://arxiv.org/abs/2612.13616"
+      "paper": "https://arxiv.org/abs/2612.13616",
+      "tags": [
+        "Remote Fleet Support",
+        "Operational Safety",
+        "Functional Taxonomy"
+      ],
+      "datasets": [
+        "Remote Support Situation Inventory"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/html/2612.13616v1",
+        "note": "Methods and Supplementary_material.xlsx。基于22项原始文件收集38种远程支持情形，其中37种纳入分类分析。语料含标准、监管及运营文件等。"
+      }
     },
     {
       "id": "2612-13599",
@@ -345,7 +358,32 @@
       "submitted": "2026-12-08",
       "track": "vla",
       "summary": "从八个真实及仿真驾驶数据集构建由物理和几何真值支持的事件问答基准；通过局部事件注入和全局时间token扩展VLM，比较恶劣视觉条件下推理与开环规划。 仅摘要及元数据核验，未复现实验。",
-      "paper": "https://arxiv.org/abs/2612.13599"
+      "paper": "https://arxiv.org/abs/2612.13599",
+      "tags": [
+        "Event Cameras",
+        "Driving VLM",
+        "Dynamic Reasoning and Planning"
+      ],
+      "datasets": [
+        "EventPilot",
+        "DSEC",
+        "DSEC-3DOD",
+        "M3ED",
+        "Pi3DET",
+        "PEOD",
+        "EvTTC",
+        "DDD20",
+        "CoSEC",
+        "nuScenes",
+        "Argoverse 2",
+        "EventDrive",
+        "PKU-DAVIS-SOD"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/html/2612.13599v1",
+        "note": "附录 A.3、C.3–C.4、表 S2/S12。EventPilot训练与测试由六路真实事件来源构建（DSEC含3DOD标注，M3ED使用Pi3DET标注）并加入nuScenes、Argoverse 2的仿真事件；在EventDrive微调后做外部评测，PKU-DAVIS-SOD为其感知子集。"
+      }
     },
     {
       "id": "2612-13518",
@@ -362,7 +400,24 @@
       "submitted": "2026-12-08",
       "track": "vla",
       "summary": "把视觉语言驾驶程序表示为统一结构，离线搜索保持语义的实现，在线调度持续相机流；同时评估单帧延迟与车辆持有有效新鲜轨迹的时间占比。 仅摘要及元数据核验，未复现实验。",
-      "paper": "https://arxiv.org/abs/2612.13518"
+      "paper": "https://arxiv.org/abs/2612.13518",
+      "tags": [
+        "Driving VLM Serving",
+        "Streaming Inference",
+        "Trajectory Freshness"
+      ],
+      "datasets": [
+        "CARLA routes",
+        "Bench2Drive",
+        "nuScenes",
+        "BDD-X",
+        "PhysicalAI-AV"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/html/2612.13518v1",
+        "note": "Workloads and data。SimLingo使用CARLA路线，MindDrive使用CARLA上的Bench2Drive，Impromptu使用nuScenes前相机，SafeAuto使用BDD-X，Alpamayo使用PhysicalAI-AV。"
+      }
     },
     {
       "id": "2612-13257",
@@ -383,7 +438,21 @@
       "submitted": "2026-12-08",
       "track": "e2e",
       "summary": "用纵横向行为查询从VLM多层表征生成轨迹先验，再以车辆几何区域采样的BEV特征细化候选；在NAVSIM两个版本比较多模态规划。 仅摘要及元数据核验，未复现实验。",
-      "paper": "https://arxiv.org/abs/2612.13257"
+      "paper": "https://arxiv.org/abs/2612.13257",
+      "tags": [
+        "End-to-End Planning",
+        "Behavior-Conditioned Trajectory Priors",
+        "BEV Refinement"
+      ],
+      "datasets": [
+        "NAVSIM v1",
+        "NAVSIM v2"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/html/2612.13257v1",
+        "note": "§4.1、表1–2。NAVSIM驾驶轨迹提供监督，分别在v1和v2的navtest评估。"
+      }
     },
     {
       "id": "2612-13148",
@@ -397,7 +466,21 @@
       "submitted": "2026-12-08",
       "track": "perception-other",
       "summary": "构建含事件流和稠密光流真值的CARLA危险场景集，让光流推导的碰撞时间和横向速度控制反应；开环评估显示平均端点误差不足以预测碰撞风险。 仅摘要及元数据核验，未复现实验。",
-      "paper": "https://arxiv.org/abs/2612.13148"
+      "paper": "https://arxiv.org/abs/2612.13148",
+      "tags": [
+        "Event-Based Optical Flow",
+        "Downstream Safety Evaluation",
+        "Collision Risk"
+      ],
+      "datasets": [
+        "CARLA synthetic hazard dataset",
+        "DSEC"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/html/2612.13148v1",
+        "note": "§II–III及补充训练说明。自建CARLA合成危险场景集用于下游评测；DSEC用于光流基线的原始训练、复训及精度复核。"
+      }
     },
     {
       "id": "2612-13143",
@@ -411,7 +494,23 @@
       "submitted": "2026-12-08",
       "track": "perception-other",
       "summary": "结合目标检测、短期记忆编码和混合神经网络估计车辆径向及切向速度；用运动数字及驾驶场景测试时序表示、光照噪声鲁棒性和计算成本。 仅摘要及元数据核验，未复现实验。",
-      "paper": "https://arxiv.org/abs/2612.13143"
+      "paper": "https://arxiv.org/abs/2612.13143",
+      "tags": [
+        "Vehicle Velocity Estimation",
+        "Neuromorphic Motion Encoding",
+        "Illumination Robustness"
+      ],
+      "datasets": [
+        "Moving-MNIST-style task suite",
+        "BDD100K",
+        "Blender14k",
+        "Real driving demonstration clip"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/html/2612.13143v1",
+        "note": "§2.4、§3.4。作者构造Moving-MNIST式短时记忆验证任务，用BDD100K训练检测器，以Blender14k做速度回归和光照、噪声评估，另以无公开名称的真实驾驶片段做定性演示。"
+      }
     },
     {
       "id": "2612-12930",
@@ -431,7 +530,23 @@
       "submitted": "2026-12-08",
       "track": "perception-other",
       "summary": "直接对齐矢量标准地图与在线视觉地图估计三自由度位姿偏移，配合对比特征对齐及可靠性预测；使用真实RTK与普通GNSS配对偏差验证。 仅摘要及元数据核验，未复现实验。",
-      "paper": "https://arxiv.org/abs/2612.12930"
+      "paper": "https://arxiv.org/abs/2612.12930",
+      "tags": [
+        "Visual Re-localization",
+        "Vectorized SD Maps",
+        "GNSS Offset Reliability"
+      ],
+      "datasets": [
+        "VectorReLoc Dataset",
+        "nuScenes",
+        "Argoverse 2",
+        "OpenStreetMap"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/html/2612.12930v1",
+        "note": "§4、§5。自建VectorReLoc配对数据用于训练和评估；nuScenes与Argoverse 2用于对比和迁移，Argoverse 2的标准地图取自OpenStreetMap，nuScenes参考地图由其高精地图构造。"
+      }
     },
     {
       "id": "2612-12541",
@@ -450,7 +565,25 @@
       "submitted": "2026-12-08",
       "track": "world-model",
       "summary": "以混合Transformer共同去噪未来视频和自车轨迹，训练时用冻结视觉教师监督中间未来特征；推理去掉视觉专家，在NAVSIM、nuScenes及HUGSIM评估。 仅摘要及元数据核验，未复现实验。",
-      "paper": "https://arxiv.org/abs/2612.12541"
+      "paper": "https://arxiv.org/abs/2612.12541",
+      "tags": [
+        "Driving World Action Models",
+        "Future Feature Supervision",
+        "Video and Trajectory Denoising"
+      ],
+      "datasets": [
+        "NAVSIM v1",
+        "NAVSIM v2",
+        "PhysicalAI-AV",
+        "nuScenes",
+        "HUGSIM",
+        "KITTI-360"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/html/2612.12541v1",
+        "note": "§4.1、附录 B.1/C。NAVSIM navtrain训练，v1/v2 navtest和v2 navhard评估；PhysicalAI-AV扩充视觉适应训练；nuScenes开环与HUGSIM闭环用于零样本评测，HUGSIM场景来源含KITTI-360。"
+      }
     },
     {
       "id": "2612-12332",
@@ -463,7 +596,21 @@
       "submitted": "2026-12-08",
       "track": "perception-other",
       "summary": "将BEV检测框的保形预测保证从对象平均覆盖转向场景内覆盖比例，并按纵横轴不确定性调节扩张；在nuScenes和Waymo的四种检测器上评估。 仅摘要及元数据核验，未复现实验。",
-      "paper": "https://arxiv.org/abs/2612.12332"
+      "paper": "https://arxiv.org/abs/2612.12332",
+      "tags": [
+        "BEV Object Detection",
+        "Scene-Level Conformal Prediction",
+        "Localization Uncertainty"
+      ],
+      "datasets": [
+        "nuScenes",
+        "Waymo Open Dataset v2.0.1"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/html/2612.12332v1",
+        "note": "Dataset and evaluation protocol。两个数据集的验证场景分别进一步划分开发、校准和测试；对已匹配的检测框验证场景级覆盖。"
+      }
     },
     {
       "id": "2612-12293",
@@ -480,7 +627,21 @@
       "submitted": "2026-12-08",
       "track": "perception-other",
       "summary": "在增量Frenet空间中结合路线条件、运动先验和联合扩散生成多车轨迹；在Argoverse 2及WOMD评估运动真实性、道路一致性，并研究闭环及难例生成。 仅摘要及元数据核验，未复现实验。",
-      "paper": "https://arxiv.org/abs/2612.12293"
+      "paper": "https://arxiv.org/abs/2612.12293",
+      "tags": [
+        "Traffic Simulation",
+        "Route-Conditioned Diffusion",
+        "Multi-Vehicle Trajectory Generation"
+      ],
+      "datasets": [
+        "Argoverse 2 Motion Forecasting",
+        "Waymo Open Motion Dataset"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/html/2612.12293v1",
+        "note": "Experiment Setup与RQ2。使用两套运动数据进行生成评估，从Argoverse 2训练迁移到Waymo验证集；闭环试验使用Argoverse 2验证场景。"
+      }
     },
     {
       "id": "2612-12256",
@@ -498,7 +659,21 @@
       "submitted": "2026-12-08",
       "track": "perception-other",
       "summary": "把定位估计器残差序列用于恢复GNSS欺骗参数，分析可辨识性并比较模型反演与时间神经网络；在KITTI派生的受扰轨迹上测试噪声及观察窗口影响。 仅摘要及元数据核验，未复现实验。",
-      "paper": "https://arxiv.org/abs/2612.12256"
+      "paper": "https://arxiv.org/abs/2612.12256",
+      "tags": [
+        "GNSS Localization Integrity",
+        "Residual-Based Diagnosis",
+        "Parameter Identifiability"
+      ],
+      "datasets": [
+        "KITTI Raw",
+        "KITTI-derived synthetic GNSS evaluation set"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/html/2612.12256v1",
+        "note": "原文实验设置。KITTI原始轨迹提供位置参考，自建派生受扰测量数据用于诊断方法的训练、验证及测试。"
+      }
     },
     {
       "id": "2612-12224",
@@ -511,7 +686,21 @@
       "submitted": "2026-12-08",
       "track": "perception-other",
       "summary": "按雷达实际采集时间融合位置、多普勒和视野存在证据，以共享假设联合维持目标身份和点级标签；在RadarScenes评估跟踪，并于TruckScenes测试迁移。 仅摘要及元数据核验，未复现实验。",
-      "paper": "https://arxiv.org/abs/2612.12224"
+      "paper": "https://arxiv.org/abs/2612.12224",
+      "tags": [
+        "Automotive Radar",
+        "Asynchronous Multi-Object Tracking",
+        "Point-Level Instance Segmentation"
+      ],
+      "datasets": [
+        "RadarScenes",
+        "TruckScenes"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/html/2612.12224v1",
+        "note": "Data and protocol与Cross-platform transfer。RadarScenes提供训练、验证和测试，TruckScenes验证场景用于跨平台迁移。"
+      }
     },
     {
       "id": "2612-12175",
@@ -525,7 +714,37 @@
       "submitted": "2026-12-07",
       "track": "perception-other",
       "summary": "梳理车道检测与跟踪数据集的场景差异及评估局限，设计场景检测应用统计影响关键性能指标的困难情形，支持数据覆盖分析与结果导出。 仅摘要及元数据核验，未复现实验。",
-      "paper": "https://arxiv.org/abs/2612.12175"
+      "paper": "https://arxiv.org/abs/2612.12175",
+      "tags": [
+        "Lane Detection Data",
+        "Scenario Coverage",
+        "Robustness KPI Measurement"
+      ],
+      "datasets": [
+        "Caltech Lanes",
+        "ROMA",
+        "Road Marking",
+        "KITTI Road",
+        "iROAD",
+        "DIML Lane",
+        "JUJU1006s",
+        "TROM",
+        "TuSimple",
+        "DSDLDE",
+        "CULane",
+        "Jiqing-Expressway",
+        "Gemy",
+        "TVTLane",
+        "Real-Life",
+        "VIL-100",
+        "Comma2k19-LD",
+        "SDLane"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/html/2612.12175v1",
+        "note": "§IV与表 I、IV–VI、IX–X。清单涵盖实际用于场景分类器训练或测试、运行性能评测或运行DSD场景统计的数据；其余仅在综述中列举的数据见表 VII–VIII。"
+      }
     },
     {
       "id": "2612-12136",
@@ -544,7 +763,26 @@
       "submitted": "2026-12-07",
       "track": "perception-other",
       "summary": "以单次前馈重建受遮挡驾驶视频中已观察到的四维内容，仅对未观察区域生成补全；构建AmodalDrive，在Waymo划分、跨数据集及闭环仿真中评估。 仅摘要及元数据核验，未复现实验。",
-      "paper": "https://arxiv.org/abs/2612.12136"
+      "paper": "https://arxiv.org/abs/2612.12136",
+      "tags": [
+        "4D Driving Scene Reconstruction",
+        "Gaussian Splatting",
+        "Occlusion Completion"
+      ],
+      "datasets": [
+        "AmodalDrive",
+        "Waymo Open Dataset",
+        "nuScenes",
+        "Argoverse 2",
+        "MM-AU",
+        "BDD100K",
+        "AlpaSim NuRec scenes"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/html/2612.12136v1",
+        "note": "§3、§5.1及附录 §10。AmodalDrive的Waymo来源用于训练和测试，nuScenes与Argoverse 2派生片段用于零样本；MM-AU供遮挡层，MM-AU与BDD100K供真实视频定性测试；闭环使用AlpaSim配套NuRec场景。"
+      }
     },
     {
       "id": "2612-12009",
@@ -562,7 +800,22 @@
       "submitted": "2026-12-07",
       "track": "vla",
       "summary": "用紧凑视觉增量更新缓存上下文，动态选择完整观察、增量观察或沿用计划，并一次评分决策短语；在包含实际推理延迟的AlpaSim协议评估实时驾驶。 仅摘要及元数据核验，未复现实验。",
-      "paper": "https://arxiv.org/abs/2612.12009"
+      "paper": "https://arxiv.org/abs/2612.12009",
+      "tags": [
+        "Driving VLA Acceleration",
+        "Incremental Visual Updates",
+        "Real-Time Closed-Loop Evaluation"
+      ],
+      "datasets": [
+        "PhysicalAI-AV",
+        "nuReasoning",
+        "AlpaSim public scenes"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/html/2612.12009v1",
+        "note": "§4.1及附录 B。PhysicalAI-AV和nuReasoning分别用于训练及开环验证，AlpaSim公开场景用于离线与真实推理时延下的闭环评测。"
+      }
     },
     {
       "id": "2612-13112",
@@ -577,7 +830,22 @@
       "submitted": "2026-12-08",
       "track": "perception-other",
       "summary": "用固定选项视觉决策与OCR交叉核验驾驶视频中的道路属性，再关联OpenStreetMap并交由人工确认修正；证据来自四次自采驾驶和两个公开视频。仅摘要与元数据核验。",
-      "paper": "https://arxiv.org/abs/2612.13112"
+      "paper": "https://arxiv.org/abs/2612.13112",
+      "tags": [
+        "Road Map Attribute Verification",
+        "Speed Limit Recognition",
+        "VLM and OCR"
+      ],
+      "datasets": [
+        "Abu Dhabi self-recorded drives C–F",
+        "Public driving videos A–B",
+        "OpenStreetMap"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/html/2612.13112v1",
+        "note": "表3及§6。四段自采带GPS驾驶记录用于主要验证，两段公开驾驶视频用于额外测试；OpenStreetMap是被核验的地图数据源。"
+      }
     },
     {
       "id": "nature-2026-s41586-026-11374-x",
@@ -599,7 +867,18 @@
       "track": "perception-other",
       "summary": "回顾自DARPA挑战赛以来自动驾驶在安全与规模化之间的权衡，讨论长尾泛化、可靠性和社会技术整合；这是观点论文，不是新系统实验或公司正式技术报告。仅核验出版社摘要、元数据及作者单位。",
       "paper": "https://www.nature.com/articles/s41586-026-11374-x",
-      "verification": "Publisher abstract, complete authors, online date, Perspective type and affiliations verified; no full-text review or replication."
+      "verification": "Publisher abstract, complete authors, online date, Perspective type and affiliations verified; no full-text review or replication.",
+      "tags": [
+        "Autonomous Driving Safety",
+        "Deployment Scalability",
+        "Long-Tail Generalization"
+      ],
+      "datasets": [],
+      "datasetVerification": {
+        "status": "unconfirmed",
+        "source": "https://www.nature.com/articles/s41586-026-11374-x",
+        "note": "Nature公开摘要和文章类型可见，全文受订阅限制。公开页面未披露该观点论文使用的独立训练或评测数据，保留待全文复核。"
+      }
     }
   ],
   "revisions": [
@@ -624,6 +903,33 @@
           "Deqing Wang"
         ],
         "history": "Submission history From: Zixuan Huang [ view email ] [v1] Mon, 3 Aug 2026 06:24:36 UTC (1,975 KB) [v2] Tue, 4 Aug 2026 02:59:32 UTC (1,975 KB) [v3] Tue, 8 Dec 2026 08:11:14 UTC (1,979 KB)"
+      },
+      "tags": [
+        "Verifiable Driving Reasoning",
+        "Trajectory Anchoring Bias",
+        "Reinforcement Learning with Verifiable Rewards"
+      ],
+      "datasets": [
+        "AD-MCQ",
+        "AD-MCQ-500",
+        "Waymo Open E2E",
+        "Internal driving corpus",
+        "nuScenes",
+        "CV-Bench-2D",
+        "CV-Bench-3D",
+        "DA-2K",
+        "EmbSpatialBench",
+        "RoboSpatialHome",
+        "ERQA",
+        "3DSRBench",
+        "MMSIBench",
+        "ViewSpatialBench",
+        "RefSpatial-Bench"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/html/2608.01755v3",
+        "note": "v3 §3、Data and benchmark、附录 D/H。Waymo Open E2E与内部语料用于构建AD-MCQ和训练，AD-MCQ-500用于主评测，nuScenes提供外部域验证；另做通用视觉评测，RefSpatial-Bench包含三个子划分。"
       }
     }
   ],
