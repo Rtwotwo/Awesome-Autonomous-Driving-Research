@@ -1,0 +1,1513 @@
+{
+  "checkedAt": "2026-12-12",
+  "coverageComplete": false,
+  "windowStart": "2026-11-21",
+  "academicOverlapStart": "2026-12-05",
+  "catalogBefore": 733,
+  "catalogAfter": 740,
+  "candidateCount": 16,
+  "added": 7,
+  "revised": 3,
+  "newFormalCompanyReports": 0,
+  "companyPapersVerified": 3,
+  "duplicates": [],
+  "indexExistingIds": [
+    "2610.16634",
+    "2611.01283",
+    "2612.05038",
+    "2612.06567",
+    "2612.06581",
+    "2612.06583",
+    "2612.06674",
+    "2612.06901",
+    "2612.06910",
+    "2612.06961",
+    "2612.07032",
+    "2612.07060",
+    "2612.07204",
+    "2612.07278",
+    "2612.07348",
+    "2612.07716",
+    "2612.07925",
+    "2612.08119",
+    "2612.08124",
+    "2612.08133",
+    "2612.08146",
+    "2612.08390",
+    "2612.08529",
+    "2612.08707",
+    "2612.08782",
+    "2612.09020",
+    "2612.09178",
+    "2612.09286",
+    "2612.09397",
+    "2612.09568",
+    "2612.09675",
+    "2612.09686",
+    "2612.09726",
+    "2612.10035",
+    "2612.10094",
+    "2612.10347",
+    "2612.10382",
+    "2612.10383",
+    "2612.10538",
+    "2612.10540",
+    "2612.10750",
+    "2612.10783",
+    "2612.10841",
+    "2612.10842",
+    "2612.11112",
+    "2612.11123",
+    "2612.11204",
+    "2612.11451",
+    "2612.11472",
+    "2612.11530",
+    "2612.11668",
+    "2612.12009",
+    "2612.12136",
+    "2612.12175",
+    "2612.12224",
+    "2612.12256",
+    "2612.12293",
+    "2612.12332",
+    "2612.12541",
+    "2612.12930",
+    "2612.13143",
+    "2612.13148",
+    "2612.13257",
+    "2612.13518",
+    "2612.13599",
+    "2612.13616",
+    "2612.13933",
+    "2612.14180",
+    "2612.14212",
+    "2612.14275",
+    "2612.14304",
+    "2612.14306",
+    "2612.14329",
+    "2612.14504",
+    "2612.14576",
+    "2612.14725",
+    "2612.14923",
+    "2612.15134",
+    "2612.15210"
+  ],
+  "excluded": [
+    {
+      "id": "2612.17241",
+      "title": "FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning",
+      "reason": "Mathematical-reasoning language model."
+    },
+    {
+      "id": "2612.17224",
+      "title": "MatterGen2: Inverse design of inorganic materials with up to 100 atoms",
+      "reason": "Materials generation."
+    },
+    {
+      "id": "2612.16902",
+      "title": "The Optimal $T^{-4}$ Rate for Linear-Oracle Optimization over Strongly Convex Sets",
+      "reason": "Convex optimization theory."
+    },
+    {
+      "id": "2612.15734",
+      "title": "HealDA v2: Scaling AI data assimilation until it outperforms its own training target",
+      "reason": "Weather data assimilation."
+    },
+    {
+      "id": "2612.17162",
+      "title": "DONK: Multiplayer World Models with Generative World State",
+      "reason": "Multiplayer game world model; direct road-driving relevance not established."
+    },
+    {
+      "id": "2612.13865",
+      "title": "HARP: Hindsight Reflection Autonomously Improves Robot Policies",
+      "reason": "General robotic policy self-improvement; no road-driving experimental task identified."
+    }
+  ],
+  "pending": [
+    {
+      "id": "2612.13712",
+      "title": "Large Multimodal Model-based V2X Communication with Quantized Feature Enhancement",
+      "reason": "Official initial submission date predates the coverage window by more than the index date suggests; retain for independent cross-check."
+    },
+    {
+      "id": "2612.11749",
+      "title": "OpenCDA-MARL: A Unified Benchmarking Framework for Cooperative Autonomous Intersection Management with Multi-Agent Reinforcement Learning",
+      "reason": "Official initial submission date predates the coverage window by more than the index date suggests; retain for independent cross-check."
+    },
+    {
+      "id": "2612.08070",
+      "title": "Implementation of AI-Based Autonomous Vehicle Platooning, Attack, and Countermeasure",
+      "reason": "Official initial submission date predates the coverage window by more than the index date suggests; retain for independent cross-check."
+    },
+    {
+      "id": "2611.37974",
+      "title": "How Many Futures Are Enough? Redundancy-Aware Effective Multimodality for End-to-End Autonomous Driving",
+      "reason": "Identifier month differs from displayed initial submission month; cross-check remains necessary."
+    },
+    {
+      "id": "2611.33159",
+      "title": "Conditional Work Bounds and Timing Evidence for an Industrial NDT Scan Matcher: Cross-Language Work-Trace Conformance",
+      "reason": "Identifier month differs from displayed initial submission month; cross-check remains necessary."
+    },
+    {
+      "id": "10.1109/TASE.2026.3759971",
+      "title": "Dream2Plan: A Reinforcement Learning-Based Hierarchical Planning Framework for Autonomous Driving in Complex Scenarios via World Models",
+      "reason": "Secondary listing found; original DOI page unavailable, original abstract not verified."
+    },
+    {
+      "id": "2611.28007",
+      "title": "The Agent Is Not Your Driver: Clarifying the Implied Capabilities of In-Vehicle Anthropomorphic Agents",
+      "reason": "Identifier month and displayed initial submission month disagree; retain for cross-check before publication."
+    },
+    {
+      "id": "2611.27379",
+      "title": "A Lightweight Method for Validating Simulated LiDAR Configurations Based on Point Density over Distance",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.27330",
+      "title": "GGDriver: Glance at What Is Shared, Gaze at What Differs for Perception-Free Planning",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.27097",
+      "title": "UDA-Restoration: Bridging Unsupervised Domain Adaptation and Multi-Degradation Denoising for Enhanced AV Semantic Segmentation",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.27003",
+      "title": "S2D-Splat: Static-First Gaussian Reconstruction of Dynamic Driving Scenes with Layer-Wise Feature Guidance",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.26842",
+      "title": "3D Open-Vocabulary Detection via Visual Alignment and Generative Captions",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.26191",
+      "title": "Backbone Matters: Benchmarking Encoder-Decoder Networks for Semantic Segmentation of Driving Scenes on BDD100K",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.26035",
+      "title": "Fixing the Twin, Not the Detector: Sim-to-Real Roadside LiDAR Detection from Digital-Twin Data",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.25873",
+      "title": "WHU-Road3D: A dataset and benchmark towards fine-grained road surface mapping",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.25868",
+      "title": "Generalist Meets Specialists: An Evolving Multimodal Agent with Persistent Tool Orchestration for Traffic Scenario Understanding",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.25787",
+      "title": "GeoPillars: A Large-Kernel Pillar Detector for Single-Sweep LiDAR Under Point Sparsity, and a Decomposition of Its Gain",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.25771",
+      "title": "Driver Gaze Target Identification via Gaze Estimation and Structured Driving Scene Understanding",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.25665",
+      "title": "GNetSS: Towards Learning GNSS Corrections without Ground Truth",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.25578",
+      "title": "QFT-Based Hybrid PointNet-Quantum Neural Networks for LiDAR Point-Cloud Classification",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.25568",
+      "title": "AeroBelief: Budgeted First-Action Verification for Evidence-Guided Aerial Sensing",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.25197",
+      "title": "From Self-Play RL to Constrained Control: Distilling DiffMPC Students with DAgger",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.24800",
+      "title": "Planner-Controller Interaction for Ackermann Navigation: A Matched Simulation and Hardware Benchmark",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.24747",
+      "title": "Cross-Vehicle Transferability of Lateral Velocity Estimation on Production Vehicles through Input Selection and Data Augmentation",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.24646",
+      "title": "Conceptual full-vehicle modeling of a modular all-wheel-drive robotic ADS test platform as a foundation for a digital twin architecture",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.24457",
+      "title": "ShoWorld: Shape-Faithful Multi-Hypothesis Occupancy World Model",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "title": "NVIDIA Autonomous Vehicles Safety Report",
+      "url": "https://images.nvidia.com/aem-dam/en-zz/Solutions/auto-self-driving-safety-report.pdf",
+      "reason": "Historical lead: edition, original date and existing report identity require verification."
+    },
+    {
+      "title": "ReMind",
+      "reason": "Carry-forward media lead: driving relevance not established."
+    }
+  ],
+  "entries": [
+    {
+      "id": "2612-17126",
+      "name": "JoLI",
+      "track": "world-model",
+      "title": "Boosting Driving World Models with LiDAR Supervision",
+      "authors": [
+        "Stéphane Eilles-Chan Way",
+        "Nicolas Sereyjol-Garros",
+        "Renaud Marlet",
+        "Nermin Samet",
+        "Victor Besnier"
+      ],
+      "submitted": "2026-12-10",
+      "revised": null,
+      "tags": [
+        "Driving World Models",
+        "Camera–LiDAR Joint Generation",
+        "Trajectory Conditioning"
+      ],
+      "datasets": [
+        "nuScenes",
+        "PhysicalAI-AV",
+        "Waymo Open Dataset",
+        "OpenDV",
+        "NCore"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/html/2612.17126v1",
+        "note": "§4.1、§4.3及附录F.3。nuScenes用于训练、主评测、消融与多视角测试；PhysicalAI-AV用于另一个训练配置；Waymo、OpenDV和nuScenes用于零样本评估，NCore用于定性展示。"
+      },
+      "paper": "https://arxiv.org/abs/2612.17126",
+      "company": "Valeo.ai",
+      "summary": "用射线对齐的跨模态注意力联合生成RGB视频与LiDAR距离图，再用自车轨迹约束未来观测。对照实验比较了LiDAR监督对画面质量、轨迹遵循及跨域泛化的影响。 已核对原文相关章节。",
+      "verification": "Verified arXiv identity, submission history, and relevant original methods and experiments."
+    },
+    {
+      "id": "2612-17071",
+      "name": "DriveVerse",
+      "track": "world-model",
+      "title": "DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation",
+      "authors": [
+        "Tianyi Yang",
+        "Chenjin Wang",
+        "Zexuan Wen",
+        "Tiangang Luo",
+        "Tianle Chen",
+        "Zihan Zhou",
+        "Jun Gao",
+        "Wenzheng Chen"
+      ],
+      "submitted": "2026-12-10",
+      "revised": null,
+      "tags": [
+        "Agentic Driving Simulation",
+        "Closed-Loop Policy Evaluation",
+        "Safety-Critical Scenario Generation"
+      ],
+      "datasets": [
+        "DriveVerse Benchmark",
+        "Waymo Open Dataset",
+        "Bench2Drive",
+        "CARLA"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/html/2612.17071v1",
+        "note": "§4–5及附录B。用Waymo场景初始化DriveVerse基准，开展闭环策略测试；Bench2Drive检验参考策略，CARLA用来单独评估模拟交通参与者控制。nuPlan和NeuroNCAP仅为指标设计参考。"
+      },
+      "paper": "https://arxiv.org/abs/2612.17071",
+      "company": "NVIDIA",
+      "summary": "用视觉语言子智能体、交通执行器和多视角视频生成器构造能与驾驶策略闭环交互的场景，并用参考策略的可解性检查筛选安全评测样本。 已核对原文相关章节。",
+      "verification": "Verified arXiv identity, submission history, and relevant original methods and experiments."
+    },
+    {
+      "id": "2612-16599",
+      "name": "SL-MAP",
+      "track": "perception-other",
+      "title": "SL-MAP: Leveraging Subjective Logic for Hierarchical HD Map Assessment in Autonomous Driving",
+      "authors": [
+        "Stefan Orf",
+        "Oliver Conder",
+        "Sven Ochs",
+        "Marc René Zofka",
+        "J. Marius Zöllner"
+      ],
+      "submitted": "2026-12-10",
+      "revised": null,
+      "tags": [
+        "HD Map Quality",
+        "Lanelet Fault Detection",
+        "Subjective Logic"
+      ],
+      "datasets": [
+        "Lanelet2 for nuScenes",
+        "Local lanelet and occupancy-grid data",
+        "Synthetic lanelet faults"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/html/2612.16599v1",
+        "note": "§V-A–D。公开Lanelet2 for nuScenes与作者本地地图、占据栅格用于地图异常训练及评估，另用人工构造的车道边界检验真实样本未出现的交叉错误。"
+      },
+      "paper": "https://arxiv.org/abs/2612.16599",
+      "company": null,
+      "summary": "分别识别车道单元的拓扑、几何及上下文错误，再以主观逻辑汇总各类证据及不确定性，给地图元素做分层功能评估。 已核对原文相关章节。",
+      "verification": "Verified arXiv identity, submission history, and relevant original methods and experiments."
+    },
+    {
+      "id": "2612-16394",
+      "name": "PaDO",
+      "track": "perception-other",
+      "title": "PaDO: Bridging Sparse Detection and Dense Occupancy for 3D Panoptic Driving Scene Understanding",
+      "authors": [
+        "Hanyoung An",
+        "Sungwoo Park",
+        "Suhyeon Lee",
+        "Hongje Seong"
+      ],
+      "submitted": "2026-12-10",
+      "revised": null,
+      "tags": [
+        "Camera-Based 3D Panoptic Occupancy",
+        "3D Object Detection",
+        "Detection–Occupancy Alignment"
+      ],
+      "datasets": [
+        "Occ3D-nuScenes",
+        "SurroundOcc",
+        "nuScenes",
+        "PanoBench-CarlaOcc"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/html/2612.16394v1",
+        "note": "实验设置与附录。Occ3D-nuScenes用于主训练和全景、语义占据对比，SurroundOcc用于语义占据，nuScenes验证集用于3D检测，PanoBench-CarlaOcc用于零样本迁移和模拟域训练、评测。"
+      },
+      "paper": "https://arxiv.org/abs/2612.16394",
+      "company": null,
+      "summary": "在查询层连接稀疏三维检测与稠密占据，通过共享交互标记和实例对齐约束，改善相机全景占据中的前景一致性。 已核对原文相关章节。",
+      "verification": "Verified arXiv identity, submission history, and relevant original methods and experiments."
+    },
+    {
+      "id": "2612-16385",
+      "name": "DriveSurgeon",
+      "track": "rsi",
+      "title": "DriveSurgeon: LLM Agents Repair Autonomous Driving Policies by Weight Space Editing",
+      "authors": [
+        "Zirui Li",
+        "Zhiqi Mao",
+        "Dongming Wu",
+        "Qihang Huang",
+        "Zhan Chen",
+        "Zhidong Wang",
+        "Zitong Shan",
+        "Ziwei Liu",
+        "Chen Lv"
+      ],
+      "submitted": "2026-12-10",
+      "revised": null,
+      "tags": [
+        "Driving Policy Repair",
+        "Weight-Space Editing",
+        "Closed-Loop Retention Testing"
+      ],
+      "datasets": [
+        "Bench2Drive leaderboard routes",
+        "CARLA custom cut-in routes",
+        "MetaDrive expert demonstrations",
+        "MetaDrive held-out episodes"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/html/2612.16385v1",
+        "note": "§IV–V。CARLA定制路线用于失败修复，Bench2Drive路线检验原有驾驶能力；MetaDrive示范用于行为克隆及干净域参考，保留未见的有漂移和无漂移场景作评测。"
+      },
+      "paper": "https://arxiv.org/abs/2612.16385",
+      "company": null,
+      "summary": "让语言模型直接编辑冻结驾驶策略中的少量权重，以闭环试验判断能否修正特定失效并保留常规驾驶能力；证据来自两个模拟环境。 已核对原文相关章节。",
+      "verification": "Verified arXiv identity, submission history, and relevant original methods and experiments."
+    },
+    {
+      "id": "2612-16215",
+      "name": "ODSE",
+      "track": "e2e",
+      "title": "Enhancing Reinforcement Learning for Autonomous Driving with Outcome-Related Reward Shaping",
+      "authors": [
+        "Siyuan Chen",
+        "Lei Ma"
+      ],
+      "submitted": "2026-12-10",
+      "revised": null,
+      "tags": [
+        "End-to-End Driving Reinforcement Learning",
+        "Outcome-Derived Rewards",
+        "Potential-Based Reward Shaping"
+      ],
+      "datasets": [
+        "VLM-RL benchmark",
+        "CARLA 0.9.13 routes",
+        "PPO and SAC reference rollouts"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/html/2612.16215v1",
+        "note": "§4与附录A。VLM-RL的CARLA路线用于驾驶训练及跨城镇测试；以PPO和SAC参考策略的自采轨迹及最终结果训练状态评分器。"
+      },
+      "paper": "https://arxiv.org/abs/2612.16215",
+      "company": null,
+      "summary": "用参考轨迹的实际终局结果监督中间状态评分，再把评分差引入强化学习奖励，检验能否从稀疏结果获得更密集的驾驶反馈。 已核对原文相关章节。",
+      "verification": "Verified arXiv identity, submission history, and relevant original methods and experiments."
+    },
+    {
+      "id": "2612-15629",
+      "name": "OOD-Aware Joint Prediction and Planning",
+      "track": "perception-other",
+      "title": "OOD-Aware Joint Prediction and Planning for Autonomous Driving with Contrastive Learning and Reconstruction-Based Filtering",
+      "authors": [
+        "Yiran Zhang",
+        "Hui Shi",
+        "Shanhe Lou",
+        "Chen Lv"
+      ],
+      "submitted": "2026-12-09",
+      "revised": null,
+      "tags": [
+        "Joint Motion Prediction and Planning",
+        "Out-of-Distribution Detection",
+        "Counterfactual Contrastive Learning"
+      ],
+      "datasets": [
+        "Argoverse 2 Motion Forecasting",
+        "NGSIM",
+        "highD",
+        "rounD",
+        "nuScenes",
+        "Generated counterfactual trajectory pairs"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/html/2612.15629v1",
+        "note": "实验设置和表I–II。仅用Argoverse 2训练，并以合成反事实轨迹做对比监督；在Argoverse 2测试和其余四套真实场景派生的交互闭环设置中评测。"
+      },
+      "paper": "https://arxiv.org/abs/2612.15629",
+      "company": null,
+      "summary": "联合生成自车规划和周车响应，用反事实对比学习和重建误差过滤分布外候选；无可靠候选时切换到保守方案，跨多套道路数据检查其代价。 已核对原文相关章节。",
+      "verification": "Verified arXiv identity, submission history, and relevant original methods and experiments."
+    }
+  ],
+  "revisions": [
+    {
+      "id": "2610-16634",
+      "title": "Language2Drive: Do Vision-Language-Action Models Really Follow the Instructions in Autonomous Driving?",
+      "authors": [
+        "Zihan You",
+        "Zehua Fan",
+        "Wenqi Lyu",
+        "Aoqi Wang",
+        "Ni Wang",
+        "Yifei Yang",
+        "Linge Zhao",
+        "Huan Li",
+        "Sining Ang",
+        "Yuguang Yang",
+        "Jueyu Chen",
+        "Xiangyu Li",
+        "Qianshan Wei",
+        "Jieyuan Pei",
+        "Yuxin Wang",
+        "Zhiwen Chen",
+        "Jiaqi Li",
+        "Wenxuan Song",
+        "Yanyuan Qiao",
+        "Benjin Zhu",
+        "Haoang Li",
+        "Yan Wang"
+      ],
+      "submitted": "2026-10-12",
+      "updated": "2026-12-10",
+      "source": "https://arxiv.org/abs/2610.16634v2",
+      "company": null,
+      "tags": [
+        "Driving VLA Instruction Following",
+        "Paired Counterfactual Evaluation",
+        "Closed-Loop Benchmark"
+      ],
+      "datasets": [
+        "CARLA-Language2Drive",
+        "RealSim",
+        "PhysicalAI-NuRec",
+        "AlpaSim",
+        "nuScenes",
+        "NAVSIM",
+        "Waymo Open Dataset E2E"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/html/2610.16634v2",
+        "note": "v2 §2.6和附录。CARLA扩展和RealSim的PhysicalAI-NuRec重建场景分别构成两个闭环评测，后者在AlpaSim运行。nuScenes、NAVSIM、WOD-E2E用于配对开环评估。"
+      },
+      "summary": "核实12月10日发布v2。所查v1与v2的HTML正文文本相同，更新版本日期并补齐两套闭环和三套开环数据的用途。",
+      "metadataTitleDiffersFromManuscript": false
+    },
+    {
+      "id": "2611-01283",
+      "title": "DriftingPlanner: Drifting Generative Models for One-Step Trajectory Planning in End-to-End Autonomous Driving",
+      "authors": [
+        "Ziming Liu",
+        "Yizhan Qu",
+        "Hao Sun",
+        "Leichen Wang",
+        "Guangyu Gao",
+        "Junliang Xing"
+      ],
+      "submitted": "2026-10-31",
+      "updated": "2026-12-10",
+      "source": "https://arxiv.org/abs/2611.01283v2",
+      "company": "Bosch Research",
+      "tags": [
+        "End-to-End Planning",
+        "One-Step Trajectory Generation",
+        "Scene-Isolated Drifting"
+      ],
+      "datasets": [
+        "NAVSIM v1.1",
+        "NAVSIM v2",
+        "NAVHARD",
+        "LEAD dataset",
+        "Bench2Drive"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/html/2611.01283v2",
+        "note": "v2 §4.1。NAVSIM navtrain用于训练，navtest和navhard用于v1.1/v2指标评估；LEAD专家仿真路线用于训练闭环配置，Bench2Drive官方路线用于闭环测试。"
+      },
+      "summary": "v2在NAVSIM评估基础上加入以LEAD专家数据训练的Bench2Drive闭环实验，并比较同一候选轨迹集上的驾驶风格选择。",
+      "metadataTitleDiffersFromManuscript": false
+    },
+    {
+      "id": "2612-05038",
+      "title": "Disentangling 3D Gestalt Completion and Dual-Uncertainty Blind-Spot Reasoning in Autonomous Driving",
+      "authors": [
+        "Zhenyu Li"
+      ],
+      "submitted": "2026-12-03",
+      "updated": "2026-12-10",
+      "source": "https://arxiv.org/abs/2612.05038v2",
+      "company": null,
+      "tags": [
+        "3D Occlusion Reasoning",
+        "Blind-Spot Hazard Assessment",
+        "Uncertainty Calibration"
+      ],
+      "datasets": [
+        "SemanticKITTI",
+        "OccReason-KITTI-Diag",
+        "OccReason-KITTI-Clean"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/html/2612.05038v2",
+        "note": "v2 §3和§5。SemanticKITTI场景补全提供标注基础，Diag用于诊断题目捷径，Clean用于模型训练、Val 08和独立的Seq 09+10盲测。"
+      },
+      "summary": "v2增加按序列隔离的未见路线盲测，比较三维与RGB表征的迁移表现，并分别评估遮挡区风险和模型不确定性。arXiv索引和v2正文的标题不同，记录保留索引标题。",
+      "metadataTitleDiffersFromManuscript": true
+    }
+  ],
+  "sourceCoverage": [
+    {
+      "source": "ADFeed",
+      "pagesRead": 0,
+      "attempted": [
+        "https://www.jintiankansha.me/column/HW4Hx23mHq?page=1"
+      ],
+      "note": "Archive unavailable. Reposts discovered were older.",
+      "status": "incomplete",
+      "retryFrom": "2026-11-21"
+    },
+    {
+      "source": "具身智能之心",
+      "pagesRead": 0,
+      "note": "Public search failed to establish a complete archive.",
+      "status": "incomplete",
+      "retryFrom": "2026-11-21"
+    },
+    {
+      "source": "物理AI之心",
+      "pagesRead": 0,
+      "attempted": [
+        "https://www.jintiankansha.com/column/KoaJGso2E0"
+      ],
+      "migratedArchivePages": [
+        "https://www.jintiankansha.com/column/SRQSJLMVTf?type=recent&page=1",
+        "https://www.jintiankansha.com/column/SRQSJLMVTf?type=recent&page=2"
+      ],
+      "note": "Current archive unavailable. Two pages of the predecessor archive loaded and explicitly indicate migration.",
+      "status": "incomplete",
+      "retryFrom": "2026-11-21"
+    },
+    {
+      "source": "量子位",
+      "pagesRead": 3,
+      "archivePages": [
+        "https://tech.sinsc.com/media/rss-mp-lzl",
+        "https://tech.sinsc.com/media/rss-mp-lzl/page/2",
+        "https://tech.sinsc.com/media/rss-mp-lzl/page/3"
+      ],
+      "note": "Page dates differ across caches. DriveFoundry already cataloged.",
+      "status": "incomplete",
+      "retryFrom": "2026-11-21"
+    },
+    {
+      "source": "智驾数据挖掘",
+      "pagesRead": 0,
+      "note": "Both account names queried. No complete verified archive.",
+      "status": "incomplete",
+      "retryFrom": "2026-11-21"
+    }
+  ],
+  "indexPages": [
+    {
+      "url": "https://arxivsignals.io/explore?date=2026-12-05&keywords=autonomous-driving",
+      "ids": [
+        "2612.17241",
+        "2612.17224",
+        "2612.16902",
+        "2612.15734",
+        "2612.17162"
+      ],
+      "new": [
+        "2612.17241",
+        "2612.17224",
+        "2612.16902",
+        "2612.15734",
+        "2612.17162"
+      ]
+    },
+    {
+      "url": "https://arxivsignals.io/explore?date=2026-12-06&keywords=autonomous-driving",
+      "ids": [
+        "2612.17241",
+        "2612.17224",
+        "2612.16902",
+        "2612.15734",
+        "2612.17162"
+      ],
+      "new": [
+        "2612.17241",
+        "2612.17224",
+        "2612.16902",
+        "2612.15734",
+        "2612.17162"
+      ]
+    },
+    {
+      "url": "https://arxivsignals.io/explore?date=2026-12-07&keywords=autonomous-driving",
+      "ids": [
+        "2612.07925",
+        "2612.07716",
+        "2612.07348",
+        "2612.07278",
+        "2612.07204",
+        "2612.07060",
+        "2612.07032",
+        "2612.06961",
+        "2612.06910",
+        "2612.06901",
+        "2612.06674",
+        "2612.06583",
+        "2612.06581",
+        "2612.06567",
+        "2612.17241",
+        "2612.17224",
+        "2612.16902",
+        "2612.15734",
+        "2612.17162"
+      ],
+      "new": [
+        "2612.17241",
+        "2612.17224",
+        "2612.16902",
+        "2612.15734",
+        "2612.17162"
+      ]
+    },
+    {
+      "url": "https://arxivsignals.io/explore?date=2026-12-08&keywords=autonomous-driving",
+      "ids": [
+        "2612.11668",
+        "2612.11530",
+        "2612.11472",
+        "2612.11451",
+        "2612.11204",
+        "2612.11123",
+        "2612.11112",
+        "2612.10842",
+        "2612.10841",
+        "2612.10783",
+        "2612.10750",
+        "2612.10540",
+        "2612.10538",
+        "2612.10383",
+        "2612.10382",
+        "2612.10347",
+        "2612.10094",
+        "2612.10035",
+        "2612.09726",
+        "2612.09686",
+        "2612.09675",
+        "2612.09568",
+        "2612.09397",
+        "2612.09286",
+        "2612.09178",
+        "2612.09020",
+        "2612.08782",
+        "2612.08707",
+        "2612.08529",
+        "2612.08390",
+        "2612.08146",
+        "2612.08133",
+        "2612.08124",
+        "2612.08119",
+        "2612.08070",
+        "2612.17241",
+        "2612.17224",
+        "2612.16902",
+        "2612.15734",
+        "2612.17162"
+      ],
+      "new": [
+        "2612.08070",
+        "2612.17241",
+        "2612.17224",
+        "2612.16902",
+        "2612.15734",
+        "2612.17162"
+      ]
+    },
+    {
+      "url": "https://arxivsignals.io/explore?date=2026-12-09&keywords=autonomous-driving",
+      "ids": [
+        "2612.13616",
+        "2612.13599",
+        "2612.13518",
+        "2612.13257",
+        "2612.13148",
+        "2612.13143",
+        "2612.12930",
+        "2612.12541",
+        "2612.12332",
+        "2612.12293",
+        "2612.12256",
+        "2612.12224",
+        "2612.12175",
+        "2612.12136",
+        "2612.12009",
+        "2612.11749",
+        "2612.17241",
+        "2612.17224",
+        "2612.16902",
+        "2612.15734",
+        "2612.17162"
+      ],
+      "new": [
+        "2612.11749",
+        "2612.17241",
+        "2612.17224",
+        "2612.16902",
+        "2612.15734",
+        "2612.17162"
+      ]
+    },
+    {
+      "url": "https://arxivsignals.io/explore?date=2026-12-10&keywords=autonomous-driving",
+      "ids": [
+        "2612.15210",
+        "2612.15134",
+        "2612.14923",
+        "2612.14725",
+        "2612.14576",
+        "2612.14504",
+        "2612.14329",
+        "2612.14306",
+        "2612.14304",
+        "2612.14275",
+        "2612.14212",
+        "2612.14180",
+        "2612.13933",
+        "2612.13865",
+        "2612.13712",
+        "2612.17241",
+        "2612.17224",
+        "2612.16902",
+        "2612.15734",
+        "2612.17162"
+      ],
+      "new": [
+        "2612.13865",
+        "2612.13712",
+        "2612.17241",
+        "2612.17224",
+        "2612.16902",
+        "2612.15734",
+        "2612.17162"
+      ]
+    },
+    {
+      "url": "https://arxivsignals.io/explore?date=2026-12-11&keywords=autonomous-driving",
+      "ids": [
+        "2612.17126",
+        "2612.17071",
+        "2612.16599",
+        "2612.16394",
+        "2612.16385",
+        "2612.16215",
+        "2612.15629",
+        "2612.17241",
+        "2612.17224",
+        "2612.16902",
+        "2612.15734",
+        "2612.17162"
+      ],
+      "new": [
+        "2612.17126",
+        "2612.17071",
+        "2612.16599",
+        "2612.16394",
+        "2612.16385",
+        "2612.16215",
+        "2612.15629",
+        "2612.17241",
+        "2612.17224",
+        "2612.16902",
+        "2612.15734",
+        "2612.17162"
+      ]
+    },
+    {
+      "url": "https://arxivsignals.io/explore?date=2026-12-12&keywords=autonomous-driving",
+      "ids": [
+        "2612.17241",
+        "2612.17224",
+        "2612.16902",
+        "2612.15734",
+        "2612.17162"
+      ],
+      "new": [
+        "2612.17241",
+        "2612.17224",
+        "2612.16902",
+        "2612.15734",
+        "2612.17162"
+      ]
+    },
+    {
+      "url": "https://arxivsignals.io/explore?date=all&keywords=autonomous-driving&page=1",
+      "ids": [],
+      "new": [],
+      "error": "500 Server Error: Internal Server Error for url: https://arxivsignals.io/explore?date=all&keywords=autonomous-driving"
+    },
+    {
+      "url": "https://arxivsignals.io/explore?date=all&keywords=autonomous-driving&page=2",
+      "ids": [],
+      "new": [],
+      "error": "500 Server Error: Internal Server Error for url: https://arxivsignals.io/explore?date=all&keywords=autonomous-driving&page=2"
+    },
+    {
+      "url": "https://arxivsignals.io/explore?date=all&keywords=autonomous-driving&page=3",
+      "ids": [],
+      "new": [],
+      "error": "500 Server Error: Internal Server Error for url: https://arxivsignals.io/explore?date=all&keywords=autonomous-driving&page=3"
+    },
+    {
+      "url": "https://arxivsignals.io/explore?date=all&keywords=autonomous-driving&page=4",
+      "ids": [],
+      "new": [],
+      "error": "500 Server Error: Internal Server Error for url: https://arxivsignals.io/explore?date=all&keywords=autonomous-driving&page=4"
+    },
+    {
+      "url": "https://arxivsignals.io/explore?date=all&keywords=autonomous-driving&page=5",
+      "ids": [],
+      "new": [],
+      "error": "500 Server Error: Internal Server Error for url: https://arxivsignals.io/explore?date=all&keywords=autonomous-driving&page=5"
+    }
+  ],
+  "officialListPages": [
+    {
+      "url": "https://arxiv.org/list/cs.CV/new",
+      "records": 308,
+      "parsed": 308,
+      "matches": {},
+      "existing": [
+        "2610.16634",
+        "2611.01283",
+        "2612.05038",
+        "2612.14275"
+      ],
+      "replacements": {},
+      "heading": [
+        "Showing new listings for Friday, 11 December 2026",
+        "New submissions (showing 186 of 186 entries)",
+        "Cross submissions (showing 22 of 22 entries)",
+        "Replacement submissions (showing 100 of 100 entries)"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/cs.RO/new",
+      "records": 150,
+      "parsed": 150,
+      "matches": {},
+      "existing": [
+        "2610.16634",
+        "2611.01283"
+      ],
+      "replacements": {},
+      "heading": [
+        "Showing new listings for Friday, 11 December 2026",
+        "New submissions (showing 83 of 83 entries)",
+        "Cross submissions (showing 11 of 11 entries)",
+        "Replacement submissions (showing 56 of 56 entries)"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/cs.AI/new",
+      "records": 403,
+      "parsed": 403,
+      "matches": {},
+      "existing": [],
+      "replacements": {},
+      "heading": [
+        "Showing new listings for Friday, 11 December 2026",
+        "New submissions (showing 89 of 89 entries)",
+        "Cross submissions (showing 171 of 171 entries)",
+        "Replacement submissions (showing 143 of 143 entries)"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/eess.SY/new",
+      "records": 60,
+      "parsed": 60,
+      "matches": {},
+      "existing": [],
+      "replacements": {},
+      "heading": [
+        "Showing new listings for Friday, 11 December 2026",
+        "New submissions (showing 28 of 28 entries)",
+        "Cross submissions (showing 17 of 17 entries)",
+        "Replacement submissions (showing 15 of 15 entries)"
+      ]
+    }
+  ],
+  "failedOfficialRecentPages": [
+    {
+      "url": "https://arxiv.org/list/cs.RO/recent?skip=0&show=300",
+      "error": "400 Client Error: Bad Request for url: https://arxiv.org/list/cs.RO/recent?skip=0&show=300",
+      "matches": {}
+    },
+    {
+      "url": "https://arxiv.org/list/cs.CV/recent?skip=0&show=300",
+      "error": "400 Client Error: Bad Request for url: https://arxiv.org/list/cs.CV/recent?skip=0&show=300",
+      "matches": {}
+    },
+    {
+      "url": "https://arxiv.org/list/cs.AI/recent?skip=0&show=300",
+      "error": "400 Client Error: Bad Request for url: https://arxiv.org/list/cs.AI/recent?skip=0&show=300",
+      "matches": {}
+    },
+    {
+      "url": "https://arxiv.org/list/eess.SY/recent?skip=0&show=300",
+      "error": "400 Client Error: Bad Request for url: https://arxiv.org/list/eess.SY/recent?skip=0&show=300",
+      "matches": {}
+    }
+  ],
+  "primaryMetadata": [
+    {
+      "id": "2612.17241",
+      "title": "FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning",
+      "authors": [
+        "Yi-Chia Chen",
+        "Kha Vu Chan",
+        "Manh Nguyen",
+        "Geremie Yeo",
+        "Jacob Morrison",
+        "Anna Genevaux",
+        "Philip Vonderlind",
+        "Sam Bealing",
+        "Adam Vawda",
+        "Michal Stefanik",
+        "Pontus Stenetorp",
+        "Simon Frieder"
+      ],
+      "history": "Submission history From: Simon Frieder [ view email ] [v1] Thu, 10 Dec 2026 18:21:41 UTC (250 KB)"
+    },
+    {
+      "id": "2612.17224",
+      "title": "MatterGen2: Inverse design of inorganic materials with up to 100 atoms",
+      "authors": [
+        "Daniel Zügner",
+        "Andrew Fowler",
+        "Max Großmann",
+        "Daniel de Souza",
+        "Bastiaan S. Veeling",
+        "Cristiana Diaconu",
+        "Arnab Mondal",
+        "Yuhyun Cha",
+        "Rui Jiao",
+        "Yeqi Bai",
+        "Fabian L. Thiemann",
+        "Rafał Karczewski",
+        "Rianne van den Berg",
+        "Luigi Carratino",
+        "Maik Riechert",
+        "Hannes Schulz",
+        "Deniz Gunceler",
+        "Ryota Tomioka",
+        "Roberto Sordillo",
+        "Rosa De Rosa",
+        "Shoko Ueda",
+        "Tian Xie",
+        "Claudio Zeni",
+        "Robert Pinsler"
+      ],
+      "history": "Submission history From: Daniel Zügner [ view email ] [v1] Thu, 10 Dec 2026 18:06:46 UTC (14,685 KB)"
+    },
+    {
+      "id": "2612.16902",
+      "title": "The Optimal $T^{-4}$ Rate for Linear-Oracle Optimization over Strongly Convex Sets",
+      "authors": [
+        "Sebastian Pokutta"
+      ],
+      "history": "Submission history From: Sebastian Pokutta [ view email ] [v1] Thu, 10 Dec 2026 15:11:33 UTC (97 KB)"
+    },
+    {
+      "id": "2612.15734",
+      "title": "HealDA v2: Scaling AI data assimilation until it outperforms its own training target",
+      "authors": [
+        "Aayush Gupta",
+        "Alberto Carpentieri",
+        "Nicholas Geneva",
+        "Negin Sobhani",
+        "Mark Veillette",
+        "Karthik Kashinath",
+        "Michael S. Pritchard",
+        "Noah D. Brenowitz"
+      ],
+      "history": "Submission history From: Aayush Gupta [ view email ] [v1] Wed, 9 Dec 2026 19:51:35 UTC (5,558 KB)"
+    },
+    {
+      "id": "2612.17162",
+      "title": "DONK: Multiplayer World Models with Generative World State",
+      "authors": [
+        "Guian Fang",
+        "Dongyue Lu",
+        "Shengju Qian",
+        "Xin Wang",
+        "Mike Zheng Shou"
+      ],
+      "history": "Submission history From: Dongyue Lu [ view email ] [v1] Thu, 10 Dec 2026 17:31:12 UTC (26,980 KB)"
+    },
+    {
+      "id": "2612.08070",
+      "title": "Implementation of AI-Based Autonomous Vehicle Platooning, Attack, and Countermeasure",
+      "authors": [
+        "Istiak Mahmud",
+        "Ahmed Abdelhadi"
+      ],
+      "history": "Submission history From: Istiak Mahmud [ view email ] [v1] Fri, 6 Nov 2026 22:59:15 UTC (24,524 KB)"
+    },
+    {
+      "id": "2612.11749",
+      "title": "OpenCDA-MARL: A Unified Benchmarking Framework for Cooperative Autonomous Intersection Management with Multi-Agent Reinforcement Learning",
+      "authors": [
+        "Lihao Guo",
+        "Louis Liu",
+        "Jiahao Tang",
+        "Bo Liu",
+        "Siyang Cao"
+      ],
+      "history": "Submission history From: Lihao Guo [ view email ] [v1] Fri, 30 Oct 2026 21:58:34 UTC (2,295 KB)"
+    },
+    {
+      "id": "2612.13865",
+      "title": "HARP: Hindsight Reflection Autonomously Improves Robot Policies",
+      "authors": [
+        "Catherine Glossop",
+        "Celine Tan",
+        "Surya Krishnapillai",
+        "Kyle Stachowicz",
+        "Sergey Levine"
+      ],
+      "history": "Submission history From: Catherine Glossop [ view email ] [v1] Tue, 8 Dec 2026 19:03:52 UTC (3,839 KB) [v2] Thu, 10 Dec 2026 09:23:05 UTC (3,839 KB)"
+    },
+    {
+      "id": "2612.13712",
+      "title": "Large Multimodal Model-based V2X Communication with Quantized Feature Enhancement",
+      "authors": [
+        "Hyunsoo Kim",
+        "Seokhyun Jeong",
+        "Byungju Lee",
+        "Byonghyo Shim"
+      ],
+      "history": "Submission history From: Hyunsoo Kim [ view email ] [v1] Mon, 3 Aug 2026 06:19:01 UTC (26,260 KB)"
+    },
+    {
+      "id": "2612.17126",
+      "title": "Boosting Driving World Models with LiDAR Supervision",
+      "authors": [
+        "Stéphane Eilles-Chan Way",
+        "Nicolas Sereyjol-Garros",
+        "Renaud Marlet",
+        "Nermin Samet",
+        "Victor Besnier"
+      ],
+      "history": "Submission history From: Stéphane Eilles-Chan Way [ view email ] [v1] Thu, 10 Dec 2026 17:10:44 UTC (26,851 KB)"
+    },
+    {
+      "id": "2612.17071",
+      "title": "DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation",
+      "authors": [
+        "Tianyi Yang",
+        "Chenjin Wang",
+        "Zexuan Wen",
+        "Tiangang Luo",
+        "Tianle Chen",
+        "Zihan Zhou",
+        "Jun Gao",
+        "Wenzheng Chen"
+      ],
+      "history": "Submission history From: Tianle Chen [ view email ] [v1] Thu, 10 Dec 2026 16:48:38 UTC (29,402 KB)"
+    },
+    {
+      "id": "2612.16599",
+      "title": "SL-MAP: Leveraging Subjective Logic for Hierarchical HD Map Assessment in Autonomous Driving",
+      "authors": [
+        "Stefan Orf",
+        "Oliver Conder",
+        "Sven Ochs",
+        "Marc René Zofka",
+        "J. Marius Zöllner"
+      ],
+      "history": "Submission history From: Stefan Orf [ view email ] [v1] Thu, 10 Dec 2026 11:56:00 UTC (1,755 KB)"
+    },
+    {
+      "id": "2612.16394",
+      "title": "PaDO: Bridging Sparse Detection and Dense Occupancy for 3D Panoptic Driving Scene Understanding",
+      "authors": [
+        "Hanyoung An",
+        "Sungwoo Park",
+        "Suhyeon Lee",
+        "Hongje Seong"
+      ],
+      "history": "Submission history From: Hanyoung An [ view email ] [v1] Thu, 10 Dec 2026 09:16:31 UTC (41,257 KB)"
+    },
+    {
+      "id": "2612.16385",
+      "title": "DriveSurgeon: LLM Agents Repair Autonomous Driving Policies by Weight Space Editing",
+      "authors": [
+        "Zirui Li",
+        "Zhiqi Mao",
+        "Dongming Wu",
+        "Qihang Huang",
+        "Zhan Chen",
+        "Zhidong Wang",
+        "Zitong Shan",
+        "Ziwei Liu",
+        "Chen Lv"
+      ],
+      "history": "Submission history From: Qihang Huang [ view email ] [v1] Thu, 10 Dec 2026 09:08:40 UTC (2,721 KB)"
+    },
+    {
+      "id": "2612.16215",
+      "title": "Enhancing Reinforcement Learning for Autonomous Driving with Outcome-Related Reward Shaping",
+      "authors": [
+        "Siyuan Chen",
+        "Lei Ma"
+      ],
+      "history": "Submission history From: Siyuan Chen [ view email ] [v1] Thu, 10 Dec 2026 06:36:43 UTC (4,587 KB)"
+    },
+    {
+      "id": "2612.15629",
+      "title": "OOD-Aware Joint Prediction and Planning for Autonomous Driving with Contrastive Learning and Reconstruction-Based Filtering",
+      "authors": [
+        "Yiran Zhang",
+        "Hui Shi",
+        "Shanhe Lou",
+        "Chen Lv"
+      ],
+      "history": "Submission history From: Yiran Zhang [ view email ] [v1] Wed, 9 Dec 2026 18:02:17 UTC (25,069 KB)"
+    }
+  ],
+  "recheckedMetadata": {
+    "2610.16634": {
+      "title": "Language2Drive: Do Vision-Language-Action Models Really Follow the Instructions in Autonomous Driving?",
+      "authors": [
+        "Zihan You",
+        "Zehua Fan",
+        "Wenqi Lyu",
+        "Aoqi Wang",
+        "Ni Wang",
+        "Yifei Yang",
+        "Linge Zhao",
+        "Huan Li",
+        "Sining Ang",
+        "Yuguang Yang",
+        "Jueyu Chen",
+        "Xiangyu Li",
+        "Qianshan Wei",
+        "Jieyuan Pei",
+        "Yuxin Wang",
+        "Zhiwen Chen",
+        "Jiaqi Li",
+        "Wenxuan Song",
+        "Yanyuan Qiao",
+        "Benjin Zhu",
+        "Haoang Li",
+        "Yan Wang"
+      ],
+      "history": "Submission history From: Zihan You [ view email ] [v1] Mon, 12 Oct 2026 11:54:56 UTC (3,824 KB) [v2] Thu, 10 Dec 2026 13:05:33 UTC (3,824 KB)",
+      "old": {
+        "updated": null,
+        "submitted": null,
+        "tags": [
+          "Instruction following",
+          "Benchmark",
+          "Counterfactual evaluation",
+          "Closed-loop evaluation"
+        ],
+        "datasets": [
+          "CARLA-Language2Drive",
+          "RealSim",
+          "nuScenes",
+          "NAVSIM",
+          "WOD-E2E"
+        ],
+        "datasetVerification": null
+      }
+    },
+    "2611.01283": {
+      "title": "DriftingPlanner: Drifting Generative Models for One-Step Trajectory Planning in End-to-End Autonomous Driving",
+      "authors": [
+        "Ziming Liu",
+        "Yizhan Qu",
+        "Hao Sun",
+        "Leichen Wang",
+        "Guangyu Gao",
+        "Junliang Xing"
+      ],
+      "history": "Submission history From: Ziming Liu [ view email ] [v1] Sat, 31 Oct 2026 21:34:22 UTC (309 KB) [v2] Thu, 10 Dec 2026 15:49:37 UTC (6,108 KB)",
+      "old": {
+        "updated": null,
+        "submitted": "2026-10-31",
+        "tags": [
+          "Drifting Models",
+          "One-Step Planning",
+          "Antithetic Sampling"
+        ],
+        "datasets": [
+          "NAVSIM"
+        ],
+        "datasetVerification": null
+      }
+    },
+    "2612.05038": {
+      "title": "Disentangling 3D Gestalt Completion and Dual-Uncertainty Blind-Spot Reasoning in Autonomous Driving",
+      "authors": [
+        "Zhenyu Li"
+      ],
+      "history": "Submission history From: Zhenyu Li [ view email ] [v1] Thu, 3 Dec 2026 05:42:41 UTC (3,528 KB) [v2] Thu, 10 Dec 2026 03:49:03 UTC (3,216 KB)",
+      "old": {
+        "updated": null,
+        "submitted": "2026-12-03",
+        "tags": [
+          "perception-other",
+          "Autonomous Driving"
+        ],
+        "datasets": [
+          "SemanticKITTI",
+          "OccReason-KITTI-Clean"
+        ],
+        "datasetVerification": null
+      }
+    },
+    "2612.14275": {
+      "title": "R2V-LiDARGen: Cross-Embodiment LiDAR Generation from Roadside Infrastructure to Vehicles",
+      "authors": [
+        "Runyi Huang",
+        "Yuheng Shi",
+        "Yichen Zhang",
+        "Miao Liu",
+        "Lei He",
+        "Keqiang Li"
+      ],
+      "history": "Submission history From: Runyi Huang [ view email ] [v1] Wed, 9 Dec 2026 04:00:38 UTC (3,196 KB) [v2] Thu, 10 Dec 2026 11:02:41 UTC (3,196 KB)",
+      "old": {
+        "updated": "2026-12-10",
+        "submitted": "2026-12-09",
+        "tags": [
+          "Roadside-to-Vehicle LiDAR Synthesis",
+          "Cross-Embodiment Generation",
+          "Range-View Completion"
+        ],
+        "datasets": [
+          "R2V-Dataset"
+        ],
+        "datasetVerification": {
+          "status": "verified",
+          "source": "https://arxiv.org/html/2612.14275v2",
+          "note": "v2 §V-A。自采路口路侧和车端同步数据，用于几何对应、LiDAR条件生成训练及成对评估；原文给出片段划分。"
+        }
+      }
+    },
+    "2609.37970": {
+      "title": "PhysWAM: Physically Consistent World Action Model for Autonomous Driving",
+      "authors": [
+        "Dhruv Parikh",
+        "Fengcheng Yu",
+        "Quankai Gao",
+        "Jiawei Yang",
+        "Junjie Ye",
+        "Maulik Bhatt",
+        "Thang Vu",
+        "Charles Ochoa",
+        "Rowan McAllister",
+        "Igor Vasiljevic",
+        "Rajgopal Kannan",
+        "Viktor Prasanna",
+        "Vitor Guizilini",
+        "Yue Wang"
+      ],
+      "history": "Submission history From: Dhruv Parikh [ view email ] [v1] Tue, 29 Sep 2026 16:38:13 UTC (23,344 KB)",
+      "old": {
+        "updated": null,
+        "submitted": null,
+        "tags": [
+          "World action model",
+          "Geometry consistency",
+          "Flow matching",
+          "Depth"
+        ],
+        "datasets": [
+          "NAVSIM v1",
+          "NAVSIM v2",
+          "OpenScene",
+          "HUGSIM"
+        ],
+        "datasetVerification": null
+      }
+    },
+    "2608.20974": {
+      "title": "WA-JEPA: Rethinking the Video JEPA Paradigm for World-Action Modeling in Autonomous Driving",
+      "authors": [
+        "Xinlin Wang",
+        "Yujiao Xiang",
+        "Yuheng Zhou",
+        "Jingqi Wang",
+        "Minqing Huang",
+        "Jiajie Huang",
+        "Dongxu Wei",
+        "Tingguang Zhou",
+        "Xiyang Wang",
+        "Gong Chen",
+        "Zhi Xu",
+        "Feiyang Tan",
+        "Hangning Zhou",
+        "Mu Yang"
+      ],
+      "history": "Submission history From: Xinlin Wang [ view email ] [v1] Fri, 21 Aug 2026 10:54:35 UTC (7,284 KB) [v2] Sat, 5 Sep 2026 15:22:39 UTC (7,284 KB)",
+      "old": {
+        "updated": null,
+        "submitted": null,
+        "tags": [
+          "Video JEPA",
+          "World-Action Modeling",
+          "Self-Supervised Learning"
+        ],
+        "datasets": [
+          "nuPlan",
+          "NAVSIM"
+        ],
+        "datasetVerification": null
+      }
+    },
+    "2610.23886": {
+      "title": "EvoAD: Self-Evolving Autonomous Driving via Latent World-Model Guided Post-hoc Reflection",
+      "authors": [
+        "Junjie Yang",
+        "Qiming Zhang",
+        "Yuyan Li",
+        "Shuqi Shen",
+        "Yusong Huang",
+        "Yanggang Sheng",
+        "Wenpeng Xu",
+        "Ziyi Shi",
+        "Tianshun Li",
+        "Yijie Chen",
+        "Yujia Wang",
+        "Jun Ma",
+        "Xinhu Zheng",
+        "Hongliang Lu",
+        "Hai Yang"
+      ],
+      "history": "Submission history From: Junjie Yang [ view email ] [v1] Sat, 26 Sep 2026 15:11:15 UTC (14,842 KB)",
+      "old": {
+        "updated": null,
+        "submitted": "2026-09-26",
+        "tags": [
+          "EvoAD",
+          "Policy Improvement"
+        ],
+        "datasets": [
+          "NAVSIM v1",
+          "NAVSIM v2"
+        ],
+        "datasetVerification": null
+      }
+    }
+  },
+  "queries": [
+    "ADFeed 自动驾驶 论文 2026年12月12日",
+    "具身智能之心 自动驾驶 论文 2026年12月",
+    "物理AI之心 自动驾驶 论文 2026年12月",
+    "智驾具身数据挖掘 OR 智驾数据挖掘 自动驾驶 论文 2026年12月",
+    "量子位 自动驾驶 论文 2026年12月12日",
+    "ADFeed 自动驾驶 公众号 12月 2026 论文",
+    "autonomous driving papers Dec 11 2026 end-to-end vision-language-action world model planning datasets arXiv",
+    "Dec 11 2026 autonomous driving perception radar lidar prediction simulation safety V2X data mining arXiv",
+    "site:arxiv.org/abs/2612 autonomous driving 11 Dec 2026",
+    "site:arxiv.org/abs/2612 autonomous vehicle arXiv 11 Dec 2026 perception planning world model",
+    "autonomous driving technical report December 2026 Waymo NVIDIA Wayve Xiaomi research",
+    "technical report autonomous driving December 2026 Xiaomi XPeng NVIDIA Waymo Wayve Huawei",
+    "Dream2Plan 3759971 IEEE abstract"
+  ],
+  "companyPages": [
+    "https://waymo.com/research/",
+    "https://waymo.com/safety/research/",
+    "https://research.nvidia.com/index.php/research-area/autonomous-vehicles",
+    "https://wayve.ai/labs/"
+  ],
+  "limitations": [
+    "Eight date-specific index pages returned, including recommendation-only pages. Five all-date pages failed with HTTP 500.",
+    "Four official December 11 new-list pages were screened by title (921 entries counted across categories, including cross-list and replacement duplicates). Recent-list query form failed with HTTP 400.",
+    "Three verified revisions were found by comparing surviving indexed paper IDs with arXiv version histories. R2V-LiDARGen v2 was already recorded.",
+    "Company and WeChat searches do not establish complete coverage. Public previews did not resolve the previous Nature and Dream2Plan gaps."
+  ]
+}

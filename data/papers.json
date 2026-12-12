@@ -1,5 +1,49 @@
 [
   {
+    "id": "2612-16215",
+    "name": "ODSE",
+    "title": "Enhancing Reinforcement Learning for Autonomous Driving with Outcome-Related Reward Shaping",
+    "authors": [
+      "Siyuan Chen",
+      "Lei Ma"
+    ],
+    "track": "e2e",
+    "year": 2026,
+    "published": "2026-12",
+    "submitted": "2026-12-10",
+    "venue": "arXiv 2026",
+    "tags": [
+      "End-to-End Driving Reinforcement Learning",
+      "Outcome-Derived Rewards",
+      "Potential-Based Reward Shaping"
+    ],
+    "datasets": [
+      "VLM-RL benchmark",
+      "CARLA 0.9.13 routes",
+      "PPO and SAC reference rollouts"
+    ],
+    "paper": "https://arxiv.org/abs/2612.16215",
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "Official implementation not verified in this metadata pass; this is not evidence of absent code.",
+    "stars": null,
+    "summary": "用参考轨迹的实际终局结果监督中间状态评分，再把评分差引入强化学习奖励，检验能否从稀疏结果获得更密集的驾驶反馈。 已核对原文相关章节。",
+    "codeCheckedAt": "2026-12-12",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-12",
+    "citationURL": null,
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/html/2612.16215v1",
+      "note": "§4与附录A。VLM-RL的CARLA路线用于驾驶训练及跨城镇测试；以PPO和SAC参考策略的自采轨迹及最终结果训练状态评分器。"
+    }
+  },
+  {
     "id": "2612-13257",
     "name": "BATPriors",
     "title": "BATPriors: Learning Behavior-Aware Trajectory Priors for End-to-End Autonomous Driving",
@@ -1722,8 +1766,10 @@
     "authors": [
       "Ziming Liu",
       "Yizhan Qu",
+      "Hao Sun",
       "Leichen Wang",
-      "Hao Sun"
+      "Guangyu Gao",
+      "Junliang Xing"
     ],
     "track": "e2e",
     "year": 2026,
@@ -1731,19 +1777,23 @@
     "submitted": "2026-10-31",
     "venue": "arXiv 2026",
     "tags": [
-      "Drifting Models",
-      "One-Step Planning",
-      "Antithetic Sampling"
+      "End-to-End Planning",
+      "One-Step Trajectory Generation",
+      "Scene-Isolated Drifting"
     ],
     "datasets": [
-      "NAVSIM"
+      "NAVSIM v1.1",
+      "NAVSIM v2",
+      "NAVHARD",
+      "LEAD dataset",
+      "Bench2Drive"
     ],
     "paper": "https://arxiv.org/abs/2611.01283",
     "openSource": false,
     "codeStatus": "not-found",
     "codeNote": "No official implementation or project link verified in the checked primary sources.",
     "stars": null,
-    "summary": "Trains a one-step trajectory generator with scene-specific drifting loss and uses antithetic noise pairs to correct sampling displacement at inference.",
+    "summary": "按场景用吸引和排斥监督整个多模态轨迹集合，推理时单步生成再打分，并可切换驾驶风格。v2在NAVSIM单步规划评估外，用LEAD专家数据训练闭环版并在Bench2Drive测试。",
     "codeCheckedAt": "2026-11-15",
     "githubRepo": null,
     "githubRepoRole": null,
@@ -1752,7 +1802,13 @@
     "citationSource": "OpenAlex",
     "citationStatus": "unavailable",
     "citationCheckedAt": "2026-11-15",
-    "citationURL": null
+    "citationURL": null,
+    "updated": "2026-12-10",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/html/2611.01283v2",
+      "note": "v2 §4.1。NAVSIM navtrain用于训练，navtest和navhard用于v1.1/v2指标评估；LEAD专家仿真路线用于训练闭环配置，Bench2Drive官方路线用于闭环测试。"
+    }
   },
   {
     "id": "2610-36079",
@@ -7511,17 +7567,18 @@
     "published": "2026-10",
     "venue": "2026",
     "tags": [
-      "Instruction following",
-      "Benchmark",
-      "Counterfactual evaluation",
-      "Closed-loop evaluation"
+      "Driving VLA Instruction Following",
+      "Paired Counterfactual Evaluation",
+      "Closed-Loop Benchmark"
     ],
     "datasets": [
       "CARLA-Language2Drive",
       "RealSim",
+      "PhysicalAI-NuRec",
+      "AlpaSim",
       "nuScenes",
       "NAVSIM",
-      "WOD-E2E"
+      "Waymo Open Dataset E2E"
     ],
     "paper": "https://arxiv.org/abs/2610.16634",
     "code": "https://github.com/ZihanYou/Language2Drive",
@@ -7539,7 +7596,38 @@
     "citationSource": "OpenAlex",
     "citationStatus": "unavailable",
     "citationCheckedAt": "2026-10-30",
-    "citationURL": null
+    "citationURL": null,
+    "authors": [
+      "Zihan You",
+      "Zehua Fan",
+      "Wenqi Lyu",
+      "Aoqi Wang",
+      "Ni Wang",
+      "Yifei Yang",
+      "Linge Zhao",
+      "Huan Li",
+      "Sining Ang",
+      "Yuguang Yang",
+      "Jueyu Chen",
+      "Xiangyu Li",
+      "Qianshan Wei",
+      "Jieyuan Pei",
+      "Yuxin Wang",
+      "Zhiwen Chen",
+      "Jiaqi Li",
+      "Wenxuan Song",
+      "Yanyuan Qiao",
+      "Benjin Zhu",
+      "Haoang Li",
+      "Yan Wang"
+    ],
+    "submitted": "2026-10-12",
+    "updated": "2026-12-10",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/html/2610.16634v2",
+      "note": "v2 §2.6和附录。CARLA扩展和RealSim的PhysicalAI-NuRec重建场景分别构成两个闭环评测，后者在AlpaSim运行。nuScenes、NAVSIM、WOD-E2E用于配对开环评估。"
+    }
   },
   {
     "id": "2609-38641",
@@ -11278,6 +11366,106 @@
     "githubRepoRole": "implementation",
     "githubStarsCheckedAt": "2026-10-09",
     "codeCheckedAt": "2026-10-09"
+  },
+  {
+    "id": "2612-17071",
+    "name": "DriveVerse",
+    "title": "DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation",
+    "authors": [
+      "Tianyi Yang",
+      "Chenjin Wang",
+      "Zexuan Wen",
+      "Tiangang Luo",
+      "Tianle Chen",
+      "Zihan Zhou",
+      "Jun Gao",
+      "Wenzheng Chen"
+    ],
+    "track": "world-model",
+    "year": 2026,
+    "published": "2026-12",
+    "submitted": "2026-12-10",
+    "venue": "arXiv 2026",
+    "tags": [
+      "Agentic Driving Simulation",
+      "Closed-Loop Policy Evaluation",
+      "Safety-Critical Scenario Generation"
+    ],
+    "datasets": [
+      "DriveVerse Benchmark",
+      "Waymo Open Dataset",
+      "Bench2Drive",
+      "CARLA"
+    ],
+    "paper": "https://arxiv.org/abs/2612.17071",
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "Official implementation not verified in this metadata pass; this is not evidence of absent code.",
+    "stars": null,
+    "summary": "用视觉语言子智能体、交通执行器和多视角视频生成器构造能与驾驶策略闭环交互的场景，并用参考策略的可解性检查筛选安全评测样本。 已核对原文相关章节。",
+    "codeCheckedAt": "2026-12-12",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-12",
+    "citationURL": null,
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/html/2612.17071v1",
+      "note": "§4–5及附录B。用Waymo场景初始化DriveVerse基准，开展闭环策略测试；Bench2Drive检验参考策略，CARLA用来单独评估模拟交通参与者控制。nuPlan和NeuroNCAP仅为指标设计参考。"
+    }
+  },
+  {
+    "id": "2612-17126",
+    "name": "JoLI",
+    "title": "Boosting Driving World Models with LiDAR Supervision",
+    "authors": [
+      "Stéphane Eilles-Chan Way",
+      "Nicolas Sereyjol-Garros",
+      "Renaud Marlet",
+      "Nermin Samet",
+      "Victor Besnier"
+    ],
+    "track": "world-model",
+    "year": 2026,
+    "published": "2026-12",
+    "submitted": "2026-12-10",
+    "venue": "arXiv 2026",
+    "tags": [
+      "Driving World Models",
+      "Camera–LiDAR Joint Generation",
+      "Trajectory Conditioning"
+    ],
+    "datasets": [
+      "nuScenes",
+      "PhysicalAI-AV",
+      "Waymo Open Dataset",
+      "OpenDV",
+      "NCore"
+    ],
+    "paper": "https://arxiv.org/abs/2612.17126",
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "Official implementation not verified in this metadata pass; this is not evidence of absent code.",
+    "stars": null,
+    "summary": "用射线对齐的跨模态注意力联合生成RGB视频与LiDAR距离图，再用自车轨迹约束未来观测。对照实验比较了LiDAR监督对画面质量、轨迹遵循及跨域泛化的影响。 已核对原文相关章节。",
+    "codeCheckedAt": "2026-12-12",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-12",
+    "citationURL": null,
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/html/2612.17126v1",
+      "note": "§4.1、§4.3及附录F.3。nuScenes用于训练、主评测、消融与多视角测试；PhysicalAI-AV用于另一个训练配置；Waymo、OpenDV和nuScenes用于零样本评估，NCore用于定性展示。"
+    }
   },
   {
     "id": "2612-08146",
@@ -17687,6 +17875,58 @@
     "codeCheckedAt": "2026-10-09"
   },
   {
+    "id": "2612-16385",
+    "name": "DriveSurgeon",
+    "title": "DriveSurgeon: LLM Agents Repair Autonomous Driving Policies by Weight Space Editing",
+    "authors": [
+      "Zirui Li",
+      "Zhiqi Mao",
+      "Dongming Wu",
+      "Qihang Huang",
+      "Zhan Chen",
+      "Zhidong Wang",
+      "Zitong Shan",
+      "Ziwei Liu",
+      "Chen Lv"
+    ],
+    "track": "rsi",
+    "year": 2026,
+    "published": "2026-12",
+    "submitted": "2026-12-10",
+    "venue": "arXiv 2026",
+    "tags": [
+      "Driving Policy Repair",
+      "Weight-Space Editing",
+      "Closed-Loop Retention Testing"
+    ],
+    "datasets": [
+      "Bench2Drive leaderboard routes",
+      "CARLA custom cut-in routes",
+      "MetaDrive expert demonstrations",
+      "MetaDrive held-out episodes"
+    ],
+    "paper": "https://arxiv.org/abs/2612.16385",
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "Official implementation not verified in this metadata pass; this is not evidence of absent code.",
+    "stars": null,
+    "summary": "让语言模型直接编辑冻结驾驶策略中的少量权重，以闭环试验判断能否修正特定失效并保留常规驾驶能力；证据来自两个模拟环境。 已核对原文相关章节。",
+    "codeCheckedAt": "2026-12-12",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-12",
+    "citationURL": null,
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/html/2612.16385v1",
+      "note": "§IV–V。CARLA定制路线用于失败修复，Bench2Drive路线检验原有驾驶能力；MetaDrive示范用于行为克隆及干净域参考，保留未见的有漂移和无漂移场景作评测。"
+    }
+  },
+  {
     "id": "2612-02720",
     "name": "CritiqueWheel",
     "title": "Learning from Failures via Privileged Self-Distillation in VLAs for Autonomous Driving",
@@ -19353,6 +19593,149 @@
     "githubRepoRole": null,
     "githubStarsCheckedAt": null,
     "codeCheckedAt": "2026-10-09"
+  },
+  {
+    "id": "2612-15629",
+    "name": "OOD-Aware Joint Prediction and Planning",
+    "title": "OOD-Aware Joint Prediction and Planning for Autonomous Driving with Contrastive Learning and Reconstruction-Based Filtering",
+    "authors": [
+      "Yiran Zhang",
+      "Hui Shi",
+      "Shanhe Lou",
+      "Chen Lv"
+    ],
+    "track": "perception-other",
+    "year": 2026,
+    "published": "2026-12",
+    "submitted": "2026-12-09",
+    "venue": "arXiv 2026",
+    "tags": [
+      "Joint Motion Prediction and Planning",
+      "Out-of-Distribution Detection",
+      "Counterfactual Contrastive Learning"
+    ],
+    "datasets": [
+      "Argoverse 2 Motion Forecasting",
+      "NGSIM",
+      "highD",
+      "rounD",
+      "nuScenes",
+      "Generated counterfactual trajectory pairs"
+    ],
+    "paper": "https://arxiv.org/abs/2612.15629",
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "Official implementation not verified in this metadata pass; this is not evidence of absent code.",
+    "stars": null,
+    "summary": "联合生成自车规划和周车响应，用反事实对比学习和重建误差过滤分布外候选；无可靠候选时切换到保守方案，跨多套道路数据检查其代价。 已核对原文相关章节。",
+    "codeCheckedAt": "2026-12-12",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-12",
+    "citationURL": null,
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/html/2612.15629v1",
+      "note": "实验设置和表I–II。仅用Argoverse 2训练，并以合成反事实轨迹做对比监督；在Argoverse 2测试和其余四套真实场景派生的交互闭环设置中评测。"
+    }
+  },
+  {
+    "id": "2612-16394",
+    "name": "PaDO",
+    "title": "PaDO: Bridging Sparse Detection and Dense Occupancy for 3D Panoptic Driving Scene Understanding",
+    "authors": [
+      "Hanyoung An",
+      "Sungwoo Park",
+      "Suhyeon Lee",
+      "Hongje Seong"
+    ],
+    "track": "perception-other",
+    "year": 2026,
+    "published": "2026-12",
+    "submitted": "2026-12-10",
+    "venue": "arXiv 2026",
+    "tags": [
+      "Camera-Based 3D Panoptic Occupancy",
+      "3D Object Detection",
+      "Detection–Occupancy Alignment"
+    ],
+    "datasets": [
+      "Occ3D-nuScenes",
+      "SurroundOcc",
+      "nuScenes",
+      "PanoBench-CarlaOcc"
+    ],
+    "paper": "https://arxiv.org/abs/2612.16394",
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "Official implementation not verified in this metadata pass; this is not evidence of absent code.",
+    "stars": null,
+    "summary": "在查询层连接稀疏三维检测与稠密占据，通过共享交互标记和实例对齐约束，改善相机全景占据中的前景一致性。 已核对原文相关章节。",
+    "codeCheckedAt": "2026-12-12",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-12",
+    "citationURL": null,
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/html/2612.16394v1",
+      "note": "实验设置与附录。Occ3D-nuScenes用于主训练和全景、语义占据对比，SurroundOcc用于语义占据，nuScenes验证集用于3D检测，PanoBench-CarlaOcc用于零样本迁移和模拟域训练、评测。"
+    }
+  },
+  {
+    "id": "2612-16599",
+    "name": "SL-MAP",
+    "title": "SL-MAP: Leveraging Subjective Logic for Hierarchical HD Map Assessment in Autonomous Driving",
+    "authors": [
+      "Stefan Orf",
+      "Oliver Conder",
+      "Sven Ochs",
+      "Marc René Zofka",
+      "J. Marius Zöllner"
+    ],
+    "track": "perception-other",
+    "year": 2026,
+    "published": "2026-12",
+    "submitted": "2026-12-10",
+    "venue": "arXiv 2026",
+    "tags": [
+      "HD Map Quality",
+      "Lanelet Fault Detection",
+      "Subjective Logic"
+    ],
+    "datasets": [
+      "Lanelet2 for nuScenes",
+      "Local lanelet and occupancy-grid data",
+      "Synthetic lanelet faults"
+    ],
+    "paper": "https://arxiv.org/abs/2612.16599",
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "Official implementation not verified in this metadata pass; this is not evidence of absent code.",
+    "stars": null,
+    "summary": "分别识别车道单元的拓扑、几何及上下文错误，再以主观逻辑汇总各类证据及不确定性，给地图元素做分层功能评估。 已核对原文相关章节。",
+    "codeCheckedAt": "2026-12-12",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-12",
+    "citationURL": null,
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/html/2612.16599v1",
+      "note": "§V-A–D。公开Lanelet2 for nuScenes与作者本地地图、占据栅格用于地图异常训练及评估，另用人工构造的车道边界检验真实样本未出现的交叉错误。"
+    }
   },
   {
     "id": "2612-14212",
@@ -22564,11 +22947,13 @@
     "submitted": "2026-12-03",
     "venue": "arXiv 2026",
     "tags": [
-      "perception-other",
-      "Autonomous Driving"
+      "3D Occlusion Reasoning",
+      "Blind-Spot Hazard Assessment",
+      "Uncertainty Calibration"
     ],
     "datasets": [
       "SemanticKITTI",
+      "OccReason-KITTI-Diag",
       "OccReason-KITTI-Clean"
     ],
     "paper": "https://arxiv.org/abs/2612.05038",
@@ -22576,7 +22961,7 @@
     "codeStatus": "not-found",
     "codeNote": "Official implementation not verified in this metadata pass; absence of code is not established.",
     "stars": null,
-    "summary": "区分几何遮挡、盲区占据风险和预测不确定性；构建诊断问答集并结合三维补全与双头推理，检验驾驶场景盲区判断。",
+    "summary": "用SemanticKITTI构建避开题目捷径的遮挡推理问答，并做三维补全和风险、不确定性分离。使用官方验证及序列隔离盲测，比较三维信息和RGB在未见路线的迁移表现。",
     "codeCheckedAt": "2026-12-05",
     "githubRepo": null,
     "githubRepoRole": null,
@@ -22585,7 +22970,13 @@
     "citationSource": "OpenAlex",
     "citationStatus": "unavailable",
     "citationCheckedAt": "2026-12-05",
-    "citationURL": null
+    "citationURL": null,
+    "updated": "2026-12-10",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/html/2612.05038v2",
+      "note": "v2 §3和§5。SemanticKITTI场景补全提供标注基础，Diag用于诊断题目捷径，Clean用于模型训练、Val 08和独立的Seq 09+10盲测。"
+    }
   },
   {
     "id": "2612-04347",

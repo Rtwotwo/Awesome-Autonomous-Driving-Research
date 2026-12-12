@@ -2,7 +2,7 @@
 
 <p align="center"><strong>A research map for autonomous driving.</strong><br><sub>Explore papers, implementations, datasets, and evaluation benchmarks.</sub></p>
 
-<p align="center"><strong>733</strong> papers &nbsp;·&nbsp; <strong>46</strong> datasets &nbsp;·&nbsp; <strong>8</strong> benchmarks<br><sub>Updated 2026-12-11 · Verified paper &amp; author links</sub></p>
+<p align="center"><strong>740</strong> papers &nbsp;·&nbsp; <strong>46</strong> datasets &nbsp;·&nbsp; <strong>8</strong> benchmarks<br><sub>Updated 2026-12-12 · Verified paper &amp; author links</sub></p>
 
 <p align="center"><a href="#industry-research-news">News</a> &nbsp;/&nbsp; <a href="#papers">Papers</a> &nbsp;/&nbsp; <a href="#public-datasets">Datasets</a> &nbsp;/&nbsp; <a href="#public-evaluation-benchmarks">Benchmarks</a> &nbsp;/&nbsp; <a href="#leaderboard">Leaderboard</a> &nbsp;/&nbsp; <a href="CONTRIBUTING.md">Contribute</a></p>
 
@@ -59,7 +59,7 @@
 
 | [**E2E**](#end-to-end-autonomous-driving) | [**VLA**](#vision-language-action-models) | [**World Models**](#driving-world-models) | [**RSI**](#recursive-self-improvement-for-autonomous-driving) | [**Perception**](#perception--other-driving-research) |
 |:---:|:---:|:---:|:---:|:---:|
-| 142 papers | 166 papers | 171 papers | 46 papers | 208 papers |
+| 143 papers | 166 papers | 173 papers | 47 papers | 211 papers |
 
 <details>
 <summary><strong>Resource Guide</strong> · Datasets, evaluation protocols, and tools</summary>
@@ -84,13 +84,14 @@ E2E: end-to-end driving. VLA: vision-language-action models. RSI: explicit itera
 
 ### End-to-End Autonomous Driving
 
-_142 papers; 62 with a verified public code link._
+_143 papers; 62 with a verified public code link._
 
 <details open>
-<summary><strong>2026</strong> · 87 papers</summary>
+<summary><strong>2026</strong> · 88 papers</summary>
 
 | **Method / Paper** | **Venue** | **Focus** | **Datasets** | **Links** |
 |---|---|---|---|:---:|
+| **ODSE**<br><sub>Enhancing Reinforcement Learning for Autonomous Driving with Outcome-Related Reward Shaping</sub> | arXiv 2026 | <sub>End-to-End Driving Reinforcement Learning · Outcome-Derived Rewards · Potential-Based Reward Shaping</sub> | VLM-RL benchmark, CARLA 0.9.13 routes, PPO and SAC reference rollouts | <a href="https://arxiv.org/abs/2612.16215" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
 | **BATPriors**<br><sub>BATPriors: Learning Behavior-Aware Trajectory Priors for End-to-End Autonomous Driving</sub> | arXiv 2026 | <sub>End-to-End Planning · Behavior-Conditioned Trajectory Priors · BEV Refinement</sub> | NAVSIM v1, NAVSIM v2 | <a href="https://arxiv.org/abs/2612.13257" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
 | **Self-Regulated Online Adaptation for End-to-End Driving** | arXiv 2026 | <sub>Autonomous Driving</sub> |  | <a href="https://arxiv.org/abs/2612.09568" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
 | **Learn to Drive, Then Drive to Learn**<br><sub>Learn to Drive, Then Drive to Learn: Re-Querying World-Model Experts for One Closed-Loop Policy</sub> | arXiv 2026 | <sub>Autonomous Driving</sub> |  | <a href="https://arxiv.org/abs/2612.11204" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
@@ -133,7 +134,7 @@ _142 papers; 62 with a verified public code link._
 | **BEVCast**<br><sub>BEVCast: Path-Adaptive BEV for Efficient End-to-End Autonomous Driving</sub> | arXiv 2026 | <sub>Adaptive BEV Resolution · Efficient Planning · Path-Guided Refinement</sub> | nuScenes, NAVSIM | <a href="https://arxiv.org/abs/2611.08631" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
 | **RFWorld**<br><sub>Trajectory Evaluation via Rollout-Free World Model for End-to-end Autonomous Driving</sub> | arXiv 2026 | <sub>Trajectory Scoring · Shared Scene Memory · Rollout-Free Evaluation</sub> | NAVSIM, Bench2Drive | <a href="https://arxiv.org/abs/2611.05072" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
 | **ManeuverFlow**<br><sub>ManeuverFlow: Maneuver Hypothesis Generation with Future Evidence for Trajectory Evaluation and Refinement in End-to-End Autonomous Driving</sub> | arXiv 2026 | <sub>ManeuverFlow · End-to-End Planning</sub> | NAVSIM v1, NAVSIM v2, WorldEngine | <a href="https://arxiv.org/abs/2610.13409" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a>&nbsp;<a href="https://github.com/wyh-autonomy/maneuverflow" title="GitHub — partial code release"><img src="assets/icons/github-partial.svg" alt="GitHub — partial code release" width="28" height="24"></a> |
-| **DriftingPlanner**<br><sub>DriftingPlanner: Drifting Generative Models for One-Step Trajectory Planning in End-to-End Autonomous Driving</sub> | arXiv 2026 | <sub>Drifting Models · One-Step Planning · Antithetic Sampling</sub> | NAVSIM | <a href="https://arxiv.org/abs/2611.01283" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
+| **DriftingPlanner**<br><sub>DriftingPlanner: Drifting Generative Models for One-Step Trajectory Planning in End-to-End Autonomous Driving</sub> | arXiv 2026 | <sub>End-to-End Planning · One-Step Trajectory Generation · Scene-Isolated Drifting</sub> | NAVSIM v1.1, NAVSIM v2, NAVHARD, LEAD dataset, Bench2Drive | <a href="https://arxiv.org/abs/2611.01283" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
 | **CLAP-AD**<br><sub>Closed-Loop Aware Planning via Imitation-Free Speed Scoring for End-to-End Autonomous Driving</sub> | WACV 2027 | <sub>End-to-End Driving · Speed Control · Trajectory Scoring · Safety Constraints</sub> | Bench2Drive-Speed, Bench2Drive, NAVSIM v2 | <a href="https://arxiv.org/abs/2610.36079" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a>&nbsp;<a href="https://github.com/clap-ad/clap-ad" title="GitHub — code pending"><img src="assets/icons/github-pending.svg" alt="GitHub — code pending" width="28" height="24"></a>&nbsp;<a href="https://clap-ad.github.io/" title="Official project page"><img src="assets/icons/project.svg" alt="Official project page" width="28" height="24"></a> |
 | **Model-Aware Safety-Critical Scenes**<br><sub>Model-Aware Generation of Safety-Critical Scenes for Robust End-to-End Driving via Distilled Planner Surrogates</sub> | 2026 | <sub>Adversarial Scene Generation · Planner Distillation · Data Augmentation · Policy Improvement</sub> | nuScenes, NeuroNCAP, Challenger | <a href="https://arxiv.org/abs/2610.35448" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
 | **Expand-and-Prune**<br><sub>Expand-and-Prune: Test-Time Candidate-Space Adaptation for End-to-End Autonomous Driving</sub> | WACV 2027 | <sub>Test-Time Adaptation · Candidate Expansion · Uncertainty-Aware Pruning</sub> | LangAuto, Bench2Drive, Fail2Drive, NAVSIM v2 | <a href="https://arxiv.org/abs/2610.23262" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a>&nbsp;<a href="https://github.com/iis-esslingen/Expand-and-Prune" title="GitHub — code pending"><img src="assets/icons/github-pending.svg" alt="GitHub — code pending" width="28" height="24"></a> |
@@ -318,7 +319,7 @@ _166 papers; 65 with a verified public code link._
 | **SafeDriveVLA**<br><sub>SafeDriveVLA: Navigation-Conditioned World Model Dreaming for Conflict-Aware End-to-End Autonomous Driving</sub> | CoRL 2026 | <sub>Instruction following · Safety · World model · Conflict awareness</sub> | Bench2Drive, NAVSIM, CARLA-F, B2D-C, NavSim-C, B2D-Adv | <a href="https://arxiv.org/abs/2610.20609" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a>&nbsp;<a href="https://github.com/ASGuard-UCI/safedrive-vla" title="GitHub — code released"><img src="assets/icons/github.svg" alt="GitHub — code released" width="28" height="24"></a>&nbsp;<a href="https://safedrive-vla.github.io/SafeDriveVLA/" title="Official project page"><img src="assets/icons/project.svg" alt="Official project page" width="28" height="24"></a> |
 | **DriveWLA**<br><sub>DriveWLA: Unifying Future Dynamics and Scene Semantics through World-Language-Action Modeling for Autonomous Driving</sub> | 2026 | <sub>World-Language-Action · Mixture of Transformers · Flow-GRPO</sub> | NAVSIM, nuScenes, HUGSIM, Bench2Drive | <a href="https://arxiv.org/abs/2610.17903" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
 | **AUGUstus**<br><sub>AUGUstus: Autonomous Driving VLA Model with Unified Generation and Understanding</sub> | 2026 | <sub>Unified Generation and Understanding · Chain of Thought · GRPO</sub> | NAVSIM, nuScenes | <a href="https://arxiv.org/abs/2610.16985" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a>&nbsp;<a href="https://github.com/haha-yuki-haha/AUGUstus" title="GitHub — code released"><img src="assets/icons/github.svg" alt="GitHub — code released" width="28" height="24"></a>&nbsp;<a href="https://augustus-ad.github.io/" title="Official project page"><img src="assets/icons/project.svg" alt="Official project page" width="28" height="24"></a> |
-| **Language2Drive**<br><sub>Language2Drive: Do Vision-Language-Action Models Really Follow the Instructions in Autonomous Driving?</sub> | 2026 | <sub>Instruction following · Benchmark · Counterfactual evaluation · Closed-loop evaluation</sub> | CARLA-Language2Drive, RealSim, nuScenes, NAVSIM, WOD-E2E | <a href="https://arxiv.org/abs/2610.16634" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a>&nbsp;<a href="https://github.com/ZihanYou/Language2Drive" title="GitHub — code released"><img src="assets/icons/github.svg" alt="GitHub — code released" width="28" height="24"></a>&nbsp;<a href="https://zihanyou.github.io/Language2Drive/" title="Official project page"><img src="assets/icons/project.svg" alt="Official project page" width="28" height="24"></a> |
+| **Language2Drive**<br><sub>Language2Drive: Do Vision-Language-Action Models Really Follow the Instructions in Autonomous Driving?</sub> | 2026 | <sub>Driving VLA Instruction Following · Paired Counterfactual Evaluation · Closed-Loop Benchmark</sub> | CARLA-Language2Drive, RealSim, PhysicalAI-NuRec, AlpaSim, nuScenes, NAVSIM, Waymo Open Dataset E2E | <a href="https://arxiv.org/abs/2610.16634" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a>&nbsp;<a href="https://github.com/ZihanYou/Language2Drive" title="GitHub — code released"><img src="assets/icons/github.svg" alt="GitHub — code released" width="28" height="24"></a>&nbsp;<a href="https://zihanyou.github.io/Language2Drive/" title="Official project page"><img src="assets/icons/project.svg" alt="Official project page" width="28" height="24"></a> |
 | **AD-Memo**<br><sub>Vision-Language-Action Autonomous Driving Agent with Language-based Memory</sub> | 2026 | <sub>Language memory · Reinforcement learning · Temporal reasoning · VQA</sub> | NVIDIA PhysicalAI-Autonomous-Vehicles, All-way stop memory dataset, General driving memory dataset, LingoQA, WaymoQA | <a href="https://arxiv.org/abs/2609.38641" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a>&nbsp;<a href="https://kaiyan289.github.io/projects/ad-memo/" title="Official project page"><img src="assets/icons/project.svg" alt="Official project page" width="28" height="24"></a> |
 | **FocusDrive**<br><sub>FocusDrive: Reasoning with Visual Focus for Autonomous Driving</sub> | 2026 | <sub>Visual Focus · Grounded Reasoning · Trajectory Planning</sub> | W3DA, NAVSIM | <a href="https://arxiv.org/abs/2609.33190" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
 | **iDriveVLA**<br><sub>Evaluation Is All You Need for Multi-Modal Autonomous Driving</sub> | 2026 | <sub>Multi-Modal Planning · Trajectory Scoring · VLM Guidance</sub> | NAVSIM v1 | <a href="https://arxiv.org/abs/2609.30818" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
@@ -448,13 +449,15 @@ _166 papers; 65 with a verified public code link._
 
 ### Driving World Models
 
-_171 papers; 70 with a verified public code link._
+_173 papers; 70 with a verified public code link._
 
 <details open>
-<summary><strong>2026</strong> · 127 papers</summary>
+<summary><strong>2026</strong> · 129 papers</summary>
 
 | **Method / Paper** | **Venue** | **Focus** | **Datasets** | **Links** |
 |---|---|---|---|:---:|
+| **DriveVerse**<br><sub>DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation</sub> | arXiv 2026 | <sub>Agentic Driving Simulation · Closed-Loop Policy Evaluation · Safety-Critical Scenario Generation</sub> | DriveVerse Benchmark, Waymo Open Dataset, Bench2Drive, CARLA | <a href="https://arxiv.org/abs/2612.17071" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
+| **JoLI**<br><sub>Boosting Driving World Models with LiDAR Supervision</sub> | arXiv 2026 | <sub>Driving World Models · Camera–LiDAR Joint Generation · Trajectory Conditioning</sub> | nuScenes, PhysicalAI-AV, Waymo Open Dataset, OpenDV, NCore | <a href="https://arxiv.org/abs/2612.17126" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
 | **OccCopy**<br><sub>OccCopy: History-Anchored Token Copying for Occupancy World Models</sub> | arXiv 2026 | <sub>Occupancy Forecasting · History Token Copying · Collision Evaluation</sub> | Occ3D-nuScenes | <a href="https://arxiv.org/abs/2612.08146" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
 | **TopoKin**<br><sub>TopoKin: Multi-agent traffic simulation via topology-guided attention and kinematics-constrained tokenization</sub> | arXiv 2026 | <sub>Multi-Agent Traffic Simulation · Topology-Guided Attention · Kinematic Tokenization</sub> | Waymo Open Motion Dataset, Waymo Open Sim Agents Challenge, highD, SinD, INTERACTION, CitySim | <a href="https://arxiv.org/abs/2612.09675" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
 | **SpecRender**<br><sub>Scalable Rollout Generation for Generative Driving Simulators</sub> | arXiv 2026 | <sub>Generative Driving Simulation · Speculative Rendering · Closed-Loop Policy Post-Training</sub> | NAVSIM v1, World Engine navtest-failure split, World Engine simulation rollouts | <a href="https://arxiv.org/abs/2612.13933" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
@@ -647,13 +650,14 @@ _171 papers; 70 with a verified public code link._
 
 ### Recursive Self-Improvement for Autonomous Driving
 
-_46 papers; 17 with a verified public code link._
+_47 papers; 17 with a verified public code link._
 
 <details open>
-<summary><strong>2026</strong> · 34 papers</summary>
+<summary><strong>2026</strong> · 35 papers</summary>
 
 | **Method / Paper** | **Venue** | **Focus** | **Datasets** | **Links** |
 |---|---|---|---|:---:|
+| **DriveSurgeon**<br><sub>DriveSurgeon: LLM Agents Repair Autonomous Driving Policies by Weight Space Editing</sub> | arXiv 2026 | <sub>Driving Policy Repair · Weight-Space Editing · Closed-Loop Retention Testing</sub> | Bench2Drive leaderboard routes, CARLA custom cut-in routes, MetaDrive expert demonstrations, MetaDrive held-out episodes | <a href="https://arxiv.org/abs/2612.16385" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
 | **CritiqueWheel**<br><sub>Learning from Failures via Privileged Self-Distillation in VLAs for Autonomous Driving</sub> | arXiv 2026 | <sub>Failure Mining · Privileged Self-Distillation · Driving VLA</sub> | WOD-E2E, NAVSIM | <a href="https://arxiv.org/abs/2612.02720" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
 | **Adversa-Plan**<br><sub>Abductive Real-Crash Elicitation for Egocentric Safe Planning</sub> | arXiv 2026 | <sub>Crash Memory · Counterfactual Planning · Self-Improvement</sub> |  | <a href="https://arxiv.org/abs/2612.03231" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
 | **DriveEL**<br><sub>DriveEL: Learning to Drive from Experience</sub> | arXiv 2026 | <sub>Experience Learning · Policy Distillation</sub> | Senna-2, NAVSIM v2, HUGSIM | <a href="https://arxiv.org/abs/2612.01252" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
@@ -721,13 +725,16 @@ _46 papers; 17 with a verified public code link._
 
 ### Perception & Other Driving Research
 
-_208 papers; 17 with a verified public code link._
+_211 papers; 17 with a verified public code link._
 
 <details open>
-<summary><strong>2026</strong> · 178 papers</summary>
+<summary><strong>2026</strong> · 181 papers</summary>
 
 | **Method / Paper** | **Venue** | **Focus** | **Datasets** | **Links** |
 |---|---|---|---|:---:|
+| **OOD-Aware Joint Prediction and Planning**<br><sub>OOD-Aware Joint Prediction and Planning for Autonomous Driving with Contrastive Learning and Reconstruction-Based Filtering</sub> | arXiv 2026 | <sub>Joint Motion Prediction and Planning · Out-of-Distribution Detection · Counterfactual Contrastive Learning</sub> | Argoverse 2 Motion Forecasting, NGSIM, highD, rounD, nuScenes, Generated counterfactual trajectory pairs | <a href="https://arxiv.org/abs/2612.15629" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
+| **PaDO**<br><sub>PaDO: Bridging Sparse Detection and Dense Occupancy for 3D Panoptic Driving Scene Understanding</sub> | arXiv 2026 | <sub>Camera-Based 3D Panoptic Occupancy · 3D Object Detection · Detection–Occupancy Alignment</sub> | Occ3D-nuScenes, SurroundOcc, nuScenes, PanoBench-CarlaOcc | <a href="https://arxiv.org/abs/2612.16394" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
+| **SL-MAP**<br><sub>SL-MAP: Leveraging Subjective Logic for Hierarchical HD Map Assessment in Autonomous Driving</sub> | arXiv 2026 | <sub>HD Map Quality · Lanelet Fault Detection · Subjective Logic</sub> | Lanelet2 for nuScenes, Local lanelet and occupancy-grid data, Synthetic lanelet faults | <a href="https://arxiv.org/abs/2612.16599" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
 | **Physical AI Driving Coach**<br><sub>Autonomous Driving as Physical AI Coach for High-Performance Driving</sub> | arXiv 2026 | <sub>Autonomous Driving as Coaching · Embodied Skill Transfer · Limit Handling</sub> | Fuji Speedway closed-course driving trial records | <a href="https://arxiv.org/abs/2612.14212" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
 | **R2V-LiDARGen**<br><sub>R2V-LiDARGen: Cross-Embodiment LiDAR Generation from Roadside Infrastructure to Vehicles</sub> | arXiv 2026 | <sub>Roadside-to-Vehicle LiDAR Synthesis · Cross-Embodiment Generation · Range-View Completion</sub> | R2V-Dataset | <a href="https://arxiv.org/abs/2612.14275" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
 | **CA-DBRMs**<br><sub>Collision Avoidance Driving Behavior Reference Models (CA-DBRMs): An emerging safety tool for ADS researchers, developers and regulators</sub> | arXiv 2026 | <sub>ADS Safety Evaluation · Human Driver Reference Models · Collision Avoidance Benchmarks</sub> | ATS 2026 CA-DBRM breakout session materials | <a href="https://arxiv.org/abs/2612.14304" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
@@ -808,7 +815,7 @@ _208 papers; 17 with a verified public code link._
 | **UC-SLAM**<br><sub>UC-SLAM: A Multimodal SLAM Framework Integrating 4-D Millimeter-Wave Radar and LiDAR for Adverse Weather and Complex Road Conditions</sub> | arXiv 2026 | <sub>perception-other · Autonomous Driving</sub> | DIDLM, NTU4DRadLM | <a href="https://arxiv.org/abs/2612.05393" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
 | **AARI**<br><sub>What Does My Plan Change? Learning Plan-Conditioned Agent Responses from Matched Interventions</sub> | arXiv 2026 | <sub>perception-other · Autonomous Driving</sub> | CARLA | <a href="https://arxiv.org/abs/2612.05887" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
 | **R3-Seg**<br><sub>R$^3$-Seg: Relate, Refine, and Retrospect for Open-Vocabulary Road-Scene Segmentation</sub> | arXiv 2026 | <sub>perception-other · Autonomous Driving</sub> | Cityscapes, ACDC, BDD100K, Mapillary Vistas | <a href="https://arxiv.org/abs/2612.05079" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
-| **Dual-Head QG-3DGC**<br><sub>Disentangling 3D Gestalt Completion and Dual-Uncertainty Blind-Spot Reasoning in Autonomous Driving</sub> | arXiv 2026 | <sub>perception-other · Autonomous Driving</sub> | SemanticKITTI, OccReason-KITTI-Clean | <a href="https://arxiv.org/abs/2612.05038" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
+| **Dual-Head QG-3DGC**<br><sub>Disentangling 3D Gestalt Completion and Dual-Uncertainty Blind-Spot Reasoning in Autonomous Driving</sub> | arXiv 2026 | <sub>3D Occlusion Reasoning · Blind-Spot Hazard Assessment · Uncertainty Calibration</sub> | SemanticKITTI, OccReason-KITTI-Diag, OccReason-KITTI-Clean | <a href="https://arxiv.org/abs/2612.05038" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
 | **TTT-Drive**<br><sub>TTT-Drive: Test-Time Scene Memory for Feed-Forward Dynamic Urban Reconstruction</sub> | arXiv 2026 | <sub>perception-other · Autonomous Driving</sub> | nuScenes, Waymo, Argoverse 2 | <a href="https://arxiv.org/abs/2612.04347" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
 | **Occam's Radar**<br><sub>Occam's Radar: Relaxed Spectral Point Clouds for Unified Radar Perception</sub> | arXiv 2026 | <sub>perception-other · Autonomous Driving</sub> | K-Radar, RADIal | <a href="https://arxiv.org/abs/2612.03962" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
 | **StreamDriveBench**<br><sub>StreamDriveBench: One Event, Three Tests, One Blind Spot</sub> | arXiv 2026 | <sub>perception-other · Autonomous Driving</sub> | StreamDriveBench | <a href="https://arxiv.org/abs/2612.03793" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
