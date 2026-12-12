@@ -4,12 +4,12 @@
   "windowStart": "2026-11-21",
   "academicOverlapStart": "2026-12-05",
   "catalogBefore": 733,
-  "catalogAfter": 740,
-  "candidateCount": 16,
-  "added": 7,
+  "catalogAfter": 741,
+  "candidateCount": 17,
+  "added": 8,
   "revised": 3,
-  "newFormalCompanyReports": 0,
-  "companyPapersVerified": 3,
+  "newFormalCompanyReports": 1,
+  "companyPapersVerified": 4,
   "duplicates": [],
   "indexExistingIds": [
     "2610.16634",
@@ -513,6 +513,71 @@
       "company": null,
       "summary": "联合生成自车规划和周车响应，用反事实对比学习和重建误差过滤分布外候选；无可靠候选时切换到保守方案，跨多套道路数据检查其代价。 已核对原文相关章节。",
       "verification": "Verified arXiv identity, submission history, and relevant original methods and experiments."
+    },
+    {
+      "id": "2612-05986",
+      "name": "ABot-World-0.5",
+      "track": "world-model",
+      "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
+      "authors": [
+        "Fan Jiang",
+        "Zhaoxu Sun",
+        "Mengchao Wang",
+        "Ziyu Zhu",
+        "Chiyu Wang",
+        "Yunpeng Zhang",
+        "Xue Zheng",
+        "Wenlin Liu",
+        "Yuhong Zhang",
+        "Yun Wang",
+        "Junfeng Ni",
+        "Mingju Gao",
+        "Hongyu Pan",
+        "Yilun Chen",
+        "Zhongxu Sun",
+        "Yandan Yang",
+        "Mingchao Sun",
+        "Yu Liu",
+        "Yongchang Zhang",
+        "Zhicheng Liu",
+        "Tingbing Xu",
+        "Jiacheng Sui",
+        "Junnan Lai",
+        "Nianfei Fan",
+        "Shufeng Liu",
+        "Yuan Liu",
+        "Fei Lu",
+        "Mu Xu",
+        "Ning Guo"
+      ],
+      "submitted": "2026-12-03",
+      "revised": "2026-12-04",
+      "tags": [
+        "Interactive World Models",
+        "Action-Conditioned Audiovisual Generation",
+        "Physics-Guided Recursive Self-Improvement"
+      ],
+      "datasets": [
+        "ABot-World-0.5 interaction corpus",
+        "RSI diagnostic and validation cases",
+        "FantasyEvo interaction scenarios",
+        "ABot-World held-out physics benchmark",
+        "WBench Navigation"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/html/2612.05986v2",
+        "note": "§3、§4.2–4.4、§5.2 通过高德 Phys AI Data 汇集机器人实录、网络视频、仿真、合成数据及游戏录像，用 PhysTracer 标注事件，训练规模从 15 万到 120 万样本。RSI 用模型生成片段诊断失败，以独立用例验证数据调整。§4.7 FantasyEvo 用独立交互场景优化和验证提示。§5.1–5.3 自建 319 例留出集评估物理及因果一致性，WBench Navigation 的 158 例用于 Halo 横向对比。图 11、12、14 展示人车交互及驾驶，未报告自动驾驶闭环成绩。"
+      },
+      "paper": "https://arxiv.org/abs/2612.05986",
+      "company": "Alibaba (AMAP CV Lab)",
+      "summary": "高德团队用 PhysTracer 标注交互事件，用 EventAlign 对齐动作、画面与声音，并从失败片段中补充训练数据。报告比较 Iris-5B 与 Halo-30B 的物理一致性，展示人车交互和雨雪行车生成，未评测自动驾驶策略。",
+      "verification": "AMAP CV Lab | Alibaba Group technical report. Verified v2 §§3–5 and figures 11, 12 and 14. General world model with vehicle interactions, no autonomous driving policy evaluation. https://arxiv.org/html/2612.05986v2",
+      "type": "technical-report",
+      "backfill": true,
+      "discovered": "2026-12-12",
+      "mediaDate": "2026-11-24",
+      "discoveryNote": "Follow-up to the project preview in media-discovery-audit.json. The official AMAP project now links to the formal arXiv report. Counted separately from the 16 indexed candidates."
     }
   ],
   "revisions": [
@@ -1254,6 +1319,42 @@
         "Chen Lv"
       ],
       "history": "Submission history From: Yiran Zhang [ view email ] [v1] Wed, 9 Dec 2026 18:02:17 UTC (25,069 KB)"
+    },
+    {
+      "id": "2612.05986",
+      "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
+      "authors": [
+        "Fan Jiang",
+        "Zhaoxu Sun",
+        "Mengchao Wang",
+        "Ziyu Zhu",
+        "Chiyu Wang",
+        "Yunpeng Zhang",
+        "Xue Zheng",
+        "Wenlin Liu",
+        "Yuhong Zhang",
+        "Yun Wang",
+        "Junfeng Ni",
+        "Mingju Gao",
+        "Hongyu Pan",
+        "Yilun Chen",
+        "Zhongxu Sun",
+        "Yandan Yang",
+        "Mingchao Sun",
+        "Yu Liu",
+        "Yongchang Zhang",
+        "Zhicheng Liu",
+        "Tingbing Xu",
+        "Jiacheng Sui",
+        "Junnan Lai",
+        "Nianfei Fan",
+        "Shufeng Liu",
+        "Yuan Liu",
+        "Fei Lu",
+        "Mu Xu",
+        "Ning Guo"
+      ],
+      "history": "Submission history From: Fan Jiang [ view email ] [v1] Thu, 3 Dec 2026 16:04:50 UTC (7,254 KB) [v2] Fri, 4 Dec 2026 09:31:06 UTC (7,254 KB)"
     }
   ],
   "recheckedMetadata": {
@@ -1496,13 +1597,15 @@
     "site:arxiv.org/abs/2612 autonomous vehicle arXiv 11 Dec 2026 perception planning world model",
     "autonomous driving technical report December 2026 Waymo NVIDIA Wayve Xiaomi research",
     "technical report autonomous driving December 2026 Xiaomi XPeng NVIDIA Waymo Wayve Huawei",
-    "Dream2Plan 3759971 IEEE abstract"
+    "Dream2Plan 3759971 IEEE abstract",
+    "ABot-World-0.5 / arXiv:2612.05986 (targeted follow-up)"
   ],
   "companyPages": [
     "https://waymo.com/research/",
     "https://waymo.com/safety/research/",
     "https://research.nvidia.com/index.php/research-area/autonomous-vehicles",
-    "https://wayve.ai/labs/"
+    "https://wayve.ai/labs/",
+    "https://amap-cvlab.github.io/ABot-World/"
   ],
   "limitations": [
     "Eight date-specific index pages returned, including recommendation-only pages. Five all-date pages failed with HTTP 500.",

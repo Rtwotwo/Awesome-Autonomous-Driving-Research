@@ -2,7 +2,7 @@
 
 <p align="center"><strong>A research map for autonomous driving.</strong><br><sub>Explore papers, implementations, datasets, and evaluation benchmarks.</sub></p>
 
-<p align="center"><strong>740</strong> papers &nbsp;·&nbsp; <strong>46</strong> datasets &nbsp;·&nbsp; <strong>8</strong> benchmarks<br><sub>Updated 2026-12-12 · Verified paper &amp; author links</sub></p>
+<p align="center"><strong>741</strong> papers &nbsp;·&nbsp; <strong>46</strong> datasets &nbsp;·&nbsp; <strong>8</strong> benchmarks<br><sub>Updated 2026-12-12 · Verified paper &amp; author links</sub></p>
 
 <p align="center"><a href="#industry-research-news">News</a> &nbsp;/&nbsp; <a href="#papers">Papers</a> &nbsp;/&nbsp; <a href="#public-datasets">Datasets</a> &nbsp;/&nbsp; <a href="#public-evaluation-benchmarks">Benchmarks</a> &nbsp;/&nbsp; <a href="#leaderboard">Leaderboard</a> &nbsp;/&nbsp; <a href="CONTRIBUTING.md">Contribute</a></p>
 
@@ -15,7 +15,7 @@
 [Daily paper updates & source audit](News/README.md) · Blogs are excluded.
 
 <details open>
-<summary><strong>Company research</strong> · 26 reports · 1 series paper</summary>
+<summary><strong>Company research</strong> · 27 reports · 1 series paper</summary>
 
 **On our radar** · Xiaomi · XPeng · NIO · Momenta · Horizon Robotics · ByteDance · Alibaba · Li Auto · Zhuoyu Technology (ZYT) · NVIDIA · Tesla · Motional · Baidu · Valeo
 
@@ -23,6 +23,7 @@
 
 | Date | Company | Research highlight | Links |
 |:---|:---|:---|:---:|
+| 2026-12-03 | **Alibaba** | [**ABot-World-0.5**](#driving-world-models)<br><sub>AMAP models physical interactions, including vehicle motion in rain and snow. The team evaluates physical consistency and interactive navigation.</sub> | <a href="https://arxiv.org/abs/2612.05986" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a>&nbsp;<a href="https://github.com/amap-cvlab/ABot-World" title="GitHub — partial code release"><img src="assets/icons/github-partial.svg" alt="GitHub — partial code release" width="28" height="24"></a>&nbsp;<a href="https://amap-cvlab.github.io/ABot-World/" title="Official project page"><img src="assets/icons/project.svg" alt="Official project page" width="28" height="24"></a> |
 | 2026-11-27 | **Valeo** | [**Argus**](#end-to-end-autonomous-driving)<br><sub>Raster-camera self-play transfers to image-based driving through encoder alignment and a retained driving head.</sub> | <a href="https://arxiv.org/abs/2611.37876" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a>&nbsp;<a href="https://github.com/valeoai/Argus" title="GitHub — project repository; no verified implementation"><img src="assets/icons/github.svg" alt="GitHub — project repository; no verified implementation" width="28" height="24"></a>&nbsp;<a href="https://valeoai.github.io/Argus/" title="Official project page"><img src="assets/icons/project.svg" alt="Official project page" width="28" height="24"></a> |
 | 2026-11-26 | **Baidu** | [**Apollo World**](#driving-world-models)<br><sub>Agentic traffic simulation with jointly generated camera/LiDAR observations and Gaussian scene reconstruction.</sub> | <a href="https://arxiv.org/abs/2611.36445" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a>&nbsp;<a href="https://apollogo.com/apolloworld" title="Official project page"><img src="assets/icons/project.svg" alt="Official project page" width="28" height="24"></a> |
 | 2026-11-25 | **Horizon Robotics** | [**EponaX**](#driving-world-models)<br><sub>Surround-view world-action training and onboard trajectory planning tested on public roads.</sub> | <a href="https://arxiv.org/abs/2611.35081" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a>&nbsp;<a href="https://garlicba.github.io/EponaX/" title="Official project page"><img src="assets/icons/project.svg" alt="Official project page" width="28" height="24"></a> |
@@ -59,7 +60,7 @@
 
 | [**E2E**](#end-to-end-autonomous-driving) | [**VLA**](#vision-language-action-models) | [**World Models**](#driving-world-models) | [**RSI**](#recursive-self-improvement-for-autonomous-driving) | [**Perception**](#perception--other-driving-research) |
 |:---:|:---:|:---:|:---:|:---:|
-| 143 papers | 166 papers | 173 papers | 47 papers | 211 papers |
+| 143 papers | 166 papers | 174 papers | 47 papers | 211 papers |
 
 <details>
 <summary><strong>Resource Guide</strong> · Datasets, evaluation protocols, and tools</summary>
@@ -449,15 +450,16 @@ _166 papers; 65 with a verified public code link._
 
 ### Driving World Models
 
-_173 papers; 70 with a verified public code link._
+_174 papers; 71 with a verified public code link._
 
 <details open>
-<summary><strong>2026</strong> · 129 papers</summary>
+<summary><strong>2026</strong> · 130 papers</summary>
 
 | **Method / Paper** | **Venue** | **Focus** | **Datasets** | **Links** |
 |---|---|---|---|:---:|
 | **DriveVerse**<br><sub>DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation</sub> | arXiv 2026 | <sub>Agentic Driving Simulation · Closed-Loop Policy Evaluation · Safety-Critical Scenario Generation</sub> | DriveVerse Benchmark, Waymo Open Dataset, Bench2Drive, CARLA | <a href="https://arxiv.org/abs/2612.17071" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
 | **JoLI**<br><sub>Boosting Driving World Models with LiDAR Supervision</sub> | arXiv 2026 | <sub>Driving World Models · Camera–LiDAR Joint Generation · Trajectory Conditioning</sub> | nuScenes, PhysicalAI-AV, Waymo Open Dataset, OpenDV, NCore | <a href="https://arxiv.org/abs/2612.17126" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
+| **ABot-World-0.5**<br><sub>ABot-World-0.5: Reliable Physical Intelligence via Scaling</sub> | arXiv 2026 | <sub>Interactive World Models · Action-Conditioned Audiovisual Generation · Physics-Guided Recursive Self-Improvement</sub> | ABot-World-0.5 interaction corpus, RSI diagnostic and validation cases, FantasyEvo interaction scenarios, ABot-World held-out physics benchmark, WBench Navigation | <a href="https://arxiv.org/abs/2612.05986" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a>&nbsp;<a href="https://github.com/amap-cvlab/ABot-World" title="GitHub — partial code release"><img src="assets/icons/github-partial.svg" alt="GitHub — partial code release" width="28" height="24"></a>&nbsp;<a href="https://amap-cvlab.github.io/ABot-World/" title="Official project page"><img src="assets/icons/project.svg" alt="Official project page" width="28" height="24"></a> |
 | **OccCopy**<br><sub>OccCopy: History-Anchored Token Copying for Occupancy World Models</sub> | arXiv 2026 | <sub>Occupancy Forecasting · History Token Copying · Collision Evaluation</sub> | Occ3D-nuScenes | <a href="https://arxiv.org/abs/2612.08146" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
 | **TopoKin**<br><sub>TopoKin: Multi-agent traffic simulation via topology-guided attention and kinematics-constrained tokenization</sub> | arXiv 2026 | <sub>Multi-Agent Traffic Simulation · Topology-Guided Attention · Kinematic Tokenization</sub> | Waymo Open Motion Dataset, Waymo Open Sim Agents Challenge, highD, SinD, INTERACTION, CitySim | <a href="https://arxiv.org/abs/2612.09675" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
 | **SpecRender**<br><sub>Scalable Rollout Generation for Generative Driving Simulators</sub> | arXiv 2026 | <sub>Generative Driving Simulation · Speculative Rendering · Closed-Loop Policy Post-Training</sub> | NAVSIM v1, World Engine navtest-failure split, World Engine simulation rollouts | <a href="https://arxiv.org/abs/2612.13933" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |

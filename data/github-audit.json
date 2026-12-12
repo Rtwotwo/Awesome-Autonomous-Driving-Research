@@ -2,7 +2,7 @@
   "checkedAt": "2026-10-09",
   "scope": "Per-paper repository identity and release-availability audit. Repository roots and README release statements were inspected; implementations were not executed. A no-match result is not proof that no public implementation exists. Third-party paper lists and same-name repositories were not treated as author code.",
   "coverage": {
-    "papers": 740,
+    "papers": 741,
     "repositoryNameSearches": 85,
     "identifierFileSearches": 78,
     "repositoryRootChecks": 166,
@@ -15520,6 +15520,21 @@
       "note": "Official implementation not verified in this metadata pass; this is not evidence of absent code.",
       "evidence": [
         "https://arxiv.org/abs/2612.15629"
+      ]
+    },
+    "2612-05986": {
+      "checkedAt": "2026-12-12",
+      "codeStatus": "released",
+      "codeScope": "partial",
+      "repository": "https://github.com/amap-cvlab/ABot-World",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Verified Iris inference code in abot_world/iris/pipeline/causal_inference.py. Full Halo and training code not verified. No execution test.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.05986",
+        "https://amap-cvlab.github.io/ABot-World/",
+        "https://github.com/amap-cvlab/ABot-World",
+        "https://github.com/amap-cvlab/ABot-World/blob/HEAD/abot_world/iris/pipeline/causal_inference.py"
       ]
     }
   },

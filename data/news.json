@@ -140,6 +140,20 @@
     "paperId": "nature-2026-s41586-026-11374-x"
   },
   {
+    "id": "2612-05986",
+    "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
+    "type": "technical-report",
+    "company": "Alibaba (AMAP CV Lab)",
+    "published": "2026-12-03",
+    "discovered": "2026-12-12",
+    "url": "https://arxiv.org/abs/2612.05986",
+    "summary": "高德团队用 PhysTracer 标注交互事件，用 EventAlign 对齐动作、画面与声音，并从失败片段中补充训练数据。报告比较 Iris-5B 与 Halo-30B 的物理一致性，展示人车交互和雨雪行车生成，未评测自动驾驶策略。",
+    "status": "verified-primary-metadata",
+    "verification": "AMAP CV Lab | Alibaba Group technical report. Verified v2 §§3–5 and figures 11, 12 and 14. General world model with vehicle interactions, no autonomous driving policy evaluation. https://arxiv.org/html/2612.05986v2",
+    "backfill": true,
+    "paperId": "2612-05986"
+  },
+  {
     "id": "2612-15629",
     "title": "OOD-Aware Joint Prediction and Planning for Autonomous Driving with Contrastive Learning and Reconstruction-Based Filtering",
     "type": "paper",

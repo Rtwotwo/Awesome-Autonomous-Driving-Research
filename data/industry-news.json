@@ -81,6 +81,32 @@
   ],
   "entries": [
     {
+      "paperId": "2612-05986",
+      "date": "2026-12-03",
+      "dateType": "arxiv-first-submission",
+      "companies": [
+        "Alibaba"
+      ],
+      "highlight": "AMAP models physical interactions, including vehicle motion in rain and snow. The team evaluates physical consistency and interactive navigation.",
+      "checkedAt": "2026-12-12",
+      "dateSource": "https://arxiv.org/abs/2612.05986",
+      "publicationType": "company-technical-report",
+      "affiliationEvidence": [
+        {
+          "company": "Alibaba",
+          "url": "https://arxiv.org/pdf/2612.05986v2",
+          "note": "The report masthead identifies AMAP CV Lab and Alibaba Group."
+        }
+      ],
+      "reportEvidence": [
+        {
+          "company": "Alibaba",
+          "url": "https://amap-cvlab.github.io/ABot-World/",
+          "note": "The official AMAP project links directly to arXiv:2612.05986, identified as a technical report by the ABot-World Team on its title page."
+        }
+      ]
+    },
+    {
       "paperId": "2611-37876",
       "date": "2026-11-27",
       "dateType": "arxiv-first-submission",

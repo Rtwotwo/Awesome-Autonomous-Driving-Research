@@ -9227,6 +9227,26 @@
       "checkedAt": "2026-12-12",
       "status": "unavailable",
       "note": "Not queried this pass; count unknown."
+    },
+    "2612-05986": {
+      "count": 0,
+      "source": "OpenAlex",
+      "url": "https://openalex.org/W7242638741",
+      "checkedAt": "2026-12-12",
+      "status": "available",
+      "matchedTitle": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
+      "doi": "https://doi.org/10.48550/arxiv.2612.05986",
+      "publicationYear": 2026,
+      "recordType": "preprint",
+      "match": "doi-and-title",
+      "candidates": [
+        {
+          "url": "https://openalex.org/W7242638741",
+          "count": 0,
+          "doi": "https://doi.org/10.48550/arxiv.2612.05986",
+          "type": "preprint"
+        }
+      ]
     }
   },
   "failures": []
