@@ -2,7 +2,7 @@
   "checkedAt": "2026-10-09",
   "scope": "Per-paper repository identity and release-availability audit. Repository roots and README release statements were inspected; implementations were not executed. A no-match result is not proof that no public implementation exists. Third-party paper lists and same-name repositories were not treated as author code.",
   "coverage": {
-    "papers": 741,
+    "papers": 756,
     "repositoryNameSearches": 85,
     "identifierFileSearches": 78,
     "repositoryRootChecks": 166,
@@ -15535,6 +15535,209 @@
         "https://amap-cvlab.github.io/ABot-World/",
         "https://github.com/amap-cvlab/ABot-World",
         "https://github.com/amap-cvlab/ABot-World/blob/HEAD/abot_world/iris/pipeline/causal_inference.py"
+      ]
+    },
+    "2612-14706": {
+      "checkedAt": "2026-12-13",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No public implementation verified in this review.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.14706",
+        "https://arxiv.org/pdf/2612.14706v1",
+        "https://www.uni-das.de/fas-workshop/2026.html"
+      ]
+    },
+    "2612-14063": {
+      "checkedAt": "2026-12-13",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/k-shenbagaraj/learn-from-color",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Verified implementation files in the author repository: learn_from_color, examples and run.bash. Not executed.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.14063",
+        "https://arxiv.org/pdf/2612.14063v1",
+        "https://k-shenbagaraj.github.io/learn-from-color/",
+        "https://github.com/k-shenbagaraj/learn-from-color"
+      ]
+    },
+    "2612-12849": {
+      "checkedAt": "2026-12-13",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No public implementation verified in this review.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.12849",
+        "https://arxiv.org/pdf/2612.12849v1"
+      ]
+    },
+    "2612-08793": {
+      "checkedAt": "2026-12-13",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No public implementation verified in this review.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.08793",
+        "https://arxiv.org/pdf/2612.08793v1"
+      ]
+    },
+    "2612-06771": {
+      "checkedAt": "2026-12-13",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No public implementation verified in this review.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.06771",
+        "https://arxiv.org/pdf/2612.06771v1",
+        "https://haidongwang96.github.io/evhw/"
+      ]
+    },
+    "2612-05240": {
+      "checkedAt": "2026-12-13",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "Author link returned HTTP 404. Public implementation not verified.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.05240",
+        "https://arxiv.org/pdf/2612.05240v1",
+        "https://github.com/HaozeChang/VeLoc-SPAR"
+      ]
+    },
+    "2612-04661": {
+      "checkedAt": "2026-12-13",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No public implementation verified in this review.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.04661",
+        "https://arxiv.org/pdf/2612.04661v1"
+      ]
+    },
+    "2612-02389": {
+      "checkedAt": "2026-12-13",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No public implementation verified in this review.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.02389",
+        "https://arxiv.org/pdf/2612.02389v1"
+      ]
+    },
+    "2612-00927": {
+      "checkedAt": "2026-12-13",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/ChadLin9596/SceneUpdate-Detect-Then-Refine",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Verified implementation files in the author repository: scene_update and scripts. Not executed.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.00927",
+        "https://arxiv.org/pdf/2612.00927v1",
+        "https://github.com/ChadLin9596/SceneUpdate-Detect-Then-Refine"
+      ]
+    },
+    "2612-10497": {
+      "checkedAt": "2026-12-13",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/NithishaVenkatesh/urban-finals",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Verified implementation files in the author repository: ens4.py, build_g.py and rescale.py. Not executed.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.10497",
+        "https://arxiv.org/pdf/2612.10497v1",
+        "https://github.com/NithishaVenkatesh/urban-finals"
+      ]
+    },
+    "2605-18921": {
+      "checkedAt": "2026-12-13",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No public implementation verified in this review.",
+      "evidence": [
+        "https://arxiv.org/abs/2605.18921",
+        "https://arxiv.org/pdf/2605.18921v2"
+      ]
+    },
+    "2612-01752": {
+      "checkedAt": "2026-12-13",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No public implementation verified in this review.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.01752",
+        "https://arxiv.org/pdf/2612.01752v1"
+      ]
+    },
+    "2612-13712": {
+      "checkedAt": "2026-12-13",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No public implementation verified in this review.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.13712",
+        "https://arxiv.org/pdf/2612.13712v1"
+      ]
+    },
+    "2612-11749": {
+      "checkedAt": "2026-12-13",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/radar-lab/OpenCDA-MARL",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Verified implementation files in the author repository: opencda_marl and opencda.py. Not executed.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.11749",
+        "https://arxiv.org/pdf/2612.11749v1",
+        "https://github.com/radar-lab/OpenCDA-MARL"
+      ]
+    },
+    "2612-08070": {
+      "checkedAt": "2026-12-13",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No public implementation verified in this review.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.08070",
+        "https://arxiv.org/pdf/2612.08070v1"
       ]
     }
   },

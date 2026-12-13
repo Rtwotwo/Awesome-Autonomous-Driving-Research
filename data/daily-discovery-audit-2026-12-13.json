@@ -1,0 +1,2060 @@
+{
+  "checkedAt": "2026-12-13",
+  "coverageComplete": false,
+  "windowStart": "2026-11-21",
+  "academicOverlapStart": "2026-12-06",
+  "catalogBefore": 741,
+  "catalogAfter": 756,
+  "candidateCount": 129,
+  "added": 15,
+  "revised": 2,
+  "companyPapersVerified": 2,
+  "newFormalCompanyReports": 0,
+  "competitionTechnicalReports": 1,
+  "duplicates": [
+    "2610.16634",
+    "2611.01283",
+    "2612.00358",
+    "2612.00592",
+    "2612.00943",
+    "2612.01352",
+    "2612.01597",
+    "2612.01612",
+    "2612.01806",
+    "2612.02001",
+    "2612.02303",
+    "2612.02676",
+    "2612.02720",
+    "2612.02742",
+    "2612.02816",
+    "2612.02878",
+    "2612.02973",
+    "2612.03058",
+    "2612.03080",
+    "2612.03194",
+    "2612.03708",
+    "2612.04146",
+    "2612.04169",
+    "2612.04395",
+    "2612.04460",
+    "2612.04672",
+    "2612.04922",
+    "2612.05038",
+    "2612.05215",
+    "2612.05381",
+    "2612.05393",
+    "2612.05416",
+    "2612.05501",
+    "2612.05634",
+    "2612.06007",
+    "2612.06035",
+    "2612.06316",
+    "2612.06583",
+    "2612.06901",
+    "2612.07032",
+    "2612.07060",
+    "2612.07204",
+    "2612.07278",
+    "2612.07348",
+    "2612.07716",
+    "2612.07925",
+    "2612.08133",
+    "2612.08390",
+    "2612.08529",
+    "2612.08782",
+    "2612.09397",
+    "2612.09568",
+    "2612.09675",
+    "2612.09686",
+    "2612.10035",
+    "2612.10347",
+    "2612.10382",
+    "2612.10538",
+    "2612.10540",
+    "2612.10750",
+    "2612.10841",
+    "2612.10842",
+    "2612.11112",
+    "2612.11222",
+    "2612.11451",
+    "2612.12009",
+    "2612.12136",
+    "2612.12175",
+    "2612.12332",
+    "2612.12541",
+    "2612.13112",
+    "2612.13148",
+    "2612.13257",
+    "2612.13518",
+    "2612.13599",
+    "2612.13933",
+    "2612.14180",
+    "2612.14212",
+    "2612.14275",
+    "2612.14304",
+    "2612.14504",
+    "2612.14576",
+    "2612.14725",
+    "2612.15134",
+    "2612.15210",
+    "2612.15629",
+    "2612.16215",
+    "2612.16385",
+    "2612.16394",
+    "2612.16599",
+    "2612.17071",
+    "2612.17126"
+  ],
+  "indexExistingIds": [
+    "2610.16634",
+    "2611.01283",
+    "2612.00358",
+    "2612.00592",
+    "2612.00943",
+    "2612.01352",
+    "2612.01597",
+    "2612.01612",
+    "2612.01806",
+    "2612.02001",
+    "2612.02303",
+    "2612.02676",
+    "2612.02720",
+    "2612.02742",
+    "2612.02816",
+    "2612.02878",
+    "2612.02973",
+    "2612.03058",
+    "2612.03080",
+    "2612.03194",
+    "2612.03675",
+    "2612.03708",
+    "2612.04146",
+    "2612.04169",
+    "2612.04395",
+    "2612.04460",
+    "2612.04672",
+    "2612.04922",
+    "2612.05038",
+    "2612.05187",
+    "2612.05215",
+    "2612.05381",
+    "2612.05393",
+    "2612.05416",
+    "2612.05501",
+    "2612.05634",
+    "2612.06007",
+    "2612.06035",
+    "2612.06316",
+    "2612.06583",
+    "2612.06901",
+    "2612.07032",
+    "2612.07060",
+    "2612.07204",
+    "2612.07278",
+    "2612.07348",
+    "2612.07716",
+    "2612.07925",
+    "2612.08133",
+    "2612.08390",
+    "2612.08529",
+    "2612.08782",
+    "2612.09397",
+    "2612.09568",
+    "2612.09675",
+    "2612.09686",
+    "2612.10035",
+    "2612.10347",
+    "2612.10382",
+    "2612.10538",
+    "2612.10540",
+    "2612.10750",
+    "2612.10841",
+    "2612.10842",
+    "2612.11112",
+    "2612.11222",
+    "2612.11451",
+    "2612.12009",
+    "2612.12136",
+    "2612.12175",
+    "2612.12332",
+    "2612.12541",
+    "2612.13112",
+    "2612.13148",
+    "2612.13257",
+    "2612.13518",
+    "2612.13599",
+    "2612.13933",
+    "2612.14180",
+    "2612.14212",
+    "2612.14275",
+    "2612.14304",
+    "2612.14504",
+    "2612.14576",
+    "2612.14725",
+    "2612.15134",
+    "2612.15210",
+    "2612.15629",
+    "2612.16215",
+    "2612.16385",
+    "2612.16394",
+    "2612.16599",
+    "2612.17071",
+    "2612.17126"
+  ],
+  "excluded": [
+    {
+      "id": "2612.16671",
+      "title": "BriLL: Bridging the Perception Gap in LiDAR Height Maps for Humanoid Locomotion",
+      "reason": "Humanoid locomotion"
+    },
+    {
+      "id": "2612.14082",
+      "title": "Fused LiDAR-Altimeter Hazard Segmentation for Europa Landing Under Radiation-Degraded Sensing Conditions",
+      "reason": "Planetary landing"
+    },
+    {
+      "id": "2612.14191",
+      "title": "How Missing Labels Change Focal-Loss Comparisons in Pedestrian Attribute Recognition",
+      "reason": "Attribute recognition without a demonstrated driving task"
+    },
+    {
+      "id": "2612.13080",
+      "title": "False-Green-Aware AI Triage for Pedestrian Head-Protection CAE in Early Vehicle Design",
+      "reason": "Vehicle design and head protection CAE"
+    },
+    {
+      "id": "2612.11458",
+      "title": "ACUC-FM: Anchored Contextual UtilityCalibrated Flow Matching for Multi-Agent Interactive Trajectory Prediction",
+      "reason": "Pedestrian and sports trajectories without a verified on-road task"
+    },
+    {
+      "id": "2612.11273",
+      "title": "MVC-EM: Adapting Semantic Segmentation for Multi-View Consistency via LiDAR Geometry and Cross-View Self-Training",
+      "reason": "ScanNet indoor segmentation"
+    },
+    {
+      "id": "2612.10974",
+      "title": "Evaluation of a Cross-Domain SSL-Pretrained Point-Cloud Encoder on Aerial LiDAR",
+      "reason": "Aerial point cloud evaluation"
+    },
+    {
+      "id": "2612.10299",
+      "title": "ScanRepair: Benchmarking Agentic Recovery of Missing Surfaces in LiDAR Scans",
+      "reason": "Generic missing-surface repair"
+    },
+    {
+      "id": "2612.09356",
+      "title": "STAROcc: Structural Semantic Attraction-Resistant Modeling for Indoor Open-Vocabulary Occupancy Prediction",
+      "reason": "Indoor occupancy"
+    },
+    {
+      "id": "2612.09138",
+      "title": "THING: Driving Frozen Vision-Based Robot Policies by Active Touch",
+      "reason": "Robot touch policies"
+    },
+    {
+      "id": "2612.09055",
+      "title": "IoT and Enterprise Architecture Synergy: Driving Industrial Process Optimization",
+      "reason": "Enterprise process optimization"
+    },
+    {
+      "id": "2612.08709",
+      "title": "Distance-Aware THz Spectrum and Multi-Path Scheduling for RIS-Assisted 6G V2X Sidelink",
+      "reason": "Radio resource scheduling without a driving task verified"
+    },
+    {
+      "id": "2612.08176",
+      "title": "Learning LiDAR-Derived Tree Geometry From RGB-D Toward Leaf Area Estimation",
+      "reason": "Tree geometry"
+    },
+    {
+      "id": "2612.07129",
+      "title": "LiV3R: Unified Feed-Forward Transformer for Universal Registration Across LiDAR and Vision",
+      "reason": "General robot registration without verified driving experiment"
+    },
+    {
+      "id": "2612.06821",
+      "title": "Formal Verification of Neural ODE for Safety Evaluation in Autonomous Vehicles",
+      "reason": "Doctoral thesis, not a standalone research paper or company report"
+    },
+    {
+      "id": "2612.06381",
+      "title": "Clustering-Based Real-Time Traffic Accident Prediction with Explainable AI for Improved Risk Assessment",
+      "reason": "Regional crash risk statistics without an automated vehicle task"
+    },
+    {
+      "id": "2612.05510",
+      "title": "Unified Open-Source Framework for Macroscopic Traffic Flow Modelling on Highway Networks",
+      "reason": "Macroscopic traffic-flow modeling"
+    },
+    {
+      "id": "2612.03795",
+      "title": "MotionCast: Motion Forecasting for Dynamic Memory in Real-Time World Models",
+      "reason": "Generic video memory without verified road use"
+    },
+    {
+      "id": "2612.17098",
+      "title": "INSIGHTS: a High-Density, Multi-Metropolitan-Scale Aerial LiDAR Dataset for Transportation Digital Twins",
+      "reason": "Airborne infrastructure mapping without verified vehicle task"
+    },
+    {
+      "id": "2606.06020",
+      "title": "ReSAGE-PAR: Representational Similarity Assessment for Generative Expansion in Pedestrian Attribute Recognition",
+      "reason": "Pedestrian attributes without verified driving experiment"
+    }
+  ],
+  "pending": [
+    {
+      "id": "2611.37974",
+      "title": "How Many Futures Are Enough? Redundancy-Aware Effective Multimodality for End-to-End Autonomous Driving",
+      "reason": "Identifier month differs from displayed initial submission month; cross-check remains necessary."
+    },
+    {
+      "id": "2611.33159",
+      "title": "Conditional Work Bounds and Timing Evidence for an Industrial NDT Scan Matcher: Cross-Language Work-Trace Conformance",
+      "reason": "Identifier month differs from displayed initial submission month; cross-check remains necessary."
+    },
+    {
+      "id": "10.1109/TASE.2026.3759971",
+      "title": "Dream2Plan: A Reinforcement Learning-Based Hierarchical Planning Framework for Autonomous Driving in Complex Scenarios via World Models",
+      "reason": "Secondary listing found; original DOI page unavailable, original abstract not verified."
+    },
+    {
+      "id": "2611.28007",
+      "title": "The Agent Is Not Your Driver: Clarifying the Implied Capabilities of In-Vehicle Anthropomorphic Agents",
+      "reason": "Identifier month and displayed initial submission month disagree; retain for cross-check before publication."
+    },
+    {
+      "id": "2611.27379",
+      "title": "A Lightweight Method for Validating Simulated LiDAR Configurations Based on Point Density over Distance",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.27330",
+      "title": "GGDriver: Glance at What Is Shared, Gaze at What Differs for Perception-Free Planning",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.27097",
+      "title": "UDA-Restoration: Bridging Unsupervised Domain Adaptation and Multi-Degradation Denoising for Enhanced AV Semantic Segmentation",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.27003",
+      "title": "S2D-Splat: Static-First Gaussian Reconstruction of Dynamic Driving Scenes with Layer-Wise Feature Guidance",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.26842",
+      "title": "3D Open-Vocabulary Detection via Visual Alignment and Generative Captions",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.26191",
+      "title": "Backbone Matters: Benchmarking Encoder-Decoder Networks for Semantic Segmentation of Driving Scenes on BDD100K",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.26035",
+      "title": "Fixing the Twin, Not the Detector: Sim-to-Real Roadside LiDAR Detection from Digital-Twin Data",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.25873",
+      "title": "WHU-Road3D: A dataset and benchmark towards fine-grained road surface mapping",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.25868",
+      "title": "Generalist Meets Specialists: An Evolving Multimodal Agent with Persistent Tool Orchestration for Traffic Scenario Understanding",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.25787",
+      "title": "GeoPillars: A Large-Kernel Pillar Detector for Single-Sweep LiDAR Under Point Sparsity, and a Decomposition of Its Gain",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.25771",
+      "title": "Driver Gaze Target Identification via Gaze Estimation and Structured Driving Scene Understanding",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.25665",
+      "title": "GNetSS: Towards Learning GNSS Corrections without Ground Truth",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.25578",
+      "title": "QFT-Based Hybrid PointNet-Quantum Neural Networks for LiDAR Point-Cloud Classification",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.25568",
+      "title": "AeroBelief: Budgeted First-Action Verification for Evidence-Guided Aerial Sensing",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.25197",
+      "title": "From Self-Play RL to Constrained Control: Distilling DiffMPC Students with DAgger",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.24800",
+      "title": "Planner-Controller Interaction for Ackermann Navigation: A Matched Simulation and Hardware Benchmark",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.24747",
+      "title": "Cross-Vehicle Transferability of Lateral Velocity Estimation on Production Vehicles through Input Selection and Data Augmentation",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.24646",
+      "title": "Conceptual full-vehicle modeling of a modular all-wheel-drive robotic ADS test platform as a foundation for a digital twin architecture",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "id": "2611.24457",
+      "title": "ShoWorld: Shape-Faithful Multi-Hypothesis Occupancy World Model",
+      "reason": "Outside initial-date window or requires additional task-relevance/method verification; not added."
+    },
+    {
+      "title": "NVIDIA Autonomous Vehicles Safety Report",
+      "url": "https://images.nvidia.com/aem-dam/en-zz/Solutions/auto-self-driving-safety-report.pdf",
+      "reason": "Historical lead: edition, original date and existing report identity require verification."
+    },
+    {
+      "title": "WeRide GENESIS 2.0",
+      "url": "https://ir.weride.ai/news-releases/news-release-details/weride-unveils-genesis-20-advancing-world-models-reconstructing",
+      "reason": "December 9 announcement only. Recheck for full report."
+    },
+    {
+      "title": "NWM 3.0",
+      "url": "https://www.nio.com/news/20261125001",
+      "reason": "NIO announcement verified through public search. No full technical report found."
+    },
+    {
+      "title": "MachEmbodied-World",
+      "reason": "Physical AI archive lead. Verify exact original paper and driving relevance."
+    },
+    {
+      "id": "nature-2026-s41586-026-11374-x",
+      "title": "The safety and scalability trade-off over 20 years of autonomous driving",
+      "reason": "Already in catalog. Dataset verification remains incomplete. Publisher access requires subscription."
+    }
+  ],
+  "entries": [
+    {
+      "id": "2612-14706",
+      "name": "Data-Driven Predictive Control",
+      "track": "perception-other",
+      "title": "Data-Driven Predictive Control for Autonomous Driving",
+      "authors": [
+        "Julius Beerwerth",
+        "Bassam Alrifaee"
+      ],
+      "submitted": "2026-12-09",
+      "tags": [
+        "Vehicle Trajectory Tracking",
+        "Data-Driven Predictive Control",
+        "Trajectory Subsampling"
+      ],
+      "datasets": [
+        "RoboRacer (F1TENTH)",
+        "CommonRoad dynamic bicycle model",
+        "Simulated input-output trajectories"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/pdf/2612.14706v1",
+        "note": "§6.1 在 RoboRacer 中使用 CommonRoad 单轨动力学模型，采集约 300 秒的转向、加速度和车辆状态，比较不同轨迹子集下的跟踪性能与求解时间。"
+      },
+      "paper": "https://arxiv.org/abs/2612.14706",
+      "summary": "通过调整数据驱动预测控制器使用的历史轨迹数量，测量弯道跟踪误差与计算开销，并与存在模型偏差的预测控制器比较。",
+      "revised": null,
+      "company": null,
+      "verification": "arXiv metadata and relevant methods, experiment and supplementary sections checked against https://arxiv.org/pdf/2612.14706v1. No replication.",
+      "type": "paper",
+      "discovered": "2026-12-13",
+      "backfill": true
+    },
+    {
+      "id": "2612-14063",
+      "name": "Learn from Color",
+      "track": "perception-other",
+      "title": "Learn from Color, Deploy without it: Open-Vocabulary LiDAR Segmentation across Sensors",
+      "authors": [
+        "Shenbagaraj Kannapiran",
+        "Junmin Liu",
+        "Ian Miller",
+        "Vibhor Sood",
+        "Eric Eaton",
+        "Camillo Jose Taylor"
+      ],
+      "submitted": "2026-12-08",
+      "tags": [
+        "Open-Vocabulary LiDAR Segmentation",
+        "Color-to-LiDAR Distillation",
+        "Cross-Sensor Transfer"
+      ],
+      "datasets": [
+        "Ouster 256-beam studio scan",
+        "Ouster OS0-128 recordings",
+        "SAM 3 pseudo-labels",
+        "SemanticKITTI",
+        "KITTI",
+        "nuScenes",
+        "PandaSet",
+        "GOOSE",
+        "SemanticPOSS",
+        "RELLIS-3D"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/pdf/2612.14063v1",
+        "note": "图 1 与 §III–IV 以 256 线彩色扫描配合 SAM 3 伪标签训练，另采车载与机器人点云，留出扫描用于室内一致性与降线束测试。SemanticKITTI 用于分割评测，另有 KITTI 微调。冻结模型在 KITTI、nuScenes、PandaSet、GOOSE、SemanticPOSS 和 RELLIS-3D 上测试迁移。"
+      },
+      "paper": "https://arxiv.org/abs/2612.14063",
+      "summary": "训练时将彩色激光雷达的视觉语义蒸馏给点云模型，部署时只需激光雷达。实验把微调、跨传感器迁移和降低线束密度分开评估。",
+      "revised": null,
+      "company": "Burro",
+      "verification": "arXiv metadata and relevant methods, experiment and supplementary sections checked against https://arxiv.org/pdf/2612.14063v1. No replication. Company author affiliation on page 1.",
+      "type": "paper",
+      "discovered": "2026-12-13",
+      "backfill": true
+    },
+    {
+      "id": "2612-12849",
+      "name": "Find, Fix, Reason",
+      "track": "perception-other",
+      "title": "Find, Fix, Reason: A Motion-Guided Agentic Framework with Reflective Verification for Traffic Accident Detection and Understanding in Low-Quality Videos",
+      "authors": [
+        "Tianze Yu",
+        "Xiaowei Mao",
+        "Shengnan Guo",
+        "Yuting Wu",
+        "Huaiyu Wan"
+      ],
+      "submitted": "2026-12-08",
+      "tags": [
+        "Traffic Accident Understanding",
+        "Vehicle Track Reconstruction",
+        "Reflective VLM Verification"
+      ],
+      "datasets": [
+        "ACCIDENT (50-video stratified subset)"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/pdf/2612.12849v1",
+        "note": "§4.1 依据画质和场景分层抽取 50 段监控视频，主比较与消融共用原始标注。补充材料讨论了标注问题。"
+      },
+      "paper": "https://arxiv.org/abs/2612.12849",
+      "summary": "利用运动线索找出可能涉事的车辆，再重建轨迹。视觉语言模型发现证据矛盾时可返回重选目标，用于低画质路侧事故定位和解释。",
+      "revised": null,
+      "company": null,
+      "verification": "arXiv metadata and relevant methods, experiment and supplementary sections checked against https://arxiv.org/pdf/2612.12849v1. No replication.",
+      "type": "paper",
+      "discovered": "2026-12-13",
+      "backfill": true
+    },
+    {
+      "id": "2612-08793",
+      "name": "LIVIO",
+      "track": "perception-other",
+      "title": "LIVIO: A High-Precision Lidar-Visual-Inertial Odometry via Filtering and Optimization",
+      "authors": [
+        "Bo Dong",
+        "Xu Chang"
+      ],
+      "submitted": "2026-12-05",
+      "tags": [
+        "LiDAR-Visual-Inertial Odometry",
+        "Iterated Filtering",
+        "Feature Velocity Constraints"
+      ],
+      "datasets": [
+        "M2DGR",
+        "Self-recorded Ouster OSDome sequences"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/pdf/2612.08793v1",
+        "note": "§IV M2DGR 用于里程计精度、轨迹漂移与运行时间对比，自采 OSDome 数据用于跨雷达测试。另比较估计特征速度与 KLT 跟踪结果。"
+      },
+      "paper": "https://arxiv.org/abs/2612.08793",
+      "summary": "把激光雷达惯性滤波与视觉惯性优化结合，用特征速度约束减少漂移，并在低照度街道和不同扫描方式下检查定位稳定性。",
+      "revised": null,
+      "company": null,
+      "verification": "arXiv metadata and relevant methods, experiment and supplementary sections checked against https://arxiv.org/pdf/2612.08793v1. No replication.",
+      "type": "paper",
+      "discovered": "2026-12-13",
+      "backfill": true
+    },
+    {
+      "id": "2612-06771",
+      "name": "EVHW",
+      "track": "perception-other",
+      "title": "EVHW: An RGB-Event Dataset and Benchmark for Roadside Highway Perception Across Lighting Conditions",
+      "authors": [
+        "Haidong Wang",
+        "Weipeng Hu",
+        "Hengxing Cai",
+        "Junzhou Chen",
+        "Kaifeng Lin",
+        "Xiying Li",
+        "Xiaogang Xiong",
+        "Renxin Zhong"
+      ],
+      "submitted": "2026-12-04",
+      "tags": [
+        "Roadside Vehicle Detection",
+        "RGB-Event Fusion",
+        "Cross-Illumination Evaluation"
+      ],
+      "datasets": [
+        "EVHW (Longda and Shaohui highways)"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/pdf/2612.06771v1",
+        "note": "§3–5 在龙大、韶惠高速采集同步 RGB 和事件流。按序列约 7∶2∶1 划分训练、验证和测试，评估多场景检测与跨照明泛化。"
+      },
+      "paper": "https://arxiv.org/abs/2612.06771",
+      "summary": "在固定路侧视角比较彩色相机、事件相机和两者融合的车辆检测效果，区分白天、夜间有灯和无灯等条件，按整段序列隔离数据。",
+      "revised": null,
+      "company": null,
+      "verification": "arXiv metadata and relevant methods, experiment and supplementary sections checked against https://arxiv.org/pdf/2612.06771v1. No replication.",
+      "type": "paper",
+      "discovered": "2026-12-13",
+      "backfill": true
+    },
+    {
+      "id": "2612-05240",
+      "name": "VeLoc and SPAR",
+      "track": "perception-other",
+      "title": "Trustworthy and Efficient Map-Free LiDAR Localization via Scan-Pose Alignment and Flow-Matching",
+      "authors": [
+        "Haoze Chang",
+        "Dunqiang Liu",
+        "Minghang Zhu",
+        "Wen Li",
+        "Sheng Ao",
+        "Siqi Shen",
+        "Chenglu Wen",
+        "Cheng Wang"
+      ],
+      "submitted": "2026-12-03",
+      "tags": [
+        "Map-Free LiDAR Relocalization",
+        "Scan-Pose Alignment",
+        "Flow-Matching Pose Refinement"
+      ],
+      "datasets": [
+        "Oxford Radar RobotCar",
+        "NCLT"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/pdf/2612.05240v1",
+        "note": "实验及附录 A、B 按行驶序列划分两套定位数据，用于扫描与位姿的对齐训练、位姿细化测试及低置信度样本剔除评估。"
+      },
+      "paper": "https://arxiv.org/abs/2612.05240",
+      "summary": "先学习点云扫描与位姿的对应关系，再用流匹配细化估计。通过置信度与定位误差的关系检验能否筛出不可靠预测。",
+      "revised": null,
+      "company": null,
+      "verification": "arXiv metadata and relevant methods, experiment and supplementary sections checked against https://arxiv.org/pdf/2612.05240v1. No replication.",
+      "type": "paper",
+      "discovered": "2026-12-13",
+      "backfill": true
+    },
+    {
+      "id": "2612-04661",
+      "name": "RGB-T Pedestrian Robustness",
+      "track": "perception-other",
+      "title": "Robustness of RGB-T Pedestrian Detection Under Controlled Visible-Branch Degradation",
+      "authors": [
+        "Enes Karacaoglan",
+        "Hamza A. A. Gardi"
+      ],
+      "submitted": "2026-12-02",
+      "tags": [
+        "Low-Light Pedestrian Detection",
+        "RGB-T Fusion",
+        "Visible Sensor Degradation"
+      ],
+      "datasets": [
+        "LLVIP",
+        "LLVIP controlled RGB corruptions"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/pdf/2612.04661v1",
+        "note": "§III–V 采用官方 12025 对训练图和 3463 对测试图。在可见光通道合成噪声、模糊、对比度衰减等，热成像及目标框保持不变，用于退化训练与鲁棒性比较。"
+      },
+      "paper": "https://arxiv.org/abs/2612.04661",
+      "summary": "控制可见光图像质量，比较单模态和双模态行人检测器在传感器退化时的表现，检查面向退化的训练能否改善低照度检测。",
+      "revised": null,
+      "company": null,
+      "verification": "arXiv metadata and relevant methods, experiment and supplementary sections checked against https://arxiv.org/pdf/2612.04661v1. No replication.",
+      "type": "paper",
+      "discovered": "2026-12-13",
+      "backfill": true
+    },
+    {
+      "id": "2612-02389",
+      "name": "Donut-Drift Stabilization",
+      "track": "perception-other",
+      "title": "Donut-Drift Stabilization: A Benchmark in Nonlinear Control of High-Sideslip Driving",
+      "authors": [
+        "Miroslav Krstic"
+      ],
+      "submitted": "2026-12-01",
+      "tags": [
+        "High-Sideslip Vehicle Control",
+        "Lyapunov Stability",
+        "Nonlinear Backstepping"
+      ],
+      "datasets": [
+        "Simulated nonlinear vehicle model",
+        "Circular drift trajectories"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/pdf/2612.02389v1",
+        "note": "§II、VII 使用含后轮轮胎力的车辆模型仿真半径 7 米的漂移轨迹，在相同初值下比较反步控制、LQR 与非线性 MPC，未使用实车数据。"
+      },
+      "paper": "https://arxiv.org/abs/2612.02389",
+      "summary": "针对大侧偏角的圆周漂移，构造同时约束车辆位置和速度的稳定性分析，并比较反向漂移初态下各控制器的收敛和求解开销。",
+      "revised": null,
+      "company": null,
+      "verification": "arXiv metadata and relevant methods, experiment and supplementary sections checked against https://arxiv.org/pdf/2612.02389v1. No replication.",
+      "type": "paper",
+      "discovered": "2026-12-13",
+      "backfill": true
+    },
+    {
+      "id": "2612-00927",
+      "name": "Detect Then Refine",
+      "track": "perception-other",
+      "title": "Detect Then Refine: Image-Derived Geometry for LiDAR Map Updating",
+      "authors": [
+        "Chad Lin",
+        "Tat-Jun Chin",
+        "Sourav Garg",
+        "Feras Dayoub"
+      ],
+      "submitted": "2026-12-01",
+      "tags": [
+        "LiDAR Map Updating",
+        "Cross-Modal Change Detection",
+        "Flow-Matching Geometry Refinement"
+      ],
+      "datasets": [
+        "SceneEditedV2"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/pdf/2612.00927v1",
+        "note": "§IV 将 104 个地理隔离的场景分为 64 个训练、10 个验证和 30 个测试场景，用于建筑变化检测、图像重建点云的几何修正和误差分析。"
+      },
+      "paper": "https://arxiv.org/abs/2612.00927",
+      "summary": "用当前图像重建几何，先识别旧地图中发生变化的建筑，再修正变化区域的点云。分别衡量绝对位置误差和局部形状误差。",
+      "revised": null,
+      "company": null,
+      "verification": "arXiv metadata and relevant methods, experiment and supplementary sections checked against https://arxiv.org/pdf/2612.00927v1. No replication.",
+      "type": "paper",
+      "discovered": "2026-12-13",
+      "backfill": true
+    },
+    {
+      "id": "2612-01752",
+      "name": "BEVVoting",
+      "track": "perception-other",
+      "title": "BEVVoting: Multi-View Voting for Weakly Supervised 3D Pedestrian Detection",
+      "authors": [
+        "Rasho Ali",
+        "Max Mehltretter",
+        "Christian Heipke"
+      ],
+      "submitted": "2026-12-01",
+      "tags": [
+        "Multi-View Pedestrian Detection",
+        "Weakly Supervised BEV Localization",
+        "Cross-View Voting"
+      ],
+      "datasets": [
+        "WILDTRACK",
+        "MultiviewX",
+        "Frozen 2D detection and ReID pseudo-labels"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/pdf/2612.01752v1",
+        "note": "§3–4 与补充实验使用真实和合成多视角数据，对比无标注预训练与不同比例标注微调。WILDTRACK 扩展到每机位 4200 帧无标注视频，保留 40 帧测试。"
+      },
+      "paper": "https://arxiv.org/abs/2612.01752",
+      "summary": "由冻结的行人检测和重识别模型提供监督，把鸟瞰图上的行人假设投影回各机位投票，以少量人工位置标注训练多视角检测器。",
+      "revised": null,
+      "company": null,
+      "verification": "arXiv metadata and relevant methods, experiment and supplementary sections checked against https://arxiv.org/pdf/2612.01752v1. No replication.",
+      "type": "paper",
+      "discovered": "2026-12-13",
+      "backfill": true
+    },
+    {
+      "id": "2612-10497",
+      "name": "UrbanTwin LUMPI Ensemble",
+      "track": "perception-other",
+      "title": "Ensemble Detectors with Domain-Adaptive Post-Processing for Sim2Real Roadside LiDAR Object Detection",
+      "authors": [
+        "Nithisha Venkatesh",
+        "Ajayaditya Lokchandra"
+      ],
+      "submitted": "2026-11-28",
+      "tags": [
+        "Roadside 3D Detection",
+        "Sim-to-Real Transfer",
+        "Detector Ensembling"
+      ],
+      "datasets": [
+        "CARLA",
+        "UrbanTwin synthetic lumpi_v1 and lumpi_v3",
+        "LUMPI real frames"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/pdf/2612.10497v1",
+        "note": "§2–3 用 CARLA 合成数据及尺寸修正版本训练检测器，用 217 帧真实公开数据估计物体尺寸和校准后处理，最终在留出真实帧上评测。"
+      },
+      "paper": "https://arxiv.org/abs/2612.10497",
+      "summary": "ECCV DriveX 竞赛技术报告。根据路口真实目标的尺寸调整合成点云，集成多个检测器并校准输出，保持检测器权重只用合成数据训练。",
+      "revised": null,
+      "company": null,
+      "verification": "arXiv metadata and relevant methods, experiment and supplementary sections checked against https://arxiv.org/pdf/2612.10497v1. No replication. Author-designated university challenge report.",
+      "type": "technical-report",
+      "discovered": "2026-12-13",
+      "backfill": true
+    },
+    {
+      "id": "2612-08070",
+      "name": "Autonomous Vehicle Platooning",
+      "track": "perception-other",
+      "title": "Implementation of AI-Based Autonomous Vehicle Platooning, Attack, and Countermeasure",
+      "authors": [
+        "Istiak Mahmud",
+        "Ahmed Abdelhadi"
+      ],
+      "submitted": "2026-11-06",
+      "tags": [
+        "Vehicle Platooning",
+        "LiDAR Following",
+        "Communication Anomaly Detection"
+      ],
+      "datasets": [
+        "Indoor platooning track trials",
+        "581 traffic-sign images",
+        "Self-collected communication measurements"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/pdf/2612.08070v1",
+        "note": "§III–V 自建标志图像按 465、58、58 划分训练、验证和测试。通信测量数据按 75∶25 分出独立测试集，训练部分另留验证样本。在室内车道实测编队。"
+      },
+      "paper": "https://arxiv.org/abs/2612.08070",
+      "summary": "在小车编队中联合评估交通标志识别、激光雷达跟车和通信异常检测。实验使用室内轨道，不能据此推断开放道路的表现。",
+      "revised": null,
+      "company": null,
+      "verification": "arXiv metadata and relevant methods, experiment and supplementary sections checked against https://arxiv.org/pdf/2612.08070v1. No replication.",
+      "type": "paper",
+      "discovered": "2026-12-13",
+      "backfill": true
+    },
+    {
+      "id": "2612-11749",
+      "name": "OpenCDA-MARL",
+      "track": "perception-other",
+      "title": "OpenCDA-MARL: A Unified Benchmarking Framework for Cooperative Autonomous Intersection Management with Multi-Agent Reinforcement Learning",
+      "authors": [
+        "Lihao Guo",
+        "Louis Liu",
+        "Jiahao Tang",
+        "Bo Liu",
+        "Siyang Cao"
+      ],
+      "submitted": "2026-10-30",
+      "tags": [
+        "Cooperative Intersection Management",
+        "Multi-Agent Reinforcement Learning",
+        "Time-to-Collision Features"
+      ],
+      "datasets": [
+        "CARLA",
+        "OpenCDA-MARL generated intersection scenarios"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/pdf/2612.11749v1",
+        "note": "§III–IV 在 CARLA 内搭建无信号四岔路口，生成车流场景进行多智能体训练，分别在每小时 100、200 和 300 辆车的条件下比较策略。"
+      },
+      "paper": "https://arxiv.org/abs/2612.11749",
+      "summary": "统一无信号交叉口的状态、动作和评测协议，将碰撞时间加入多车观测，比较不同交通密度下的协作通行效果。",
+      "revised": null,
+      "company": null,
+      "verification": "arXiv metadata and relevant methods, experiment and supplementary sections checked against https://arxiv.org/pdf/2612.11749v1. No replication.",
+      "type": "paper",
+      "discovered": "2026-12-13",
+      "backfill": true
+    },
+    {
+      "id": "2612-13712",
+      "name": "QF-LMMV2X",
+      "track": "perception-other",
+      "title": "Large Multimodal Model-based V2X Communication with Quantized Feature Enhancement",
+      "authors": [
+        "Hyunsoo Kim",
+        "Seokhyun Jeong",
+        "Byungju Lee",
+        "Byonghyo Shim"
+      ],
+      "submitted": "2026-08-03",
+      "tags": [
+        "Cooperative V2X Perception",
+        "Quantized Feature Transmission",
+        "Collision Prediction"
+      ],
+      "datasets": [
+        "CARLA",
+        "50k simulated driver-view video samples",
+        "Simulated intersection V2X scenarios"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/pdf/2612.13712v1",
+        "note": "§IV–V 生成 5 万段驾驶视角视频微调多模态模型，模拟路侧单元和不同车流密度的交叉口，评估通信开销和事故预测。"
+      },
+      "paper": "https://arxiv.org/abs/2612.13712",
+      "summary": "将车载特征量化后传输给路侧多模态模型，结合多车视角评估潜在碰撞，比较通信带宽与预测质量的取舍。",
+      "revised": null,
+      "company": null,
+      "verification": "arXiv metadata and relevant methods, experiment and supplementary sections checked against https://arxiv.org/pdf/2612.13712v1. No replication.",
+      "type": "paper",
+      "discovered": "2026-12-13",
+      "backfill": true
+    },
+    {
+      "id": "2605-18921",
+      "name": "Constraint-Verified HD Maps",
+      "track": "perception-other",
+      "title": "Geo-Data-Driven HD Map Generation Workflow with Integrated Reference-Free Constraint-Based Verification",
+      "authors": [
+        "Ruidi He",
+        "Vaibhav Tiwari",
+        "Mohanad Al-Ghobari",
+        "Meng Zhang",
+        "Andreas Rausch"
+      ],
+      "submitted": "2026-05-18",
+      "tags": [
+        "HD Map Generation",
+        "Lane Topology",
+        "Constraint-Based Map Verification"
+      ],
+      "datasets": [
+        "Basis-DLM",
+        "DGM1",
+        "Lower Saxony 55-map collection",
+        "70 injected map defects"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/pdf/2605.18921v2",
+        "note": "§3–4 使用德国下萨克森州道路要素和数字高程数据生成 48 张常规场景地图和 7 张汇入场景地图，另注入 70 处缺陷检验约束能否检出错误。"
+      },
+      "paper": "https://arxiv.org/abs/2605.18921",
+      "summary": "利用官方道路轴线、属性和地形生成车道级地图，转换格式后检验几何和连通性约束。缺陷注入实验衡量检错能力，无法代替实地测量精度验证。",
+      "revised": "2026-12-10",
+      "company": null,
+      "verification": "arXiv metadata and relevant methods, experiment and supplementary sections checked against https://arxiv.org/pdf/2605.18921v2. No replication.",
+      "type": "paper",
+      "discovered": "2026-12-13",
+      "backfill": true
+    }
+  ],
+  "revisions": [
+    {
+      "id": "2612-03675",
+      "name": "STAR",
+      "track": "perception-other",
+      "title": "STAR: Seeing Through Any Rig for Camera-to-LiDAR Rectification",
+      "authors": [
+        "Zishen Wang",
+        "Runyi Huang",
+        "Lei He"
+      ],
+      "submitted": "2026-12-02",
+      "tags": [
+        "Camera-to-LiDAR Range Rectification",
+        "Multi-View Ray Verification",
+        "Cross-Generator Transfer"
+      ],
+      "datasets": [
+        "PhysicalAI-Autonomous-Vehicles (PAI-Confirm and PAI-500)",
+        "nuScenes",
+        "KITTI-360",
+        "Cosmos-Drive-Dreams, T2LDM++ and LiDM outputs",
+        "Depth Anything V2 depth estimates"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/pdf/2612.03675v2",
+        "note": "§3–4 与附录 A 以 PAI 训练、开发选模，Interim-A/B 用于开发观察，PAI-Confirm 和 PAI-500 用于最终测试，nuScenes 用于适配及留出测试。辅助深度与生成点云用于射线距离校正，另测试 T2LDM++ 输出，并在 KITTI-360 六个序列评估 LiDM 输出的几何校正。"
+      },
+      "paper": "https://arxiv.org/abs/2612.03675",
+      "summary": "校正生成激光雷达的射线距离，保留原始方向及回波掩码。核对 v2 的跨生成器实验后，补上 KITTI-360、生成数据和辅助深度来源。",
+      "revised": "2026-12-05",
+      "company": null,
+      "verification": "arXiv metadata and relevant methods, experiment and supplementary sections checked against https://arxiv.org/pdf/2612.03675v2. No replication.",
+      "type": "paper",
+      "discovered": "2026-12-13",
+      "backfill": true
+    },
+    {
+      "id": "2612-05187",
+      "name": "MinSu-WAM",
+      "track": "world-model",
+      "title": "Why Reconstruction Hurts Driving: Minimal Sufficient World-Action Models via Action-Sensitive Bisimulation Flow Matching",
+      "authors": [
+        "Jianxun Cui",
+        "Ping Wu",
+        "Tianhao Yang",
+        "Xiaoji Zhou",
+        "Shen Zhang",
+        "Jiabao Zhang"
+      ],
+      "submitted": "2026-12-03",
+      "tags": [
+        "World-Action Models",
+        "Action-Sensitive Bisimulation",
+        "Residual Flow Matching"
+      ],
+      "datasets": [
+        "Occ3D-nuScenes",
+        "MetaDrive",
+        "PPO expert demonstrations",
+        "Controlled background perturbations"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/pdf/2612.05187v2",
+        "note": "§5 与附录使用 Occ3D-nuScenes 的 160 个训练和 40 个验证场景做表征探测及前景监督。MetaDrive 用 80 条训练和 15 条验证专家轨迹，并以背景干扰和闭环驾驶检验泛化。"
+      },
+      "paper": "https://arxiv.org/abs/2612.05187",
+      "summary": "用动作敏感的双模拟约束和信息瓶颈保留控制相关特征，比较像素重建及潜在动力学对驾驶决策的作用。真实场景用于表征分析，闭环结果来自仿真。",
+      "revised": "2026-12-04",
+      "company": "Chongqing Changan Automobile / China Automotive Engineering Research Institute",
+      "verification": "arXiv metadata and relevant methods, experiment and supplementary sections checked against https://arxiv.org/pdf/2612.05187v2. No replication. Company author affiliation on page 1.",
+      "type": "paper",
+      "discovered": "2026-12-13",
+      "backfill": true
+    }
+  ],
+  "sourceCoverage": [
+    {
+      "source": "ADFeed",
+      "pagesRead": 3,
+      "attempted": [
+        "https://www.jintiankansha.me/column/HW4Hx23mHq?page=1"
+      ],
+      "note": "Newest visible item is six months old.",
+      "status": "incomplete",
+      "retryFrom": "2026-11-21",
+      "archivePages": [
+        "https://www.jintiankansha.com/column/HW4Hx23mHq?type=recent&page=1",
+        "https://www.jintiankansha.com/column/HW4Hx23mHq?type=recent&page=2",
+        "https://www.jintiankansha.com/column/HW4Hx23mHq?type=recent&page=3"
+      ]
+    },
+    {
+      "source": "具身智能之心",
+      "pagesRead": 0,
+      "note": "Public search failed to establish a complete archive.",
+      "status": "incomplete",
+      "retryFrom": "2026-11-21"
+    },
+    {
+      "source": "物理AI之心",
+      "pagesRead": 3,
+      "attempted": [
+        "https://www.jintiankansha.com/column/KoaJGso2E0"
+      ],
+      "migratedArchivePages": [
+        "https://www.jintiankansha.com/column/SRQSJLMVTf?type=recent&page=1",
+        "https://www.jintiankansha.com/column/SRQSJLMVTf?type=recent&page=2"
+      ],
+      "note": "Current archive accessible. Relative timestamps, large gaps between pages. Predecessor pages excluded from current count.",
+      "status": "incomplete",
+      "retryFrom": "2026-11-21",
+      "archivePages": [
+        "https://www.jintiankansha.com/column/KoaJGso2E0?type=recent&page=1",
+        "https://www.jintiankansha.com/column/KoaJGso2E0?type=recent&page=2",
+        "https://www.jintiankansha.com/column/KoaJGso2E0?type=recent&page=3"
+      ]
+    },
+    {
+      "source": "量子位",
+      "pagesRead": 6,
+      "archivePages": [
+        "https://tech.sinsc.com/media/rss-mp-lzl",
+        "https://tech.sinsc.com/media/rss-mp-lzl/page/2",
+        "https://tech.sinsc.com/media/rss-mp-lzl/page/3",
+        "https://tech.sinsc.com/media/rss-mp-lzl/page/4",
+        "https://tech.sinsc.com/media/rss-mp-lzl/page/5",
+        "https://tech.sinsc.com/media/rss-mp-lzl/page/6"
+      ],
+      "note": "Public aggregator, 120 slots spanning Dec 13 to Nov 19. ReMind checked against the original.",
+      "status": "incomplete",
+      "retryFrom": "2026-11-21"
+    },
+    {
+      "source": "智驾数据挖掘",
+      "pagesRead": 0,
+      "note": "Both account names queried. No complete verified archive.",
+      "status": "incomplete",
+      "retryFrom": "2026-11-21"
+    }
+  ],
+  "indexUniqueIds": 7239,
+  "indexRows": 11621,
+  "officialListPages": [
+    {
+      "url": "https://arxiv.org/list/cs.RO/new",
+      "records": 150,
+      "matches": [
+        "2605.18921",
+        "2610.16634",
+        "2611.01283",
+        "2612.15629",
+        "2612.16385",
+        "2612.16599",
+        "2612.16671",
+        "2612.17071"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/cs.CV/new",
+      "records": 308,
+      "matches": [
+        "2606.06020",
+        "2610.16634",
+        "2611.01283",
+        "2612.05038",
+        "2612.14275",
+        "2612.16394",
+        "2612.17098",
+        "2612.17126"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/cs.AI/new",
+      "records": 403,
+      "matches": [
+        "2612.17071",
+        "2612.17126"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/eess.SY/new",
+      "records": 60,
+      "matches": []
+    },
+    {
+      "url": "https://arxiv.org/list/cs.LG/new",
+      "records": 363,
+      "matches": [
+        "2612.15134",
+        "2612.16215"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/cs.SY/new",
+      "records": 60,
+      "matches": []
+    },
+    {
+      "url": "https://arxiv.org/list/cs.RO/recent",
+      "records": 50,
+      "matches": [
+        "2612.16385",
+        "2612.16599",
+        "2612.16671",
+        "2612.17071"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/cs.CV/recent",
+      "records": 50,
+      "matches": [
+        "2612.17098",
+        "2612.17126"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/cs.AI/recent",
+      "records": 50,
+      "matches": []
+    },
+    {
+      "url": "https://arxiv.org/list/eess.SY/recent",
+      "records": 50,
+      "matches": []
+    },
+    {
+      "url": "https://arxiv.org/list/cs.LG/recent",
+      "records": 50,
+      "matches": []
+    },
+    {
+      "url": "https://arxiv.org/list/cs.SY/recent",
+      "records": 50,
+      "matches": []
+    },
+    {
+      "url": "https://arxiv.org/list/cs.RO/2026-12?show=2000",
+      "records": 1041,
+      "matches": [
+        "2612.00592",
+        "2612.01352",
+        "2612.01597",
+        "2612.01612",
+        "2612.01806",
+        "2612.02001",
+        "2612.02720",
+        "2612.02878",
+        "2612.02973",
+        "2612.03058",
+        "2612.03194",
+        "2612.04460",
+        "2612.05187",
+        "2612.05215",
+        "2612.05381",
+        "2612.05393",
+        "2612.06035",
+        "2612.06316",
+        "2612.06821",
+        "2612.07032",
+        "2612.07129",
+        "2612.07204",
+        "2612.07348",
+        "2612.07925",
+        "2612.08070",
+        "2612.08133",
+        "2612.08793",
+        "2612.09138",
+        "2612.09397",
+        "2612.09568",
+        "2612.09675",
+        "2612.09686",
+        "2612.10347",
+        "2612.10538",
+        "2612.10540",
+        "2612.11112",
+        "2612.11451",
+        "2612.12009",
+        "2612.13112",
+        "2612.13257",
+        "2612.13518",
+        "2612.13933",
+        "2612.14063",
+        "2612.14082",
+        "2612.14180",
+        "2612.14212",
+        "2612.14304",
+        "2612.14725",
+        "2612.15210",
+        "2612.15629",
+        "2612.16385",
+        "2612.16599",
+        "2612.16671",
+        "2612.17071"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/cs.CV/2026-12?show=2000",
+      "records": 2000,
+      "matches": [
+        "2612.00358",
+        "2612.00927",
+        "2612.00943",
+        "2612.01597",
+        "2612.01612",
+        "2612.01752",
+        "2612.02676",
+        "2612.02742",
+        "2612.02816",
+        "2612.02878",
+        "2612.03080",
+        "2612.03675",
+        "2612.03708",
+        "2612.03795",
+        "2612.04146",
+        "2612.04169",
+        "2612.04395",
+        "2612.04661",
+        "2612.04672",
+        "2612.04922",
+        "2612.05038",
+        "2612.05240",
+        "2612.05381",
+        "2612.05416",
+        "2612.05501",
+        "2612.05634",
+        "2612.06007",
+        "2612.06316",
+        "2612.06583",
+        "2612.06771",
+        "2612.06901",
+        "2612.07060",
+        "2612.07129",
+        "2612.07278",
+        "2612.07716",
+        "2612.08133",
+        "2612.08176",
+        "2612.08390",
+        "2612.08529",
+        "2612.08782",
+        "2612.09356",
+        "2612.10299",
+        "2612.10382",
+        "2612.10497",
+        "2612.10750",
+        "2612.10841",
+        "2612.10974",
+        "2612.11112",
+        "2612.11222",
+        "2612.11273",
+        "2612.12136",
+        "2612.12175",
+        "2612.12332",
+        "2612.12541",
+        "2612.12849",
+        "2612.13148",
+        "2612.13599",
+        "2612.14063",
+        "2612.14082",
+        "2612.14180",
+        "2612.14191",
+        "2612.14275",
+        "2612.14504",
+        "2612.14576",
+        "2612.15210",
+        "2612.16394",
+        "2612.17098",
+        "2612.17126"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/cs.AI/2026-12?show=2000",
+      "records": 2000,
+      "matches": [
+        "2612.02720",
+        "2612.02816",
+        "2612.02878",
+        "2612.03795",
+        "2612.05416",
+        "2612.05634",
+        "2612.06007",
+        "2612.06583",
+        "2612.07060",
+        "2612.08176",
+        "2612.09055",
+        "2612.11458",
+        "2612.13080",
+        "2612.13112",
+        "2612.14304",
+        "2612.14725"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/eess.SY/2026-12?show=2000",
+      "records": 326,
+      "matches": [
+        "2612.02389",
+        "2612.02973",
+        "2612.05510",
+        "2612.06821",
+        "2612.08070",
+        "2612.08709",
+        "2612.11451",
+        "2612.14706"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/cs.LG/2026-12?show=2000",
+      "records": 2000,
+      "matches": [
+        "2612.02303",
+        "2612.05187",
+        "2612.06381",
+        "2612.06583",
+        "2612.06821",
+        "2612.07060",
+        "2612.07204",
+        "2612.08176",
+        "2612.08529",
+        "2612.10035",
+        "2612.12009",
+        "2612.13518",
+        "2612.15134",
+        "2612.16215"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/cs.SY/2026-12?show=2000",
+      "records": 326,
+      "matches": [
+        "2612.02389",
+        "2612.02973",
+        "2612.05510",
+        "2612.06821",
+        "2612.08070",
+        "2612.08709",
+        "2612.11451",
+        "2612.14706"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/cs.CV/2026-12?skip=2000&show=2000",
+      "records": 347,
+      "matches": [
+        "2612.02720",
+        "2612.03058",
+        "2612.03194",
+        "2612.04460",
+        "2612.05187",
+        "2612.07032",
+        "2612.07348",
+        "2612.09138",
+        "2612.10347",
+        "2612.10538",
+        "2612.10540",
+        "2612.12009",
+        "2612.13933"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/cs.AI/2026-12?skip=2000&show=2000",
+      "records": 473,
+      "matches": [
+        "2612.12009",
+        "2612.14180",
+        "2612.14191",
+        "2612.15210",
+        "2612.17071",
+        "2612.17126"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/cs.LG/2026-12?skip=2000&show=2000",
+      "records": 328,
+      "matches": [
+        "2612.13080",
+        "2612.13712"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/cs.MA/2026-12?show=2000",
+      "records": 117,
+      "matches": [
+        "2612.02973",
+        "2612.09397"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/cs.CE/2026-12?show=2000",
+      "records": 92,
+      "matches": []
+    },
+    {
+      "url": "https://arxiv.org/list/eess.IV/2026-12?show=2000",
+      "records": 114,
+      "matches": [
+        "2612.10497"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/cs.GR/2026-12?show=2000",
+      "records": 104,
+      "matches": []
+    },
+    {
+      "url": "https://arxiv.org/list/cs.CY/2026-12?show=2000",
+      "records": 180,
+      "matches": [
+        "2612.14304"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/cs.HC/2026-12?show=2000",
+      "records": 227,
+      "matches": [
+        "2612.00592",
+        "2612.10842",
+        "2612.14212",
+        "2612.14304"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/stat.ML/2026-12?show=2000",
+      "records": 302,
+      "matches": [
+        "2612.02303"
+      ]
+    }
+  ],
+  "primaryMetadata": [
+    {
+      "id": "2605.18921",
+      "title": "Geo-Data-Driven HD Map Generation Workflow with Integrated Reference-Free Constraint-Based Verification",
+      "authors": [
+        "Ruidi He",
+        "Vaibhav Tiwari",
+        "Mohanad Al-Ghobari",
+        "Meng Zhang",
+        "Andreas Rausch"
+      ],
+      "history": "[v1] Mon, 18 May 2026 09:08:56 UTC (1,910 KB) [v2] Thu, 10 Dec 2026 10:26:49 UTC (14,276 KB)"
+    },
+    {
+      "id": "2612.00927",
+      "title": "Detect Then Refine: Image-Derived Geometry for LiDAR Map Updating",
+      "authors": [
+        "Chad Lin",
+        "Tat-Jun Chin",
+        "Sourav Garg",
+        "Feras Dayoub"
+      ],
+      "history": "[v1] Tue, 1 Dec 2026 04:28:49 UTC (16,836 KB)"
+    },
+    {
+      "id": "2612.01752",
+      "title": "BEVVoting: Multi-View Voting for Weakly Supervised 3D Pedestrian Detection",
+      "authors": [
+        "Rasho Ali",
+        "Max Mehltretter",
+        "Christian Heipke"
+      ],
+      "history": "[v1] Tue, 1 Dec 2026 13:05:53 UTC (17,752 KB)"
+    },
+    {
+      "id": "2612.02389",
+      "title": "Donut-Drift Stabilization: A Benchmark in Nonlinear Control of High-Sideslip Driving",
+      "authors": [
+        "Miroslav Krstic"
+      ],
+      "history": "[v1] Tue, 1 Dec 2026 18:38:24 UTC (1,172 KB)"
+    },
+    {
+      "id": "2612.03675",
+      "title": "STAR: Seeing Through Any Rig for Camera-to-LiDAR Rectification",
+      "authors": [
+        "Zishen Wang",
+        "Runyi Huang",
+        "Lei He"
+      ],
+      "history": "[v1] Wed, 2 Dec 2026 11:49:04 UTC (25,739 KB) [v2] Sat, 5 Dec 2026 06:08:31 UTC (25,739 KB)"
+    },
+    {
+      "id": "2612.04661",
+      "title": "Robustness of RGB-T Pedestrian Detection Under Controlled Visible-Branch Degradation",
+      "authors": [
+        "Enes Karacaoglan",
+        "Hamza A. A. Gardi"
+      ],
+      "history": "[v1] Wed, 2 Dec 2026 21:43:16 UTC (4,082 KB)"
+    },
+    {
+      "id": "2612.05187",
+      "title": "Why Reconstruction Hurts Driving: Minimal Sufficient World-Action Models via Action-Sensitive Bisimulation Flow Matching",
+      "authors": [
+        "Jianxun Cui",
+        "Ping Wu",
+        "Tianhao Yang",
+        "Xiaoji Zhou",
+        "Shen Zhang",
+        "Jiabao Zhang"
+      ],
+      "history": "[v1] Thu, 3 Dec 2026 07:58:03 UTC (209 KB) [v2] Fri, 4 Dec 2026 09:25:44 UTC (207 KB)"
+    },
+    {
+      "id": "2612.05240",
+      "title": "Trustworthy and Efficient Map-Free LiDAR Localization via Scan-Pose Alignment and Flow-Matching",
+      "authors": [
+        "Haoze Chang",
+        "Dunqiang Liu",
+        "Minghang Zhu",
+        "Wen Li",
+        "Sheng Ao",
+        "Siqi Shen",
+        "Chenglu Wen",
+        "Cheng Wang"
+      ],
+      "history": "[v1] Thu, 3 Dec 2026 08:31:36 UTC (6,667 KB)"
+    },
+    {
+      "id": "2612.06771",
+      "title": "EVHW: An RGB-Event Dataset and Benchmark for Roadside Highway Perception Across Lighting Conditions",
+      "authors": [
+        "Haidong Wang",
+        "Weipeng Hu",
+        "Hengxing Cai",
+        "Junzhou Chen",
+        "Kaifeng Lin",
+        "Xiying Li",
+        "Xiaogang Xiong",
+        "Renxin Zhong"
+      ],
+      "history": "[v1] Fri, 4 Dec 2026 03:14:12 UTC (44,295 KB)"
+    },
+    {
+      "id": "2612.08070",
+      "title": "Implementation of AI-Based Autonomous Vehicle Platooning, Attack, and Countermeasure",
+      "authors": [
+        "Istiak Mahmud",
+        "Ahmed Abdelhadi"
+      ],
+      "history": "[v1] Fri, 6 Nov 2026 22:59:15 UTC (24,524 KB)"
+    },
+    {
+      "id": "2612.08793",
+      "title": "LIVIO: A High-Precision Lidar-Visual-Inertial Odometry via Filtering and Optimization",
+      "authors": [
+        "Bo Dong",
+        "Xu Chang"
+      ],
+      "history": "[v1] Sat, 5 Dec 2026 11:21:52 UTC (2,941 KB)"
+    },
+    {
+      "id": "2612.10497",
+      "title": "Ensemble Detectors with Domain-Adaptive Post-Processing for Sim2Real Roadside LiDAR Object Detection",
+      "authors": [
+        "Nithisha Venkatesh",
+        "Ajayaditya Lokchandra"
+      ],
+      "history": "[v1] Sat, 28 Nov 2026 04:26:37 UTC (26 KB)"
+    },
+    {
+      "id": "2612.11749",
+      "title": "OpenCDA-MARL: A Unified Benchmarking Framework for Cooperative Autonomous Intersection Management with Multi-Agent Reinforcement Learning",
+      "authors": [
+        "Lihao Guo",
+        "Louis Liu",
+        "Jiahao Tang",
+        "Bo Liu",
+        "Siyang Cao"
+      ],
+      "history": "[v1] Fri, 30 Oct 2026 21:58:34 UTC (2,295 KB)"
+    },
+    {
+      "id": "2612.12849",
+      "title": "Find, Fix, Reason: A Motion-Guided Agentic Framework with Reflective Verification for Traffic Accident Detection and Understanding in Low-Quality Videos",
+      "authors": [
+        "Tianze Yu",
+        "Xiaowei Mao",
+        "Shengnan Guo",
+        "Yuting Wu",
+        "Huaiyu Wan"
+      ],
+      "history": "[v1] Tue, 8 Dec 2026 10:00:09 UTC (14,522 KB)"
+    },
+    {
+      "id": "2612.13712",
+      "title": "Large Multimodal Model-based V2X Communication with Quantized Feature Enhancement",
+      "authors": [
+        "Hyunsoo Kim",
+        "Seokhyun Jeong",
+        "Byungju Lee",
+        "Byonghyo Shim"
+      ],
+      "history": "[v1] Mon, 3 Aug 2026 06:19:01 UTC (26,260 KB)"
+    },
+    {
+      "id": "2612.14063",
+      "title": "Learn from Color, Deploy without it: Open-Vocabulary LiDAR Segmentation across Sensors",
+      "authors": [
+        "Shenbagaraj Kannapiran",
+        "Junmin Liu",
+        "Ian Miller",
+        "Vibhor Sood",
+        "Eric Eaton",
+        "Camillo Jose Taylor"
+      ],
+      "history": "[v1] Tue, 8 Dec 2026 22:46:56 UTC (5,287 KB)"
+    },
+    {
+      "id": "2612.14706",
+      "title": "Data-Driven Predictive Control for Autonomous Driving",
+      "authors": [
+        "Julius Beerwerth",
+        "Bassam Alrifaee"
+      ],
+      "history": "[v1] Wed, 9 Dec 2026 10:06:55 UTC (127 KB)"
+    }
+  ],
+  "recheckedMetadata": {
+    "2610.16634": [
+      "12 Oct 2026",
+      "10 Dec 2026"
+    ],
+    "2611.01283": [
+      "31 Oct 2026",
+      "10 Dec 2026"
+    ],
+    "2612.00358": [
+      "30 Nov 2026"
+    ],
+    "2612.00592": [
+      "1 Dec 2026"
+    ],
+    "2612.00943": [
+      "1 Dec 2026"
+    ],
+    "2612.01352": [
+      "1 Dec 2026"
+    ],
+    "2612.01597": [
+      "1 Dec 2026"
+    ],
+    "2612.01612": [
+      "1 Dec 2026"
+    ],
+    "2612.01806": [
+      "1 Dec 2026"
+    ],
+    "2612.02001": [
+      "1 Dec 2026"
+    ],
+    "2612.02303": [
+      "1 Dec 2026"
+    ],
+    "2612.02676": [
+      "1 Dec 2026"
+    ],
+    "2612.02720": [
+      "1 Dec 2026"
+    ],
+    "2612.02742": [
+      "1 Dec 2026"
+    ],
+    "2612.02816": [
+      "1 Dec 2026"
+    ],
+    "2612.02878": [
+      "1 Dec 2026"
+    ],
+    "2612.02973": [
+      "2 Dec 2026"
+    ],
+    "2612.03058": [
+      "2 Dec 2026"
+    ],
+    "2612.03080": [
+      "2 Dec 2026"
+    ],
+    "2612.03194": [
+      "2 Dec 2026"
+    ],
+    "2612.03675": [
+      "2 Dec 2026",
+      "5 Dec 2026"
+    ],
+    "2612.03708": [
+      "2 Dec 2026"
+    ],
+    "2612.04146": [
+      "2 Dec 2026",
+      "3 Dec 2026"
+    ],
+    "2612.04169": [
+      "2 Dec 2026"
+    ],
+    "2612.04395": [
+      "30 Nov 2026"
+    ],
+    "2612.04460": [
+      "2 Dec 2026"
+    ],
+    "2612.04672": [
+      "2 Dec 2026"
+    ],
+    "2612.04922": [
+      "3 Dec 2026"
+    ],
+    "2612.05038": [
+      "3 Dec 2026",
+      "10 Dec 2026"
+    ],
+    "2612.05187": [
+      "3 Dec 2026",
+      "4 Dec 2026"
+    ],
+    "2612.05215": [
+      "3 Dec 2026"
+    ],
+    "2612.05381": [
+      "3 Dec 2026"
+    ],
+    "2612.05393": [
+      "3 Dec 2026"
+    ],
+    "2612.05416": [
+      "3 Dec 2026"
+    ],
+    "2612.05501": [
+      "3 Dec 2026"
+    ],
+    "2612.05634": [
+      "3 Dec 2026"
+    ],
+    "2612.06007": [
+      "3 Dec 2026"
+    ],
+    "2612.06035": [
+      "3 Dec 2026"
+    ],
+    "2612.06316": [
+      "3 Dec 2026"
+    ],
+    "2612.06583": [
+      "3 Dec 2026"
+    ],
+    "2612.06901": [
+      "4 Dec 2026"
+    ],
+    "2612.07032": [
+      "4 Dec 2026"
+    ],
+    "2612.07060": [
+      "4 Dec 2026"
+    ],
+    "2612.07204": [
+      "4 Dec 2026"
+    ],
+    "2612.07278": [
+      "4 Dec 2026"
+    ],
+    "2612.07348": [
+      "4 Dec 2026"
+    ],
+    "2612.07716": [
+      "4 Dec 2026"
+    ],
+    "2612.07925": [
+      "4 Dec 2026"
+    ],
+    "2612.08133": [
+      "30 Nov 2026"
+    ],
+    "2612.08390": [
+      "4 Dec 2026"
+    ],
+    "2612.08529": [
+      "5 Dec 2026"
+    ],
+    "2612.08782": [
+      "5 Dec 2026"
+    ],
+    "2612.09397": [
+      "6 Dec 2026"
+    ],
+    "2612.09568": [
+      "6 Dec 2026"
+    ],
+    "2612.09675": [
+      "6 Dec 2026"
+    ],
+    "2612.09686": [
+      "6 Dec 2026"
+    ],
+    "2612.10035": [
+      "6 Dec 2026"
+    ],
+    "2612.10347": [
+      "7 Dec 2026"
+    ],
+    "2612.10382": [
+      "7 Dec 2026"
+    ],
+    "2612.10538": [
+      "7 Dec 2026"
+    ],
+    "2612.10540": [
+      "7 Dec 2026"
+    ],
+    "2612.10750": [
+      "7 Dec 2026"
+    ],
+    "2612.10841": [
+      "7 Dec 2026"
+    ],
+    "2612.10842": [
+      "7 Dec 2026"
+    ],
+    "2612.11112": [
+      "7 Dec 2026"
+    ],
+    "2612.11222": [
+      "7 Dec 2026"
+    ],
+    "2612.11451": [
+      "7 Dec 2026"
+    ],
+    "2612.12009": [
+      "7 Dec 2026"
+    ],
+    "2612.12136": [
+      "7 Dec 2026"
+    ],
+    "2612.12175": [
+      "7 Dec 2026"
+    ],
+    "2612.12332": [
+      "8 Dec 2026"
+    ],
+    "2612.12541": [
+      "8 Dec 2026"
+    ],
+    "2612.13112": [
+      "8 Dec 2026"
+    ],
+    "2612.13148": [
+      "8 Dec 2026"
+    ],
+    "2612.13257": [
+      "8 Dec 2026"
+    ],
+    "2612.13518": [
+      "8 Dec 2026"
+    ],
+    "2612.13599": [
+      "8 Dec 2026"
+    ],
+    "2612.13933": [
+      "8 Dec 2026"
+    ],
+    "2612.14180": [
+      "9 Dec 2026"
+    ],
+    "2612.14212": [
+      "9 Dec 2026"
+    ],
+    "2612.14275": [
+      "9 Dec 2026",
+      "10 Dec 2026"
+    ],
+    "2612.14304": [
+      "9 Dec 2026"
+    ],
+    "2612.14504": [
+      "9 Dec 2026"
+    ],
+    "2612.14576": [
+      "9 Dec 2026"
+    ],
+    "2612.14725": [
+      "9 Dec 2026"
+    ],
+    "2612.15134": [
+      "9 Dec 2026",
+      "10 Dec 2026"
+    ],
+    "2612.15210": [
+      "9 Dec 2026"
+    ],
+    "2612.15629": [
+      "9 Dec 2026"
+    ],
+    "2612.16215": [
+      "10 Dec 2026"
+    ],
+    "2612.16385": [
+      "10 Dec 2026"
+    ],
+    "2612.16394": [
+      "10 Dec 2026"
+    ],
+    "2612.16599": [
+      "10 Dec 2026"
+    ],
+    "2612.17071": [
+      "10 Dec 2026"
+    ],
+    "2612.17126": [
+      "10 Dec 2026"
+    ]
+  },
+  "queries": [
+    "\"ADFeed\" 自动驾驶 世界模型 论文 2026年12月 公众号 after:2026-11-20",
+    "\"具身智能之心\" 自动驾驶 世界模型 论文 2026年12月 公众号 after:2026-11-20",
+    "\"物理AI之心\" 自动驾驶 世界模型 论文 2026年12月 公众号 after:2026-11-20",
+    "\"量子位\" 自动驾驶 世界模型 论文 2026年12月 公众号 after:2026-11-20",
+    "\"智驾数据挖掘\" 自动驾驶 世界模型 论文 2026年12月 公众号 after:2026-11-20",
+    "\"智驾具身数据挖掘\" 自动驾驶 世界模型 论文 2026年12月 公众号 after:2026-11-20",
+    "WeRide GENESIS 2.0 technical report arXiv autonomous driving December 2026",
+    "\"NWM 3.0\" NIO technical report arxiv 自动驾驶 技术报告",
+    "site:arxiv.org/abs/2612 autonomous driving end to end VLA prediction planning",
+    "site:arxiv.org/abs/2612 \"driving\" \"world model\" simulation",
+    "site:arxiv.org/abs/2612 autonomous driving data mining data curation closed loop safety",
+    "site:arxiv.org/abs/2612 autonomous driving lidar perception trajectory forecasting",
+    "site:openreview.net driving VLA autonomous 2026 December 2026 NeurIPS",
+    "site:arxiv.org/abs/2612 \"technical report\" autonomous vehicles driving after:2026-12-01",
+    "site:openaccess.thecvf.com driving world model 2026 autonomous driving CVPR",
+    "\"Dream2Plan\" 3759971 TASE 2026 autonomous driving",
+    "\"MachEmbodied-World\" arxiv driving",
+    "\"ReMind\" STEVO-Bench driving arxiv",
+    "site:arxiv.org \"OpenCDA-MARL\" 2026",
+    "site:arxiv.org \"Large Multimodal Model-based V2X Communication with Quantized Feature Enhancement\"",
+    "site:arxiv.org \"Implementation of AI-Based Autonomous Vehicle Platooning\""
+  ],
+  "companyPages": [
+    "https://waymo.com/research/",
+    "https://waymo.com/safety/research/",
+    "https://research.nvidia.com/index.php/research-area/autonomous-vehicles",
+    "https://wayve.ai/labs/",
+    "https://amap-cvlab.github.io/ABot-World/",
+    "https://www.nio.com/news/20261125001",
+    "https://www.weride.ai/",
+    "https://www.nature.com/articles/s41586-026-11374-x",
+    "https://doi.org/10.1109/TASE.2026.3759971",
+    "https://wayve.ai/research/"
+  ],
+  "additionalPages": [
+    "https://haidongwang96.github.io/evhw/",
+    "https://k-shenbagaraj.github.io/learn-from-color/",
+    "https://www.uni-das.de/fas-workshop/2026.html"
+  ],
+  "mediaCrossChecks": {
+    "alreadyCatalogued": [
+      "2611.27804",
+      "2612.06316",
+      "2611.01677",
+      "2611.12382",
+      "2611.07939",
+      "2612.05986"
+    ],
+    "excluded": [
+      {
+        "id": "2605.25333",
+        "title": "ReMind",
+        "source": "https://arxiv.org/pdf/2605.25333v3",
+        "reason": "Generic video memory benchmark. No driving evaluation verified."
+      }
+    ]
+  },
+  "limitations": [
+    "Count = 128 distinct arXiv screen hits plus OpenCDA-MARL from the carry-forward queue. Media leads and other outstanding checks tracked separately. December lists, recent and new listings overlap. Latest new listings dated Dec 11. Extra cs.RA query returned HTTP 400.",
+    "First arXiv submission dates cross-checked against the PDFs for 2612.13712, 2612.08070, 2612.11749 and 2612.10497. Month prefixes do not reliably indicate first submission. 2605.18921 added from v2. Samsung employment footnote in 2612.13712 does not establish corporate publication.",
+    "Public WeChat archives incomplete. Wayve pages returned HTTP 403. NIO direct request unsuccessful. Dream2Plan DOI returned no readable primary abstract. No claim of exhaustive coverage or experimental replication."
+  ]
+}

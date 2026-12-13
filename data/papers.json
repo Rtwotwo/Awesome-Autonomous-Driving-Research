@@ -12287,19 +12287,22 @@
     "submitted": "2026-12-03",
     "venue": "arXiv 2026",
     "tags": [
-      "world-model",
-      "Autonomous Driving"
+      "World-Action Models",
+      "Action-Sensitive Bisimulation",
+      "Residual Flow Matching"
     ],
     "datasets": [
       "Occ3D-nuScenes",
-      "MetaDrive"
+      "MetaDrive",
+      "PPO expert demonstrations",
+      "Controlled background perturbations"
     ],
     "paper": "https://arxiv.org/abs/2612.05187",
     "openSource": false,
     "codeStatus": "not-found",
     "codeNote": "Official implementation not verified in this metadata pass; absence of code is not established.",
     "stars": null,
-    "summary": "以动作敏感双模拟度量、信息瓶颈及潜在流动态替代观测重建，学习控制充分的紧凑表征；理论结论和闭环实验需进一步全文审查。",
+    "summary": "用动作敏感的双模拟约束和信息瓶颈保留控制相关特征，比较像素重建及潜在动力学对驾驶决策的作用。真实场景用于表征分析，闭环结果来自仿真。",
     "codeCheckedAt": "2026-12-05",
     "githubRepo": null,
     "githubRepoRole": null,
@@ -12308,7 +12311,13 @@
     "citationSource": "OpenAlex",
     "citationStatus": "unavailable",
     "citationCheckedAt": "2026-12-05",
-    "citationURL": null
+    "citationURL": null,
+    "updated": "2026-12-04",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.05187v2",
+      "note": "§5 与附录使用 Occ3D-nuScenes 的 160 个训练和 40 个验证场景做表征探测及前景监督。MetaDrive 用 80 条训练和 15 条验证专家轨迹，并以背景干扰和闭环驾驶检验泛化。"
+    }
   },
   {
     "id": "2612-05501",
@@ -20182,6 +20191,469 @@
     "updated": "2026-12-10"
   },
   {
+    "id": "2612-14706",
+    "name": "Data-Driven Predictive Control",
+    "title": "Data-Driven Predictive Control for Autonomous Driving",
+    "authors": [
+      "Julius Beerwerth",
+      "Bassam Alrifaee"
+    ],
+    "track": "perception-other",
+    "year": 2026,
+    "published": "2026-12",
+    "submitted": "2026-12-09",
+    "venue": "Uni-DAS Workshop 2026",
+    "tags": [
+      "Vehicle Trajectory Tracking",
+      "Data-Driven Predictive Control",
+      "Trajectory Subsampling"
+    ],
+    "datasets": [
+      "RoboRacer (F1TENTH)",
+      "CommonRoad dynamic bicycle model",
+      "Simulated input-output trajectories"
+    ],
+    "paper": "https://arxiv.org/abs/2612.14706",
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No public implementation verified in this review.",
+    "stars": null,
+    "summary": "通过调整数据驱动预测控制器使用的历史轨迹数量，测量弯道跟踪误差与计算开销，并与存在模型偏差的预测控制器比较。",
+    "codeCheckedAt": "2026-12-13",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-13",
+    "citationURL": null,
+    "project": "https://www.uni-das.de/fas-workshop/2026.html",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.14706v1",
+      "note": "§6.1 在 RoboRacer 中使用 CommonRoad 单轨动力学模型，采集约 300 秒的转向、加速度和车辆状态，比较不同轨迹子集下的跟踪性能与求解时间。"
+    }
+  },
+  {
+    "id": "2612-14063",
+    "name": "Learn from Color",
+    "title": "Learn from Color, Deploy without it: Open-Vocabulary LiDAR Segmentation across Sensors",
+    "authors": [
+      "Shenbagaraj Kannapiran",
+      "Junmin Liu",
+      "Ian Miller",
+      "Vibhor Sood",
+      "Eric Eaton",
+      "Camillo Jose Taylor"
+    ],
+    "track": "perception-other",
+    "year": 2026,
+    "published": "2026-12",
+    "submitted": "2026-12-08",
+    "venue": "arXiv 2026",
+    "tags": [
+      "Open-Vocabulary LiDAR Segmentation",
+      "Color-to-LiDAR Distillation",
+      "Cross-Sensor Transfer"
+    ],
+    "datasets": [
+      "Ouster 256-beam studio scan",
+      "Ouster OS0-128 recordings",
+      "SAM 3 pseudo-labels",
+      "SemanticKITTI",
+      "KITTI",
+      "nuScenes",
+      "PandaSet",
+      "GOOSE",
+      "SemanticPOSS",
+      "RELLIS-3D"
+    ],
+    "paper": "https://arxiv.org/abs/2612.14063",
+    "openSource": true,
+    "codeStatus": "released",
+    "codeNote": "Verified implementation files in the author repository: learn_from_color, examples and run.bash. Not executed.",
+    "stars": null,
+    "summary": "训练时将彩色激光雷达的视觉语义蒸馏给点云模型，部署时只需激光雷达。实验把微调、跨传感器迁移和降低线束密度分开评估。",
+    "codeCheckedAt": "2026-12-13",
+    "githubRepo": "https://github.com/k-shenbagaraj/learn-from-color",
+    "githubRepoRole": "implementation",
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-13",
+    "citationURL": null,
+    "code": "https://github.com/k-shenbagaraj/learn-from-color",
+    "project": "https://k-shenbagaraj.github.io/learn-from-color/",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.14063v1",
+      "note": "图 1 与 §III–IV 以 256 线彩色扫描配合 SAM 3 伪标签训练，另采车载与机器人点云，留出扫描用于室内一致性与降线束测试。SemanticKITTI 用于分割评测，另有 KITTI 微调。冻结模型在 KITTI、nuScenes、PandaSet、GOOSE、SemanticPOSS 和 RELLIS-3D 上测试迁移。"
+    }
+  },
+  {
+    "id": "2612-12849",
+    "name": "Find, Fix, Reason",
+    "title": "Find, Fix, Reason: A Motion-Guided Agentic Framework with Reflective Verification for Traffic Accident Detection and Understanding in Low-Quality Videos",
+    "authors": [
+      "Tianze Yu",
+      "Xiaowei Mao",
+      "Shengnan Guo",
+      "Yuting Wu",
+      "Huaiyu Wan"
+    ],
+    "track": "perception-other",
+    "year": 2026,
+    "published": "2026-12",
+    "submitted": "2026-12-08",
+    "venue": "arXiv 2026",
+    "tags": [
+      "Traffic Accident Understanding",
+      "Vehicle Track Reconstruction",
+      "Reflective VLM Verification"
+    ],
+    "datasets": [
+      "ACCIDENT (50-video stratified subset)"
+    ],
+    "paper": "https://arxiv.org/abs/2612.12849",
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No public implementation verified in this review.",
+    "stars": null,
+    "summary": "利用运动线索找出可能涉事的车辆，再重建轨迹。视觉语言模型发现证据矛盾时可返回重选目标，用于低画质路侧事故定位和解释。",
+    "codeCheckedAt": "2026-12-13",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-13",
+    "citationURL": null,
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.12849v1",
+      "note": "§4.1 依据画质和场景分层抽取 50 段监控视频，主比较与消融共用原始标注。补充材料讨论了标注问题。"
+    }
+  },
+  {
+    "id": "2612-08793",
+    "name": "LIVIO",
+    "title": "LIVIO: A High-Precision Lidar-Visual-Inertial Odometry via Filtering and Optimization",
+    "authors": [
+      "Bo Dong",
+      "Xu Chang"
+    ],
+    "track": "perception-other",
+    "year": 2026,
+    "published": "2026-12",
+    "submitted": "2026-12-05",
+    "venue": "IEEE Sensors Journal",
+    "tags": [
+      "LiDAR-Visual-Inertial Odometry",
+      "Iterated Filtering",
+      "Feature Velocity Constraints"
+    ],
+    "datasets": [
+      "M2DGR",
+      "Self-recorded Ouster OSDome sequences"
+    ],
+    "paper": "https://arxiv.org/abs/2612.08793",
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No public implementation verified in this review.",
+    "stars": null,
+    "summary": "把激光雷达惯性滤波与视觉惯性优化结合，用特征速度约束减少漂移，并在低照度街道和不同扫描方式下检查定位稳定性。",
+    "codeCheckedAt": "2026-12-13",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-13",
+    "citationURL": null,
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.08793v1",
+      "note": "§IV M2DGR 用于里程计精度、轨迹漂移与运行时间对比，自采 OSDome 数据用于跨雷达测试。另比较估计特征速度与 KLT 跟踪结果。"
+    }
+  },
+  {
+    "id": "2612-06771",
+    "name": "EVHW",
+    "title": "EVHW: An RGB-Event Dataset and Benchmark for Roadside Highway Perception Across Lighting Conditions",
+    "authors": [
+      "Haidong Wang",
+      "Weipeng Hu",
+      "Hengxing Cai",
+      "Junzhou Chen",
+      "Kaifeng Lin",
+      "Xiying Li",
+      "Xiaogang Xiong",
+      "Renxin Zhong"
+    ],
+    "track": "perception-other",
+    "year": 2026,
+    "published": "2026-12",
+    "submitted": "2026-12-04",
+    "venue": "arXiv 2026",
+    "tags": [
+      "Roadside Vehicle Detection",
+      "RGB-Event Fusion",
+      "Cross-Illumination Evaluation"
+    ],
+    "datasets": [
+      "EVHW (Longda and Shaohui highways)"
+    ],
+    "paper": "https://arxiv.org/abs/2612.06771",
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No public implementation verified in this review.",
+    "stars": null,
+    "summary": "在固定路侧视角比较彩色相机、事件相机和两者融合的车辆检测效果，区分白天、夜间有灯和无灯等条件，按整段序列隔离数据。",
+    "codeCheckedAt": "2026-12-13",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-13",
+    "citationURL": null,
+    "project": "https://haidongwang96.github.io/evhw/",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.06771v1",
+      "note": "§3–5 在龙大、韶惠高速采集同步 RGB 和事件流。按序列约 7∶2∶1 划分训练、验证和测试，评估多场景检测与跨照明泛化。"
+    }
+  },
+  {
+    "id": "2612-05240",
+    "name": "VeLoc and SPAR",
+    "title": "Trustworthy and Efficient Map-Free LiDAR Localization via Scan-Pose Alignment and Flow-Matching",
+    "authors": [
+      "Haoze Chang",
+      "Dunqiang Liu",
+      "Minghang Zhu",
+      "Wen Li",
+      "Sheng Ao",
+      "Siqi Shen",
+      "Chenglu Wen",
+      "Cheng Wang"
+    ],
+    "track": "perception-other",
+    "year": 2026,
+    "published": "2026-12",
+    "submitted": "2026-12-03",
+    "venue": "arXiv 2026",
+    "tags": [
+      "Map-Free LiDAR Relocalization",
+      "Scan-Pose Alignment",
+      "Flow-Matching Pose Refinement"
+    ],
+    "datasets": [
+      "Oxford Radar RobotCar",
+      "NCLT"
+    ],
+    "paper": "https://arxiv.org/abs/2612.05240",
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "Author link returned HTTP 404. Public implementation not verified.",
+    "stars": null,
+    "summary": "先学习点云扫描与位姿的对应关系，再用流匹配细化估计。通过置信度与定位误差的关系检验能否筛出不可靠预测。",
+    "codeCheckedAt": "2026-12-13",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-13",
+    "citationURL": null,
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.05240v1",
+      "note": "实验及附录 A、B 按行驶序列划分两套定位数据，用于扫描与位姿的对齐训练、位姿细化测试及低置信度样本剔除评估。"
+    }
+  },
+  {
+    "id": "2612-04661",
+    "name": "RGB-T Pedestrian Robustness",
+    "title": "Robustness of RGB-T Pedestrian Detection Under Controlled Visible-Branch Degradation",
+    "authors": [
+      "Enes Karacaoglan",
+      "Hamza A. A. Gardi"
+    ],
+    "track": "perception-other",
+    "year": 2026,
+    "published": "2026-12",
+    "submitted": "2026-12-02",
+    "venue": "arXiv 2026",
+    "tags": [
+      "Low-Light Pedestrian Detection",
+      "RGB-T Fusion",
+      "Visible Sensor Degradation"
+    ],
+    "datasets": [
+      "LLVIP",
+      "LLVIP controlled RGB corruptions"
+    ],
+    "paper": "https://arxiv.org/abs/2612.04661",
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No public implementation verified in this review.",
+    "stars": null,
+    "summary": "控制可见光图像质量，比较单模态和双模态行人检测器在传感器退化时的表现，检查面向退化的训练能否改善低照度检测。",
+    "codeCheckedAt": "2026-12-13",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-13",
+    "citationURL": null,
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.04661v1",
+      "note": "§III–V 采用官方 12025 对训练图和 3463 对测试图。在可见光通道合成噪声、模糊、对比度衰减等，热成像及目标框保持不变，用于退化训练与鲁棒性比较。"
+    }
+  },
+  {
+    "id": "2612-02389",
+    "name": "Donut-Drift Stabilization",
+    "title": "Donut-Drift Stabilization: A Benchmark in Nonlinear Control of High-Sideslip Driving",
+    "authors": [
+      "Miroslav Krstic"
+    ],
+    "track": "perception-other",
+    "year": 2026,
+    "published": "2026-12",
+    "submitted": "2026-12-01",
+    "venue": "arXiv 2026",
+    "tags": [
+      "High-Sideslip Vehicle Control",
+      "Lyapunov Stability",
+      "Nonlinear Backstepping"
+    ],
+    "datasets": [
+      "Simulated nonlinear vehicle model",
+      "Circular drift trajectories"
+    ],
+    "paper": "https://arxiv.org/abs/2612.02389",
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No public implementation verified in this review.",
+    "stars": null,
+    "summary": "针对大侧偏角的圆周漂移，构造同时约束车辆位置和速度的稳定性分析，并比较反向漂移初态下各控制器的收敛和求解开销。",
+    "codeCheckedAt": "2026-12-13",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-13",
+    "citationURL": null,
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.02389v1",
+      "note": "§II、VII 使用含后轮轮胎力的车辆模型仿真半径 7 米的漂移轨迹，在相同初值下比较反步控制、LQR 与非线性 MPC，未使用实车数据。"
+    }
+  },
+  {
+    "id": "2612-00927",
+    "name": "Detect Then Refine",
+    "title": "Detect Then Refine: Image-Derived Geometry for LiDAR Map Updating",
+    "authors": [
+      "Chad Lin",
+      "Tat-Jun Chin",
+      "Sourav Garg",
+      "Feras Dayoub"
+    ],
+    "track": "perception-other",
+    "year": 2026,
+    "published": "2026-12",
+    "submitted": "2026-12-01",
+    "venue": "arXiv 2026",
+    "tags": [
+      "LiDAR Map Updating",
+      "Cross-Modal Change Detection",
+      "Flow-Matching Geometry Refinement"
+    ],
+    "datasets": [
+      "SceneEditedV2"
+    ],
+    "paper": "https://arxiv.org/abs/2612.00927",
+    "openSource": true,
+    "codeStatus": "released",
+    "codeNote": "Verified implementation files in the author repository: scene_update and scripts. Not executed.",
+    "stars": null,
+    "summary": "用当前图像重建几何，先识别旧地图中发生变化的建筑，再修正变化区域的点云。分别衡量绝对位置误差和局部形状误差。",
+    "codeCheckedAt": "2026-12-13",
+    "githubRepo": "https://github.com/ChadLin9596/SceneUpdate-Detect-Then-Refine",
+    "githubRepoRole": "implementation",
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-13",
+    "citationURL": null,
+    "code": "https://github.com/ChadLin9596/SceneUpdate-Detect-Then-Refine",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.00927v1",
+      "note": "§IV 将 104 个地理隔离的场景分为 64 个训练、10 个验证和 30 个测试场景，用于建筑变化检测、图像重建点云的几何修正和误差分析。"
+    }
+  },
+  {
+    "id": "2612-01752",
+    "name": "BEVVoting",
+    "title": "BEVVoting: Multi-View Voting for Weakly Supervised 3D Pedestrian Detection",
+    "authors": [
+      "Rasho Ali",
+      "Max Mehltretter",
+      "Christian Heipke"
+    ],
+    "track": "perception-other",
+    "year": 2026,
+    "published": "2026-12",
+    "submitted": "2026-12-01",
+    "venue": "arXiv 2026",
+    "tags": [
+      "Multi-View Pedestrian Detection",
+      "Weakly Supervised BEV Localization",
+      "Cross-View Voting"
+    ],
+    "datasets": [
+      "WILDTRACK",
+      "MultiviewX",
+      "Frozen 2D detection and ReID pseudo-labels"
+    ],
+    "paper": "https://arxiv.org/abs/2612.01752",
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No public implementation verified in this review.",
+    "stars": null,
+    "summary": "由冻结的行人检测和重识别模型提供监督，把鸟瞰图上的行人假设投影回各机位投票，以少量人工位置标注训练多视角检测器。",
+    "codeCheckedAt": "2026-12-13",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-13",
+    "citationURL": null,
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.01752v1",
+      "note": "§3–4 与补充实验使用真实和合成多视角数据，对比无标注预训练与不同比例标注微调。WILDTRACK 扩展到每机位 4200 帧无标注视频，保留 40 帧测试。"
+    }
+  },
+  {
     "id": "nature-2026-s41586-026-11374-x",
     "name": "Safety and Scalability",
     "title": "The safety and scalability trade-off over 20 years of autonomous driving",
@@ -22713,20 +23185,23 @@
     "submitted": "2026-12-02",
     "venue": "arXiv 2026",
     "tags": [
-      "Camera-to-LiDAR",
-      "Range Rectification",
-      "Sensor Simulation"
+      "Camera-to-LiDAR Range Rectification",
+      "Multi-View Ray Verification",
+      "Cross-Generator Transfer"
     ],
     "datasets": [
-      "PhysicalAI-Autonomous-Vehicles",
-      "nuScenes"
+      "PhysicalAI-Autonomous-Vehicles (PAI-Confirm and PAI-500)",
+      "nuScenes",
+      "KITTI-360",
+      "Cosmos-Drive-Dreams, T2LDM++ and LiDM outputs",
+      "Depth Anything V2 depth estimates"
     ],
     "paper": "https://arxiv.org/abs/2612.03675",
     "openSource": false,
     "codeStatus": "not-found",
     "codeNote": "Official implementation not verified in this metadata pass; this is not evidence of absent code.",
     "stars": null,
-    "summary": "利用额外相机与时序观测修正生成激光雷达的距离误差，沿每条射线提出候选距离并核验可靠性，再结合局部几何风险选择；保持原有射线方向和回波掩码。",
+    "summary": "校正生成激光雷达的射线距离，保留原始方向及回波掩码。核对 v2 的跨生成器实验后，补上 KITTI-360、生成数据和辅助深度来源。",
     "codeCheckedAt": "2026-12-06",
     "githubRepo": null,
     "githubRepoRole": null,
@@ -22735,7 +23210,13 @@
     "citationSource": "OpenAlex",
     "citationStatus": "unavailable",
     "citationCheckedAt": "2026-12-06",
-    "citationURL": null
+    "citationURL": null,
+    "updated": "2026-12-05",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.03675v2",
+      "note": "§3–4 与附录 A 以 PAI 训练、开发选模，Interim-A/B 用于开发观察，PAI-Confirm 和 PAI-500 用于最终测试，nuScenes 用于适配及留出测试。辅助深度与生成点云用于射线距离校正，另测试 T2LDM++ 输出，并在 KITTI-360 六个序列评估 LiDM 输出的几何校正。"
+    }
   },
   {
     "id": "2612-05465",
@@ -23354,6 +23835,51 @@
     "citationStatus": "unavailable",
     "citationCheckedAt": "2026-12-09",
     "citationURL": null
+  },
+  {
+    "id": "2612-10497",
+    "name": "UrbanTwin LUMPI Ensemble",
+    "title": "Ensemble Detectors with Domain-Adaptive Post-Processing for Sim2Real Roadside LiDAR Object Detection",
+    "authors": [
+      "Nithisha Venkatesh",
+      "Ajayaditya Lokchandra"
+    ],
+    "track": "perception-other",
+    "year": 2026,
+    "published": "2026-11",
+    "submitted": "2026-11-28",
+    "venue": "ECCV DriveX Challenge 2026",
+    "tags": [
+      "Roadside 3D Detection",
+      "Sim-to-Real Transfer",
+      "Detector Ensembling"
+    ],
+    "datasets": [
+      "CARLA",
+      "UrbanTwin synthetic lumpi_v1 and lumpi_v3",
+      "LUMPI real frames"
+    ],
+    "paper": "https://arxiv.org/abs/2612.10497",
+    "openSource": true,
+    "codeStatus": "released",
+    "codeNote": "Verified implementation files in the author repository: ens4.py, build_g.py and rescale.py. Not executed.",
+    "stars": null,
+    "summary": "ECCV DriveX 竞赛技术报告。根据路口真实目标的尺寸调整合成点云，集成多个检测器并校准输出，保持检测器权重只用合成数据训练。",
+    "codeCheckedAt": "2026-12-13",
+    "githubRepo": "https://github.com/NithishaVenkatesh/urban-finals",
+    "githubRepoRole": "implementation",
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-13",
+    "citationURL": null,
+    "code": "https://github.com/NithishaVenkatesh/urban-finals",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.10497v1",
+      "note": "§2–3 用 CARLA 合成数据及尺寸修正版本训练检测器，用 217 帧真实公开数据估计物体尺寸和校准后处理，最终在留出真实帧上评测。"
+    }
   },
   {
     "id": "2611-27667",
@@ -26243,6 +26769,50 @@
     "citationURL": null
   },
   {
+    "id": "2612-08070",
+    "name": "Autonomous Vehicle Platooning",
+    "title": "Implementation of AI-Based Autonomous Vehicle Platooning, Attack, and Countermeasure",
+    "authors": [
+      "Istiak Mahmud",
+      "Ahmed Abdelhadi"
+    ],
+    "track": "perception-other",
+    "year": 2026,
+    "published": "2026-11",
+    "submitted": "2026-11-06",
+    "venue": "arXiv 2026",
+    "tags": [
+      "Vehicle Platooning",
+      "LiDAR Following",
+      "Communication Anomaly Detection"
+    ],
+    "datasets": [
+      "Indoor platooning track trials",
+      "581 traffic-sign images",
+      "Self-collected communication measurements"
+    ],
+    "paper": "https://arxiv.org/abs/2612.08070",
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No public implementation verified in this review.",
+    "stars": null,
+    "summary": "在小车编队中联合评估交通标志识别、激光雷达跟车和通信异常检测。实验使用室内轨道，不能据此推断开放道路的表现。",
+    "codeCheckedAt": "2026-12-13",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-13",
+    "citationURL": null,
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.08070v1",
+      "note": "§III–V 自建标志图像按 465、58、58 划分训练、验证和测试。通信测量数据按 75∶25 分出独立测试集，训练部分另留验证样本。在室内车道实测编队。"
+    }
+  },
+  {
     "id": "2611-03942",
     "name": "DSTS",
     "title": "Camera Radar LiDAR Fusion via Point-Cloud Projection for Multi-Task Learning",
@@ -26321,6 +26891,53 @@
     "citationStatus": "unavailable",
     "citationCheckedAt": "2026-11-15",
     "citationURL": null
+  },
+  {
+    "id": "2612-11749",
+    "name": "OpenCDA-MARL",
+    "title": "OpenCDA-MARL: A Unified Benchmarking Framework for Cooperative Autonomous Intersection Management with Multi-Agent Reinforcement Learning",
+    "authors": [
+      "Lihao Guo",
+      "Louis Liu",
+      "Jiahao Tang",
+      "Bo Liu",
+      "Siyang Cao"
+    ],
+    "track": "perception-other",
+    "year": 2026,
+    "published": "2026-10",
+    "submitted": "2026-10-30",
+    "venue": "IEEE RA-L 2026",
+    "tags": [
+      "Cooperative Intersection Management",
+      "Multi-Agent Reinforcement Learning",
+      "Time-to-Collision Features"
+    ],
+    "datasets": [
+      "CARLA",
+      "OpenCDA-MARL generated intersection scenarios"
+    ],
+    "paper": "https://arxiv.org/abs/2612.11749",
+    "openSource": true,
+    "codeStatus": "released",
+    "codeNote": "Verified implementation files in the author repository: opencda_marl and opencda.py. Not executed.",
+    "stars": null,
+    "summary": "统一无信号交叉口的状态、动作和评测协议，将碰撞时间加入多车观测，比较不同交通密度下的协作通行效果。",
+    "codeCheckedAt": "2026-12-13",
+    "githubRepo": "https://github.com/radar-lab/OpenCDA-MARL",
+    "githubRepoRole": "implementation",
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-13",
+    "citationURL": null,
+    "code": "https://github.com/radar-lab/OpenCDA-MARL",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.11749v1",
+      "note": "§III–IV 在 CARLA 内搭建无信号四岔路口，生成车流场景进行多智能体训练，分别在每小时 100、200 和 300 辆车的条件下比较策略。"
+    }
   },
   {
     "id": "2610-41185",
@@ -26517,6 +27134,52 @@
     "citationURL": null
   },
   {
+    "id": "2612-13712",
+    "name": "QF-LMMV2X",
+    "title": "Large Multimodal Model-based V2X Communication with Quantized Feature Enhancement",
+    "authors": [
+      "Hyunsoo Kim",
+      "Seokhyun Jeong",
+      "Byungju Lee",
+      "Byonghyo Shim"
+    ],
+    "track": "perception-other",
+    "year": 2026,
+    "published": "2026-08",
+    "submitted": "2026-08-03",
+    "venue": "arXiv 2026",
+    "tags": [
+      "Cooperative V2X Perception",
+      "Quantized Feature Transmission",
+      "Collision Prediction"
+    ],
+    "datasets": [
+      "CARLA",
+      "50k simulated driver-view video samples",
+      "Simulated intersection V2X scenarios"
+    ],
+    "paper": "https://arxiv.org/abs/2612.13712",
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No public implementation verified in this review.",
+    "stars": null,
+    "summary": "将车载特征量化后传输给路侧多模态模型，结合多车视角评估潜在碰撞，比较通信带宽与预测质量的取舍。",
+    "codeCheckedAt": "2026-12-13",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-13",
+    "citationURL": null,
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.13712v1",
+      "note": "§IV–V 生成 5 万段驾驶视角视频微调多模态模型，模拟路侧单元和不同车流密度的交叉口，评估通信开销和事故预测。"
+    }
+  },
+  {
     "id": "2607-14203",
     "name": "Instant NuRec",
     "title": "Instant NuRec: Feed-Forward 3D Gaussian Reconstruction for Driving Scene Simulation",
@@ -26550,6 +27213,55 @@
     "submitted": "2026-07-15",
     "code": "https://github.com/nvidia/instant-nurec",
     "codeScope": "partial"
+  },
+  {
+    "id": "2605-18921",
+    "name": "Constraint-Verified HD Maps",
+    "title": "Geo-Data-Driven HD Map Generation Workflow with Integrated Reference-Free Constraint-Based Verification",
+    "authors": [
+      "Ruidi He",
+      "Vaibhav Tiwari",
+      "Mohanad Al-Ghobari",
+      "Meng Zhang",
+      "Andreas Rausch"
+    ],
+    "track": "perception-other",
+    "year": 2026,
+    "published": "2026-05",
+    "submitted": "2026-05-18",
+    "venue": "arXiv 2026",
+    "tags": [
+      "HD Map Generation",
+      "Lane Topology",
+      "Constraint-Based Map Verification"
+    ],
+    "datasets": [
+      "Basis-DLM",
+      "DGM1",
+      "Lower Saxony 55-map collection",
+      "70 injected map defects"
+    ],
+    "paper": "https://arxiv.org/abs/2605.18921",
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No public implementation verified in this review.",
+    "stars": null,
+    "summary": "利用官方道路轴线、属性和地形生成车道级地图，转换格式后检验几何和连通性约束。缺陷注入实验衡量检错能力，无法代替实地测量精度验证。",
+    "codeCheckedAt": "2026-12-13",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-13",
+    "citationURL": null,
+    "updated": "2026-12-10",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2605.18921v2",
+      "note": "§3–4 使用德国下萨克森州道路要素和数字高程数据生成 48 张常规场景地图和 7 张汇入场景地图，另注入 70 处缺陷检验约束能否检出错误。"
+    }
   },
   {
     "id": "2605-06264",
