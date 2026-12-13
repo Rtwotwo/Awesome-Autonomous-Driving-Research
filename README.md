@@ -2,7 +2,7 @@
 
 <p align="center"><strong>A research map for autonomous driving.</strong><br><sub>Explore papers, implementations, datasets, and evaluation benchmarks.</sub></p>
 
-<p align="center"><strong>756</strong> papers &nbsp;·&nbsp; <strong>46</strong> datasets &nbsp;·&nbsp; <strong>8</strong> benchmarks<br><sub>Updated 2026-12-13 · Verified paper &amp; author links</sub></p>
+<p align="center"><strong>758</strong> papers &nbsp;·&nbsp; <strong>46</strong> datasets &nbsp;·&nbsp; <strong>8</strong> benchmarks<br><sub>Updated 2026-12-13 · Verified paper &amp; author links</sub></p>
 
 <p align="center"><a href="#industry-research-news">News</a> &nbsp;/&nbsp; <a href="#papers">Papers</a> &nbsp;/&nbsp; <a href="#public-datasets">Datasets</a> &nbsp;/&nbsp; <a href="#public-evaluation-benchmarks">Benchmarks</a> &nbsp;/&nbsp; <a href="#leaderboard">Leaderboard</a> &nbsp;/&nbsp; <a href="CONTRIBUTING.md">Contribute</a></p>
 
@@ -60,7 +60,7 @@
 
 | [**E2E**](#end-to-end-autonomous-driving) | [**VLA**](#vision-language-action-models) | [**World Models**](#driving-world-models) | [**RSI**](#recursive-self-improvement-for-autonomous-driving) | [**Perception**](#perception--other-driving-research) |
 |:---:|:---:|:---:|:---:|:---:|
-| 143 papers | 166 papers | 174 papers | 47 papers | 226 papers |
+| 143 papers | 166 papers | 176 papers | 47 papers | 226 papers |
 
 <details>
 <summary><strong>Resource Guide</strong> · Datasets, evaluation protocols, and tools</summary>
@@ -450,15 +450,17 @@ _166 papers; 65 with a verified public code link._
 
 ### Driving World Models
 
-_174 papers; 71 with a verified public code link._
+_176 papers; 72 with a verified public code link._
 
 <details open>
-<summary><strong>2026</strong> · 130 papers</summary>
+<summary><strong>2026</strong> · 132 papers</summary>
 
 | **Method / Paper** | **Venue** | **Focus** | **Datasets** | **Links** |
 |---|---|---|---|:---:|
 | **DriveVerse**<br><sub>DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation</sub> | arXiv 2026 | <sub>Agentic Driving Simulation · Closed-Loop Policy Evaluation · Safety-Critical Scenario Generation</sub> | DriveVerse Benchmark, Waymo Open Dataset, Bench2Drive, CARLA | <a href="https://arxiv.org/abs/2612.17071" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
 | **JoLI**<br><sub>Boosting Driving World Models with LiDAR Supervision</sub> | arXiv 2026 | <sub>Driving World Models · Camera–LiDAR Joint Generation · Trajectory Conditioning</sub> | nuScenes, PhysicalAI-AV, Waymo Open Dataset, OpenDV, NCore | <a href="https://arxiv.org/abs/2612.17126" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
+| **WorldScape 3.0**<br><sub>WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction</sub> | arXiv 2026 | <sub>Interactive World Models · Editable 3D Scenes · Geometry-Conditioned Neural Rendering</sub> | Unreal Engine trajectories, Reconstructed monocular real-world video, Open-domain video, Paired depth and surface normals | <a href="https://arxiv.org/abs/2612.15307" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a>&nbsp;<a href="https://manifoldai-research.github.io/worldscape-V3-preview/" title="Official project page"><img src="assets/icons/project.svg" alt="Official project page" width="28" height="24"></a> |
+| **Realistic but Not Reactive?**<br><sub>Realistic but Not Reactive? Decomposing How Learned World Models Predict the Effects of an Agent's Actions on Other Actors</sub> | arXiv 2026 | <sub>Reactive Traffic Simulation · Counterfactual Evaluation · Multi-Agent World Models</sub> | Multi-lane traffic simulator, Multi-agent arena, Limit-order market simulator, Three-branch counterfactual rollouts | <a href="https://arxiv.org/abs/2612.11367" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a>&nbsp;<a href="https://github.com/gensyn-ai/realistic-not-reactive" title="GitHub — code released"><img src="assets/icons/github.svg" alt="GitHub — code released" width="28" height="24"></a> |
 | **ABot-World-0.5**<br><sub>ABot-World-0.5: Reliable Physical Intelligence via Scaling</sub> | arXiv 2026 | <sub>Interactive World Models · Action-Conditioned Audiovisual Generation · Physics-Guided Recursive Self-Improvement</sub> | ABot-World-0.5 interaction corpus, RSI diagnostic and validation cases, FantasyEvo interaction scenarios, ABot-World held-out physics benchmark, WBench Navigation | <a href="https://arxiv.org/abs/2612.05986" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a>&nbsp;<a href="https://github.com/amap-cvlab/ABot-World" title="GitHub — partial code release"><img src="assets/icons/github-partial.svg" alt="GitHub — partial code release" width="28" height="24"></a>&nbsp;<a href="https://amap-cvlab.github.io/ABot-World/" title="Official project page"><img src="assets/icons/project.svg" alt="Official project page" width="28" height="24"></a> |
 | **OccCopy**<br><sub>OccCopy: History-Anchored Token Copying for Occupancy World Models</sub> | arXiv 2026 | <sub>Occupancy Forecasting · History Token Copying · Collision Evaluation</sub> | Occ3D-nuScenes | <a href="https://arxiv.org/abs/2612.08146" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |
 | **TopoKin**<br><sub>TopoKin: Multi-agent traffic simulation via topology-guided attention and kinematics-constrained tokenization</sub> | arXiv 2026 | <sub>Multi-Agent Traffic Simulation · Topology-Guided Attention · Kinematic Tokenization</sub> | Waymo Open Motion Dataset, Waymo Open Sim Agents Challenge, highD, SinD, INTERACTION, CitySim | <a href="https://arxiv.org/abs/2612.09675" title="Read paper"><img src="assets/icons/paper.svg" alt="Read paper" width="28" height="24"></a> |

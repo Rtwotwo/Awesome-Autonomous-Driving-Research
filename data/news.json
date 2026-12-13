@@ -1,5 +1,33 @@
 [
   {
+    "id": "2612-15307",
+    "type": "paper",
+    "paperId": "2612-15307",
+    "company": "Manifold AI",
+    "title": "WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction",
+    "published": "2026-12-09",
+    "discovered": "2026-12-13",
+    "url": "https://arxiv.org/abs/2612.15307",
+    "summary": "在可编辑的三维场景中维护物体状态，按实时物理模拟生成画面。论文展示赛车转弯时车辆与跟随相机的同步，未评测自动驾驶策略。",
+    "status": "verified-primary-metadata",
+    "verification": "arXiv metadata and relevant methods, experiment and supplementary sections checked against https://arxiv.org/pdf/2612.15307v1. No replication. Company author affiliation on page 1.",
+    "backfill": true
+  },
+  {
+    "id": "2612-11367",
+    "type": "paper",
+    "paperId": "2612-11367",
+    "company": "Gensyn",
+    "title": "Realistic but Not Reactive? Decomposing How Learned World Models Predict the Effects of an Agent's Actions on Other Actors",
+    "published": "2026-12-07",
+    "discovered": "2026-12-13",
+    "url": "https://arxiv.org/abs/2612.11367",
+    "summary": "多车道仿真中，按轨迹逼真度给模型排序，并不能可靠地选出最会预测周车反应的模型。论文还用竞技场和交易市场检验这一现象。",
+    "status": "verified-primary-metadata",
+    "verification": "arXiv metadata and relevant methods, experiment and supplementary sections checked against https://arxiv.org/pdf/2612.11367v1. No replication. Company author affiliation on page 1.",
+    "backfill": true
+  },
+  {
     "id": "2612-14706",
     "type": "paper",
     "paperId": "2612-14706",

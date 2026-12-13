@@ -11468,6 +11468,114 @@
     }
   },
   {
+    "id": "2612-15307",
+    "name": "WorldScape 3.0",
+    "title": "WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction",
+    "authors": [
+      "Jianjie Fang",
+      "Xin Zhang",
+      "Peizhi Tang",
+      "Zhiheng Zheng",
+      "Zhaolu Wang",
+      "Ziyou Wang",
+      "Liangwei Qin",
+      "Lizhi Sun",
+      "Rongze Tang",
+      "Yuhao Shi",
+      "Jiacheng Xu",
+      "Xuyuan Liu",
+      "Honglin Zhang",
+      "Hongjin Chen",
+      "Haisheng Su",
+      "Chen Gao",
+      "Xinlei Chen",
+      "Wei Wu",
+      "Yong Li"
+    ],
+    "track": "world-model",
+    "year": 2026,
+    "published": "2026-12",
+    "submitted": "2026-12-09",
+    "venue": "arXiv 2026",
+    "tags": [
+      "Interactive World Models",
+      "Editable 3D Scenes",
+      "Geometry-Conditioned Neural Rendering"
+    ],
+    "datasets": [
+      "Unreal Engine trajectories",
+      "Reconstructed monocular real-world video",
+      "Open-domain video",
+      "Paired depth and surface normals"
+    ],
+    "paper": "https://arxiv.org/abs/2612.15307",
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No public implementation verified in this review.",
+    "stars": null,
+    "summary": "在可编辑的三维场景中维护物体状态，按实时物理模拟生成画面。论文展示赛车转弯时车辆与跟随相机的同步，未评测自动驾驶策略。",
+    "codeCheckedAt": "2026-12-13",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-13",
+    "citationURL": null,
+    "project": "https://manifoldai-research.github.io/worldscape-V3-preview/",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.15307v1",
+      "note": "§3 表 2、§4–5 使用引擎轨迹及控制记录、按相机路径重建的实拍视频和开放域视频。把 RGB 与深度、法线及动作描述配对训练渲染器。车辆运动为定性示例。"
+    }
+  },
+  {
+    "id": "2612-11367",
+    "name": "Realistic but Not Reactive?",
+    "title": "Realistic but Not Reactive? Decomposing How Learned World Models Predict the Effects of an Agent's Actions on Other Actors",
+    "authors": [
+      "John Donaghy"
+    ],
+    "track": "world-model",
+    "year": 2026,
+    "published": "2026-12",
+    "submitted": "2026-12-07",
+    "venue": "arXiv 2026",
+    "tags": [
+      "Reactive Traffic Simulation",
+      "Counterfactual Evaluation",
+      "Multi-Agent World Models"
+    ],
+    "datasets": [
+      "Multi-lane traffic simulator",
+      "Multi-agent arena",
+      "Limit-order market simulator",
+      "Three-branch counterfactual rollouts"
+    ],
+    "paper": "https://arxiv.org/abs/2612.11367",
+    "openSource": true,
+    "codeStatus": "released",
+    "codeNote": "Verified implementation files in the author repository: rfid/branches.py. Not executed.",
+    "stars": null,
+    "summary": "多车道仿真中，按轨迹逼真度给模型排序，并不能可靠地选出最会预测周车反应的模型。论文还用竞技场和交易市场检验这一现象。",
+    "codeCheckedAt": "2026-12-13",
+    "githubRepo": "https://github.com/gensyn-ai/realistic-not-reactive",
+    "githubRepoRole": "implementation",
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-13",
+    "citationURL": null,
+    "code": "https://github.com/gensyn-ai/realistic-not-reactive",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.11367v1",
+      "note": "§3–4 和附录表 7 使用三个自建仿真域生成训练日志、验证和测试状态。在相同初始状态及噪声下生成执行计划、空计划和冻结其他主体决策的三组轨迹，比较直接效应和其他主体的反应。"
+    }
+  },
+  {
     "id": "2612-05986",
     "name": "ABot-World-0.5",
     "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",

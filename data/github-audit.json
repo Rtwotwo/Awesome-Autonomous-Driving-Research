@@ -2,7 +2,7 @@
   "checkedAt": "2026-10-09",
   "scope": "Per-paper repository identity and release-availability audit. Repository roots and README release statements were inspected; implementations were not executed. A no-match result is not proof that no public implementation exists. Third-party paper lists and same-name repositories were not treated as author code.",
   "coverage": {
-    "papers": 756,
+    "papers": 758,
     "repositoryNameSearches": 85,
     "identifierFileSearches": 78,
     "repositoryRootChecks": 166,
@@ -15738,6 +15738,33 @@
       "evidence": [
         "https://arxiv.org/abs/2612.08070",
         "https://arxiv.org/pdf/2612.08070v1"
+      ]
+    },
+    "2612-15307": {
+      "checkedAt": "2026-12-13",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No public implementation verified in this review.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.15307",
+        "https://arxiv.org/pdf/2612.15307v1"
+      ]
+    },
+    "2612-11367": {
+      "checkedAt": "2026-12-13",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/gensyn-ai/realistic-not-reactive",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Verified implementation files in the author repository: rfid/branches.py. Not executed.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.11367",
+        "https://arxiv.org/pdf/2612.11367v1",
+        "https://github.com/gensyn-ai/realistic-not-reactive"
       ]
     }
   },

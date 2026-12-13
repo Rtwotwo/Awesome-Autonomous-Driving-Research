@@ -4,11 +4,11 @@
   "windowStart": "2026-11-21",
   "academicOverlapStart": "2026-12-06",
   "catalogBefore": 741,
-  "catalogAfter": 756,
-  "candidateCount": 129,
-  "added": 15,
+  "catalogAfter": 758,
+  "candidateCount": 131,
+  "added": 17,
   "revised": 2,
-  "companyPapersVerified": 2,
+  "companyPapersVerified": 4,
   "newFormalCompanyReports": 0,
   "competitionTechnicalReports": 1,
   "duplicates": [
@@ -980,6 +980,92 @@
       "type": "paper",
       "discovered": "2026-12-13",
       "backfill": true
+    },
+    {
+      "id": "2612-15307",
+      "name": "WorldScape 3.0",
+      "track": "world-model",
+      "title": "WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction",
+      "authors": [
+        "Jianjie Fang",
+        "Xin Zhang",
+        "Peizhi Tang",
+        "Zhiheng Zheng",
+        "Zhaolu Wang",
+        "Ziyou Wang",
+        "Liangwei Qin",
+        "Lizhi Sun",
+        "Rongze Tang",
+        "Yuhao Shi",
+        "Jiacheng Xu",
+        "Xuyuan Liu",
+        "Honglin Zhang",
+        "Hongjin Chen",
+        "Haisheng Su",
+        "Chen Gao",
+        "Xinlei Chen",
+        "Wei Wu",
+        "Yong Li"
+      ],
+      "submitted": "2026-12-09",
+      "tags": [
+        "Interactive World Models",
+        "Editable 3D Scenes",
+        "Geometry-Conditioned Neural Rendering"
+      ],
+      "datasets": [
+        "Unreal Engine trajectories",
+        "Reconstructed monocular real-world video",
+        "Open-domain video",
+        "Paired depth and surface normals"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/pdf/2612.15307v1",
+        "note": "§3 表 2、§4–5 使用引擎轨迹及控制记录、按相机路径重建的实拍视频和开放域视频。把 RGB 与深度、法线及动作描述配对训练渲染器。车辆运动为定性示例。"
+      },
+      "paper": "https://arxiv.org/abs/2612.15307",
+      "summary": "在可编辑的三维场景中维护物体状态，按实时物理模拟生成画面。论文展示赛车转弯时车辆与跟随相机的同步，未评测自动驾驶策略。",
+      "revised": null,
+      "company": "Manifold AI",
+      "verification": "arXiv metadata and relevant methods, experiment and supplementary sections checked against https://arxiv.org/pdf/2612.15307v1. No replication. Company author affiliation on page 1.",
+      "type": "paper",
+      "discovered": "2026-12-13",
+      "backfill": true
+    },
+    {
+      "id": "2612-11367",
+      "name": "Realistic but Not Reactive?",
+      "track": "world-model",
+      "title": "Realistic but Not Reactive? Decomposing How Learned World Models Predict the Effects of an Agent's Actions on Other Actors",
+      "authors": [
+        "John Donaghy"
+      ],
+      "submitted": "2026-12-07",
+      "tags": [
+        "Reactive Traffic Simulation",
+        "Counterfactual Evaluation",
+        "Multi-Agent World Models"
+      ],
+      "datasets": [
+        "Multi-lane traffic simulator",
+        "Multi-agent arena",
+        "Limit-order market simulator",
+        "Three-branch counterfactual rollouts"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/pdf/2612.11367v1",
+        "note": "§3–4 和附录表 7 使用三个自建仿真域生成训练日志、验证和测试状态。在相同初始状态及噪声下生成执行计划、空计划和冻结其他主体决策的三组轨迹，比较直接效应和其他主体的反应。"
+      },
+      "paper": "https://arxiv.org/abs/2612.11367",
+      "summary": "多车道仿真中，按轨迹逼真度给模型排序，并不能可靠地选出最会预测周车反应的模型。论文还用竞技场和交易市场检验这一现象。",
+      "revised": null,
+      "company": "Gensyn",
+      "verification": "arXiv metadata and relevant methods, experiment and supplementary sections checked against https://arxiv.org/pdf/2612.11367v1. No replication. Company author affiliation on page 1.",
+      "type": "paper",
+      "discovered": "2026-12-13",
+      "backfill": true
     }
   ],
   "revisions": [
@@ -1700,6 +1786,40 @@
         "Bassam Alrifaee"
       ],
       "history": "[v1] Wed, 9 Dec 2026 10:06:55 UTC (127 KB)"
+    },
+    {
+      "id": "2612.15307",
+      "title": "WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction",
+      "authors": [
+        "Jianjie Fang",
+        "Xin Zhang",
+        "Peizhi Tang",
+        "Zhiheng Zheng",
+        "Zhaolu Wang",
+        "Ziyou Wang",
+        "Liangwei Qin",
+        "Lizhi Sun",
+        "Rongze Tang",
+        "Yuhao Shi",
+        "Jiacheng Xu",
+        "Xuyuan Liu",
+        "Honglin Zhang",
+        "Hongjin Chen",
+        "Haisheng Su",
+        "Chen Gao",
+        "Xinlei Chen",
+        "Wei Wu",
+        "Yong Li"
+      ],
+      "history": "[v1] Wed, 9 Dec 2026 17:04:13 UTC (32,334 KB)"
+    },
+    {
+      "id": "2612.11367",
+      "title": "Realistic but Not Reactive? Decomposing How Learned World Models Predict the Effects of an Agent's Actions on Other Actors",
+      "authors": [
+        "John Donaghy"
+      ],
+      "history": "[v1] Mon, 7 Dec 2026 16:06:31 UTC (521 KB)"
     }
   ],
   "recheckedMetadata": {
@@ -2015,7 +2135,22 @@
     "\"ReMind\" STEVO-Bench driving arxiv",
     "site:arxiv.org \"OpenCDA-MARL\" 2026",
     "site:arxiv.org \"Large Multimodal Model-based V2X Communication with Quantized Feature Enhancement\"",
-    "site:arxiv.org \"Implementation of AI-Based Autonomous Vehicle Platooning\""
+    "site:arxiv.org \"Implementation of AI-Based Autonomous Vehicle Platooning\"",
+    "site:weride.ai \"GENESIS 2.0\" technical report paper pdf",
+    "\"WeRide GENESIS\" site:arxiv.org OR site:github.io OR filetype:pdf world model 2026",
+    "\"NWM 3.0\" NIO 蔚来 世界模型 \"技术报告\" arXiv PDF",
+    "\"自动驾驶\" \"技术报告\" 2026年12月 世界模型 理想 小鹏 华为 小米 智驾 12月 after:2026-12-01",
+    "\"autonomous driving\" \"technical report\" after:2026-12-01 NVIDIA Waymo Wayve Tesla XPeng Horizon Robotics arxiv 2612",
+    "site:waymo.com/research \"Collision Avoidance Driving Behavior\" December 2026 report",
+    "site:research.nvidia.com \"DriveVerse\" \"report\" NVIDIA driving",
+    "site:wayve.ai \"Aion\" world driving research report December",
+    "site:arxiv.org \"MachEmbodied-World\" 理想",
+    "site:arxiv.org/abs \"Technical report\" \"world model\" autonomous driving December 2026 China Xiaomi",
+    "\"technical report\" driving simulation \"December 2026\" autonomous driving report after:2026-12-03 site:github.io",
+    "\"WorldScape 3.0\" \"Technical Report\" Manifold AI world model official 清华",
+    "\"Worldscape 3.0\" 世界模型 技术报告 量子位 流形智能",
+    "\"Realistic but Not Reactive\" site:gensyn.ai OR site:github.com Gensyn Research technical report",
+    "\"Realistic but Not Reactive\" John Donaghy Gensyn report technical driving"
   ],
   "companyPages": [
     "https://waymo.com/research/",
@@ -2053,8 +2188,29 @@
     ]
   },
   "limitations": [
-    "Count = 128 distinct arXiv screen hits plus OpenCDA-MARL from the carry-forward queue. Media leads and other outstanding checks tracked separately. December lists, recent and new listings overlap. Latest new listings dated Dec 11. Extra cs.RA query returned HTTP 400.",
+    "Initial screen of 128 distinct arXiv hits plus OpenCDA-MARL and two more world-model papers found by targeted full-text checks. Additional out-of-scope and duplicate leads listed separately. Latest new listings dated Dec 11. Extra cs.RA query returned HTTP 400.",
     "First arXiv submission dates cross-checked against the PDFs for 2612.13712, 2612.08070, 2612.11749 and 2612.10497. Month prefixes do not reliably indicate first submission. 2605.18921 added from v2. Samsung employment footnote in 2612.13712 does not establish corporate publication.",
     "Public WeChat archives incomplete. Wayve pages returned HTTP 403. NIO direct request unsuccessful. Dream2Plan DOI returned no readable primary abstract. No claim of exhaustive coverage or experimental replication."
-  ]
+  ],
+  "companyReportFollowup": {
+    "checkedAt": "2026-12-13",
+    "addedPapers": [
+      "2612.15307",
+      "2612.11367"
+    ],
+    "newFormalReports": 0,
+    "teamSources": [
+      "https://manifoldai-research.github.io/worldscape-V3-preview/",
+      "https://arxiv.org/abs/2612.11367",
+      "https://github.com/gensyn-ai/realistic-not-reactive"
+    ],
+    "note": "WorldScape 3.0 and Realistic but Not Reactive? are presented as papers by their teams. The WorldScape project page is dated December 10, arXiv submission December 9. Vehicle scene demonstration and multi-lane traffic evaluation respectively. WeRide and NIO announcements remain pending.",
+    "otherChecks": {
+      "2611.34449": "HoloBrain-0.5 focuses on robot manipulation.",
+      "2612.11741": "Awomo-0.5 focuses on robot control.",
+      "2612.00514": "LFM3 edge models, no verified autonomous driving study.",
+      "2612.12810": "OPERA recommender systems.",
+      "2612.05986": "Official report already catalogued."
+    }
+  }
 }
