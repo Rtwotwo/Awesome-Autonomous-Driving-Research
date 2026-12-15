@@ -2,7 +2,7 @@
   "checkedAt": "2026-10-09",
   "scope": "Per-paper repository identity and release-availability audit. Repository roots and README release statements were inspected; implementations were not executed. A no-match result is not proof that no public implementation exists. Third-party paper lists and same-name repositories were not treated as author code.",
   "coverage": {
-    "papers": 789,
+    "papers": 810,
     "repositoryNameSearches": 85,
     "identifierFileSearches": 78,
     "repositoryRootChecks": 166,
@@ -12943,15 +12943,17 @@
       ]
     },
     "2612-05243": {
-      "checkedAt": "2026-12-05",
-      "codeStatus": "not-found",
+      "checkedAt": "2026-12-15",
+      "codeStatus": "released",
       "codeScope": null,
-      "repository": null,
-      "repositoryRole": null,
+      "repository": "https://github.com/jupwalker/StreamOcc",
+      "repositoryRole": "implementation",
       "stars": null,
-      "note": "Official implementation not verified in this metadata pass; absence of code is not established.",
+      "note": "Author-linked implementation inspected, not run. Evidence includes configs, docs, mmdet3d, tools, .gitignore, README.md, requirements.txt.",
       "evidence": [
-        "https://arxiv.org/abs/2612.05243"
+        "https://arxiv.org/abs/2612.05243",
+        "https://arxiv.org/pdf/2612.05243v3",
+        "https://github.com/jupwalker/StreamOcc"
       ]
     },
     "2612-05381": {
@@ -15455,15 +15457,20 @@
       ]
     },
     "2612-17071": {
-      "checkedAt": "2026-12-12",
-      "codeStatus": "not-found",
-      "codeScope": null,
-      "repository": null,
-      "repositoryRole": null,
+      "checkedAt": "2026-12-15",
+      "codeStatus": "released",
+      "codeScope": "partial",
+      "repository": "https://github.com/young-tianyi/driveverse",
+      "repositoryRole": "implementation",
       "stars": null,
-      "note": "Official implementation not verified in this metadata pass; this is not evidence of absent code.",
+      "note": "Author-linked source/driveverse.py, closed_loop, benchmark_interfaces.py and benchmark resources inspected, not executed.",
       "evidence": [
-        "https://arxiv.org/abs/2612.17071"
+        "https://arxiv.org/abs/2612.17071",
+        "https://arxiv.org/pdf/2612.17071v2",
+        "https://young-tianyi.github.io/driveverse/",
+        "https://github.com/young-tianyi/driveverse",
+        "https://github.com/young-tianyi/driveverse/tree/main/source",
+        "https://huggingface.co/datasets/Young857/DriveVerse-Final90"
       ]
     },
     "2612-16599": {
@@ -16183,6 +16190,293 @@
       "evidence": [
         "https://arxiv.org/abs/2611.24457",
         "https://arxiv.org/pdf/2611.24457v1"
+      ]
+    },
+    "2612-15290": {
+      "checkedAt": "2026-12-15",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/Zeyu-Xiao/contextdepth",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Author-linked implementation inspected, not run. Evidence includes contextdepth, evaluation, scripts, tests, run.py.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.15290",
+        "https://arxiv.org/pdf/2612.15290v1",
+        "https://zeyu-xiao.github.io/contextdepth/",
+        "https://github.com/Zeyu-Xiao/contextdepth"
+      ]
+    },
+    "2612-18174": {
+      "checkedAt": "2026-12-15",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No official implementation verified in this pass. Availability remains unknown.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.18174",
+        "https://arxiv.org/pdf/2612.18174v1"
+      ]
+    },
+    "2612-18155": {
+      "checkedAt": "2026-12-15",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No official implementation verified in this pass. Availability remains unknown.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.18155",
+        "https://arxiv.org/pdf/2612.18155v1",
+        "https://thatnn-jin.github.io/navsimv2plus/"
+      ]
+    },
+    "2612-17955": {
+      "checkedAt": "2026-12-15",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No official implementation verified in this pass. Availability remains unknown.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.17955",
+        "https://arxiv.org/pdf/2612.17955v1"
+      ]
+    },
+    "2612-17896": {
+      "checkedAt": "2026-12-15",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No official implementation verified in this pass. Availability remains unknown.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.17896",
+        "https://arxiv.org/pdf/2612.17896v1"
+      ]
+    },
+    "2612-17894": {
+      "checkedAt": "2026-12-15",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No official implementation verified in this pass. Availability remains unknown.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.17894",
+        "https://arxiv.org/pdf/2612.17894v1"
+      ]
+    },
+    "2612-17715": {
+      "checkedAt": "2026-12-15",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No official implementation verified in this pass. Availability remains unknown.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.17715",
+        "https://arxiv.org/pdf/2612.17715v1"
+      ]
+    },
+    "2612-14208": {
+      "checkedAt": "2026-12-15",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No official implementation verified in this pass. Availability remains unknown.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.14208",
+        "https://arxiv.org/pdf/2612.14208v1"
+      ]
+    },
+    "2612-11389": {
+      "checkedAt": "2026-12-15",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/octree-nn/jpt",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Author-linked implementation inspected, not run. Evidence includes configs, data, libs, pointcept, scripts, tools, .gitignore.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.11389",
+        "https://arxiv.org/pdf/2612.11389v2",
+        "https://github.com/octree-nn/jpt"
+      ]
+    },
+    "2612-03628": {
+      "checkedAt": "2026-12-15",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No official implementation verified in this pass. Availability remains unknown.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.03628",
+        "https://arxiv.org/pdf/2612.03628v2",
+        "https://diponghosh.github.io/edmtracker"
+      ]
+    },
+    "2612-18840": {
+      "checkedAt": "2026-12-15",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No official implementation verified in this pass. Availability remains unknown.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.18840",
+        "https://arxiv.org/pdf/2612.18840v1",
+        "https://dash3r-vo.github.io/"
+      ]
+    },
+    "2612-12963": {
+      "checkedAt": "2026-12-15",
+      "codeStatus": "released",
+      "codeScope": "partial",
+      "repository": "https://github.com/weikaih04/wildtrack3d",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Author-linked implementation inspected, not run. Evidence includes assets, configs, demo/ wildtrack3d, docs, scripts, tests, third_party.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.12963",
+        "https://arxiv.org/pdf/2612.12963v1",
+        "https://weikaih04.github.io/wildtrack3d/",
+        "https://github.com/weikaih04/wildtrack3d"
+      ]
+    },
+    "2612-07001": {
+      "checkedAt": "2026-12-15",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No official implementation verified in this pass. Availability remains unknown.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.07001",
+        "https://arxiv.org/pdf/2612.07001v1",
+        "https://smrg-aist.github.io/proj_mz_apc/"
+      ]
+    },
+    "2609-26325": {
+      "checkedAt": "2026-12-15",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No official implementation verified in this pass. Availability remains unknown.",
+      "evidence": [
+        "https://arxiv.org/abs/2609.26325",
+        "https://arxiv.org/pdf/2609.26325v2"
+      ]
+    },
+    "2609-22716": {
+      "checkedAt": "2026-12-15",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/ZijunLi7/ZIL",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Author-linked implementation inspected, not run. Evidence includes .github/ workflows, assets, configs, data_preprocess, docs, examples, license.",
+      "evidence": [
+        "https://arxiv.org/abs/2609.22716",
+        "https://arxiv.org/pdf/2609.22716v2",
+        "https://github.com/ZijunLi7/ZIL"
+      ]
+    },
+    "2608-19536": {
+      "checkedAt": "2026-12-15",
+      "codeStatus": "pending",
+      "codeScope": null,
+      "repository": "https://github.com/ies0411/CVSD_Reg",
+      "repositoryRole": "project",
+      "stars": null,
+      "note": "Only README.md visible in the repository linked from the official project.",
+      "evidence": [
+        "https://arxiv.org/abs/2608.19536",
+        "https://arxiv.org/pdf/2608.19536v3",
+        "https://ies0411.github.io/CVSD_prj/",
+        "https://github.com/ies0411/CVSD_Reg"
+      ]
+    },
+    "2608-13102": {
+      "checkedAt": "2026-12-15",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No official implementation verified in this pass. Availability remains unknown.",
+      "evidence": [
+        "https://arxiv.org/abs/2608.13102",
+        "https://arxiv.org/pdf/2608.13102v2"
+      ]
+    },
+    "2607-14688": {
+      "checkedAt": "2026-12-15",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No official implementation verified in this pass. Availability remains unknown.",
+      "evidence": [
+        "https://arxiv.org/abs/2607.14688",
+        "https://arxiv.org/pdf/2607.14688v3"
+      ]
+    },
+    "2607-04812": {
+      "checkedAt": "2026-12-15",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/miguelag99/TGRIP",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Author-linked implementation inspected, not run. Evidence includes configs, docker, docs, hydra_plugins, scripts, tests, tgrip.",
+      "evidence": [
+        "https://arxiv.org/abs/2607.04812",
+        "https://arxiv.org/pdf/2607.04812v2",
+        "https://github.com/miguelag99/TGRIP"
+      ]
+    },
+    "2603-18561": {
+      "checkedAt": "2026-12-15",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No official implementation verified in this pass. Availability remains unknown.",
+      "evidence": [
+        "https://arxiv.org/abs/2603.18561",
+        "https://arxiv.org/pdf/2603.18561v2"
+      ]
+    },
+    "ee-rl-cvpr-2026": {
+      "checkedAt": "2026-12-15",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/CAVTestLab/EE-RL",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Paper-linked repository includes carla_env, vlm_system, train.py and eval.py. Inspected, not run.",
+      "evidence": [
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Li_EE-RL_Vision_Language_Guided_Reinforcement_Learning_with_Explorer_and_Expert_CVPR_2026_paper.html",
+        "https://openaccess.thecvf.com/content/CVPR2026/papers/Li_EE-RL_Vision_Language_Guided_Reinforcement_Learning_with_Explorer_and_Expert_CVPR_2026_paper.pdf",
+        "https://github.com/CAVTestLab/EE-RL"
       ]
     }
   },
