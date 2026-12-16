@@ -2,7 +2,7 @@
   "checkedAt": "2026-10-09",
   "scope": "Per-paper repository identity and release-availability audit. Repository roots and README release statements were inspected; implementations were not executed. A no-match result is not proof that no public implementation exists. Third-party paper lists and same-name repositories were not treated as author code.",
   "coverage": {
-    "papers": 810,
+    "papers": 860,
     "repositoryNameSearches": 85,
     "identifierFileSearches": 78,
     "repositoryRootChecks": 166,
@@ -15445,15 +15445,17 @@
       ]
     },
     "2612-17126": {
-      "checkedAt": "2026-12-12",
-      "codeStatus": "not-found",
+      "checkedAt": "2026-12-16",
+      "codeStatus": "released",
       "codeScope": null,
-      "repository": null,
-      "repositoryRole": null,
+      "repository": "https://github.com/stephecw/JoLI",
+      "repositoryRole": "implementation",
       "stars": null,
-      "note": "Official implementation not verified in this metadata pass; this is not evidence of absent code.",
+      "note": "Author-linked repository inspected, not run. Implementation evidence includes .github/ workflows, LTX-Video-Trainer, assets, configs, docs, joli_pipeline, recipes.",
       "evidence": [
-        "https://arxiv.org/abs/2612.17126"
+        "https://arxiv.org/abs/2612.17126",
+        "https://arxiv.org/pdf/2612.17126v2",
+        "https://github.com/stephecw/JoLI"
       ]
     },
     "2612-17071": {
@@ -16477,6 +16479,686 @@
         "https://openaccess.thecvf.com/content/CVPR2026/html/Li_EE-RL_Vision_Language_Guided_Reinforcement_Learning_with_Explorer_and_Expert_CVPR_2026_paper.html",
         "https://openaccess.thecvf.com/content/CVPR2026/papers/Li_EE-RL_Vision_Language_Guided_Reinforcement_Learning_with_Explorer_and_Expert_CVPR_2026_paper.pdf",
         "https://github.com/CAVTestLab/EE-RL"
+      ]
+    },
+    "2612-22840": {
+      "checkedAt": "2026-12-16",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/valeoai/Reins",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Author-linked repository inspected, not run. Implementation evidence includes assets, benchmark, docs, patches, prompts, reins, scripts.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.22840",
+        "https://arxiv.org/pdf/2612.22840v1",
+        "https://valeoai.github.io/Reins/",
+        "https://github.com/valeoai/Reins"
+      ]
+    },
+    "2612-22782": {
+      "checkedAt": "2026-12-16",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/lechenh/KKT-Driving",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Author-linked repository inspected, not run. Implementation evidence includes assets, kkt, results, .gitignore, CACHE.md, README.md, SHA256SUMS.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.22782",
+        "https://arxiv.org/pdf/2612.22782v2",
+        "https://github.com/lechenh/KKT-Driving"
+      ]
+    },
+    "2612-22746": {
+      "checkedAt": "2026-12-16",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/AFARI-Research/ReWAM",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Author-linked repository inspected, not run. Implementation evidence includes assets, configs, docs, evaluation, examples, scripts, src.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.22746",
+        "https://arxiv.org/pdf/2612.22746v1",
+        "https://wswdx.github.io/ReWAM/",
+        "https://github.com/AFARI-Research/ReWAM"
+      ]
+    },
+    "2612-22690": {
+      "checkedAt": "2026-12-16",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No official implementation verified in this pass. Availability remains unknown.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.22690",
+        "https://arxiv.org/pdf/2612.22690v1"
+      ]
+    },
+    "2612-22654": {
+      "checkedAt": "2026-12-16",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/giddyyupp/PRE-ACT-plus",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Author-linked repository inspected, not run. Implementation evidence includes annotations, dataloaders, docs, engine, evaluation, losses, models.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.22654",
+        "https://arxiv.org/pdf/2612.22654v1",
+        "https://github.com/giddyyupp/PRE-ACT-plus"
+      ]
+    },
+    "2612-22613": {
+      "checkedAt": "2026-12-16",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/DriveRSI/DriveRSI",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Author-linked repository inspected, not run. Implementation evidence includes assets, docs, hugsim, navsim, scripts, src, .gitignore.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.22613",
+        "https://arxiv.org/pdf/2612.22613v1",
+        "https://driversi.github.io/",
+        "https://github.com/DriveRSI/DriveRSI"
+      ]
+    },
+    "2612-22443": {
+      "checkedAt": "2026-12-16",
+      "codeStatus": "pending",
+      "codeScope": null,
+      "repository": "https://github.com/yanglei18/COG4D",
+      "repositoryRole": "project",
+      "stars": null,
+      "note": "Only documentation or assets verified at the linked repository.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.22443",
+        "https://arxiv.org/pdf/2612.22443v1",
+        "https://yanglei18.github.io/COG4D-project/",
+        "https://github.com/yanglei18/COG4D"
+      ]
+    },
+    "2612-22285": {
+      "checkedAt": "2026-12-16",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No official implementation verified in this pass. Availability remains unknown.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.22285",
+        "https://arxiv.org/pdf/2612.22285v1"
+      ]
+    },
+    "2612-22230": {
+      "checkedAt": "2026-12-16",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/ReicheAnimation/ns_drive",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Author-linked repository inspected, not run. Implementation evidence includes drivelmmo1, driving_knowledge_pipeline, e2e_planning, proposition_model, symbolic_learning, vision_cache, .gitignore.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.22230",
+        "https://arxiv.org/pdf/2612.22230v1",
+        "https://github.com/ReicheAnimation/ns_drive"
+      ]
+    },
+    "2612-22137": {
+      "checkedAt": "2026-12-16",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/SYangKay/GaLaDrive",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Author-linked repository inspected, not run. Implementation evidence includes checkpoints, configs, docs, occ_baseline, scripts, src/ galadrive, tests.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.22137",
+        "https://arxiv.org/pdf/2612.22137v1",
+        "https://github.com/SYangKay/GaLaDrive"
+      ]
+    },
+    "2612-21749": {
+      "checkedAt": "2026-12-16",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/Ben-Lau1/FP-CVO",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Author-linked repository inspected, not run. Implementation evidence includes cmake, configs, provenance, src, tools, .gitattributes, .gitignore.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.21749",
+        "https://arxiv.org/pdf/2612.21749v1",
+        "https://github.com/Ben-Lau1/FP-CVO"
+      ]
+    },
+    "2612-21626": {
+      "checkedAt": "2026-12-16",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No official implementation verified in this pass. Availability remains unknown.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.21626",
+        "https://arxiv.org/pdf/2612.21626v1"
+      ]
+    },
+    "2612-21471": {
+      "checkedAt": "2026-12-16",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No official implementation verified in this pass. Availability remains unknown.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.21471",
+        "https://arxiv.org/pdf/2612.21471v1"
+      ]
+    },
+    "2612-21380": {
+      "checkedAt": "2026-12-16",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/jehrenstonemann/DriveDistill",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Author-linked repository inspected, not run. Implementation evidence includes docs/ assets, omnidrive, simlingo, .gitignore, LICENSE, README.md, SimLingo.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.21380",
+        "https://arxiv.org/pdf/2612.21380v1",
+        "https://drivedistill.github.io/",
+        "https://github.com/jehrenstonemann/DriveDistill"
+      ]
+    },
+    "2612-21774": {
+      "checkedAt": "2026-12-16",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No official implementation verified in this pass. Availability remains unknown.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.21774",
+        "https://arxiv.org/pdf/2612.21774v1"
+      ]
+    },
+    "2612-21621": {
+      "checkedAt": "2026-12-16",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/alexxx-yyer/ARStereo",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Author-linked repository inspected, not run. Implementation evidence includes arstereo, assets, configs, .gitignore, LICENSE, README.md, evaluate.py.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.21621",
+        "https://arxiv.org/pdf/2612.21621v1",
+        "https://alexxx-yyer.github.io/ARStereo-page/",
+        "https://github.com/alexxx-yyer/ARStereo"
+      ]
+    },
+    "2612-21097": {
+      "checkedAt": "2026-12-16",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No official implementation verified in this pass. Availability remains unknown.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.21097",
+        "https://arxiv.org/pdf/2612.21097v1"
+      ]
+    },
+    "2612-20986": {
+      "checkedAt": "2026-12-16",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No official implementation verified in this pass. Availability remains unknown.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.20986",
+        "https://arxiv.org/pdf/2612.20986v1"
+      ]
+    },
+    "2612-20706": {
+      "checkedAt": "2026-12-16",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No official implementation verified in this pass. Availability remains unknown.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.20706",
+        "https://arxiv.org/pdf/2612.20706v1"
+      ]
+    },
+    "2612-20678": {
+      "checkedAt": "2026-12-16",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No official implementation verified in this pass. Availability remains unknown.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.20678",
+        "https://arxiv.org/pdf/2612.20678v1"
+      ]
+    },
+    "2612-20403": {
+      "checkedAt": "2026-12-16",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No official implementation verified in this pass. Availability remains unknown.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.20403",
+        "https://arxiv.org/pdf/2612.20403v1"
+      ]
+    },
+    "2612-20349": {
+      "checkedAt": "2026-12-16",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No official implementation verified in this pass. Availability remains unknown.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.20349",
+        "https://arxiv.org/pdf/2612.20349v1"
+      ]
+    },
+    "2612-20277": {
+      "checkedAt": "2026-12-16",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No official implementation verified in this pass. Availability remains unknown.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.20277",
+        "https://arxiv.org/pdf/2612.20277v1"
+      ]
+    },
+    "2612-20116": {
+      "checkedAt": "2026-12-16",
+      "codeStatus": "pending",
+      "codeScope": null,
+      "repository": "https://github.com/hku-mars/Cone-LIO",
+      "repositoryRole": "project",
+      "stars": null,
+      "note": "Only documentation or assets verified at the linked repository.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.20116",
+        "https://arxiv.org/pdf/2612.20116v1",
+        "https://github.com/hku-mars/Cone-LIO"
+      ]
+    },
+    "2612-20092": {
+      "checkedAt": "2026-12-16",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/Zixin-Ma/M2Gaze",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Author-linked repository inspected, not run. Implementation evidence includes assets, benchmark, docs, guides, m2gte, tests, tools.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.20092",
+        "https://arxiv.org/pdf/2612.20092v1",
+        "https://zixin-ma.github.io/M2Gaze/",
+        "https://github.com/Zixin-Ma/M2Gaze"
+      ]
+    },
+    "2612-20007": {
+      "checkedAt": "2026-12-16",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No official implementation verified in this pass. Availability remains unknown.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.20007",
+        "https://arxiv.org/pdf/2612.20007v1"
+      ]
+    },
+    "2612-19899": {
+      "checkedAt": "2026-12-16",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No official implementation verified in this pass. Availability remains unknown.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.19899",
+        "https://arxiv.org/pdf/2612.19899v1"
+      ]
+    },
+    "2612-19701": {
+      "checkedAt": "2026-12-16",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No official implementation verified in this pass. Availability remains unknown.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.19701",
+        "https://arxiv.org/pdf/2612.19701v1"
+      ]
+    },
+    "2612-19520": {
+      "checkedAt": "2026-12-16",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No official implementation verified in this pass. Availability remains unknown.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.19520",
+        "https://arxiv.org/pdf/2612.19520v1"
+      ]
+    },
+    "2612-19481": {
+      "checkedAt": "2026-12-16",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No official implementation verified in this pass. Availability remains unknown.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.19481",
+        "https://arxiv.org/pdf/2612.19481v1"
+      ]
+    },
+    "2612-19363": {
+      "checkedAt": "2026-12-16",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No official implementation verified in this pass. Availability remains unknown.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.19363",
+        "https://arxiv.org/pdf/2612.19363v1"
+      ]
+    },
+    "2612-19361": {
+      "checkedAt": "2026-12-16",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No official implementation verified in this pass. Availability remains unknown.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.19361",
+        "https://arxiv.org/pdf/2612.19361v1"
+      ]
+    },
+    "2612-11085": {
+      "checkedAt": "2026-12-16",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/Ea510chan/PRISM",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Author-linked repository inspected, not run. Implementation evidence includes assets, configs, data, examples, licenses, prism, scripts.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.11085",
+        "https://arxiv.org/pdf/2612.11085v2",
+        "https://ea510chan.github.io/PRISM",
+        "https://github.com/Ea510chan/PRISM"
+      ]
+    },
+    "2609-29456": {
+      "checkedAt": "2026-12-16",
+      "codeStatus": "pending",
+      "codeScope": null,
+      "repository": "https://github.com/melihyazgan/ByteCope",
+      "repositoryRole": "project",
+      "stars": null,
+      "note": "Only documentation or assets verified at the linked repository.",
+      "evidence": [
+        "https://arxiv.org/abs/2609.29456",
+        "https://arxiv.org/pdf/2609.29456v2",
+        "https://url.fzi.de/1jkgn",
+        "https://github.com/melihyazgan/ByteCope"
+      ]
+    },
+    "2609-17247": {
+      "checkedAt": "2026-12-16",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No official implementation verified in this pass. Availability remains unknown.",
+      "evidence": [
+        "https://arxiv.org/abs/2609.17247",
+        "https://arxiv.org/pdf/2609.17247v2"
+      ]
+    },
+    "2608-16354": {
+      "checkedAt": "2026-12-16",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No official implementation verified in this pass. Availability remains unknown.",
+      "evidence": [
+        "https://arxiv.org/abs/2608.16354",
+        "https://arxiv.org/pdf/2608.16354v2"
+      ]
+    },
+    "2608-11777": {
+      "checkedAt": "2026-12-16",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/TUM-AVS/VOLA",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Author-linked repository inspected, not run. Implementation evidence includes carla_collection, roadseg, .gitignore, README.md, requirements.txt, train.py, checkpoints.",
+      "evidence": [
+        "https://arxiv.org/abs/2608.11777",
+        "https://arxiv.org/pdf/2608.11777v2",
+        "https://github.com/TUM-AVS/VOLA"
+      ]
+    },
+    "2607-13410": {
+      "checkedAt": "2026-12-16",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No official implementation verified in this pass. Availability remains unknown.",
+      "evidence": [
+        "https://arxiv.org/abs/2607.13410",
+        "https://arxiv.org/pdf/2607.13410v3"
+      ]
+    },
+    "2606-31160": {
+      "checkedAt": "2026-12-16",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/dungdinhanh/reasoning_aware_spec_vla",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Author-linked repository inspected, not run. Implementation evidence includes alpamayo, autovla, checkpoints, demo, docs, orion, .gitignore.",
+      "evidence": [
+        "https://arxiv.org/abs/2606.31160",
+        "https://arxiv.org/pdf/2606.31160v2",
+        "https://github.com/dungdinhanh/reasoning_aware_spec_vla"
+      ]
+    },
+    "2605-07831": {
+      "checkedAt": "2026-12-16",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No official implementation verified in this pass. Availability remains unknown.",
+      "evidence": [
+        "https://arxiv.org/abs/2605.07831",
+        "https://arxiv.org/pdf/2605.07831v2"
+      ]
+    },
+    "2510-05959": {
+      "checkedAt": "2026-12-16",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No official implementation verified in this pass. Availability remains unknown.",
+      "evidence": [
+        "https://arxiv.org/abs/2510.05959",
+        "https://arxiv.org/pdf/2510.05959v2"
+      ]
+    },
+    "2504-19077": {
+      "checkedAt": "2026-12-16",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No official implementation verified in this pass. Availability remains unknown.",
+      "evidence": [
+        "https://arxiv.org/abs/2504.19077",
+        "https://arxiv.org/pdf/2504.19077v1"
+      ]
+    },
+    "2612-22550": {
+      "checkedAt": "2026-12-16",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/my-rice/acta-agentic-control",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Author-linked repository inspected, not run. Implementation evidence includes baselines, carla_overtake, cartpole, nanodrone, orca, orca_inhand, paper.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.22550",
+        "https://arxiv.org/pdf/2612.22550v1",
+        "https://github.com/my-rice/acta-agentic-control"
+      ]
+    },
+    "2612-20440": {
+      "checkedAt": "2026-12-16",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No official implementation verified in this pass. Availability remains unknown.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.20440",
+        "https://arxiv.org/pdf/2612.20440v1"
+      ]
+    },
+    "2612-19386": {
+      "checkedAt": "2026-12-16",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No official implementation verified in this pass. Availability remains unknown.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.19386",
+        "https://arxiv.org/pdf/2612.19386v1"
+      ]
+    },
+    "2606-00307": {
+      "checkedAt": "2026-12-16",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/ori-drs/ScaRF-SLAM",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Author-linked repository inspected, not run. Implementation evidence includes config, docs, launch, media, scarf_slam, scripts, .gitignore.",
+      "evidence": [
+        "https://arxiv.org/abs/2606.00307",
+        "https://arxiv.org/pdf/2606.00307v5",
+        "https://ori-drs.github.io/ScaRF-SLAM",
+        "https://github.com/ori-drs/ScaRF-SLAM"
+      ]
+    },
+    "2608-08045": {
+      "checkedAt": "2026-12-16",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/seanlxh/Air-Lingjing",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Author-linked repository inspected, not run. Implementation evidence includes backend, docs, unreal/ EmbodyIntelligence, .gitignore, ASSETS.md, ASSETS.zh-CN.md, README.md.",
+      "evidence": [
+        "https://arxiv.org/abs/2608.08045",
+        "https://arxiv.org/pdf/2608.08045v2",
+        "https://github.com/seanlxh/Air-Lingjing"
+      ]
+    },
+    "drivevln-cvpr-2026": {
+      "checkedAt": "2026-12-16",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No official implementation verified in this pass. Availability remains unknown.",
+      "evidence": [
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Guo_DriveVLN_Towards_Mapless_Vision-and-Language_Navigation_in_Autonomous_Driving_CVPR_2026_paper.html",
+        "https://openaccess.thecvf.com/content/CVPR2026/papers/Guo_DriveVLN_Towards_Mapless_Vision-and-Language_Navigation_in_Autonomous_Driving_CVPR_2026_paper.pdf"
+      ]
+    },
+    "2612-20325": {
+      "checkedAt": "2026-12-16",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No official implementation verified in this pass. Availability remains unknown.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.20325",
+        "https://arxiv.org/pdf/2612.20325v1"
+      ]
+    },
+    "2612-21521": {
+      "checkedAt": "2026-12-16",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No official implementation verified in this pass. Availability remains unknown.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.21521",
+        "https://arxiv.org/pdf/2612.21521v1"
       ]
     }
   },
