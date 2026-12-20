@@ -11031,6 +11031,190 @@
       "checkedAt": "2026-12-19",
       "status": "unavailable",
       "note": "Citation count not refreshed in this pass."
+    },
+    "2011-00038": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-20",
+      "status": "unavailable",
+      "note": "Citation count not refreshed in this pass."
+    },
+    "2011-00054": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-20",
+      "status": "unavailable",
+      "note": "Citation count not refreshed in this pass."
+    },
+    "2208-12833": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-20",
+      "status": "unavailable",
+      "note": "Citation count not refreshed in this pass."
+    },
+    "2212-08148": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-20",
+      "status": "unavailable",
+      "note": "Citation count not refreshed in this pass."
+    },
+    "2305-07733": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-20",
+      "status": "unavailable",
+      "note": "Citation count not refreshed in this pass."
+    },
+    "2306-17682": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-20",
+      "status": "unavailable",
+      "note": "Citation count not refreshed in this pass."
+    },
+    "2410-08903": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-20",
+      "status": "unavailable",
+      "note": "Citation count not refreshed in this pass."
+    },
+    "2502-08121": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-20",
+      "status": "unavailable",
+      "note": "Citation count not refreshed in this pass."
+    },
+    "2505-14842": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-20",
+      "status": "unavailable",
+      "note": "Citation count not refreshed in this pass."
+    },
+    "2506-09929": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-20",
+      "status": "unavailable",
+      "note": "Citation count not refreshed in this pass."
+    },
+    "2508-19425": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-20",
+      "status": "unavailable",
+      "note": "Citation count not refreshed in this pass."
+    },
+    "2604-19838": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-20",
+      "status": "unavailable",
+      "note": "Citation count not refreshed in this pass."
+    },
+    "2604-27168": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-20",
+      "status": "unavailable",
+      "note": "Citation count not refreshed in this pass."
+    },
+    "2605-22809": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-20",
+      "status": "unavailable",
+      "note": "Citation count not refreshed in this pass."
+    },
+    "2608-07480": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-20",
+      "status": "unavailable",
+      "note": "Citation count not refreshed in this pass."
+    },
+    "2609-04777": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-20",
+      "status": "unavailable",
+      "note": "Citation count not refreshed in this pass."
+    },
+    "2610-16326": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-20",
+      "status": "unavailable",
+      "note": "Citation count not refreshed in this pass."
+    },
+    "2510-26125": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-20",
+      "status": "unavailable",
+      "note": "Citation count not refreshed in this pass."
+    },
+    "2612-08855": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-20",
+      "status": "unavailable",
+      "note": "Citation count not refreshed in this pass."
+    },
+    "2612-28023": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-20",
+      "status": "unavailable",
+      "note": "Citation count not refreshed in this pass."
+    },
+    "2612-14102": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-20",
+      "status": "unavailable",
+      "note": "Citation count not refreshed in this pass."
+    },
+    "2612-13455": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-20",
+      "status": "unavailable",
+      "note": "Citation count not refreshed in this pass."
+    },
+    "2612-05977": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-20",
+      "status": "unavailable",
+      "note": "Citation count not refreshed in this pass."
     }
   },
   "failures": []

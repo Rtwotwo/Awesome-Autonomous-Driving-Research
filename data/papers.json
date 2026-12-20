@@ -2679,6 +2679,52 @@
     "citationURL": null
   },
   {
+    "id": "2610-16326",
+    "name": "SideNet-MPC",
+    "track": "e2e",
+    "year": 2026,
+    "published": "2026-10",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2610.16326",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-20",
+    "citationURL": null,
+    "project": "https://sail-knu.github.io/Imitation-Learning-of-Avoidance-Modes-for-Computationally-Efficient-MM-MPC/",
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No author implementation verified in this pass.",
+    "codeCheckedAt": "2026-12-20",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "title": "Imitation Learning of Avoidance Modes for Efficient Multimodal Model Predictive Control",
+    "authors": [
+      "Changyu Lee",
+      "Byung-Kwan Lee",
+      "Kanghoon Yoon"
+    ],
+    "submitted": "2026-10-12",
+    "tags": [
+      "Vehicle avoidance planning",
+      "Imitation learning",
+      "Multimodal MPC"
+    ],
+    "datasets": [
+      "Synthetic expert MPC rollouts",
+      "Obstacle-pair gap sweeps",
+      "Deterministic and Monte Carlo vehicle simulations"
+    ],
+    "summary": "用障碍物之间的几何关系预测应从哪侧通过，把候选避让模式交给优化器，减少在线求解量。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2610.16326v1",
+      "note": "第 4–5 节用专家轨迹和补充双障碍间隙样本训练避让侧预测器，三组固定场景和随机场景用于闭环验证。"
+    }
+  },
+  {
     "id": "2610-13409",
     "name": "ManeuverFlow",
     "title": "ManeuverFlow: Maneuver Hypothesis Generation with Future Evidence for Trajectory Evaluation and Refinement in End-to-End Autonomous Driving",
@@ -4878,6 +4924,64 @@
     "citationStatus": "unavailable",
     "citationCheckedAt": "2026-10-25",
     "citationURL": null
+  },
+  {
+    "id": "2510-26125",
+    "name": "WOD-E2E",
+    "track": "e2e",
+    "year": 2025,
+    "published": "2025-10",
+    "venue": "CVPR 2026",
+    "paper": "https://arxiv.org/abs/2510.26125",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-20",
+    "citationURL": null,
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No author implementation verified in this pass.",
+    "codeCheckedAt": "2026-12-20",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "updated": "2025-11-13",
+    "title": "WOD-E2E: Waymo Open Dataset for End-to-End Driving in Challenging Long-tail Scenarios",
+    "authors": [
+      "Runsheng Xu",
+      "Hubert Lin",
+      "Wonseok Jeon",
+      "Hao Feng",
+      "Yuliang Zou",
+      "Liting Sun",
+      "John Gorman",
+      "Ekaterina Tolstaya",
+      "Sarah Tang",
+      "Brandyn White",
+      "Ben Sapp",
+      "Mingxing Tan",
+      "Jyh-Jing Hwang",
+      "Dragomir Anguelov"
+    ],
+    "submitted": "2025-10-30",
+    "tags": [
+      "End-to-end driving",
+      "Long-tail scenario mining",
+      "Rater Feedback Score"
+    ],
+    "datasets": [
+      "WOD-E2E",
+      "Rater trajectory preferences",
+      "Waymo internal long-tail test split",
+      "2025 WOD-E2E Challenge"
+    ],
+    "summary": "选取 4021 段罕见驾驶场景，通过评审员对多条候选轨迹的偏好评价规划，允许多种合理驾驶动作。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2510.26125v3",
+      "note": "第 3–4 节用公开训练集微调 NaiveEMMA，用验证集人工偏好和隐藏测试标签评价轨迹，另在内部长尾划分检验指标敏感性。"
+    }
   },
   {
     "id": "2510-24108",
@@ -14305,6 +14409,53 @@
     }
   },
   {
+    "id": "2612-08855",
+    "name": "IBBL-WM",
+    "track": "world-model",
+    "year": 2026,
+    "published": "2026-12",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.08855",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-20",
+    "citationURL": null,
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No author implementation verified in this pass.",
+    "codeCheckedAt": "2026-12-20",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "title": "Information Bottleneck Encoded Bidirectional Latent World Model for Predictive Control",
+    "authors": [
+      "Xuemin Hu",
+      "Yinkui Liu",
+      "Lejun Xia",
+      "Wei Xie",
+      "Bo Tang",
+      "Long Chen"
+    ],
+    "submitted": "2026-12-05",
+    "tags": [
+      "Latent world models",
+      "Bidirectional prediction",
+      "Model predictive control"
+    ],
+    "datasets": [
+      "CARLA Town03",
+      "DeepMind Control Suite"
+    ],
+    "summary": "用价值引导的信息瓶颈过滤噪声，再用正反向潜状态预测约束长期滚动误差，测试其对驾驶控制的影响。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.08855v1",
+      "note": "实验设置和表 II–III 在 Town03 同步仿真中收集驾驶交互并评估安全及行驶距离，用 DMControl 的 16 个任务比较连续控制。"
+    }
+  },
+  {
     "id": "2612-05986",
     "name": "ABot-World-0.5",
     "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
@@ -14379,6 +14530,60 @@
       "status": "verified",
       "source": "https://arxiv.org/html/2612.05986v2",
       "note": "§3、§4.2–4.4、§5.2 通过高德 Phys AI Data 汇集机器人实录、网络视频、仿真、合成数据及游戏录像，用 PhysTracer 标注事件，训练规模从 15 万到 120 万样本。RSI 用模型生成片段诊断失败，以独立用例验证数据调整。§4.7 FantasyEvo 用独立交互场景优化和验证提示。§5.1–5.3 自建 319 例留出集评估物理及因果一致性，WBench Navigation 的 158 例用于 Halo 横向对比。图 11、12、14 展示人车交互及驾驶，未报告自动驾驶闭环成绩。"
+    }
+  },
+  {
+    "id": "2612-05977",
+    "name": "NaviX-WAM",
+    "track": "world-model",
+    "year": 2026,
+    "published": "2026-12",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.05977",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-20",
+    "citationURL": null,
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No author implementation verified in this pass.",
+    "codeCheckedAt": "2026-12-20",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "title": "Beyond Joint Generation: Learning Visual--Action Consistency in World Action Models for Cross-Embodiment Navigation",
+    "authors": [
+      "Yingnan Guo",
+      "Jintao Kong",
+      "Zedong Chu",
+      "Minghua Luo",
+      "Zhicheng Liu",
+      "Yanfen Shen",
+      "Weihuang Chen",
+      "Yu Zhang",
+      "Xiaolong Wu",
+      "Mu Xu"
+    ],
+    "submitted": "2026-12-03",
+    "tags": [
+      "World action models",
+      "Visual-action consistency",
+      "Trajectory planning"
+    ],
+    "datasets": [
+      "CityWalker web videos (2000 h)",
+      "DPVO pseudo-trajectories",
+      "CityWalker teleoperation",
+      "OpenFly",
+      "nuScenes"
+    ],
+    "summary": "以稀疏锚点和轨迹对齐奖励减少生成画面与动作之间的偏差，在 nuScenes 检查规划误差和碰撞。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.05977v1",
+      "note": "第 5 节及附录用网络视频和 DPVO 伪轨迹预训练，分别以遥操作位姿、飞行路径和 nuScenes 自车轨迹适配并评测，专家轨迹用于强化学习对齐。"
     }
   },
   {
@@ -18771,6 +18976,67 @@
     "githubStarsCheckedAt": "2026-10-09",
     "codeCheckedAt": "2026-10-09",
     "submitted": "2026-06-01"
+  },
+  {
+    "id": "2605-22809",
+    "name": "Sensor2Sensor",
+    "track": "world-model",
+    "year": 2026,
+    "published": "2026-05",
+    "venue": "CVPR 2026",
+    "paper": "https://arxiv.org/abs/2605.22809",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-20",
+    "citationURL": null,
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No author implementation verified in this pass.",
+    "codeCheckedAt": "2026-12-20",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "updated": "2026-05-22",
+    "title": "Sensor2Sensor: Cross-Embodiment Sensor Conversion for Autonomous Driving",
+    "authors": [
+      "Jiahao Wang",
+      "Bo Sun",
+      "Yijing Bai",
+      "Vincent Casser",
+      "Songyou Peng",
+      "Zehao Zhu",
+      "Meng-Li Shih",
+      "Xander Masotto",
+      "Shih-Yang Su",
+      "Kanaad V Parvate",
+      "Tiancheng Ge",
+      "Linn Bieske",
+      "Dragomir Anguelov",
+      "Mingxing Tan",
+      "Chiyu Max Jiang"
+    ],
+    "submitted": "2026-05-21",
+    "tags": [
+      "Cross-embodiment sensor conversion",
+      "4D Gaussian splatting",
+      "Multisensor diffusion"
+    ],
+    "datasets": [
+      "Waymo AV logs",
+      "4DGS synthetic dashcam pairs",
+      "Fixed-Camera-to-AV",
+      "In-the-wild driving videos",
+      "Nexar and VIOFO calibration samples",
+      "Generated rollout frames"
+    ],
+    "summary": "利用四维高斯渲染构造配对数据，训练扩散模型，把单目行车视频转换成八视角图像和激光雷达序列。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2605.22809v2",
+      "note": "第 3–4 节及附录用标定分布和实车日志渲染配对训练样本，生成帧增强滚动训练。用 1000 段保险杠相机与车顶传感器配对序列定量评测，用记录仪、网络、手机与 ADAS 视频检查泛化。"
+    }
   },
   {
     "id": "2605-24892",
@@ -23769,6 +24035,60 @@
     }
   },
   {
+    "id": "2612-28023",
+    "name": "TEA",
+    "track": "perception-other",
+    "year": 2026,
+    "published": "2026-12",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.28023",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-20",
+    "citationURL": null,
+    "project": "https://kimsure.github.io/TEA",
+    "code": "https://github.com/Kimsure/TEA",
+    "openSource": true,
+    "codeStatus": "released",
+    "codeNote": "Official project links to eval.py, ovseg and configs. Not executed.",
+    "codeCheckedAt": "2026-12-20",
+    "githubRepo": "https://github.com/Kimsure/TEA",
+    "githubRepoRole": "implementation",
+    "title": "TEA: Template Evolution-and-Allocation for Open-Vocabulary Domain Generalized Segmentation in Urban Scenes",
+    "authors": [
+      "Shuo Jin",
+      "Hao Zhu",
+      "Siyue Yu",
+      "Yi Dong",
+      "Meiqin Liu",
+      "Chao Yao",
+      "Jimin Xiao"
+    ],
+    "submitted": "2026-12-17",
+    "tags": [
+      "Open-vocabulary street segmentation",
+      "Template evolution",
+      "Domain generalization"
+    ],
+    "datasets": [
+      "ACDC-19/41",
+      "BDD100K-19/41",
+      "Mapillary Vistas-19/30",
+      "RoadWork-10",
+      "Cityscapes",
+      "ADE20K"
+    ],
+    "summary": "按道路场景筛选并动态分配文本模板，改善陌生天气、施工环境和新增类别下的开放词汇语义分割。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.28023v1",
+      "note": "Experimental Setup、跨域实验和附录用七个道路划分做模板演化、迁移与分割评测，另用 Cityscapes 和 ADE20K 图块对检验特征区分性。"
+    }
+  },
+  {
     "id": "2612-27150",
     "name": "CAB",
     "track": "perception-other",
@@ -27892,6 +28212,117 @@
       "status": "verified",
       "source": "https://arxiv.org/pdf/2612.12596v1",
       "note": "评测在 VeRi 系列检查跨相机检索，其余来源用于辅助比较，原文区分开发集与复用训练图像的评估。"
+    }
+  },
+  {
+    "id": "2612-14102",
+    "name": "Ultralytics Tracker",
+    "track": "perception-other",
+    "year": 2026,
+    "published": "2026-12",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.14102",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-20",
+    "citationURL": null,
+    "project": "https://www.ultralytics.com/tracker",
+    "code": "https://github.com/ultralytics/ultralytics",
+    "openSource": true,
+    "codeStatus": "released",
+    "codeNote": "Paper-linked revision c18f68a contains ultralytics/trackers/ultralytics_tracker.py. Not executed.",
+    "codeCheckedAt": "2026-12-20",
+    "githubRepo": "https://github.com/ultralytics/ultralytics",
+    "githubRepoRole": "implementation",
+    "updated": "2026-12-17",
+    "title": "Ultralytics Tracker: Online Multi-Object Tracking with Detector-Native Appearance and Motion Uncertainty",
+    "authors": [
+      "Glenn Jocher",
+      "Jing Qiu",
+      "Fatih Cagatay Akyon",
+      "Muhammet Esat Kalfaoglu",
+      "Mengyu Liu",
+      "Bowei Hou",
+      "Onuralp Sezer"
+    ],
+    "submitted": "2026-12-08",
+    "tags": [
+      "Online multi-object tracking",
+      "Detector-native appearance",
+      "Motion uncertainty"
+    ],
+    "datasets": [
+      "KITTI Tracking",
+      "BDD100K",
+      "MOT15",
+      "MOT17",
+      "MOT20",
+      "DanceTrack",
+      "PersonPath22",
+      "COCO",
+      "WILDTRACK",
+      "SportsMOT",
+      "UVY",
+      "AICC22-Custom",
+      "VNTraffic",
+      "Gorilla-MOT"
+    ],
+    "summary": "复用检测器外观特征，结合运动不确定性维持目标身份，分别检查车载视频里的车辆和行人跟踪。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.14102v2",
+      "note": "第 4 节和附录 S1.4–S1.12 用前七个数据集开发评测，COCO 初始化检测器，部分序列及 SportsMOT 和 Gorilla-MOT 用于适配。另检查 BDD 全验证集、WILDTRACK、交通和运动视频的泛化。"
+    }
+  },
+  {
+    "id": "2612-13455",
+    "name": "ALiBi-Bench",
+    "track": "perception-other",
+    "year": 2026,
+    "published": "2026-12",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.13455",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-20",
+    "citationURL": null,
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No author implementation verified in this pass.",
+    "codeCheckedAt": "2026-12-20",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "title": "ALiBi-Bench: Activity-Linked Inter-location Benchmark for Compositional Geo-Temporal Grounding in Urban Scenes",
+    "authors": [
+      "Kei Katsumata",
+      "Hina Kogure",
+      "Komei Sugiura",
+      "Taiki Miyanishi"
+    ],
+    "submitted": "2026-12-08",
+    "tags": [
+      "Driving video retrieval",
+      "Geo-temporal grounding",
+      "4D scene graphs"
+    ],
+    "datasets": [
+      "ALiBi-Bench",
+      "nuPlan front-camera logs and HD maps",
+      "OpenStreetMap POIs",
+      "nuPlan-derived 4D scene graphs",
+      "20 disjoint ablation videos"
+    ],
+    "summary": "在 457 段城市行车视频中，要求模型同时理解不同地点的空间关联和事件发生顺序，找全符合条件的片段。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.13455v1",
+      "note": "第 3 节及附录 F 用 nuPlan 视频、地图和标注配合 OSM 兴趣点生成并验证 3509 条查询。模型只看视频和地图，另取 20 段不重叠视频对照。"
     }
   },
   {
@@ -36662,6 +37093,51 @@
     }
   },
   {
+    "id": "2609-04777",
+    "name": "AV Incident Management Exercises",
+    "track": "perception-other",
+    "year": 2026,
+    "published": "2026-09",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2609.04777",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-20",
+    "citationURL": null,
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No author implementation verified in this pass.",
+    "codeCheckedAt": "2026-12-20",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "title": "On Being Prepared: Automated Vehicle Incident Management Exercise Practices",
+    "authors": [
+      "Laura Fraade-Blanar",
+      "Jackson Graves",
+      "Aaron Clark-Ginsberg",
+      "Sam Cooper",
+      "Jeremy Kaufman",
+      "Jackie Lindsey",
+      "Piet van Os"
+    ],
+    "submitted": "2026-09-04",
+    "tags": [
+      "AV incident response",
+      "Tabletop exercises",
+      "Operational readiness"
+    ],
+    "datasets": [],
+    "summary": "针对碰撞和自然灾害等运营中断情境，给出自动驾驶车队与外部应急机构联合演练和复盘的方法。",
+    "datasetVerification": {
+      "status": "not-applicable",
+      "source": "https://arxiv.org/pdf/2609.04777v1",
+      "note": "演练设计、实施、复盘与评估章节综合应急管理实践和情境示例，未报告独立实验数据。"
+    }
+  },
+  {
     "id": "2608-19536",
     "name": "CVSD-Reg",
     "title": "CVSD-Reg: Cross-Modal Visual Semantic Prior Distillation for Robust LiDAR Registration",
@@ -37183,6 +37659,53 @@
     }
   },
   {
+    "id": "2608-07480",
+    "name": "Emotion in Active Inference",
+    "track": "perception-other",
+    "year": 2026,
+    "published": "2026-06",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2608.07480",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-20",
+    "citationURL": null,
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No author implementation verified in this pass.",
+    "codeCheckedAt": "2026-12-20",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "title": "Emotion in an active inference model of human driving",
+    "authors": [
+      "Julian F. Schumann",
+      "Johan Engström",
+      "Ran Wei",
+      "Jens Kober",
+      "Martijn Wisse",
+      "Arkady Zgonnikov"
+    ],
+    "submitted": "2026-06-09",
+    "tags": [
+      "Human driver modeling",
+      "Affective state inference",
+      "Interactive simulation"
+    ],
+    "datasets": [
+      "Simulated lateral incursion",
+      "Simulated intersection priority violation"
+    ],
+    "summary": "在主动推断驾驶员模型中估计情绪随交互风险的变化，为自动驾驶仿真中的人类行为建模提供参考。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2608.07480v1",
+      "note": "第 4.1 节与结果使用对向急侵入和路口违反优先权两组交互仿真，比较效价与唤醒度。未用面部表情库训练。"
+    }
+  },
+  {
     "id": "2606-06312",
     "name": "Meridian",
     "title": "Meridian: Metric-Semantic Primitive Matching for Cross-View Geo-Localization Beyond Urban Environments",
@@ -37526,6 +38049,98 @@
     "citationStatus": "unavailable",
     "citationCheckedAt": "2026-10-25",
     "citationURL": null
+  },
+  {
+    "id": "2604-27168",
+    "name": "Field of Safe Motion",
+    "track": "perception-other",
+    "year": 2026,
+    "published": "2026-04",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2604.27168",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-20",
+    "citationURL": null,
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No author implementation verified in this pass.",
+    "codeCheckedAt": "2026-12-20",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "updated": "2026-05-06",
+    "title": "The Field of Safe Motion: Operationalizing Affordances in the Field of Safe Travel Using Reachability Analysis",
+    "authors": [
+      "Leif Johnson",
+      "Trent Victor",
+      "Johan Engström"
+    ],
+    "submitted": "2026-04-29",
+    "tags": [
+      "Reachability analysis",
+      "Escape route assessment",
+      "Collision avoidance"
+    ],
+    "datasets": [
+      "Synthetic reachability examples",
+      "Johnson et al. ODLI simulator trajectory"
+    ],
+    "summary": "把驾驶员是否仍有脱险路径转化为可达性问题，跟踪制动和转向如何改变未来的安全动作空间。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2604.27168v2",
+      "note": "可达集构造与图 13 案例计算不同机动的无碰撞空间，并用英国驾驶模拟器对向侵入记录说明连续避让过程。"
+    }
+  },
+  {
+    "id": "2604-19838",
+    "name": "Space-Sharing Active Inference",
+    "track": "perception-other",
+    "year": 2026,
+    "published": "2026-04",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2604.19838",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-20",
+    "citationURL": null,
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No author implementation verified in this pass.",
+    "codeCheckedAt": "2026-12-20",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "updated": "2026-05-11",
+    "title": "Resolving space-sharing conflicts in road user interactions through uncertainty reduction: An active inference-based computational model",
+    "authors": [
+      "Julian F. Schumann",
+      "Johan Engström",
+      "Ran Wei",
+      "Shu-Yuan Liu",
+      "Jens Kober",
+      "Arkady Zgonnikov"
+    ],
+    "submitted": "2026-04-21",
+    "tags": [
+      "Interactive driver modeling",
+      "Active inference",
+      "Right-of-way negotiation"
+    ],
+    "datasets": [
+      "Synthetic two-vehicle intersection simulations"
+    ],
+    "summary": "建模两车如何通过行为和沟通消除通行权不确定性，分析误解与过度信任引发的冲突。模型比较六种起始距离下的让行结果。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2604.19838v2",
+      "note": "Simulated scenario 与 Results 为双车交叉口设六组初始距离差，每组随机模拟 50 次，对比隐式行为、通行规范和显式沟通。"
+    }
   },
   {
     "id": "2603-16273",
@@ -38136,6 +38751,59 @@
     "citationURL": null
   },
   {
+    "id": "2508-19425",
+    "name": "From Stoplights to On-Ramps",
+    "track": "perception-other",
+    "year": 2025,
+    "published": "2025-08",
+    "venue": "arXiv 2025",
+    "paper": "https://arxiv.org/abs/2508.19425",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-20",
+    "citationURL": null,
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No author implementation verified in this pass.",
+    "codeCheckedAt": "2026-12-20",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "title": "From Stoplights to On-Ramps: A Comprehensive Set of Crash Rate Benchmarks for Freeway and Surface Street ADS Evaluation",
+    "authors": [
+      "John M. Scanlon",
+      "Timothy L McMurry",
+      "Yin-Hsiu Chen",
+      "Kristofer D. Kusano",
+      "Trent Victor"
+    ],
+    "submitted": "2025-08-26",
+    "tags": [
+      "ADS crash-rate benchmarks",
+      "Freeway stratification",
+      "Mileage normalization"
+    ],
+    "datasets": [
+      "ADOT crash records",
+      "AZ Certified Public Miles",
+      "California CCRS",
+      "CA Public Road Data",
+      "FHWA HPMS",
+      "GDOT GEARS",
+      "GDOT Road Mileage Reports",
+      "TxDOT CRIS",
+      "TX Transit Statistics"
+    ],
+    "summary": "区分高速和普通道路的人类事故率，为自动驾驶系统扩展到不同道路类型时提供可比基线。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2508.19425v1",
+      "note": "Methodology 表 2 按州配对 2023 年警方事故记录与里程，把加州 HPMS 高速里程从总里程中扣除以估计普通道路暴露量。"
+    }
+  },
+  {
     "id": "2508-01778",
     "name": "DiffSemanticFusion",
     "title": "DiffSemanticFusion: Semantic Raster BEV Fusion for Autonomous Driving via Online HD Map Diffusion",
@@ -38697,6 +39365,50 @@
     "citationURL": null
   },
   {
+    "id": "2506-09929",
+    "name": "Assessing a Safety Case",
+    "track": "perception-other",
+    "year": 2025,
+    "published": "2025-06",
+    "venue": "arXiv 2025",
+    "paper": "https://arxiv.org/abs/2506.09929",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-20",
+    "citationURL": null,
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No author implementation verified in this pass.",
+    "codeCheckedAt": "2026-12-20",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "title": "Assessing a Safety Case: Bottom-up Guidance for Claims and Evidence Evaluation",
+    "authors": [
+      "Scott Schnelle",
+      "Francesca Favaro",
+      "Laura Fraade-Blanar",
+      "David Wichner",
+      "Holland Broce",
+      "Justin Miranda"
+    ],
+    "submitted": "2025-06-11",
+    "tags": [
+      "ADS safety case",
+      "Evidence assessment",
+      "Claim decomposition"
+    ],
+    "datasets": [],
+    "summary": "从底层证据逐级核查安全主张，讨论验收标准是否合理、测试方法是否可信及论证是否完整。",
+    "datasetVerification": {
+      "status": "not-applicable",
+      "source": "https://arxiv.org/pdf/2506.09929v1",
+      "note": "第 2 节与后续评价指引拆解安全主张、论据与示例，未报告独立实验数据或训练流程。"
+    }
+  },
+  {
     "id": "2506-02554",
     "name": "HiLO",
     "title": "HiLO: High-Level Object Fusion for Autonomous Driving using Transformers",
@@ -38764,6 +39476,150 @@
     "citationURL": null
   },
   {
+    "id": "2505-14842",
+    "name": "Looking for an Out",
+    "track": "perception-other",
+    "year": 2025,
+    "published": "2025-05",
+    "venue": "arXiv 2025",
+    "paper": "https://arxiv.org/abs/2505.14842",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-20",
+    "citationURL": null,
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No author implementation verified in this pass.",
+    "codeCheckedAt": "2026-12-20",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "updated": "2025-11-04",
+    "title": "Looking for an out: Affordances, uncertainty and collision avoidance behavior of human drivers",
+    "authors": [
+      "Leif Johnson",
+      "Johan Engström",
+      "Aravinda Srinivasan",
+      "Ibrahim Özturk",
+      "Gustav Markkula"
+    ],
+    "submitted": "2025-05-20",
+    "tags": [
+      "Human driver modeling",
+      "Collision avoidance",
+      "Escape paths"
+    ],
+    "datasets": [
+      "University of Leeds static driving simulator ODLI study"
+    ],
+    "summary": "比较不同侵入角度下驾驶员选择制动、转向或组合动作的差异，考察可行逃逸路径如何影响决策。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2505.14842v2",
+      "note": "方法与结果章节在固定式模拟器上布置三种对向车辆侵入轨迹，记录参与者制动、转向与碰撞结果，用于构建人类避险参照。"
+    }
+  },
+  {
+    "id": "2502-08121",
+    "name": "Drivership",
+    "track": "perception-other",
+    "year": 2025,
+    "published": "2025-02",
+    "venue": "arXiv 2025",
+    "paper": "https://arxiv.org/abs/2502.08121",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-20",
+    "citationURL": null,
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No author implementation verified in this pass.",
+    "codeCheckedAt": "2026-12-20",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "title": "Being good (at driving): Characterizing behavioral expectations on automated and human driven vehicles",
+    "authors": [
+      "Laura Fraade-Blanar",
+      "Francesca Favarò",
+      "Johan Engstrom",
+      "Melissa Cefkin",
+      "Ryan Best",
+      "John Lee",
+      "Trent Victor"
+    ],
+    "submitted": "2025-02-12",
+    "tags": [
+      "Driving behavior evaluation",
+      "Social expectations",
+      "Drivership"
+    ],
+    "datasets": [
+      "Driving behavior literature and case examples"
+    ],
+    "summary": "把驾驶质量拆解为可讨论的社会预期，分析规则遵循、安全与礼让发生冲突时应如何评价驾驶行为。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2502.08121v1",
+      "note": "引言、良好驾驶定义与 Drivership 章节比较行为研究、规范及案例，用于构建概念框架，无新增实车对照实验。"
+    }
+  },
+  {
+    "id": "2410-08903",
+    "name": "Dynamic Benchmarks",
+    "track": "perception-other",
+    "year": 2024,
+    "published": "2024-10",
+    "venue": "arXiv 2024",
+    "paper": "https://arxiv.org/abs/2410.08903",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-20",
+    "citationURL": null,
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No author implementation verified in this pass.",
+    "codeCheckedAt": "2026-12-20",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "title": "Dynamic Benchmarks: Spatial and Temporal Alignment for ADS Performance Evaluation",
+    "authors": [
+      "Yin-Hsiu Chen",
+      "John M. Scanlon",
+      "Kristofer D. Kusano",
+      "Timothy L. McMurry",
+      "Trent Victor"
+    ],
+    "submitted": "2024-10-11",
+    "tags": [
+      "ADS safety benchmarking",
+      "Exposure reweighting",
+      "Spatial and temporal bias"
+    ],
+    "datasets": [
+      "ADOT crashes",
+      "SWITRS",
+      "FHWA HPMS",
+      "FHWA Highway Statistics",
+      "SFCTA 2016 VMT",
+      "Waymo rider-only mileage",
+      "Google Geocoding API"
+    ],
+    "summary": "根据无人车实际行驶区域及时段重算人类事故率，分析直接使用全县平均值会产生多大的比较偏差。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2410.08903v1",
+      "note": "Methods 的 Data Sources 用两州事故记录及联邦道路流量估计人类基线，补全缺失坐标，再用三县无人运营里程调权。旧金山另用 2016 年分时里程和事故做时段分析。"
+    }
+  },
+  {
     "id": "2310-04259",
     "name": "Competent Driver IDM",
     "track": "perception-other",
@@ -38810,6 +39666,284 @@
       "status": "verified",
       "source": "https://arxiv.org/pdf/2310.04259v3",
       "note": "§2 从荷兰 A2 公路航拍和 35 名参与者的模拟驾驶记录提取跟驰事件，标定和比较驾驶模型。"
+    }
+  },
+  {
+    "id": "2306-17682",
+    "name": "ADS Standardization Landscape",
+    "track": "perception-other",
+    "year": 2023,
+    "published": "2023-06",
+    "venue": "arXiv 2023",
+    "paper": "https://arxiv.org/abs/2306.17682",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-20",
+    "citationURL": null,
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No author implementation verified in this pass.",
+    "codeCheckedAt": "2026-12-20",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "title": "ADS Standardization Landscape: Making Sense of its Status and of the Associated Research Questions",
+    "authors": [
+      "Scott Schnelle",
+      "Francesca M. Favaro"
+    ],
+    "submitted": "2023-06-30",
+    "tags": [
+      "ADS safety standards",
+      "Validation gaps",
+      "Standards review"
+    ],
+    "datasets": [
+      "ADS safety standards and working documents"
+    ],
+    "summary": "按研究问题归纳自动驾驶标准，梳理安全要求与验证方法之间仍待解决的衔接问题。文中还讨论了虚拟测试如何支持驾驶行为评估。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2306.17682v1",
+      "note": "标准版图与研究问题章节用文中列举的标准及在研文件归纳主题，涵盖安全论证、行为评估与虚拟测试，无独立车辆实验。"
+    }
+  },
+  {
+    "id": "2305-07733",
+    "name": "Measuring Surprise in the Wild",
+    "track": "perception-other",
+    "year": 2023,
+    "published": "2023-05",
+    "venue": "arXiv 2023",
+    "paper": "https://arxiv.org/abs/2305.07733",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-20",
+    "citationURL": null,
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No author implementation verified in this pass.",
+    "codeCheckedAt": "2026-12-20",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "title": "Measuring Surprise in the Wild",
+    "authors": [
+      "Azadeh Dinparastdjadid",
+      "Isaac Supeene",
+      "Johan Engstrom"
+    ],
+    "submitted": "2023-05-12",
+    "tags": [
+      "Traffic prediction",
+      "Surprise metrics",
+      "Rare event mining"
+    ],
+    "datasets": [
+      "Waymo naturalistic driving events"
+    ],
+    "summary": "利用轨迹预测分布量化交通参与者的意外行为，区分单次观测异常和预测信念突然变化。研究以两段自然驾驶事件展示度量差异。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2305.07733v1",
+      "note": "第 2.1 节选择车队采集的两段横向与纵向意外机动，对比观测偏差与信念变化指标，第 4 节给出计算方法。"
+    }
+  },
+  {
+    "id": "2212-08148",
+    "name": "Waymo CAT",
+    "track": "perception-other",
+    "year": 2022,
+    "published": "2022-12",
+    "venue": "arXiv 2022",
+    "paper": "https://arxiv.org/abs/2212.08148",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-20",
+    "citationURL": null,
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No author implementation verified in this pass.",
+    "codeCheckedAt": "2026-12-20",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "title": "Collision Avoidance Testing of the Waymo Automated Driving System",
+    "authors": [
+      "Kristofer D. Kusano",
+      "Kurt Beatty",
+      "Scott Schnelle",
+      "Francesca Favaro",
+      "Cam Crary",
+      "Trent Victor"
+    ],
+    "submitted": "2022-12-15",
+    "tags": [
+      "Collision avoidance testing",
+      "Scenario mining",
+      "NIEON reference driver"
+    ],
+    "datasets": [
+      "Waymo CAT scenario library",
+      "Waymo on-road and test-track sensor logs",
+      "Waymo software-in-the-loop simulation",
+      "FARS",
+      "CRSS",
+      "CISS",
+      "SHRP-2 Naturalistic Driving Study"
+    ],
+    "summary": "从冲突中需要作出反应的一方出发，检验自动驾驶系统能否避撞或降低伤害，并说明场地测试如何校验虚拟场景。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2212.08148v1",
+      "note": "场景识别章节将事故库和自然驾驶研究用于危险模式梳理，结合道路与场地传感器记录建立场景，在软件在环环境内对照 NIEON 参考驾驶员。"
+    }
+  },
+  {
+    "id": "2208-12833",
+    "name": "Waymo Fatigue Risk Management",
+    "track": "perception-other",
+    "year": 2022,
+    "published": "2022-08",
+    "venue": "arXiv 2022",
+    "paper": "https://arxiv.org/abs/2208.12833",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-20",
+    "citationURL": null,
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No author implementation verified in this pass.",
+    "codeCheckedAt": "2026-12-20",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "title": "Waymo's Fatigue Risk Management Framework: Prevention, Monitoring, and Mitigation of Fatigue-Induced Risks while Testing Automated Driving Systems",
+    "authors": [
+      "Francesca Favaro",
+      "Keith Hutchings",
+      "Philip Nemec",
+      "Leticia Cavalcante",
+      "Trent Victor"
+    ],
+    "submitted": "2022-08-26",
+    "tags": [
+      "ADS road testing",
+      "Operator fatigue",
+      "Driver monitoring"
+    ],
+    "datasets": [
+      "Waymo 2012–2013 supervised driving observations"
+    ],
+    "summary": "围绕道路测试安全员的疲劳风险，说明排班、岗前检查、车内监测与干预程序如何配合。报告也讨论了早期道路测试中观察到的分心现象。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2208.12833v1",
+      "note": "第 1 节用早期测试的驾驶时长、分心与微睡眠观察说明风险。后续预防、监测、干预章节综合运营经验与文献，未提供开放训练集。"
+    }
+  },
+  {
+    "id": "2011-00038",
+    "name": "Waymo Public Road Safety Data",
+    "track": "perception-other",
+    "year": 2020,
+    "published": "2020-10",
+    "venue": "arXiv 2020",
+    "paper": "https://arxiv.org/abs/2011.00038",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-20",
+    "citationURL": null,
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No author implementation verified in this pass.",
+    "codeCheckedAt": "2026-12-20",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "title": "Waymo Public Road Safety Performance Data",
+    "authors": [
+      "Matthew Schwall",
+      "Tom Daniel",
+      "Trent Victor",
+      "Francesca Favaro",
+      "Henning Hohnhold"
+    ],
+    "submitted": "2020-10-30",
+    "tags": [
+      "ADS crash analysis",
+      "Counterfactual simulation"
+    ],
+    "datasets": [
+      "Waymo Phoenix supervised miles (2019)",
+      "Waymo Phoenix driverless miles (2019–2020 Q3)",
+      "Waymo counterfactual simulations"
+    ],
+    "summary": "分析凤凰城超过 610 万英里的道路记录，区分 18 次实际接触与 29 次模拟接触，逐类讨论碰撞构型和严重度。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2011.00038v1",
+      "note": "第 2.1–2.3 节区分安全员在车与无人运行里程，用接管前记录构造未接管反事实，分别统计实际和模拟接触。"
+    }
+  },
+  {
+    "id": "2011-00054",
+    "name": "Waymo Safety Readiness",
+    "track": "perception-other",
+    "year": 2020,
+    "published": "2020-10",
+    "venue": "arXiv 2020",
+    "paper": "https://arxiv.org/abs/2011.00054",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-20",
+    "citationURL": null,
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No author implementation verified in this pass.",
+    "codeCheckedAt": "2026-12-20",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "title": "Waymo's Safety Methodologies and Safety Readiness Determinations",
+    "authors": [
+      "Nick Webb",
+      "Dan Smith",
+      "Christopher Ludwick",
+      "Trent Victor",
+      "Qi Hommes",
+      "Francesca Favaro",
+      "George Ivanov",
+      "Tom Daniel"
+    ],
+    "submitted": "2020-10-30",
+    "tags": [
+      "ADS deployment readiness",
+      "Scenario testing",
+      "Safety governance"
+    ],
+    "datasets": [
+      "Waymo public-road logs",
+      "Waymo closed-course scenarios",
+      "Waymo driving simulation"
+    ],
+    "summary": "按硬件、驾驶行为和运营环节拆解风险，说明安全委员会如何综合测试证据判断特定区域能否开放无人运行。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2011.00054v1",
+      "note": "Scenario-Based Testing、仿真与部署判断章节说明如何从路测提取场景、用封闭场地验证并回放仿真。未发布独立训练集。"
     }
   }
 ]

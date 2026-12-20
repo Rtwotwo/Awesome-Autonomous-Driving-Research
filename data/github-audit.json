@@ -2,7 +2,7 @@
   "checkedAt": "2026-10-09",
   "scope": "Per-paper repository identity and release-availability audit. Repository roots and README release statements were inspected; implementations were not executed. A no-match result is not proof that no public implementation exists. Third-party paper lists and same-name repositories were not treated as author code.",
   "coverage": {
-    "papers": 964,
+    "papers": 987,
     "repositoryNameSearches": 85,
     "identifierFileSearches": 78,
     "repositoryRootChecks": 166,
@@ -18548,6 +18548,311 @@
       "evidence": [
         "https://arxiv.org/abs/2612.28101",
         "https://arxiv.org/pdf/2612.28101v1"
+      ]
+    },
+    "2011-00038": {
+      "checkedAt": "2026-12-20",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2011.00038",
+        "https://arxiv.org/pdf/2011.00038v1"
+      ]
+    },
+    "2011-00054": {
+      "checkedAt": "2026-12-20",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2011.00054",
+        "https://arxiv.org/pdf/2011.00054v1"
+      ]
+    },
+    "2208-12833": {
+      "checkedAt": "2026-12-20",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2208.12833",
+        "https://arxiv.org/pdf/2208.12833v1"
+      ]
+    },
+    "2212-08148": {
+      "checkedAt": "2026-12-20",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2212.08148",
+        "https://arxiv.org/pdf/2212.08148v1"
+      ]
+    },
+    "2305-07733": {
+      "checkedAt": "2026-12-20",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2305.07733",
+        "https://arxiv.org/pdf/2305.07733v1"
+      ]
+    },
+    "2306-17682": {
+      "checkedAt": "2026-12-20",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2306.17682",
+        "https://arxiv.org/pdf/2306.17682v1"
+      ]
+    },
+    "2410-08903": {
+      "checkedAt": "2026-12-20",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2410.08903",
+        "https://arxiv.org/pdf/2410.08903v1"
+      ]
+    },
+    "2502-08121": {
+      "checkedAt": "2026-12-20",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2502.08121",
+        "https://arxiv.org/pdf/2502.08121v1"
+      ]
+    },
+    "2505-14842": {
+      "checkedAt": "2026-12-20",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2505.14842",
+        "https://arxiv.org/pdf/2505.14842v2"
+      ]
+    },
+    "2506-09929": {
+      "checkedAt": "2026-12-20",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2506.09929",
+        "https://arxiv.org/pdf/2506.09929v1"
+      ]
+    },
+    "2508-19425": {
+      "checkedAt": "2026-12-20",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2508.19425",
+        "https://arxiv.org/pdf/2508.19425v1"
+      ]
+    },
+    "2604-19838": {
+      "checkedAt": "2026-12-20",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2604.19838",
+        "https://arxiv.org/pdf/2604.19838v2"
+      ]
+    },
+    "2604-27168": {
+      "checkedAt": "2026-12-20",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2604.27168",
+        "https://arxiv.org/pdf/2604.27168v2"
+      ]
+    },
+    "2605-22809": {
+      "checkedAt": "2026-12-20",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2605.22809",
+        "https://arxiv.org/pdf/2605.22809v2"
+      ]
+    },
+    "2608-07480": {
+      "checkedAt": "2026-12-20",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2608.07480",
+        "https://arxiv.org/pdf/2608.07480v1"
+      ]
+    },
+    "2609-04777": {
+      "checkedAt": "2026-12-20",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2609.04777",
+        "https://arxiv.org/pdf/2609.04777v1"
+      ]
+    },
+    "2610-16326": {
+      "checkedAt": "2026-12-20",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2610.16326",
+        "https://arxiv.org/pdf/2610.16326v1",
+        "https://sail-knu.github.io/Imitation-Learning-of-Avoidance-Modes-for-Computationally-Efficient-MM-MPC/"
+      ]
+    },
+    "2510-26125": {
+      "checkedAt": "2026-12-20",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2510.26125",
+        "https://arxiv.org/pdf/2510.26125v3"
+      ]
+    },
+    "2612-08855": {
+      "checkedAt": "2026-12-20",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.08855",
+        "https://arxiv.org/pdf/2612.08855v1"
+      ]
+    },
+    "2612-28023": {
+      "checkedAt": "2026-12-20",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/Kimsure/TEA",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Official project links to eval.py, ovseg and configs. Not executed.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.28023",
+        "https://arxiv.org/pdf/2612.28023v1",
+        "https://kimsure.github.io/TEA",
+        "https://github.com/Kimsure/TEA"
+      ]
+    },
+    "2612-14102": {
+      "checkedAt": "2026-12-20",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/ultralytics/ultralytics",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Paper-linked revision c18f68a contains ultralytics/trackers/ultralytics_tracker.py. Not executed.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.14102",
+        "https://arxiv.org/pdf/2612.14102v2",
+        "https://www.ultralytics.com/tracker",
+        "https://github.com/ultralytics/ultralytics",
+        "https://github.com/ultralytics/ultralytics/tree/c18f68abd0137022f5ba6f023747312b4c8913cd/ultralytics/trackers"
+      ]
+    },
+    "2612-13455": {
+      "checkedAt": "2026-12-20",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.13455",
+        "https://arxiv.org/pdf/2612.13455v1"
+      ]
+    },
+    "2612-05977": {
+      "checkedAt": "2026-12-20",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.05977",
+        "https://arxiv.org/pdf/2612.05977v1"
       ]
     }
   },
