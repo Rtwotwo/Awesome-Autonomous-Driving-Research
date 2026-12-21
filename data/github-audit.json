@@ -2,7 +2,7 @@
   "checkedAt": "2026-10-09",
   "scope": "Per-paper repository identity and release-availability audit. Repository roots and README release statements were inspected; implementations were not executed. A no-match result is not proof that no public implementation exists. Third-party paper lists and same-name repositories were not treated as author code.",
   "coverage": {
-    "papers": 987,
+    "papers": 1026,
     "repositoryNameSearches": 85,
     "identifierFileSearches": 78,
     "repositoryRootChecks": 166,
@@ -18538,7 +18538,7 @@
       ]
     },
     "2612-28101": {
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-21",
       "codeStatus": "not-found",
       "codeScope": null,
       "repository": null,
@@ -18547,7 +18547,7 @@
       "note": "No author implementation verified in this pass.",
       "evidence": [
         "https://arxiv.org/abs/2612.28101",
-        "https://arxiv.org/pdf/2612.28101v1"
+        "https://arxiv.org/pdf/2612.28101v2"
       ]
     },
     "2011-00038": {
@@ -18853,6 +18853,576 @@
       "evidence": [
         "https://arxiv.org/abs/2612.05977",
         "https://arxiv.org/pdf/2612.05977v1"
+      ]
+    },
+    "2503-20523": {
+      "checkedAt": "2026-12-21",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2503.20523",
+        "https://arxiv.org/pdf/2503.20523v1",
+        "https://wayve.ai/wp-content/uploads/2025/03/GAIA_2_Technical_Report.pdf"
+      ]
+    },
+    "2612-14907": {
+      "checkedAt": "2026-12-21",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.14907",
+        "https://arxiv.org/pdf/2612.14907v1"
+      ]
+    },
+    "2612-02196": {
+      "checkedAt": "2026-12-21",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.02196",
+        "https://arxiv.org/pdf/2612.02196v1",
+        "https://nvidia-isaac.github.io/FoundationFlow/"
+      ]
+    },
+    "2612-17647": {
+      "checkedAt": "2026-12-21",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.17647",
+        "https://arxiv.org/pdf/2612.17647v1"
+      ]
+    },
+    "2612-12323": {
+      "checkedAt": "2026-12-21",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.12323",
+        "https://arxiv.org/pdf/2612.12323v1"
+      ]
+    },
+    "2603-01007": {
+      "checkedAt": "2026-12-21",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2603.01007",
+        "https://arxiv.org/pdf/2603.01007v3",
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_Dr.Occ_Depth-_and_Region-Guided_3D_Occupancy_from_Surround-View_Cameras_for_CVPR_2026_paper.html"
+      ]
+    },
+    "2603-28091": {
+      "checkedAt": "2026-12-21",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/a-pru/sharp",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Inspected official repository without execution. Files include .gitattributes, .gitignore, LICENSE, README.md, conf, docs, eval.py, exps, preprocess_av.py, requirements.txt, src, train.py.",
+      "evidence": [
+        "https://arxiv.org/abs/2603.28091",
+        "https://arxiv.org/pdf/2603.28091v1",
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Prutsch_SHARP_Short-Window_Streaming_for_Accurate_and_Robust_Prediction_in_Motion_CVPR_2026_paper.html",
+        "https://a-pru.github.io/sharp",
+        "https://github.com/a-pru/sharp"
+      ]
+    },
+    "2604-19379": {
+      "checkedAt": "2026-12-21",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2604.19379",
+        "https://arxiv.org/pdf/2604.19379v1",
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Pan_PanDA_Unsupervised_Domain_Adaptation_for_Multimodal_3D_Panoptic_Segmentation_in_CVPR_2026_paper.html"
+      ]
+    },
+    "2603-03765": {
+      "checkedAt": "2026-12-21",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/Akina2001/DriveMVS",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Inspected official repository without execution. Files include .gitignore, LICENSE, Makefile, README.md, assets, configs, data_splits, demo_assets, docs, environment.yml, eval.py, hubconf.py.",
+      "evidence": [
+        "https://arxiv.org/abs/2603.03765",
+        "https://arxiv.org/pdf/2603.03765v1",
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Sun_LiDAR_Prompted_Spatio-Temporal_Multi-View_Stereo_for_Autonomous_Driving_CVPR_2026_paper.html",
+        "https://github.com/Akina2001/DriveMVS"
+      ]
+    },
+    "2604-01466": {
+      "checkedAt": "2026-12-21",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2604.01466",
+        "https://arxiv.org/pdf/2604.01466v1",
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Efficient_Equivariant_Transformer_for_Self-Driving_Agent_Modeling_CVPR_2026_paper.html"
+      ]
+    },
+    "2602-21333": {
+      "checkedAt": "2026-12-21",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2602.21333",
+        "https://arxiv.org/pdf/2602.21333v2",
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Wang_HorizonForge_Driving_Scene_Editing_with_Any_Trajectories_and_Any_Vehicles_CVPR_2026_paper.html",
+        "https://horizonforge.github.io/"
+      ]
+    },
+    "2602-21952": {
+      "checkedAt": "2026-12-21",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/hotdogcheesewhite/MindDriver",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Inspected official repository without execution. Files include LICENSE, LLaMA-Factory, MoVQGAN, README.md, assets, configs, create_data, gen_data, requirement.txt, tools.",
+      "evidence": [
+        "https://arxiv.org/abs/2602.21952",
+        "https://arxiv.org/pdf/2602.21952v1",
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_MindDriver_Introducing_Progressive_Multimodal_Reasoning_for_Autonomous_Driving_CVPR_2026_paper.html",
+        "https://github.com/hotdogcheesewhite/MindDriver"
+      ]
+    },
+    "2602-18887": {
+      "checkedAt": "2026-12-21",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/SPA-junghokim/SafeDrive",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Inspected official repository without execution. Files include .gitignore, LICENSE, README.md, cache.sh, docs, download, environment.yml, figure, make_anchors.sh, navsim, requirements.txt, scripts/ evaluation.",
+      "evidence": [
+        "https://arxiv.org/abs/2602.18887",
+        "https://arxiv.org/pdf/2602.18887v2",
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Kim_SafeDrive_Fine-Grained_Safety_Reasoning_for_End-to-End_Driving_in_a_Sparse_CVPR_2026_paper.html",
+        "https://spa-junghokim.github.io/SafeDrive-Page/",
+        "https://github.com/SPA-junghokim/SafeDrive"
+      ]
+    },
+    "2603-27238": {
+      "checkedAt": "2026-12-21",
+      "codeStatus": "released",
+      "codeScope": "partial",
+      "repository": "https://github.com/fengyi233/carlaocc",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Inspected official repository without execution. Files include .gitignore, .readthedocs.yaml, LICENSE, README.md, data_collection, docs, occupancy_generation, requirements.txt, scene_exportation, scripts, tutorials, utils.",
+      "evidence": [
+        "https://arxiv.org/abs/2603.27238",
+        "https://arxiv.org/pdf/2603.27238v1",
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Feng_An_Instance-Centric_Panoptic_Occupancy_Prediction_Benchmark_for_Autonomous_Driving_CVPR_2026_paper.html",
+        "https://mias.group/CarlaOcc",
+        "https://github.com/fengyi233/carlaocc"
+      ]
+    },
+    "2512-12751": {
+      "checkedAt": "2026-12-21",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/Huster-YZY/GenieDrive",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Inspected official repository without execution. Files include .gitignore, LICENSE, README.md, assets, occ_gen, occ_rasterizer, occ_render.",
+      "evidence": [
+        "https://arxiv.org/abs/2512.12751",
+        "https://arxiv.org/pdf/2512.12751v1",
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Yang_GenieDrive_Towards_Physics-Aware_Driving_World_Model_with_4D_Occupancy_Guided_CVPR_2026_paper.html",
+        "https://huster-yzy.github.io/geniedrive_project_page/",
+        "https://github.com/Huster-YZY/GenieDrive"
+      ]
+    },
+    "2603-08254": {
+      "checkedAt": "2026-12-21",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2603.08254",
+        "https://arxiv.org/pdf/2603.08254v1",
+        "https://openaccess.thecvf.com/content/CVPR2026/html/He_DynamicVGGT_Learning_Dynamic_Point_Maps_for_4D_Scene_Reconstruction_in_CVPR_2026_paper.html"
+      ]
+    },
+    "2603-25968": {
+      "checkedAt": "2026-12-21",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2603.25968",
+        "https://arxiv.org/pdf/2603.25968v2",
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Zhuang_Neuro-Cognitive_Reward_Modeling_for_Human-Centered_Autonomous_Vehicle_Control_CVPR_2026_paper.html",
+        "https://alex95gogo.github.io/Cognitive-Reward/"
+      ]
+    },
+    "2603-19776": {
+      "checkedAt": "2026-12-21",
+      "codeStatus": "released",
+      "codeScope": "partial",
+      "repository": "https://github.com/changehome717/ReManNet",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Inspected official repository without execution. Files include 3DTLIoU_loss.py, LICENSE, README.md, assets.",
+      "evidence": [
+        "https://arxiv.org/abs/2603.19776",
+        "https://arxiv.org/pdf/2603.19776v1",
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Hong_ReManNet_A_Riemannian_Manifold_Network_for_Monocular_3D_Lane_Detection_CVPR_2026_paper.html",
+        "https://github.com/changehome717/ReManNet"
+      ]
+    },
+    "2606-11019": {
+      "checkedAt": "2026-12-21",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2606.11019",
+        "https://arxiv.org/pdf/2606.11019v1",
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Diffusion_Forcing_Planner_History-Annealed_Planning_with_Time-Dependent_Guidance_for_Autonomous_CVPR_2026_paper.html"
+      ]
+    },
+    "2603-22852": {
+      "checkedAt": "2026-12-21",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2603.22852",
+        "https://arxiv.org/pdf/2603.22852v1",
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Lv_Gau-Occ_Geometry-Completed_Gaussians_for_Multi-Modal_3D_Occupancy_Prediction_CVPR_2026_paper.html"
+      ]
+    },
+    "2604-24119": {
+      "checkedAt": "2026-12-21",
+      "codeStatus": "pending",
+      "codeScope": null,
+      "repository": "https://github.com/Yifeng-Bai/TopoHR",
+      "repositoryRole": "pending-implementation",
+      "stars": null,
+      "note": "Only documentation or project assets verified, no implementation.",
+      "evidence": [
+        "https://arxiv.org/abs/2604.24119",
+        "https://arxiv.org/pdf/2604.24119v2",
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Bai_TopoHR_Hierarchical_Centerline_Representation_for_Cyclic_Topology_Reasoning_in_Driving_CVPR_2026_paper.html",
+        "https://github.com/Yifeng-Bai/TopoHR"
+      ]
+    },
+    "2603-01637": {
+      "checkedAt": "2026-12-21",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2603.01637",
+        "https://arxiv.org/pdf/2603.01637v1",
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Ma_DriveCombo_Benchmarking_Compositional_Traffic_Rule_Reasoning_in_Autonomous_Driving_CVPR_2026_paper.html"
+      ]
+    },
+    "2604-00969": {
+      "checkedAt": "2026-12-21",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2604.00969",
+        "https://arxiv.org/pdf/2604.00969v1",
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_DLWM_Dual_Latent_World_Models_enable_Holistic_Gaussian-centric_Pre-training_in_CVPR_2026_paper.html"
+      ]
+    },
+    "2512-20299": {
+      "checkedAt": "2026-12-21",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2512.20299",
+        "https://arxiv.org/pdf/2512.20299v2",
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Xia_KnowVal_A_Knowledge-Augmented_and_Value-Guided_Autonomous_Driving_System_CVPR_2026_paper.html"
+      ]
+    },
+    "2508-13305": {
+      "checkedAt": "2026-12-21",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/MinhaoXiong/Prune2Drive",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Inspected official repository without execution. Files include .gitattributes, README.md, assets, llava, pyproject.toml, scripts, transformers, trl.",
+      "evidence": [
+        "https://arxiv.org/abs/2508.13305",
+        "https://arxiv.org/pdf/2508.13305v2",
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Xiong_Prune2Drive_A_Plug-and-Play_Framework_for_Accelerating_Vision-Language_Models_in_Autonomous_CVPR_2026_paper.html",
+        "https://github.com/MinhaoXiong/Prune2Drive"
+      ]
+    },
+    "2602-22549": {
+      "checkedAt": "2026-12-21",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2602.22549",
+        "https://arxiv.org/pdf/2602.22549v1",
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Wang_DrivePTS_A_Progressive_Learning_Framework_with_Textual_and_Structural_Enhancement_CVPR_2026_paper.html"
+      ]
+    },
+    "2403-02877": {
+      "checkedAt": "2026-12-21",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2403.02877",
+        "https://arxiv.org/pdf/2403.02877v1",
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Lu_ActiveAD_Planning-Oriented_Active_Learning_for_End-to-End_Autonomous_Driving_CVPR_2026_paper.html"
+      ]
+    },
+    "2602-20943": {
+      "checkedAt": "2026-12-21",
+      "codeStatus": "pending",
+      "codeScope": null,
+      "repository": "https://github.com/wm-research/UFO",
+      "repositoryRole": "pending-implementation",
+      "stars": null,
+      "note": "Only documentation or project assets verified, no implementation.",
+      "evidence": [
+        "https://arxiv.org/abs/2602.20943",
+        "https://arxiv.org/pdf/2602.20943v1",
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Tan_UFO_Unifying_Feed-Forward_and_Optimization-based_Methods_for_Large_Driving_Scene_CVPR_2026_paper.html",
+        "https://wm-research.github.io/UFO",
+        "https://github.com/wm-research/UFO"
+      ]
+    },
+    "2604-01081": {
+      "checkedAt": "2026-12-21",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/7uHeng/ProOOD",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Inspected official repository without execution. Files include LICENSE, README.md, asserts, baseline_b, docs, main, preprocess, projects, tools.",
+      "evidence": [
+        "https://arxiv.org/abs/2604.01081",
+        "https://arxiv.org/pdf/2604.01081v1",
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_ProOOD_Prototype-Guided_Out-of-Distribution_3D_Occupancy_Prediction_CVPR_2026_paper.html",
+        "https://github.com/7uHeng/ProOOD"
+      ]
+    },
+    "2512-10226": {
+      "checkedAt": "2026-12-21",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2512.10226",
+        "https://arxiv.org/pdf/2512.10226v3",
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Tan_Latent_Chain-of-Thought_World_Modeling_for_End-to-End_Autonomous_Driving_CVPR_2026_paper.html"
+      ]
+    },
+    "2604-08031": {
+      "checkedAt": "2026-12-21",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2604.08031",
+        "https://arxiv.org/pdf/2604.08031v1",
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Open-Ended_Instruction_Realization_with_LLM-Enabled_Multi-Planner_Scheduling_in_Autonomous_Vehicles_CVPR_2026_paper.html"
+      ]
+    },
+    "2512-03004": {
+      "checkedAt": "2026-12-21",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/xiaomi-research/dggt",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Inspected official repository without execution. Files include Data Process Instruction, LICENSE, NOTICE, README.md, data, datasets, dggt, inference.py, requirements.txt, requirements_data.txt, third_party, train.py.",
+      "evidence": [
+        "https://arxiv.org/abs/2512.03004",
+        "https://arxiv.org/pdf/2512.03004v1",
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Chen_DGGT_Feedforward_4D_Reconstruction_of_Dynamic_Driving_Scenes_using_Unposed_CVPR_2026_paper.html",
+        "https://github.com/xiaomi-research/dggt"
+      ]
+    },
+    "2606-29097": {
+      "checkedAt": "2026-12-21",
+      "codeStatus": "pending",
+      "codeScope": null,
+      "repository": "https://github.com/TrafficComposer/TrafficAlign",
+      "repositoryRole": "pending-implementation",
+      "stars": null,
+      "note": "Only documentation or project assets verified, no implementation.",
+      "evidence": [
+        "https://arxiv.org/abs/2606.29097",
+        "https://arxiv.org/pdf/2606.29097v1",
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Tu_TrafficAlign_Aligning_Large_Language_Models_for_Traffic_Scenario_Generation_CVPR_2026_paper.html",
+        "https://github.com/TrafficComposer/TrafficAlign"
+      ]
+    },
+    "2603-23502": {
+      "checkedAt": "2026-12-21",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/valeoai/OccAny",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Inspected official repository without execution. Files include .gitignore, LICENSE.txt, README.md, compute_metrics_from_saved_voxels.py, compute_recon_metrics.py, dataset_setup, demo_data/ input, extract_gdino_boxes_kitti.py, extract_gdino_boxes_nuscenes.py, extract_output_occany.py, extract_recon.py, infer_trajectory.py.",
+      "evidence": [
+        "https://arxiv.org/abs/2603.23502",
+        "https://arxiv.org/pdf/2603.23502v2",
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Cao_OccAny_Generalized_Unconstrained_Urban_3D_Occupancy_CVPR_2026_paper.html",
+        "https://valeoai.github.io/OccAny/",
+        "https://github.com/valeoai/OccAny"
+      ]
+    },
+    "2512-04733": {
+      "checkedAt": "2026-12-21",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2512.04733",
+        "https://arxiv.org/pdf/2512.04733v3",
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Tang_E3AD_An_Emotion-Aware_Vision-Language-Action_Model_for_Human-Centric_End-to-End_Autonomous_Driving_CVPR_2026_paper.html"
+      ]
+    },
+    "2511-19221": {
+      "checkedAt": "2026-12-21",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2511.19221",
+        "https://arxiv.org/pdf/2511.19221v1",
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Han_Percept-WAM_Perception-Enhanced_World-Awareness-Action_Model_for_Robust_End-to-End_Autonomous_Driving_CVPR_2026_paper.html"
+      ]
+    },
+    "2604-08008": {
+      "checkedAt": "2026-12-21",
+      "codeStatus": "released",
+      "codeScope": "partial",
+      "repository": "https://github.com/iis-esslingen/searchad_devkit",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Inspected official repository without execution. Files include .gitignore, .pre-commit-config.yaml, LICENSE, README.md, examples, pyproject.toml, ruff.toml, searchad.",
+      "evidence": [
+        "https://arxiv.org/abs/2604.08008",
+        "https://arxiv.org/pdf/2604.08008v1",
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Embacher_SearchAD_Large-Scale_Rare_Image_Retrieval_Dataset_for_Autonomous_Driving_CVPR_2026_paper.html",
+        "https://iis-esslingen.github.io/searchad/",
+        "https://github.com/iis-esslingen/searchad_devkit"
+      ]
+    },
+    "2512-10958": {
+      "checkedAt": "2026-12-21",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/worldbench/WorldLens",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Inspected official repository without execution. Files include , .gitignore, .gitmodules, LICENSE, README.md, docs, environment.yml, tools, worldbench.",
+      "evidence": [
+        "https://arxiv.org/abs/2512.10958",
+        "https://arxiv.org/pdf/2512.10958v2",
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Liang_WorldLens_Full-Spectrum_Evaluations_of_Driving_World_Models_in_Real_World_CVPR_2026_paper.html",
+        "https://worldbench.github.io/worldlens",
+        "https://github.com/worldbench/WorldLens"
+      ]
+    },
+    "2512-12799": {
+      "checkedAt": "2026-12-21",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/happinesslz/DrivePI",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Inspected official repository without execution. Files include .gitignore, README.md, configs, docs, emova, evaluate_plan.py, images, occ_evaluation, pyproject.toml, requirements.txt, run_test_occ_llm_4_gpus_occ_action.sh, run_test_occ_llm_4_gpus_text.sh.",
+      "evidence": [
+        "https://arxiv.org/abs/2512.12799",
+        "https://arxiv.org/pdf/2512.12799v1",
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Liu_DrivePI_Spatial-aware_4D_MLLM_for_Unified_Autonomous_Driving_Understanding_Perception_CVPR_2026_paper.html",
+        "https://github.com/happinesslz/DrivePI"
       ]
     }
   },
