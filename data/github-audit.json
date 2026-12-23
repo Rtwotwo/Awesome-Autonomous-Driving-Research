@@ -2,7 +2,7 @@
   "checkedAt": "2026-10-09",
   "scope": "Per-paper repository identity and release-availability audit. Repository roots and README release statements were inspected; implementations were not executed. A no-match result is not proof that no public implementation exists. Third-party paper lists and same-name repositories were not treated as author code.",
   "coverage": {
-    "papers": 1060,
+    "papers": 1113,
     "repositoryNameSearches": 85,
     "identifierFileSearches": 78,
     "repositoryRootChecks": 166,
@@ -17533,16 +17533,17 @@
       ]
     },
     "2612-24633": {
-      "checkedAt": "2026-12-19",
-      "codeStatus": "not-found",
+      "checkedAt": "2026-12-23",
+      "codeStatus": "released",
       "codeScope": null,
-      "repository": null,
-      "repositoryRole": null,
+      "repository": "https://github.com/Panda-F/SCProtoNet",
+      "repositoryRole": "implementation",
       "stars": null,
-      "note": "No author implementation verified in this pass.",
+      "note": "Author-linked repository contains implementation files. Not executed.",
       "evidence": [
         "https://arxiv.org/abs/2612.24633",
-        "https://arxiv.org/pdf/2612.24633v1"
+        "https://arxiv.org/pdf/2612.24633v2",
+        "https://github.com/Panda-F/SCProtoNet"
       ]
     },
     "2612-23062": {
@@ -18127,7 +18128,7 @@
       ]
     },
     "2612-28604": {
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-23",
       "codeStatus": "not-found",
       "codeScope": null,
       "repository": null,
@@ -18136,7 +18137,7 @@
       "note": "No author implementation verified in this pass.",
       "evidence": [
         "https://arxiv.org/abs/2612.28604",
-        "https://arxiv.org/pdf/2612.28604v1"
+        "https://arxiv.org/pdf/2612.28604v2"
       ]
     },
     "2612-28538": {
@@ -18538,16 +18539,17 @@
       ]
     },
     "2612-28101": {
-      "checkedAt": "2026-12-21",
-      "codeStatus": "not-found",
-      "codeScope": null,
-      "repository": null,
-      "repositoryRole": null,
+      "checkedAt": "2026-12-23",
+      "codeStatus": "released",
+      "codeScope": "partial",
+      "repository": "https://github.com/MOLAorg/lidar_bag_correction",
+      "repositoryRole": "partial-release",
       "stars": null,
-      "note": "No author implementation verified in this pass.",
+      "note": "Recording correction and verification utility. Partial release only.",
       "evidence": [
         "https://arxiv.org/abs/2612.28101",
-        "https://arxiv.org/pdf/2612.28101v2"
+        "https://arxiv.org/pdf/2612.28101v3",
+        "https://github.com/MOLAorg/lidar_bag_correction"
       ]
     },
     "2011-00038": {
@@ -19878,6 +19880,717 @@
         "https://arxiv.org/abs/2605.22018",
         "https://arxiv.org/pdf/2605.22018v3",
         "https://github.com/AVR3-Training-Centre/python-FRED"
+      ]
+    },
+    "2612-34399": {
+      "checkedAt": "2026-12-23",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/cidautai/MEIGA",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Author-linked repository contains implementation files. Not executed.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.34399",
+        "https://arxiv.org/pdf/2612.34399v1",
+        "https://cidautai.github.io/MEIGA",
+        "https://github.com/cidautai/MEIGA"
+      ]
+    },
+    "2612-35513": {
+      "checkedAt": "2026-12-23",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.35513",
+        "https://arxiv.org/pdf/2612.35513v1",
+        "https://driving-lrm.github.io/"
+      ]
+    },
+    "2612-35290": {
+      "checkedAt": "2026-12-23",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.35290",
+        "https://arxiv.org/pdf/2612.35290v1"
+      ]
+    },
+    "2612-34945": {
+      "checkedAt": "2026-12-23",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.34945",
+        "https://arxiv.org/pdf/2612.34945v1"
+      ]
+    },
+    "2612-34888": {
+      "checkedAt": "2026-12-23",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.34888",
+        "https://arxiv.org/pdf/2612.34888v1"
+      ]
+    },
+    "2612-34776": {
+      "checkedAt": "2026-12-23",
+      "codeStatus": "pending",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "Author link in PDF returned 404. Implementation not verified.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.34776",
+        "https://arxiv.org/pdf/2612.34776v1"
+      ]
+    },
+    "2612-34715": {
+      "checkedAt": "2026-12-23",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.34715",
+        "https://arxiv.org/pdf/2612.34715v1",
+        "https://han20192019.github.io/world-models-driving-risk/"
+      ]
+    },
+    "2612-34621": {
+      "checkedAt": "2026-12-23",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.34621",
+        "https://arxiv.org/pdf/2612.34621v1"
+      ]
+    },
+    "2612-34448": {
+      "checkedAt": "2026-12-23",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.34448",
+        "https://arxiv.org/pdf/2612.34448v1"
+      ]
+    },
+    "2612-34413": {
+      "checkedAt": "2026-12-23",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.34413",
+        "https://arxiv.org/pdf/2612.34413v1"
+      ]
+    },
+    "2612-34213": {
+      "checkedAt": "2026-12-23",
+      "codeStatus": "pending",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "Author link in PDF returned 404. Implementation not verified.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.34213",
+        "https://arxiv.org/pdf/2612.34213v1"
+      ]
+    },
+    "2612-34149": {
+      "checkedAt": "2026-12-23",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": "https://github.com/AdityaGupta2409/DriveCache",
+      "repositoryRole": "dataset",
+      "stars": null,
+      "note": "Route videos and documentation, no verified cache implementation.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.34149",
+        "https://arxiv.org/pdf/2612.34149v1",
+        "https://github.com/AdityaGupta2409/DriveCache"
+      ]
+    },
+    "2612-34104": {
+      "checkedAt": "2026-12-23",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.34104",
+        "https://arxiv.org/pdf/2612.34104v1"
+      ]
+    },
+    "2612-34088": {
+      "checkedAt": "2026-12-23",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.34088",
+        "https://arxiv.org/pdf/2612.34088v1"
+      ]
+    },
+    "2612-33376": {
+      "checkedAt": "2026-12-23",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.33376",
+        "https://arxiv.org/pdf/2612.33376v1"
+      ]
+    },
+    "2612-33195": {
+      "checkedAt": "2026-12-23",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.33195",
+        "https://arxiv.org/pdf/2612.33195v1"
+      ]
+    },
+    "2612-32879": {
+      "checkedAt": "2026-12-23",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.32879",
+        "https://arxiv.org/pdf/2612.32879v1"
+      ]
+    },
+    "2612-32613": {
+      "checkedAt": "2026-12-23",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.32613",
+        "https://arxiv.org/pdf/2612.32613v1"
+      ]
+    },
+    "2612-32502": {
+      "checkedAt": "2026-12-23",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.32502",
+        "https://arxiv.org/pdf/2612.32502v1"
+      ]
+    },
+    "2612-32457": {
+      "checkedAt": "2026-12-23",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.32457",
+        "https://arxiv.org/pdf/2612.32457v1"
+      ]
+    },
+    "2612-32398": {
+      "checkedAt": "2026-12-23",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.32398",
+        "https://arxiv.org/pdf/2612.32398v1"
+      ]
+    },
+    "2612-32394": {
+      "checkedAt": "2026-12-23",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/Chandery/LiTE-LiDAR-Trajectory-Evolution",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Author-linked repository contains implementation files. Not executed.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.32394",
+        "https://arxiv.org/pdf/2612.32394v1",
+        "https://github.com/Chandery/LiTE-LiDAR-Trajectory-Evolution"
+      ]
+    },
+    "2612-32081": {
+      "checkedAt": "2026-12-23",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/Mommqq/CRDIC",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Author-linked repository contains implementation files. Not executed.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.32081",
+        "https://arxiv.org/pdf/2612.32081v1",
+        "https://github.com/Mommqq/CRDIC"
+      ]
+    },
+    "2612-32080": {
+      "checkedAt": "2026-12-23",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/jalal1/Tareek",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Author-linked repository contains implementation files. Not executed.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.32080",
+        "https://arxiv.org/pdf/2612.32080v1",
+        "https://github.com/jalal1/Tareek"
+      ]
+    },
+    "2612-32052": {
+      "checkedAt": "2026-12-23",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.32052",
+        "https://arxiv.org/pdf/2612.32052v1"
+      ]
+    },
+    "2612-32028": {
+      "checkedAt": "2026-12-23",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.32028",
+        "https://arxiv.org/pdf/2612.32028v1"
+      ]
+    },
+    "2612-32005": {
+      "checkedAt": "2026-12-23",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/Mommqq/SPDIC",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Author-linked repository contains implementation files. Not executed.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.32005",
+        "https://arxiv.org/pdf/2612.32005v1",
+        "https://mommqq.github.io/SPDIC-Demo",
+        "https://github.com/Mommqq/SPDIC"
+      ]
+    },
+    "2612-31991": {
+      "checkedAt": "2026-12-23",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.31991",
+        "https://arxiv.org/pdf/2612.31991v1"
+      ]
+    },
+    "2612-31971": {
+      "checkedAt": "2026-12-23",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.31971",
+        "https://arxiv.org/pdf/2612.31971v1"
+      ]
+    },
+    "2612-31747": {
+      "checkedAt": "2026-12-23",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.31747",
+        "https://arxiv.org/pdf/2612.31747v1"
+      ]
+    },
+    "2612-31697": {
+      "checkedAt": "2026-12-23",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.31697",
+        "https://arxiv.org/pdf/2612.31697v1"
+      ]
+    },
+    "2612-31585": {
+      "checkedAt": "2026-12-23",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.31585",
+        "https://arxiv.org/pdf/2612.31585v1"
+      ]
+    },
+    "2612-31463": {
+      "checkedAt": "2026-12-23",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": "https://github.com/ShaoyanZhai2001/SAVeD",
+      "repositoryRole": "research-artifacts",
+      "stars": null,
+      "note": "Analysis resources. Full data available by author request only.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.31463",
+        "https://arxiv.org/pdf/2612.31463v1",
+        "https://github.com/ShaoyanZhai2001/SAVeD"
+      ]
+    },
+    "2612-31450": {
+      "checkedAt": "2026-12-23",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": "https://github.com/sunyinghao-uestc/PART",
+      "repositoryRole": "shared-predecessor",
+      "stars": null,
+      "note": "The linked repository contains PART. A separate PART++ implementation was not confirmed.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.31450",
+        "https://arxiv.org/pdf/2612.31450v1",
+        "https://github.com/sunyinghao-uestc/PART"
+      ]
+    },
+    "2612-31432": {
+      "checkedAt": "2026-12-23",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.31432",
+        "https://arxiv.org/pdf/2612.31432v1"
+      ]
+    },
+    "2612-31415": {
+      "checkedAt": "2026-12-23",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/nathanweill/Self-Driving-Car-Crash-Prediction",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Author-linked repository contains implementation files. Not executed.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.31415",
+        "https://arxiv.org/pdf/2612.31415v1",
+        "https://github.com/nathanweill/Self-Driving-Car-Crash-Prediction"
+      ]
+    },
+    "2611-41576": {
+      "checkedAt": "2026-12-23",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2611.41576",
+        "https://arxiv.org/pdf/2611.41576v2",
+        "https://yangyangxu0.github.io/GenMTL"
+      ]
+    },
+    "2610-22143": {
+      "checkedAt": "2026-12-23",
+      "codeStatus": "released",
+      "codeScope": "partial",
+      "repository": "https://github.com/Que121/falcon-kr260-release",
+      "repositoryRole": "partial-release",
+      "stars": null,
+      "note": "FPGA artifacts, evaluation tools and traces. Partial release only.",
+      "evidence": [
+        "https://arxiv.org/abs/2610.22143",
+        "https://arxiv.org/pdf/2610.22143v3",
+        "https://github.com/Que121/falcon-kr260-release"
+      ]
+    },
+    "2610-15522": {
+      "checkedAt": "2026-12-23",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/GCChen97/gnformer4occ",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Author-linked repository contains implementation files. Not executed.",
+      "evidence": [
+        "https://arxiv.org/abs/2610.15522",
+        "https://arxiv.org/pdf/2610.15522v2",
+        "https://github.com/GCChen97/gnformer4occ"
+      ]
+    },
+    "2610-07031": {
+      "checkedAt": "2026-12-23",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2610.07031",
+        "https://arxiv.org/pdf/2610.07031v2",
+        "https://liujiuming123.github.io/Artemis/"
+      ]
+    },
+    "2609-39601": {
+      "checkedAt": "2026-12-23",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/groundingpi/GroundingPI",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Author-linked repository contains implementation files. Not executed.",
+      "evidence": [
+        "https://arxiv.org/abs/2609.39601",
+        "https://arxiv.org/pdf/2609.39601v4",
+        "https://groundingpi.github.io/",
+        "https://github.com/groundingpi/GroundingPI"
+      ]
+    },
+    "2609-32681": {
+      "checkedAt": "2026-12-23",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2609.32681",
+        "https://arxiv.org/pdf/2609.32681v2"
+      ]
+    },
+    "2608-30122": {
+      "checkedAt": "2026-12-23",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2608.30122",
+        "https://arxiv.org/pdf/2608.30122v2"
+      ]
+    },
+    "2608-02953": {
+      "checkedAt": "2026-12-23",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2608.02953",
+        "https://arxiv.org/pdf/2608.02953v3",
+        "https://hust-umi.github.io/CounterWeather/"
+      ]
+    },
+    "2608-02806": {
+      "checkedAt": "2026-12-23",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2608.02806",
+        "https://arxiv.org/pdf/2608.02806v2"
+      ]
+    },
+    "2606-31875": {
+      "checkedAt": "2026-12-23",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2606.31875",
+        "https://arxiv.org/pdf/2606.31875v2"
+      ]
+    },
+    "2605-23327": {
+      "checkedAt": "2026-12-23",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": "https://github.com/Integral2006/SG-Lane",
+      "repositoryRole": "research-artifacts",
+      "stars": null,
+      "note": "Earlier demo and figures. Full training implementation not verified.",
+      "evidence": [
+        "https://arxiv.org/abs/2605.23327",
+        "https://arxiv.org/pdf/2605.23327v3",
+        "https://github.com/Integral2006/SG-Lane"
+      ]
+    },
+    "2605-15116": {
+      "checkedAt": "2026-12-23",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2605.15116",
+        "https://arxiv.org/pdf/2605.15116v2"
+      ]
+    },
+    "2601-21046": {
+      "checkedAt": "2026-12-23",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2601.21046",
+        "https://arxiv.org/pdf/2601.21046v3"
+      ]
+    },
+    "2402-10441": {
+      "checkedAt": "2026-12-23",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/zack4417/BPHTO",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Author-linked repository contains implementation files. Not executed.",
+      "evidence": [
+        "https://arxiv.org/abs/2402.10441",
+        "https://arxiv.org/pdf/2402.10441v5",
+        "https://github.com/zack4417/BPHTO"
+      ]
+    },
+    "2302-08642": {
+      "checkedAt": "2026-12-23",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2302.08642",
+        "https://arxiv.org/pdf/2302.08642v2"
+      ]
+    },
+    "2612-32739": {
+      "checkedAt": "2026-12-23",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.32739",
+        "https://arxiv.org/pdf/2612.32739v1"
+      ]
+    },
+    "2612-32141": {
+      "checkedAt": "2026-12-23",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.32141",
+        "https://arxiv.org/pdf/2612.32141v1"
       ]
     }
   },
