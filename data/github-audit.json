@@ -2,7 +2,7 @@
   "checkedAt": "2026-10-09",
   "scope": "Per-paper repository identity and release-availability audit. Repository roots and README release statements were inspected; implementations were not executed. A no-match result is not proof that no public implementation exists. Third-party paper lists and same-name repositories were not treated as author code.",
   "coverage": {
-    "papers": 1173,
+    "papers": 1215,
     "repositoryNameSearches": 85,
     "identifierFileSearches": 78,
     "repositoryRootChecks": 166,
@@ -21408,6 +21408,575 @@
       "evidence": [
         "https://arxiv.org/abs/2511.20325",
         "https://arxiv.org/pdf/2511.20325v3"
+      ]
+    },
+    "2612-41410": {
+      "checkedAt": "2026-12-26",
+      "codeStatus": "pending",
+      "codeScope": null,
+      "repository": "https://github.com/tzmhuang/geoplan",
+      "repositoryRole": "pending-implementation",
+      "stars": null,
+      "note": "Author repository showed only README.md. No implementation verified.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.41410",
+        "https://arxiv.org/pdf/2612.41410v1",
+        "https://tzmhuang.github.io/geoplan/",
+        "https://github.com/tzmhuang/geoplan"
+      ]
+    },
+    "2612-41273": {
+      "checkedAt": "2026-12-26",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.41273",
+        "https://arxiv.org/pdf/2612.41273v1"
+      ]
+    },
+    "2612-41272": {
+      "checkedAt": "2026-12-26",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/liguilong3/SDML-Traffic",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Public implementation or benchmark source tree checked via author link. Code not executed.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.41272",
+        "https://arxiv.org/pdf/2612.41272v1",
+        "https://github.com/liguilong3/SDML-Traffic"
+      ]
+    },
+    "2612-41130": {
+      "checkedAt": "2026-12-26",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.41130",
+        "https://arxiv.org/pdf/2612.41130v1"
+      ]
+    },
+    "2612-40879": {
+      "checkedAt": "2026-12-26",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.40879",
+        "https://arxiv.org/pdf/2612.40879v1"
+      ]
+    },
+    "2612-40852": {
+      "checkedAt": "2026-12-26",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/Wenzhuo-Liu/AMPF-Net",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Public implementation or benchmark source tree checked via author link. Code not executed.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.40852",
+        "https://arxiv.org/pdf/2612.40852v1",
+        "https://github.com/Wenzhuo-Liu/AMPF-Net"
+      ]
+    },
+    "2612-40837": {
+      "checkedAt": "2026-12-26",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.40837",
+        "https://arxiv.org/pdf/2612.40837v1"
+      ]
+    },
+    "2612-40652": {
+      "checkedAt": "2026-12-26",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.40652",
+        "https://arxiv.org/pdf/2612.40652v1"
+      ]
+    },
+    "2612-40627": {
+      "checkedAt": "2026-12-26",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.40627",
+        "https://arxiv.org/pdf/2612.40627v1"
+      ]
+    },
+    "2612-40347": {
+      "checkedAt": "2026-12-26",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.40347",
+        "https://arxiv.org/pdf/2612.40347v1"
+      ]
+    },
+    "2612-40339": {
+      "checkedAt": "2026-12-26",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.40339",
+        "https://arxiv.org/pdf/2612.40339v1"
+      ]
+    },
+    "2612-40796": {
+      "checkedAt": "2026-12-26",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.40796",
+        "https://arxiv.org/pdf/2612.40796v1"
+      ]
+    },
+    "2612-40291": {
+      "checkedAt": "2026-12-26",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.40291",
+        "https://arxiv.org/pdf/2612.40291v1"
+      ]
+    },
+    "2612-40282": {
+      "checkedAt": "2026-12-26",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.40282",
+        "https://arxiv.org/pdf/2612.40282v1"
+      ]
+    },
+    "2612-40144": {
+      "checkedAt": "2026-12-26",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.40144",
+        "https://arxiv.org/pdf/2612.40144v1",
+        "https://michigan-traffic-lab.github.io/mgi_testing/"
+      ]
+    },
+    "2612-40135": {
+      "checkedAt": "2026-12-26",
+      "codeStatus": "pending",
+      "codeScope": null,
+      "repository": "https://github.com/mahmoud-a-ali/doppler-routed-GNN",
+      "repositoryRole": "pending-implementation",
+      "stars": null,
+      "note": "Author link returned 404.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.40135",
+        "https://arxiv.org/pdf/2612.40135v1",
+        "https://mahmoud-a-ali.github.io/DrGNN/",
+        "https://github.com/mahmoud-a-ali/doppler-routed-GNN"
+      ]
+    },
+    "2612-39849": {
+      "checkedAt": "2026-12-26",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.39849",
+        "https://arxiv.org/pdf/2612.39849v1"
+      ]
+    },
+    "2612-39846": {
+      "checkedAt": "2026-12-26",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/GANWANSHUI/Spatial-Coding-First-Exam",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Public implementation or benchmark source tree checked via author link. Code not executed.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.39846",
+        "https://arxiv.org/pdf/2612.39846v1",
+        "https://ganwanshui.github.io/Spatial-Coding-First-Exam/",
+        "https://github.com/GANWANSHUI/Spatial-Coding-First-Exam"
+      ]
+    },
+    "2611-12319": {
+      "checkedAt": "2026-12-26",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/junharyu/lachesis",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Public implementation or benchmark source tree checked via author link. Code not executed.",
+      "evidence": [
+        "https://arxiv.org/abs/2611.12319",
+        "https://arxiv.org/pdf/2611.12319v2",
+        "https://github.com/junharyu/lachesis"
+      ]
+    },
+    "2611-00833": {
+      "checkedAt": "2026-12-26",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2611.00833",
+        "https://arxiv.org/pdf/2611.00833v3"
+      ]
+    },
+    "2611-00828": {
+      "checkedAt": "2026-12-26",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2611.00828",
+        "https://arxiv.org/pdf/2611.00828v3"
+      ]
+    },
+    "2609-01899": {
+      "checkedAt": "2026-12-26",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/ethz-vlg/tapvidmv",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Public implementation or benchmark source tree checked via author link. Code not executed.",
+      "evidence": [
+        "https://arxiv.org/abs/2609.01899",
+        "https://arxiv.org/pdf/2609.01899v3",
+        "https://tapvidmv.github.io/",
+        "https://github.com/ethz-vlg/tapvidmv"
+      ]
+    },
+    "2603-03848": {
+      "checkedAt": "2026-12-26",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/lzxphhh/DIACC",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Public implementation or benchmark source tree checked via author link. Code not executed.",
+      "evidence": [
+        "https://arxiv.org/abs/2603.03848",
+        "https://arxiv.org/pdf/2603.03848v2",
+        "https://github.com/lzxphhh/DIACC"
+      ]
+    },
+    "2511-06804": {
+      "checkedAt": "2026-12-26",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2511.06804",
+        "https://arxiv.org/pdf/2511.06804v2"
+      ]
+    },
+    "2508-10838": {
+      "checkedAt": "2026-12-26",
+      "codeStatus": "pending",
+      "codeScope": null,
+      "repository": "https://github.com/xxxupeng/MAGIC",
+      "repositoryRole": "pending-implementation",
+      "stars": null,
+      "note": "Author repository showed only README.md. No implementation verified.",
+      "evidence": [
+        "https://arxiv.org/abs/2508.10838",
+        "https://arxiv.org/pdf/2508.10838v4",
+        "https://github.com/xxxupeng/MAGIC"
+      ]
+    },
+    "2504-11506": {
+      "checkedAt": "2026-12-26",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/DelvinYang/Human-inspired-OpenCode",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Public implementation or benchmark source tree checked via author link. Code not executed.",
+      "evidence": [
+        "https://arxiv.org/abs/2504.11506",
+        "https://arxiv.org/pdf/2504.11506v3",
+        "https://github.com/DelvinYang/Human-inspired-OpenCode"
+      ]
+    },
+    "2603-02413": {
+      "checkedAt": "2026-12-26",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2603.02413",
+        "https://arxiv.org/pdf/2603.02413v2"
+      ]
+    },
+    "2605-05014": {
+      "checkedAt": "2026-12-26",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2605.05014",
+        "https://arxiv.org/pdf/2605.05014v2",
+        "https://card.content.cariad.digital"
+      ]
+    },
+    "2506-11526": {
+      "checkedAt": "2026-12-26",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": "https://github.com/TUM-AVS/FM-for-Scenario-Generation-Analysis",
+      "repositoryRole": "resources",
+      "stars": null,
+      "note": "Author bibliography and resource list. No executable implementation verified.",
+      "evidence": [
+        "https://arxiv.org/abs/2506.11526",
+        "https://arxiv.org/pdf/2506.11526v4",
+        "https://github.com/TUM-AVS/FM-for-Scenario-Generation-Analysis"
+      ]
+    },
+    "2503-21411": {
+      "checkedAt": "2026-12-26",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": "https://github.com/tongnie/awesome-llm4tr",
+      "repositoryRole": "resources",
+      "stars": null,
+      "note": "Author bibliography and resource list. No executable implementation verified.",
+      "evidence": [
+        "https://arxiv.org/abs/2503.21411",
+        "https://arxiv.org/pdf/2503.21411v2",
+        "https://github.com/tongnie/awesome-llm4tr"
+      ]
+    },
+    "2410-05111": {
+      "checkedAt": "2026-12-26",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/cqf7419/LiDAR-GS",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Public implementation or benchmark source tree checked via author link. Code not executed.",
+      "evidence": [
+        "https://arxiv.org/abs/2410.05111",
+        "https://arxiv.org/pdf/2410.05111v3",
+        "https://github.com/cqf7419/LiDAR-GS"
+      ]
+    },
+    "1901-04407": {
+      "checkedAt": "2026-12-26",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/1901.04407",
+        "https://arxiv.org/pdf/1901.04407v2"
+      ]
+    },
+    "2601-22927": {
+      "checkedAt": "2026-12-26",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2601.22927",
+        "https://arxiv.org/pdf/2601.22927v1"
+      ]
+    },
+    "2608-20890": {
+      "checkedAt": "2026-12-26",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/S-JingTao/CMMI",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Public implementation or benchmark source tree checked via author link. Code not executed.",
+      "evidence": [
+        "https://arxiv.org/abs/2608.20890",
+        "https://arxiv.org/pdf/2608.20890v1",
+        "https://github.com/S-JingTao/CMMI"
+      ]
+    },
+    "2506-11419": {
+      "checkedAt": "2026-12-26",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2506.11419",
+        "https://arxiv.org/pdf/2506.11419v1"
+      ]
+    },
+    "2605-22189": {
+      "checkedAt": "2026-12-26",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2605.22189",
+        "https://arxiv.org/pdf/2605.22189v1"
+      ]
+    },
+    "2003-06404": {
+      "checkedAt": "2026-12-26",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2003.06404",
+        "https://arxiv.org/pdf/2003.06404v2"
+      ]
+    },
+    "2512-11944": {
+      "checkedAt": "2026-12-26",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2512.11944",
+        "https://arxiv.org/pdf/2512.11944v2"
+      ]
+    },
+    "2504-01336": {
+      "checkedAt": "2026-12-26",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2504.01336",
+        "https://arxiv.org/pdf/2504.01336v1"
+      ]
+    },
+    "2006-06412": {
+      "checkedAt": "2026-12-26",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2006.06412",
+        "https://arxiv.org/pdf/2006.06412v2"
+      ]
+    },
+    "2612-41456": {
+      "checkedAt": "2026-12-26",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/H-EmbodVis/Uspace",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Public implementation or benchmark source tree checked via author link. Code not executed.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.41456",
+        "https://arxiv.org/pdf/2612.41456v1",
+        "https://h-embodvis.github.io/Uspace/",
+        "https://github.com/H-EmbodVis/Uspace"
+      ]
+    },
+    "2507-12462": {
+      "checkedAt": "2026-12-26",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/henry123-boy/SpaTrackerV2",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Public implementation or benchmark source tree checked via author link. Code not executed.",
+      "evidence": [
+        "https://arxiv.org/abs/2507.12462",
+        "https://arxiv.org/pdf/2507.12462v3",
+        "https://github.com/henry123-boy/SpaTrackerV2"
       ]
     }
   },

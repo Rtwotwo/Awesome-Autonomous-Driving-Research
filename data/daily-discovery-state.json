@@ -1,34 +1,34 @@
 {
-  "lastRun": "2026-12-25",
+  "lastRun": "2026-12-26",
   "lastCompleteSuccess": null,
   "status": "partial-source-coverage",
   "sources": {
     "ADFeed": {
-      "lastAttempt": "2026-12-25",
+      "lastAttempt": "2026-12-26",
       "lastSuccessfulCoverage": null,
       "status": "incomplete",
       "retryFrom": "2026-11-21"
     },
     "具身智能之心": {
-      "lastAttempt": "2026-12-25",
+      "lastAttempt": "2026-12-26",
       "lastSuccessfulCoverage": null,
       "status": "incomplete",
       "retryFrom": "2026-11-21"
     },
     "物理AI之心": {
-      "lastAttempt": "2026-12-25",
+      "lastAttempt": "2026-12-26",
       "lastSuccessfulCoverage": null,
       "status": "incomplete",
       "retryFrom": "2026-11-21"
     },
     "量子位": {
-      "lastAttempt": "2026-12-25",
+      "lastAttempt": "2026-12-26",
       "lastSuccessfulCoverage": null,
       "status": "incomplete",
       "retryFrom": "2026-11-21"
     },
     "智驾数据挖掘": {
-      "lastAttempt": "2026-12-25",
+      "lastAttempt": "2026-12-26",
       "lastSuccessfulCoverage": null,
       "status": "incomplete",
       "retryFrom": "2026-11-21"
@@ -779,8 +779,53 @@
     "2612-35999",
     "2607-04331",
     "2607-09655",
-    "2511-20325"
+    "2511-20325",
+    "2612-41410",
+    "2612-41273",
+    "2612-41272",
+    "2612-41130",
+    "2612-40879",
+    "2612-40852",
+    "2612-40837",
+    "2612-40652",
+    "2612-40627",
+    "2612-40347",
+    "2612-40339",
+    "2612-40796",
+    "2612-40291",
+    "2612-40282",
+    "2612-40144",
+    "2612-40135",
+    "2612-39849",
+    "2612-39846",
+    "2611-12319",
+    "2611-00833",
+    "2611-00828",
+    "2609-01899",
+    "2603-03848",
+    "2511-06804",
+    "2508-10838",
+    "2504-11506",
+    "2603-02413",
+    "2605-05014",
+    "2506-11526",
+    "2503-21411",
+    "2410-05111",
+    "1901-04407",
+    "2601-22927",
+    "2608-20890",
+    "2506-11419",
+    "2605-22189",
+    "2003-06404",
+    "2512-11944",
+    "2504-01336",
+    "2006-06412",
+    "2411-13807",
+    "2309-09777",
+    "2212-10156",
+    "2612-41456",
+    "2507-12462"
   ],
-  "audit": "data/daily-discovery-audit-2026-12-25.json",
-  "lastValidatedUpdate": "2026-12-25"
+  "audit": "data/daily-discovery-audit-2026-12-26.json",
+  "lastValidatedUpdate": "2026-12-26"
 }

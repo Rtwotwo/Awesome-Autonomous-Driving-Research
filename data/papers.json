@@ -1,5 +1,220 @@
 [
   {
+    "id": "2612-41410",
+    "name": "GeoPlan",
+    "track": "e2e",
+    "year": 2026,
+    "published": "2026-12",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.41410",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-26",
+    "citationURL": null,
+    "project": "https://tzmhuang.github.io/geoplan/",
+    "openSource": false,
+    "codeStatus": "pending",
+    "codeNote": "Author repository showed only README.md. No implementation verified.",
+    "codeCheckedAt": "2026-12-26",
+    "githubRepo": "https://github.com/tzmhuang/geoplan",
+    "githubRepoRole": "pending-implementation",
+    "title": "GeoPlan: Geometric Foundation Model as a Planner",
+    "authors": [
+      "Zanming Huang",
+      "Zixun Huang",
+      "Cho-Ying Wu",
+      "Jinsu Yoo",
+      "Hengyuan Zhang",
+      "Zheda Mai",
+      "Xinyu Huang",
+      "Wei-Lun Chao",
+      "Liu Ren"
+    ],
+    "submitted": "2026-12-24",
+    "tags": [
+      "Geometric Foundation Models",
+      "Video Self-Distillation",
+      "Trajectory Planning"
+    ],
+    "datasets": [
+      "OpenDV",
+      "NAVSIM v1",
+      "NAVSIM v2",
+      "nuPlan",
+      "HUGSIM",
+      "KITTI-360",
+      "nuScenes",
+      "Waymo Open Dataset",
+      "PandaSet",
+      "NavSafe-∞"
+    ],
+    "summary": "把几何基础模型的相机运动预测能力迁移到自车轨迹规划，用无位姿视频学习运动规律，再比较不同标注预算下的开环和闭环驾驶表现。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.41410v1",
+      "note": "§4.2 用 OpenDV 的 600 小时无位姿行车视频自蒸馏，以源自 nuPlan 的 navtrain 微调、navtest 测试。HUGSIM 用四种实采场景重建闭环环境，另测 NavSafe-∞。"
+    }
+  },
+  {
+    "id": "2612-40796",
+    "name": "ORIGIN-0",
+    "track": "e2e",
+    "year": 2026,
+    "published": "2026-12",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.40796",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-26",
+    "citationURL": null,
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No author implementation verified in this pass.",
+    "codeCheckedAt": "2026-12-26",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "title": "ORIGIN-0: Embracing Action-Centric Physical AI Pretraining",
+    "authors": [
+      "Zikang Zhou",
+      "Chantong Wang",
+      "Hongxin Chen",
+      "Liang Zhong",
+      "Yangxin Wu",
+      "Yiming Wan",
+      "Bin Zhang",
+      "Ruixiang Sun",
+      "Yi Sun",
+      "Kai Liang",
+      "Ruoyu Chen",
+      "Hua Hu",
+      "Xingtai Gui",
+      "Chuangrong Chen",
+      "Jianming Li",
+      "Hao Sun",
+      "Haokun Wang",
+      "Linjunhao Xiao",
+      "Lu Zhang",
+      "Wei Zhang",
+      "Zhaoyuan Zou",
+      "Zichao Guo",
+      "Peiliang Li",
+      "Xiaozhi Chen"
+    ],
+    "submitted": "2026-12-24",
+    "tags": [
+      "Action-Centric Pretraining",
+      "Joint Embedding Prediction",
+      "Cross-Embodiment Transfer"
+    ],
+    "datasets": [
+      "Argoverse 2",
+      "comma1M",
+      "CoVLA",
+      "DrivingDojo",
+      "KITScenes-LongTail",
+      "MAN TruckScenes",
+      "nuPlan",
+      "nuScenes",
+      "PhysicalAI-AV",
+      "TruckDrive",
+      "Waymo Open Dataset",
+      "WOD-E2E",
+      "ZOD",
+      "IVPA-Driving",
+      "IVPA-Cycling",
+      "IVPA-Pedestrian",
+      "EgoPet",
+      "RoboSense",
+      "GrandTour",
+      "VLN-CE (R2R, RxR)",
+      "Habitat",
+      "DROID",
+      "OXE (BC-Z, Fractal, Bridge)",
+      "RoboMIND",
+      "InternData-A1",
+      "LIBERO",
+      "ABC-130k",
+      "AgiBotWorld-Beta",
+      "RoboMIND 2.0",
+      "Galaxea Open-World",
+      "RoboCOIN",
+      "RoboDojo",
+      "RoboTwin 2.0",
+      "LIBERO-Plus",
+      "AlpaSim",
+      "Isaac Sim",
+      "Real robot navigation and manipulation trials"
+    ],
+    "summary": "用动作条件下的联合嵌入预测统一驾驶、导航和操作学习，考察共享表征能否从多种采集平台迁移到实车日志规划、闭环仿真与机器人任务。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.40796v1",
+      "note": "§5.1 与 §6 将行车日志、IVPA 伪动作视频、导航和操作数据用于联合预训练。WOD-E2E 微调与开环评测，AlpaSim 零样本闭环测试。nuPlan、PhysicalAI-AV、Waymo 用于像素解码，另测操作基准及实体机器人。"
+    }
+  },
+  {
+    "id": "2612-40291",
+    "name": "SpecDrive",
+    "track": "e2e",
+    "year": 2026,
+    "published": "2026-12",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.40291",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-26",
+    "citationURL": null,
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No author implementation verified in this pass.",
+    "codeCheckedAt": "2026-12-26",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "title": "SpecDrive: Selective Distillation from Perception Specialists for End-to-End Driving",
+    "authors": [
+      "Yongjae Cho",
+      "Byounggun Park",
+      "Kyungmin Kim",
+      "Chanyoung Lee",
+      "Minwoo Jung",
+      "Jinhee Na",
+      "Hawook Jeong",
+      "Soonmin Hwang"
+    ],
+    "submitted": "2026-12-24",
+    "tags": [
+      "Perception Distillation",
+      "BEV Feature Selection",
+      "Trajectory Refinement"
+    ],
+    "datasets": [
+      "NAVSIM v1",
+      "NAVSIM v2",
+      "nuPlan",
+      "HUGSIM",
+      "KITTI-360",
+      "nuScenes",
+      "PandaSet",
+      "Waymo Open Dataset",
+      "ImageNet"
+    ],
+    "summary": "通过规划探针挑选检测与地图教师中与安全有关的鸟瞰特征，再蒸馏候选轨迹的评分与修正过程，检验视觉规划器在困难场景的表现。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.40291v1",
+      "note": "§4 和附录 S2 用 ImageNet 初始化残差骨干，在源自 nuPlan 的 navtrain 训练教师细化器和学生，navtest 与 navhard 测试。HUGSIM 以四套驾驶数据重建闭环路线。"
+    }
+  },
+  {
     "id": "2612-38555",
     "name": "AutoSandbox",
     "track": "e2e",
@@ -3212,6 +3427,51 @@
     "citationURL": null
   },
   {
+    "id": "2612-39849",
+    "name": "Decision-Guided Sampling",
+    "track": "e2e",
+    "year": 2026,
+    "published": "2026-11",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.39849",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-26",
+    "citationURL": null,
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No author implementation verified in this pass.",
+    "codeCheckedAt": "2026-12-26",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "title": "Decision-Guided Adaptive Data Sampling for Autonomous Driving Model Training",
+    "authors": [
+      "Masaki Nambata",
+      "Shota Yamazaki",
+      "Jo Nishiyama",
+      "Takuya Nanri"
+    ],
+    "submitted": "2026-11-13",
+    "tags": [
+      "Adaptive Data Sampling",
+      "Long-Tail Mining",
+      "Decision Ontology"
+    ],
+    "datasets": [
+      "nuScenes",
+      "Derived decision and causal-factor annotations"
+    ],
+    "summary": "用驾驶决策和触发因素描述训练样本，每轮检索与模型失误相似的场景加入训练，评估少见安全场景的表现和数据利用效率。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.39849v1",
+      "note": "§4 从 nuScenes 构建决策及原因标注，按训练反馈检索薄弱场景，在验证集比较采样策略。CoC 提供设计思路。"
+    }
+  },
+  {
     "id": "2611-13790",
     "name": "RiSE-Drive",
     "title": "RiSE-Drive: Risk-Sensitive Long-Horizon Candidate Evaluation for End-to-End Autonomous Driving",
@@ -5263,6 +5523,51 @@
     "codeCheckedAt": "2026-10-09"
   },
   {
+    "id": "2601-22927",
+    "name": "Toward Fully Autonomous Driving",
+    "track": "e2e",
+    "year": 2026,
+    "published": "2026-01",
+    "venue": "IEEE Access 2026",
+    "paper": "https://arxiv.org/abs/2601.22927",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-26",
+    "citationURL": null,
+    "doi": "10.1109/ACCESS.2026.3659192",
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No author implementation verified in this pass.",
+    "codeCheckedAt": "2026-12-26",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "title": "Toward Fully Autonomous Driving: AI, Challenges, Opportunities, and Needs",
+    "authors": [
+      "Lars Ullrich",
+      "Michael Buchholz",
+      "Klaus Dietmayer",
+      "Knut Graichen"
+    ],
+    "submitted": "2026-01-30",
+    "tags": [
+      "Autonomy Survey",
+      "Open-World Generalization",
+      "Safety Assurance"
+    ],
+    "datasets": [
+      "Automated driving and AI literature"
+    ],
+    "summary": "分析开放道路中环境变化和不确定性如何限制全自动驾驶，按任务讨论人工智能方法的能力边界与安全验证需求。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2601.22927v1",
+      "note": "挑战分析与技术综述以自动驾驶研究文献和场景示例为依据，讨论开放环境中的感知、理解与验证。"
+    }
+  },
+  {
     "id": "2601-12901",
     "name": "PlannerRFT",
     "title": "PlannerRFT: Reinforcing Diffusion Planners through Closed-Loop and Sample-Efficient Fine-Tuning",
@@ -5399,6 +5704,50 @@
     "citationStatus": "unavailable",
     "citationCheckedAt": "2026-10-25",
     "citationURL": null
+  },
+  {
+    "id": "2512-11944",
+    "name": "Learning-Based Motion Planning Review",
+    "track": "e2e",
+    "year": 2025,
+    "published": "2025-12",
+    "venue": "arXiv 2025",
+    "paper": "https://arxiv.org/abs/2512.11944",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-26",
+    "citationURL": null,
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No author implementation verified in this pass.",
+    "codeCheckedAt": "2026-12-26",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "updated": "2026-05-28",
+    "title": "A Review of Learning-Based Motion Planning: Toward a Data-Driven Optimal Control Approach",
+    "authors": [
+      "Jia Hu",
+      "Yang Chang",
+      "Haoran Wang"
+    ],
+    "submitted": "2025-12-12",
+    "tags": [
+      "Motion Planning Survey",
+      "Data-Driven Optimal Control",
+      "Imitation Learning"
+    ],
+    "datasets": [
+      "Learning-based driving planning literature"
+    ],
+    "summary": "从最优控制的状态、目标和约束出发比较学习式运动规划方法，讨论如何在利用示范数据的同时保留可行性和安全要求。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2512.11944v2",
+      "note": "方法分类与综合讨论围绕自动驾驶运动规划和最优控制研究进行文献整理，训练资源按原工作比较。"
+    }
   },
   {
     "id": "2512-20563",
@@ -6332,6 +6681,61 @@
     "citationURL": null
   },
   {
+    "id": "2506-11419",
+    "name": "FocalAD",
+    "track": "e2e",
+    "year": 2025,
+    "published": "2025-06",
+    "venue": "arXiv 2025",
+    "paper": "https://arxiv.org/abs/2506.11419",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-26",
+    "citationURL": null,
+    "doi": "10.1007/s42154-025-00465-6",
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No author implementation verified in this pass.",
+    "codeCheckedAt": "2026-12-26",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "title": "FocalAD: Local Motion Planning for End-to-End Autonomous Driving",
+    "authors": [
+      "Bin Sun",
+      "Boao Zhang",
+      "Jiayi Lu",
+      "Xinjie Feng",
+      "Jiachen Shang",
+      "Rui Cao",
+      "Mengchao Zheng",
+      "Chuanye Wang",
+      "Shichun Yang",
+      "Yaoguang Cao",
+      "Ziying Song"
+    ],
+    "submitted": "2025-06-13",
+    "tags": [
+      "Local Motion Planning",
+      "Interaction Selection",
+      "Robustness Evaluation"
+    ],
+    "datasets": [
+      "nuScenes",
+      "Adv-nuScenes",
+      "Bench2Drive",
+      "CARLA"
+    ],
+    "summary": "从周围交通参与者中识别与当前决策密切相关的局部目标，使规划器重点处理关键交互，比较复杂场景中的轨迹与碰撞风险。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2506.11419v1",
+      "note": "§4.1 以 nuScenes 检验开环规划、Adv-nuScenes 检验困难交互，使用 CARLA 中的 Bench2Drive 比较闭环驾驶表现。"
+    }
+  },
+  {
     "id": "2506-08541",
     "name": "TrajFlow",
     "title": "TrajFlow: Multi-modal Motion Prediction via Flow Matching",
@@ -7179,11 +7583,13 @@
     "published": "2022-12",
     "venue": "CVPR 2023",
     "tags": [
-      "Unified Autonomous Driving",
-      "Planning-Oriented Learning"
+      "Planning-Oriented Driving",
+      "Unified Perception and Prediction",
+      "Occupancy Forecasting"
     ],
     "datasets": [
-      "nuScenes"
+      "nuScenes",
+      "BEVFormer pretrained weights"
     ],
     "paper": "https://arxiv.org/abs/2212.10156",
     "openSource": true,
@@ -7191,7 +7597,7 @@
     "project": "https://opendrivelab.github.io/UniAD/",
     "zoteroKey": "hu_uniad_2023",
     "codeStatus": "released",
-    "summary": "UniAD organizes perception, prediction, and planning around the final driving objective rather than optimizing separate task heads in isolation. Its unified network coordinates the full driving stack so scene understanding and forecasting directly support planning.",
+    "summary": "以自车轨迹规划为目标，将跟踪、地图构建、运动预测和占用估计连接在同一网络中，检验各模块对最终规划的贡献。",
     "citationCount": 907,
     "citationSource": "OpenAlex",
     "citationStatus": "available",
@@ -7201,7 +7607,32 @@
     "githubRepo": "https://github.com/OpenDriveLab/UniAD",
     "githubRepoRole": "implementation",
     "githubStarsCheckedAt": "2026-10-09",
-    "codeCheckedAt": "2026-10-09"
+    "codeCheckedAt": "2026-10-09",
+    "updated": "2023-03-23",
+    "authors": [
+      "Yihan Hu",
+      "Jiazhi Yang",
+      "Li Chen",
+      "Keyu Li",
+      "Chonghao Sima",
+      "Xizhou Zhu",
+      "Siqi Chai",
+      "Senyao Du",
+      "Tianwei Lin",
+      "Wenhai Wang",
+      "Lewei Lu",
+      "Xiaosong Jia",
+      "Qiang Liu",
+      "Jifeng Dai",
+      "Yu Qiao",
+      "Hongyang Li"
+    ],
+    "submitted": "2022-12-20",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2212.10156v2",
+      "note": "实验及附录用 nuScenes 训练与验证跟踪、地图、运动、占用和规划任务，加载 BEVFormer 权重初始化视觉模块。"
+    }
   },
   {
     "id": "2207-07601",
@@ -7496,6 +7927,53 @@
     "codeCheckedAt": "2026-10-09"
   },
   {
+    "id": "2003-06404",
+    "name": "End-to-End Driving Survey",
+    "track": "e2e",
+    "year": 2020,
+    "published": "2020-03",
+    "venue": "arXiv 2020",
+    "paper": "https://arxiv.org/abs/2003.06404",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-26",
+    "citationURL": null,
+    "doi": "10.1109/TNNLS.2020.3043505",
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No author implementation verified in this pass.",
+    "codeCheckedAt": "2026-12-26",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "updated": "2021-03-02",
+    "title": "A Survey of End-to-End Driving: Architectures and Training Methods",
+    "authors": [
+      "Ardi Tampuu",
+      "Maksym Semikin",
+      "Naveed Muhammad",
+      "Dmytro Fishman",
+      "Tambet Matiisen"
+    ],
+    "submitted": "2020-03-13",
+    "tags": [
+      "End-to-End Driving Review",
+      "Network Architectures",
+      "Training Methods"
+    ],
+    "datasets": [
+      "End-to-end driving literature"
+    ],
+    "summary": "从传感器输入、网络结构、控制输出和训练策略梳理端到端驾驶方法，讨论如何评估策略对未见道路情形的适应性。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2003.06404v2",
+      "note": "网络架构与训练方法章节对端到端驾驶研究进行文献比较，文中实车数据和模拟器按原研究介绍。"
+    }
+  },
+  {
     "id": "1911-10868",
     "name": "Implicit Affordances",
     "title": "End-to-End Model-Free Reinforcement Learning for Urban Driving Using Implicit Affordances",
@@ -7530,6 +8008,154 @@
     "githubRepoRole": "partial-release",
     "githubStarsCheckedAt": "2026-10-09",
     "codeCheckedAt": "2026-10-09"
+  },
+  {
+    "id": "1901-04407",
+    "name": "Self-Driving Cars Survey",
+    "track": "e2e",
+    "year": 2019,
+    "published": "2019-01",
+    "venue": "arXiv 2019",
+    "paper": "https://arxiv.org/abs/1901.04407",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-26",
+    "citationURL": null,
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No author implementation verified in this pass.",
+    "codeCheckedAt": "2026-12-26",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "updated": "2019-10-02",
+    "title": "Self-Driving Cars: A Survey",
+    "authors": [
+      "Claudine Badue",
+      "Rânik Guidolini",
+      "Raphael Vivacqua Carneiro",
+      "Pedro Azevedo",
+      "Vinicius Brito Cardoso",
+      "Avelino Forechi",
+      "Luan Jesus",
+      "Rodrigo Berriel",
+      "Thiago Paixão",
+      "Filipe Mutz",
+      "Lucas Veronese",
+      "Thiago Oliveira-Santos",
+      "Alberto Ferreira De Souza"
+    ],
+    "submitted": "2019-01-14",
+    "tags": [
+      "Autonomous Driving Architecture Review",
+      "Perception and Control",
+      "Research Vehicles"
+    ],
+    "datasets": [
+      "Self-driving systems literature",
+      "IARA research platform"
+    ],
+    "summary": "以定位、地图、感知、决策和控制的接口为线索梳理无人车系统，结合研究车辆说明各模块如何协同完成道路驾驶。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/1901.04407v2",
+      "note": "系统架构及平台章节以自主驾驶研究论文和 IARA 实车系统说明各模块，文中引用的各类公开数据集属于被综述研究。"
+    }
+  },
+  {
+    "id": "2612-41273",
+    "name": "TestDrive",
+    "track": "vla",
+    "year": 2026,
+    "published": "2026-12",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.41273",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-26",
+    "citationURL": null,
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No author implementation verified in this pass.",
+    "codeCheckedAt": "2026-12-26",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "title": "Self-Evolving Agentic Verification of Driving VLAs via Action-Level Prior Corrections",
+    "authors": [
+      "Jiho Choi",
+      "Vijay Kumar BG",
+      "Sparsh Garg",
+      "Hyunjung Shim",
+      "Manmohan Chandraker",
+      "Abhishek Aich"
+    ],
+    "submitted": "2026-12-24",
+    "tags": [
+      "Driving VLA Verification",
+      "Action-Level Prior Correction",
+      "Closed-Loop Testing"
+    ],
+    "datasets": [
+      "CARLA",
+      "Bench2Drive",
+      "B2D-VerQA-192",
+      "CVC-VerQA-50",
+      "California Vehicle Code"
+    ],
+    "summary": "将驾驶策略验证转为可由仿真检验的问题，通过记忆动作层面的错误修正后续测试，比较在新交通条件下判断策略是否失效所需的仿真次数。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.41273v1",
+      "note": "验证任务与实验章节用 CARLA 运行 SimLingo 和 ORION，按 Bench2Drive 场景构造 192 道失效问题，按加州交通法规构造 50 道合规问题。"
+    }
+  },
+  {
+    "id": "2612-40282",
+    "name": "PAIR",
+    "track": "vla",
+    "year": 2026,
+    "published": "2026-12",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.40282",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-26",
+    "citationURL": null,
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No author implementation verified in this pass.",
+    "codeCheckedAt": "2026-12-26",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "title": "Polarity-Aware Interactive Routing for VLA-Based Autonomous Driving",
+    "authors": [
+      "Xin Li",
+      "Changmook Kang"
+    ],
+    "submitted": "2026-12-24",
+    "tags": [
+      "Ego-Scene Interaction",
+      "Polarity-Aware Routing",
+      "VLA Planning"
+    ],
+    "datasets": [
+      "nuScenes",
+      "NAVSIM v2"
+    ],
+    "summary": "让自车状态决定未来多个时刻的动态和几何信息如何交互，通过不同分支处理稳定与变化线索，并用配对抽样比较分场景收益。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.40282v1",
+      "note": "§IV 在 nuScenes 验证集按动作、交互与风险分层比较规划，在 NAVSIM v2 测试零样本迁移与轻量微调。"
+    }
   },
   {
     "id": "2612-38559",
@@ -10320,6 +10946,94 @@
     "code": "https://github.com/Azuma413/GatedVLA"
   },
   {
+    "id": "2611-00833",
+    "name": "Fewer Tokens, Same Answers",
+    "track": "vla",
+    "year": 2026,
+    "published": "2026-10",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2611.00833",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-26",
+    "citationURL": null,
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No author implementation verified in this pass.",
+    "codeCheckedAt": "2026-12-26",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "updated": "2026-12-24",
+    "title": "Fewer Tokens, Same Answers: Verifiable-Reward Compression and Overthinking Mitigation in Multi-View Driving QA",
+    "authors": [
+      "T N Rickesh",
+      "Pranav Vinodh",
+      "Sowmya Kamath S"
+    ],
+    "submitted": "2026-10-31",
+    "tags": [
+      "Driving QA",
+      "Token Budget",
+      "Verifiable Reward Optimization"
+    ],
+    "datasets": [
+      "WaymoQA"
+    ],
+    "summary": "在固定输出预算下检验奖励微调为何提升多视角驾驶问答准确率，通过恢复被截断的答案判断收益有多少来自减少冗长解释。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2611.00833v3",
+      "note": "实验与控制组按多相机驾驶问答样本划分开发与测试，使用限长解码、补全和格式检查区分推理压缩与截断。"
+    }
+  },
+  {
+    "id": "2611-00828",
+    "name": "Answer Correction in Driving QA",
+    "track": "vla",
+    "year": 2026,
+    "published": "2026-10",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2611.00828",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-26",
+    "citationURL": null,
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No author implementation verified in this pass.",
+    "codeCheckedAt": "2026-12-26",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "updated": "2026-12-24",
+    "title": "Answer Correction with Verifiable Rewards: A Gemma-Family Study of Multi-View Driving QA",
+    "authors": [
+      "T N Rickesh",
+      "Pranav Vinodh",
+      "Sowmya Kamath S"
+    ],
+    "submitted": "2026-10-31",
+    "tags": [
+      "Multi-Camera Driving QA",
+      "GRPO",
+      "Paired Answer Analysis"
+    ],
+    "datasets": [
+      "WaymoQA"
+    ],
+    "summary": "逐题统计奖励微调纠正和引入的错误，分离模型规模、解码设置与后训练对驾驶理解问答的影响，评测限于静态选择题。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2611.00828v3",
+      "note": "实验章节用 WaymoQA 的八视角选择题比较 Gemma 系列模型、奖励微调前后的答案变化及思考开关。"
+    }
+  },
+  {
     "id": "2610-17540",
     "name": "TacitVLA",
     "title": "TacitVLA: Reasoning Vision-Language-Action Models Without Reasoning Latency",
@@ -11385,6 +12099,59 @@
       "status": "verified",
       "source": "https://arxiv.org/pdf/2608.30122v2",
       "note": "训练与评测章节从日志轨迹拟合冻结策略，筛选扰动下仍可行的候选监督，使用 NAVSIM 两版评测。"
+    }
+  },
+  {
+    "id": "2608-20890",
+    "name": "CMMI",
+    "track": "vla",
+    "year": 2026,
+    "published": "2026-08",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2608.20890",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-26",
+    "citationURL": null,
+    "code": "https://github.com/S-JingTao/CMMI",
+    "openSource": true,
+    "codeStatus": "released",
+    "codeNote": "Public implementation or benchmark source tree checked via author link. Code not executed.",
+    "codeCheckedAt": "2026-12-26",
+    "githubRepo": "https://github.com/S-JingTao/CMMI",
+    "githubRepoRole": "implementation",
+    "title": "A Collaborative Multi-Modality Interaction for VLA-based End-to-End Autonomous Driving",
+    "authors": [
+      "Jingtao Sun",
+      "Xiaohai He",
+      "Yike Zhang",
+      "Dong Huang",
+      "Yaonan Wang",
+      "Ajmal Mian",
+      "Mike Zheng Shou"
+    ],
+    "submitted": "2026-08-21",
+    "tags": [
+      "Multi-Modal Interaction",
+      "VLA Trajectory Planning",
+      "Perception Fusion"
+    ],
+    "datasets": [
+      "NAVSIM",
+      "OpenScene",
+      "Bench2Drive",
+      "CARLA",
+      "nuScenes",
+      "Argoverse 2 Sensor"
+    ],
+    "summary": "在多模态表示之间显式交换信息，结合多条候选轨迹进行决策和优化，同时检验规划安全性和周围场景感知能力。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2608.20890v1",
+      "note": "§5.1 用源自 OpenScene 的 NAVSIM 验证规划，在 Bench2Drive 的 CARLA 交互环境测试闭环驾驶，nuScenes 与 Argoverse 2 支持检测及鸟瞰语义评测。"
     }
   },
   {
@@ -14716,6 +15483,51 @@
     "codeCheckedAt": "2026-10-09"
   },
   {
+    "id": "2503-21411",
+    "name": "LLM4TR",
+    "track": "vla",
+    "year": 2025,
+    "published": "2025-03",
+    "venue": "arXiv 2025",
+    "paper": "https://arxiv.org/abs/2503.21411",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-26",
+    "citationURL": null,
+    "doi": "10.1016/j.ait.2025.100003",
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "Author bibliography and resource list. No executable implementation verified.",
+    "codeCheckedAt": "2026-12-26",
+    "githubRepo": "https://github.com/tongnie/awesome-llm4tr",
+    "githubRepoRole": "resources",
+    "updated": "2025-06-21",
+    "title": "Exploring the Roles of Large Language Models in Reshaping Transportation Systems: A Survey, Framework, and Roadmap",
+    "authors": [
+      "Tong Nie",
+      "Jian Sun",
+      "Wei Ma"
+    ],
+    "submitted": "2025-03-27",
+    "tags": [
+      "Transportation LLM Survey",
+      "Driving Decision Support",
+      "Traffic Analysis"
+    ],
+    "datasets": [
+      "LLM4TR literature corpus"
+    ],
+    "summary": "按数据分析、知识推理和决策角色整理语言模型在交通系统中的使用方式，涵盖车辆场景理解、驾驶决策与交通控制。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2503.21411v2",
+      "note": "第 3 节依据交通领域语言模型论文建立分类和统计，驾驶任务与数据来自文献整理。"
+    }
+  },
+  {
     "id": "2503-23463",
     "name": "OpenDriveVLA",
     "title": "OpenDriveVLA: Towards End-to-end Autonomous Driving with Large Vision Language Action Model",
@@ -15374,6 +16186,198 @@
     "codeCheckedAt": "2026-10-09"
   },
   {
+    "id": "2612-41130",
+    "name": "FORA",
+    "track": "world-model",
+    "year": 2026,
+    "published": "2026-12",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.41130",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-26",
+    "citationURL": null,
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No author implementation verified in this pass.",
+    "codeCheckedAt": "2026-12-26",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "title": "FORA: Allocating Gaussians Across Time for Feed-Forward Driving Scene Reconstruction",
+    "authors": [
+      "Jiacheng Zuo",
+      "Xiaoyun Dong",
+      "Jianping Wang"
+    ],
+    "submitted": "2026-12-24",
+    "tags": [
+      "Dynamic Gaussian Allocation",
+      "Feed-Forward Reconstruction",
+      "Temporal Support"
+    ],
+    "datasets": [
+      "Waymo Open Dataset",
+      "nuScenes"
+    ],
+    "summary": "依据预览误差和目标在连续帧中的可见程度，为不同位置分配高斯表示容量，检验短暂可见的车辆边缘能否得到更准确的重建。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.41130v1",
+      "note": "实验与消融用 Waymo 的 798 个场景训练、202 个验证场景评测重建和插帧，再在 nuScenes 上检验无目标域拟合的迁移。"
+    }
+  },
+  {
+    "id": "2612-40879",
+    "name": "Applications of Driving World Models",
+    "track": "world-model",
+    "year": 2026,
+    "published": "2026-12",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.40879",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-26",
+    "citationURL": null,
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No author implementation verified in this pass.",
+    "codeCheckedAt": "2026-12-26",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "title": "Applications of world models in autonomous driving",
+    "authors": [
+      "Zhengxian Chen",
+      "Pengyi Xiao",
+      "Boqi Li",
+      "Jiwei Yang",
+      "Lechen Hu",
+      "Wenfeng Guo",
+      "Jiapeng Li",
+      "Qizhang Wu",
+      "Yikai Zhang",
+      "Yanbiao Ma",
+      "Xiaoshuai Hao",
+      "Chaosheng Huang"
+    ],
+    "submitted": "2026-12-24",
+    "tags": [
+      "Driving World Model Review",
+      "Rollout Reliability",
+      "Task-Specific Evaluation"
+    ],
+    "datasets": [
+      "Driving world model literature"
+    ],
+    "summary": "按预测表示和实际用途梳理驾驶世界模型，提出用可信预测时长描述模型在特定任务中还能提供多久的有效预测，并讨论实时计算约束。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.40879v1",
+      "note": "综述正文与分类表以驾驶世界模型论文为分析语料，归纳未来状态表示和评测方法。未报告独立模型训练或数据集实验。"
+    }
+  },
+  {
+    "id": "2612-40652",
+    "name": "DIWM",
+    "track": "world-model",
+    "year": 2026,
+    "published": "2026-12",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.40652",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-26",
+    "citationURL": null,
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No author implementation verified in this pass.",
+    "codeCheckedAt": "2026-12-26",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "title": "Inferring counterfactual traffic worlds under heterogeneous driving styles: A diverse interactive world model",
+    "authors": [
+      "Jipu Li",
+      "Shan Tian",
+      "Marco Diana",
+      "Ye Li",
+      "Helai Huang",
+      "Zhongbin Luo"
+    ],
+    "submitted": "2026-12-24",
+    "tags": [
+      "Counterfactual Traffic Simulation",
+      "Driving Style Modeling",
+      "Video Diffusion"
+    ],
+    "datasets": [
+      "Waymo Open Motion Dataset",
+      "Waymo video sequences"
+    ],
+    "summary": "把驾驶风格差异引入多车交互预测，再将反事实轨迹与四维渲染、视频扩散结合，检验干预后交通行为和生成画面是否一致。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.40652v1",
+      "note": "实验部分用 WOMD 的 6149 个训练和 680 个验证场景学习交互，另取未重叠场景评测。Waymo 视频仅用于轨迹驱动的反事实画面生成。"
+    }
+  },
+  {
+    "id": "2612-40339",
+    "name": "MoDo",
+    "track": "world-model",
+    "year": 2026,
+    "published": "2026-12",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.40339",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-26",
+    "citationURL": null,
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No author implementation verified in this pass.",
+    "codeCheckedAt": "2026-12-26",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "title": "Motion from Doppler: Evaluating and Correcting Vehicle Motion in Dynamic Gaussian Splatting of Driving Scenes",
+    "authors": [
+      "Jianyu Wang",
+      "Junchen Liu",
+      "Yinhe Li",
+      "Xuyuan Lin",
+      "Zeyu Li",
+      "Mingxuan Song",
+      "Kaizhi Wang"
+    ],
+    "submitted": "2026-12-24",
+    "tags": [
+      "Doppler Motion Estimation",
+      "Dynamic Gaussian Splatting",
+      "Vehicle Tracking"
+    ],
+    "datasets": [
+      "OmniHD-Scenes",
+      "View-of-Delft",
+      "CARLA"
+    ],
+    "summary": "用多普勒速度约束动态高斯中的车辆运动，比较仅依靠图像重建、雷达与激光雷达融合以及直接外推时的车辆位置误差。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.40339v1",
+      "note": "§5 与附录以 OmniHD-Scenes 雷达及激光雷达估计车辆位移，在 View-of-Delft 检验迁移，用 12 个 CARLA 场景提供准确运动真值。"
+    }
+  },
+  {
     "id": "2612-38685",
     "name": "GoForward",
     "track": "world-model",
@@ -15686,7 +16690,7 @@
     "codeCheckedAt": "2026-12-23",
     "githubRepo": null,
     "githubRepoRole": null,
-    "title": "Progressive Gaussian Reconstruction of Long Driving Sequences with Feed-Forward Refinement",
+    "title": "SceneGrow: Progressive Feed-Forward Reconstruction of Temporally Consistent Driving Scenes",
     "authors": [
       "Haiyun Wei",
       "Jianan Fu",
@@ -15698,21 +16702,22 @@
     ],
     "submitted": "2026-12-21",
     "tags": [
-      "Long driving reconstruction",
-      "Progressive Gaussian refinement",
-      "Cross-clip consistency"
+      "Progressive Gaussian Reconstruction",
+      "Cross-Clip Consistency",
+      "Feed-Forward Refinement"
     ],
     "datasets": [
       "Waymo Open Dataset",
       "Argoverse 2",
       "Waymo Gaussian teacher targets"
     ],
-    "summary": "逐段扩展道路场景的高斯表示，利用前馈修正维持跨片段一致性，测量长序列中重建误差的积累。",
+    "summary": "逐段扩展道路场景的高斯表示并前馈修正，测量长序列中的跨片段一致性。作者说明第二版仅更新标题，方法与实验结果保持不变。",
     "datasetVerification": {
       "status": "verified",
-      "source": "https://arxiv.org/pdf/2612.34448v1",
-      "note": "第 4 节与补充实验使用 Waymo 影像及离线高斯教师监督训练，测试长序列连续性，用 Argoverse 2 零样本验证。"
-    }
+      "source": "https://arxiv.org/pdf/2612.34448v2",
+      "note": "§4 与附录使用 Waymo 的 798 个训练序列、202 个验证序列和离线高斯教师监督，Argoverse 2 用于零样本测试。"
+    },
+    "updated": "2026-12-24"
   },
   {
     "id": "2612-36025",
@@ -19879,6 +20884,60 @@
     "citationStatus": "unavailable",
     "citationCheckedAt": "2026-11-21",
     "citationURL": null
+  },
+  {
+    "id": "2611-12319",
+    "name": "Lachesis",
+    "track": "world-model",
+    "year": 2026,
+    "published": "2026-11",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2611.12319",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-26",
+    "citationURL": null,
+    "code": "https://github.com/junharyu/lachesis",
+    "openSource": true,
+    "codeStatus": "released",
+    "codeNote": "Public implementation or benchmark source tree checked via author link. Code not executed.",
+    "codeCheckedAt": "2026-12-26",
+    "githubRepo": "https://github.com/junharyu/lachesis",
+    "githubRepoRole": "implementation",
+    "updated": "2026-12-24",
+    "title": "Mitigating SM-Level Load Imbalance in 3D Gaussian Splatting on GPUs",
+    "authors": [
+      "Junha Ryu",
+      "Hoi-Jun Yoo"
+    ],
+    "submitted": "2026-11-09",
+    "tags": [
+      "Gaussian Rasterization",
+      "GPU Load Balancing",
+      "Driving Simulation"
+    ],
+    "datasets": [
+      "Mip-NeRF 360",
+      "Tanks and Temples",
+      "Deep Blending",
+      "Hier-3DGS Small City",
+      "MatrixCity",
+      "nuScenes",
+      "Argoverse 2",
+      "PandaSet",
+      "Waymo Open Dataset",
+      "NVIDIA NuRec scenes",
+      "Lyra 2.0 generated scenes"
+    ],
+    "summary": "按渲染块的预计工作量安排执行顺序并拆分重负载区域，测量在动态驾驶场景等复杂视角下的渲染延迟与硬件利用率。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2611.12319v2",
+      "note": "性能实验渲染四套驾驶数据中经 OmniRe 重建的 15 段序列，与通用、城市场景及 NuRec、Lyra 场景比较 GPU 负载。"
+    }
   },
   {
     "id": "2611-11516",
@@ -24716,6 +25775,63 @@
     "submitted": "2025-06-30"
   },
   {
+    "id": "2506-11526",
+    "name": "Foundation Models for Driving Scenarios",
+    "track": "world-model",
+    "year": 2025,
+    "published": "2025-06",
+    "venue": "arXiv 2025",
+    "paper": "https://arxiv.org/abs/2506.11526",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-26",
+    "citationURL": null,
+    "doi": "10.1109/OJITS.2026.3660686",
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "Author bibliography and resource list. No executable implementation verified.",
+    "codeCheckedAt": "2026-12-26",
+    "githubRepo": "https://github.com/TUM-AVS/FM-for-Scenario-Generation-Analysis",
+    "githubRepoRole": "resources",
+    "updated": "2026-02-16",
+    "title": "Foundation Models in Autonomous Driving: A Survey on Scenario Generation and Scenario Analysis",
+    "authors": [
+      "Yuan Gao",
+      "Mattia Piccinini",
+      "Yuchen Zhang",
+      "Dingrui Wang",
+      "Korbinian Moller",
+      "Roberto Brusnicki",
+      "Baha Zarrouki",
+      "Alessio Gambi",
+      "Jan Frederik Totz",
+      "Kai Storms",
+      "Steven Peters",
+      "Andrea Stocco",
+      "Bassam Alrifaee",
+      "Marco Pavone",
+      "Johannes Betz"
+    ],
+    "submitted": "2025-06-13",
+    "tags": [
+      "Scenario Generation Survey",
+      "Scenario Analysis",
+      "Foundation Models"
+    ],
+    "datasets": [
+      "Scenario generation and analysis literature corpus"
+    ],
+    "summary": "从交通场景生成与场景分析两类任务梳理基础模型的输入、输出和评价方式，比较其在构建罕见交互和解释驾驶场景方面的用途。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2506.11526v4",
+      "note": "文献范围章节按 Google Scholar 关键词收集会议、期刊及 arXiv 文献，作者仓库提供检索词和论文清单，基准来自被综述工作。"
+    }
+  },
+  {
     "id": "2504-19077",
     "name": "Learning to Drive from a World Model",
     "title": "Learning to Drive from a World Model",
@@ -25079,9 +26195,9 @@
     "published": "2024-11",
     "venue": "ICCV 2025",
     "tags": [
-      "Multi-View Video Generation",
+      "Controllable Multi-View Video Generation",
       "Diffusion Transformer",
-      "Geometry Control"
+      "Progressive Training"
     ],
     "datasets": [
       "nuScenes",
@@ -25091,7 +26207,7 @@
     "openSource": true,
     "codeStatus": "released",
     "stars": null,
-    "summary": "MagicDrive-V2 combines multi-view diffusion transformers with spatiotemporal conditioning and progressive mixed-video training to generate longer, higher-resolution driving videos under geometric and textual control. First released as MagicDriveDiT, it was renamed for the ICCV 2025 version.",
+    "summary": "使用时空条件控制扩散模型生成长时间高分辨率环视驾驶视频，逐步增加分辨率与序列长度，检验多视角一致性。",
     "codeCheckedAt": "2026-10-20",
     "githubRepo": "https://github.com/flymin/MagicDrive-V2",
     "githubRepoRole": "implementation",
@@ -25102,7 +26218,72 @@
     "citationCheckedAt": "2026-10-20",
     "citationURL": null,
     "code": "https://github.com/flymin/MagicDrive-V2",
-    "project": "https://gaoruiyuan.com/magicdrive-v2/"
+    "project": "https://gaoruiyuan.com/magicdrive-v2/",
+    "updated": "2025-07-25",
+    "authors": [
+      "Ruiyuan Gao",
+      "Kai Chen",
+      "Bo Xiao",
+      "Lanqing Hong",
+      "Zhenguo Li",
+      "Qiang Xu"
+    ],
+    "submitted": "2024-11-21",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2411.13807v4",
+      "note": "实验设置与附录 E 以 nuScenes 训练和验证环视视频生成，再用 Waymo 微调检验不同视角数量与环境风格。"
+    }
+  },
+  {
+    "id": "2410-05111",
+    "name": "LiDAR-GS",
+    "track": "world-model",
+    "year": 2024,
+    "published": "2024-10",
+    "venue": "arXiv 2024",
+    "paper": "https://arxiv.org/abs/2410.05111",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-26",
+    "citationURL": null,
+    "code": "https://github.com/cqf7419/LiDAR-GS",
+    "openSource": true,
+    "codeStatus": "released",
+    "codeNote": "Public implementation or benchmark source tree checked via author link. Code not executed.",
+    "codeCheckedAt": "2026-12-26",
+    "githubRepo": "https://github.com/cqf7419/LiDAR-GS",
+    "githubRepoRole": "implementation",
+    "updated": "2025-10-13",
+    "title": "LiDAR-GS:Real-time LiDAR Re-Simulation using Gaussian Splatting",
+    "authors": [
+      "Qifeng Chen",
+      "Sheng Yang",
+      "Sicong Du",
+      "Tao Tang",
+      "Rengan Xie",
+      "Peng Chen",
+      "Yuchi Huo"
+    ],
+    "submitted": "2024-10-07",
+    "tags": [
+      "LiDAR Re-Simulation",
+      "Gaussian Splatting",
+      "Dynamic Scene Modeling"
+    ],
+    "datasets": [
+      "Waymo Open Dataset",
+      "KITTI-360"
+    ],
+    "summary": "将场景拆分为静态背景和带运动的目标，用高斯表示模拟激光雷达回波，比较不同道路环境中的重建误差与实时渲染速度。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2410.05111v3",
+      "note": "真实场景实验和表 1 在 Waymo 与 KITTI-360 的 12 个序列中分别构建静态与动态场景，评测激光雷达重渲染。"
+    }
   },
   {
     "id": "2406-08481",
@@ -25413,19 +26594,20 @@
     "published": "2023-09",
     "venue": "ECCV 2024",
     "tags": [
-      "Diffusion World Model",
-      "Real-World Driving",
-      "Controllable Generation"
+      "Driving World Models",
+      "Structured Conditioning",
+      "Video Diffusion"
     ],
     "datasets": [
-      "nuScenes"
+      "nuScenes",
+      "nuScenes HD maps and object annotations"
     ],
     "paper": "https://arxiv.org/abs/2309.09777",
     "code": "https://github.com/JeffWang987/DriveDreamer",
     "openSource": true,
     "stars": 595,
     "codeStatus": "released",
-    "summary": "DriveDreamer learns traffic structure and future-state generation from real-world driving data, producing controllable videos and policy-relevant scenarios.",
+    "summary": "先从实车数据学习交通场景的几何布局，再学习驾驶动作对应的动态变化，用可控生成检验未来道路状态与动作预测。",
     "citationCount": 15,
     "citationSource": "OpenAlex",
     "citationStatus": "available",
@@ -25434,7 +26616,22 @@
     "githubRepo": "https://github.com/JeffWang987/DriveDreamer",
     "githubRepoRole": "implementation",
     "githubStarsCheckedAt": "2026-10-09",
-    "codeCheckedAt": "2026-10-09"
+    "codeCheckedAt": "2026-10-09",
+    "updated": "2023-11-27",
+    "authors": [
+      "Xiaofeng Wang",
+      "Zheng Zhu",
+      "Guan Huang",
+      "Xinze Chen",
+      "Jiagang Zhu",
+      "Jiwen Lu"
+    ],
+    "submitted": "2023-09-18",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2309.09777v2",
+      "note": "实现与数据章节以 nuScenes 实采序列、地图及目标标注训练结构和时序模型，使用留出场景测试生成与驾驶预测。"
+    }
   },
   {
     "id": "2210-07729",
@@ -27354,6 +28551,447 @@
     "codeCheckedAt": "2026-10-09"
   },
   {
+    "id": "2612-41272",
+    "name": "SDML",
+    "track": "perception-other",
+    "year": 2026,
+    "published": "2026-12",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.41272",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-26",
+    "citationURL": null,
+    "code": "https://github.com/liguilong3/SDML-Traffic",
+    "openSource": true,
+    "codeStatus": "released",
+    "codeNote": "Public implementation or benchmark source tree checked via author link. Code not executed.",
+    "codeCheckedAt": "2026-12-26",
+    "githubRepo": "https://github.com/liguilong3/SDML-Traffic",
+    "githubRepoRole": "implementation",
+    "title": "Semantically-guided Dynamic Metric Learning for Zero-Shot Urban Traffic State Inference: Leveraging LLM-Augmented Knowledge Graphs",
+    "authors": [
+      "Guilong Li",
+      "Qionghua Liao",
+      "Junlin He",
+      "Hanyu Sun",
+      "Zihan Wan",
+      "Wei Ma"
+    ],
+    "submitted": "2026-12-24",
+    "tags": [
+      "Zero-Shot Traffic Inference",
+      "Knowledge Graphs",
+      "Dynamic Metric Learning"
+    ],
+    "datasets": [
+      "UTD19 Torino",
+      "Hong Kong on-street parking data",
+      "OpenStreetMap",
+      "Hong Kong Government Open Data"
+    ],
+    "summary": "把语言模型补充的道路语义编码为知识图谱，动态选择相似观测点来推断无传感器路段的车流量和停车位状态。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.41272v1",
+      "note": "§IV-A 以 OSM 和政府开放数据构建道路与设施知识图谱。实验部分以都灵 64 个路段的流量和香港路边车位空缺记录验证缺少传感器覆盖时的交通状态推断。"
+    }
+  },
+  {
+    "id": "2612-40852",
+    "name": "AMPF-Net",
+    "track": "perception-other",
+    "year": 2026,
+    "published": "2026-12",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.40852",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-26",
+    "citationURL": null,
+    "code": "https://github.com/Wenzhuo-Liu/AMPF-Net",
+    "openSource": true,
+    "codeStatus": "released",
+    "codeNote": "Public implementation or benchmark source tree checked via author link. Code not executed.",
+    "codeCheckedAt": "2026-12-26",
+    "githubRepo": "https://github.com/Wenzhuo-Liu/AMPF-Net",
+    "githubRepoRole": "implementation",
+    "title": "Attention-Guided Multimodal Physiological Signal Fusion Network for Driver Cognitive Workload Recognition",
+    "authors": [
+      "Wenzhuo Liu",
+      "Yifan Duan",
+      "Qiannan Guo",
+      "Yunsheng Du",
+      "Zhaokun Chen",
+      "Zikun Zhou",
+      "Zirui Li",
+      "Chen Lv",
+      "Wenshuo Wang",
+      "Huaping Liu"
+    ],
+    "submitted": "2026-12-24",
+    "tags": [
+      "Driver Monitoring",
+      "Cognitive Workload",
+      "Physiological Signal Fusion"
+    ],
+    "datasets": [
+      "CL-Drive",
+      "CLARE",
+      "ADABase"
+    ],
+    "summary": "融合脑电、心电、皮肤电和注视信息，用注意力机制选择有助于识别驾驶者认知负荷的信号，并检验跨驾驶者泛化。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.40852v1",
+      "note": "实验设置分别在三套公开生理信号数据上进行十折交叉验证和留一被试验证，比较不同信号组合。"
+    }
+  },
+  {
+    "id": "2612-40837",
+    "name": "Traffic Speed Prediction with Mamba",
+    "track": "perception-other",
+    "year": 2026,
+    "published": "2026-12",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.40837",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-26",
+    "citationURL": null,
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No author implementation verified in this pass.",
+    "codeCheckedAt": "2026-12-26",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "title": "Information-Preserving Subgraph Learning with Mamba for Scalable Traffic Speed Prediction",
+    "authors": [
+      "Pritam Bikram",
+      "Shubhajyoti Das",
+      "Arindam Biswas",
+      "Bhargab B. Bhattacharya"
+    ],
+    "submitted": "2026-12-24",
+    "tags": [
+      "Traffic Speed Forecasting",
+      "Subgraph Learning",
+      "Bidirectional Mamba"
+    ],
+    "datasets": [
+      "METR-LA",
+      "PeMS-BAY",
+      "SZ-Taxi",
+      "LOS-loop"
+    ],
+    "summary": "把道路观测聚合到保留空间信息的子图中，以 GraphSAGE 和双向 Mamba 分别建模空间及时间依赖，研究大路网速度预测的计算效率。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.40837v1",
+      "note": "实验章节在四个路网速度数据集上进行子图构建、训练和预测评测，比较预测误差与资源消耗。"
+    }
+  },
+  {
+    "id": "2612-40627",
+    "name": "Joint MEC and Signal Control",
+    "track": "perception-other",
+    "year": 2026,
+    "published": "2026-12",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.40627",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-26",
+    "citationURL": null,
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No author implementation verified in this pass.",
+    "codeCheckedAt": "2026-12-26",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "title": "Joint MEC Offloading and Traffic Signal Control via LLM-enhanced Hierarchical DRL",
+    "authors": [
+      "Rui Wang",
+      "Chenhua Sun",
+      "Tong Li",
+      "Guangteng Fan",
+      "Zhu Xiao",
+      "Zhuo Tang",
+      "Kenli Li"
+    ],
+    "submitted": "2026-12-24",
+    "tags": [
+      "Traffic Signal Control",
+      "Hierarchical Reinforcement Learning",
+      "Vehicular Edge Computing"
+    ],
+    "datasets": [
+      "Synthetic microscopic traffic and MEC simulator"
+    ],
+    "summary": "用语言模型辅助分层强化学习，同时调度路口信号和车端计算任务，分析交通负载和可用资源变化对延时的影响。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.40627v1",
+      "note": "仿真与实验章节用联合建模车辆移动、信号灯、计算任务及部分观测的自建环境训练和评测，比较通行及卸载延时。"
+    }
+  },
+  {
+    "id": "2612-40347",
+    "name": "Risk Bounds for Physical AI",
+    "track": "perception-other",
+    "year": 2026,
+    "published": "2026-12",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.40347",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-26",
+    "citationURL": null,
+    "doi": "10.5281/zenodo.23029983",
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No author implementation verified in this pass.",
+    "codeCheckedAt": "2026-12-26",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "title": "Risk Bounds for Physical AI: Decision Ambiguity and Model Incompleteness",
+    "authors": [
+      "Edward Y. Chang"
+    ],
+    "submitted": "2026-12-24",
+    "tags": [
+      "Driving Safety Assurance",
+      "Decision Ambiguity",
+      "Intervention Risk"
+    ],
+    "datasets": [
+      "MetaDrive",
+      "Synthetic decision and monitoring examples",
+      "Generated traffic and vehicle perturbations"
+    ],
+    "summary": "分别刻画观测信息不足和车辆响应模型不完整带来的风险，研究安全干预能否在修复原有失误的同时避免引入新失误。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.40347v1",
+      "note": "驾驶实验使用 MetaDrive 生成道路与车流，在固定策略和车辆能力受扰条件下比较干预造成或避免的失败。"
+    }
+  },
+  {
+    "id": "2612-40144",
+    "name": "Mobility General Intelligence",
+    "track": "perception-other",
+    "year": 2026,
+    "published": "2026-12",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.40144",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-26",
+    "citationURL": null,
+    "project": "https://michigan-traffic-lab.github.io/mgi_testing/",
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No author implementation verified in this pass.",
+    "codeCheckedAt": "2026-12-26",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "title": "Mobility General Intelligence: A Conceptual Exploration",
+    "authors": [
+      "Xingyi He",
+      "Zhijie Qiao",
+      "Xujie Song",
+      "Zhong Cao",
+      "Henry X. Liu"
+    ],
+    "submitted": "2026-12-24",
+    "tags": [
+      "Driving Cognition Tests",
+      "Object Permanence",
+      "Skill Acquisition"
+    ],
+    "datasets": [
+      "CARLA",
+      "Custom driving ability tests",
+      "Bench2Drive",
+      "MGI mobility task suite"
+    ],
+    "summary": "通过交通锥前停车和遮挡后目标推理等任务检查驾驶模型的基本能力，再测智能体通过交互学习陌生载具和环境的效率。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.40144v1",
+      "note": "§4 在 CARLA 构造停车、物体恒存与参与者理解测试，引用 Bench2Drive 表现对照。另用覆盖 11 种环境、46 类载具的自建任务库研究技能学习。"
+    }
+  },
+  {
+    "id": "2612-40135",
+    "name": "DrGNN",
+    "track": "perception-other",
+    "year": 2026,
+    "published": "2026-12",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.40135",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-26",
+    "citationURL": null,
+    "project": "https://mahmoud-a-ali.github.io/DrGNN/",
+    "openSource": false,
+    "codeStatus": "pending",
+    "codeNote": "Author link returned 404.",
+    "codeCheckedAt": "2026-12-26",
+    "githubRepo": "https://github.com/mahmoud-a-ali/doppler-routed-GNN",
+    "githubRepoRole": "pending-implementation",
+    "title": "DrGNN: Doppler-Routed Graph Neural Networks with Consistent Regression for Radar Perception",
+    "authors": [
+      "Mahmoud Ali",
+      "Md. Al-Masrur Khan",
+      "Lantao Liu"
+    ],
+    "submitted": "2026-12-24",
+    "tags": [
+      "Radar Perception",
+      "Doppler-Routed Graph Networks",
+      "Consistent Regression"
+    ],
+    "datasets": [
+      "RadarScenes",
+      "Indy Autonomous Challenge vehicle radar recordings"
+    ],
+    "summary": "按补偿自车运动后的多普勒信息路由雷达点之间的消息，约束回归结果的一致性，重点比较稀疏弱势道路使用者的识别表现。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.40135v1",
+      "note": "实验章节使用 RadarScenes 训练并评测检测与语义分割，另以 Indy Autonomous Challenge 赛车采集的高速雷达记录检查迁移。"
+    }
+  },
+  {
+    "id": "2612-41456",
+    "name": "Uspace",
+    "track": "perception-other",
+    "year": 2026,
+    "published": "2026-12",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.41456",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-26",
+    "citationURL": null,
+    "project": "https://h-embodvis.github.io/Uspace/",
+    "code": "https://github.com/H-EmbodVis/Uspace",
+    "openSource": true,
+    "codeStatus": "released",
+    "codeNote": "Public implementation or benchmark source tree checked via author link. Code not executed.",
+    "codeCheckedAt": "2026-12-26",
+    "githubRepo": "https://github.com/H-EmbodVis/Uspace",
+    "githubRepoRole": "implementation",
+    "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+    "authors": [
+      "Yiran Guan",
+      "Cheng Wang",
+      "Yuhan Liu",
+      "Pei Fu",
+      "Zhenbo Luo",
+      "Jian Luan",
+      "Dingkang Liang",
+      "Xiang Bai"
+    ],
+    "submitted": "2026-12-24",
+    "tags": [
+      "Streaming Spatial Reasoning",
+      "Joint 3D Reconstruction",
+      "Driving Video Depth"
+    ],
+    "datasets": [
+      "Waymo Open Dataset",
+      "nuScenes",
+      "Argoverse 2",
+      "KITTI-360",
+      "Virtual KITTI 2",
+      "Co3Dv2",
+      "WildRGB-D",
+      "uCO3D",
+      "Kubric MOVi-F",
+      "ScanNet",
+      "ScanNet++",
+      "ARKitScenes",
+      "CA-1M",
+      "3RScan",
+      "Taskonomy",
+      "Hypersim",
+      "Matterport3D",
+      "HM3D",
+      "Aria Synthetic Environments",
+      "SceneNet RGB-D",
+      "FlyingIndoors",
+      "Infinigen",
+      "MegaDepth",
+      "MegaDepth-X",
+      "AerialMegaDepth",
+      "Map-free",
+      "DL3DV-10K",
+      "BlendedMVS",
+      "MatrixCity",
+      "OmniWorld",
+      "MVS-Synth",
+      "Unreal4K",
+      "TartanAir",
+      "TartanAir V2",
+      "TartanGround",
+      "Dynamic Replica",
+      "PointOdyssey",
+      "Spring",
+      "Stream3D-1M",
+      "OST-Bench",
+      "VSI-590K",
+      "SPAR-7M",
+      "Structured3D",
+      "MindCube",
+      "Honey-Data-1M",
+      "FineVision",
+      "OneStreamer-1M",
+      "LLaVA-Video-178K",
+      "CinePile",
+      "KITTI",
+      "Sintel",
+      "NYU-v2",
+      "ETH3D",
+      "7-Scenes",
+      "VSI-Bench",
+      "Stream3D-Bench",
+      "MindCube-Tiny"
+    ],
+    "summary": "在一次因果推理中同时恢复几何并回答空间问题，使用驾驶数据训练和测试深度预测，评测范围包括道路场景和室内视频。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.41456v1",
+      "note": "§4、附录 A 及资源清单列出多域几何监督与空间问答来源。道路数据用于几何学习，KITTI 测视频深度，另测相机姿态、点图与流式问答。"
+    }
+  },
+  {
     "id": "2612-39590",
     "name": "CPS-Aware Camera Evaluation",
     "track": "perception-other",
@@ -27828,6 +29466,77 @@
       "status": "verified",
       "source": "https://arxiv.org/pdf/2612.38325v1",
       "note": "方法与实验以 VLA4CoDrive 的 CARLA 协同驾驶场景构造规划差异监督，验证不同通信预算下的信息选择与规划表现。"
+    }
+  },
+  {
+    "id": "2612-39846",
+    "name": "Spatial Coding First Exam",
+    "track": "perception-other",
+    "year": 2026,
+    "published": "2026-12",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.39846",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-26",
+    "citationURL": null,
+    "project": "https://ganwanshui.github.io/Spatial-Coding-First-Exam/",
+    "code": "https://github.com/GANWANSHUI/Spatial-Coding-First-Exam",
+    "openSource": true,
+    "codeStatus": "released",
+    "codeNote": "Public implementation or benchmark source tree checked via author link. Code not executed.",
+    "codeCheckedAt": "2026-12-26",
+    "githubRepo": "https://github.com/GANWANSHUI/Spatial-Coding-First-Exam",
+    "githubRepoRole": "implementation",
+    "title": "Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space",
+    "authors": [
+      "Wanshui Gan",
+      "Jinghao Yan",
+      "Kaixu Chen",
+      "Xinyu Lian",
+      "Qiao Yu",
+      "Junjie Liu",
+      "Jinlong Jiang",
+      "Yingxiang Xu",
+      "Xueyuan Wei",
+      "Yixuan Yang",
+      "Xudong Xu",
+      "Peizhou Cao",
+      "Tao Lu",
+      "Linna Yin",
+      "Zhaoyang Lyu",
+      "Tianfan Xue",
+      "Bin Zhao",
+      "Chunhua Shen",
+      "Weinan Zhang"
+    ],
+    "submitted": "2026-12-23",
+    "tags": [
+      "Metric Spatial Reconstruction",
+      "Visual Programming",
+      "Simulation Transfer"
+    ],
+    "datasets": [
+      "KITTI 2015",
+      "nuScenes",
+      "YCB-Video",
+      "GraspNet",
+      "ScanNet",
+      "ScanNet++",
+      "CARLA",
+      "AI2-THOR",
+      "RoboTwin",
+      "SAPIEN",
+      "Real liquid-pouring trials"
+    ],
+    "summary": "要求视觉语言模型输出可执行的三维场景程序，在有无标定和不同视角下检查尺度、语义与外观误差，并验证重建结果是否支持驾驶规划。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.39846v1",
+      "note": "基准构建及 §5 从六套数据各取 20 个场景测试重建，驾驶部分有 40 个。用 CARLA、AI2-THOR 与 RoboTwin/SAPIEN 测规划迁移，另测实物倾倒。"
     }
   },
   {
@@ -33524,7 +35233,7 @@
     "venue": "arXiv 2026",
     "tags": [
       "Trajectory Imputation",
-      "Flow Matching",
+      "Memory-Anchored Flow Matching",
       "Motion Forecasting"
     ],
     "datasets": [
@@ -33547,12 +35256,13 @@
     "codeCheckedAt": "2026-12-16",
     "githubRepo": null,
     "githubRepoRole": null,
-    "summary": "利用历史记忆引导流匹配模型同时补齐丢失轨迹和预测未来运动，比较不同缺失水平下的道路参与者预测误差。",
+    "summary": "利用历史记忆约束流匹配模型，在输入轨迹部分缺失时同时推断过去和未来的位置，比较不同缺失模式对车辆和行人预测的影响。",
     "datasetVerification": {
       "status": "verified",
-      "source": "https://arxiv.org/pdf/2612.20403v1",
-      "note": "实验设置使用 Argoverse 2 官方训练划分和保留完整历史的轨迹评测，另测五个行人场景。人为遮蔽历史点用于联合检查插补和未来预测。"
-    }
+      "source": "https://arxiv.org/pdf/2612.20403v2",
+      "note": "实验设置使用 Argoverse 2 官方训练划分和完整轨迹样本，并测试五个行人场景。人为遮蔽历史轨迹点用于联合评估插补和预测。"
+    },
+    "updated": "2026-12-24"
   },
   {
     "id": "2612-20440",
@@ -45245,6 +46955,68 @@
     }
   },
   {
+    "id": "2609-01899",
+    "name": "TAPVid-MV",
+    "track": "perception-other",
+    "year": 2026,
+    "published": "2026-09",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2609.01899",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-26",
+    "citationURL": null,
+    "project": "https://tapvidmv.github.io/",
+    "code": "https://github.com/ethz-vlg/tapvidmv",
+    "openSource": true,
+    "codeStatus": "released",
+    "codeNote": "Public implementation or benchmark source tree checked via author link. Code not executed.",
+    "codeCheckedAt": "2026-12-26",
+    "githubRepo": "https://github.com/ethz-vlg/tapvidmv",
+    "githubRepoRole": "implementation",
+    "updated": "2026-12-23",
+    "title": "TAPVid-MV: A Benchmark for Tracking Any Point in 3D Across Multiple Views",
+    "authors": [
+      "Skanda Koppula",
+      "Frano Rajic",
+      "Abdullah Faiz Ur Rahman",
+      "Yi Yang",
+      "Ignacio Rocco",
+      "Jeet Thakwani",
+      "Rishabh Kabra",
+      "Andrew Zisserman",
+      "Joao Carreira",
+      "Siyu Tang",
+      "Carl Doersch",
+      "Gabriel Brostow"
+    ],
+    "submitted": "2026-09-01",
+    "tags": [
+      "Multi-View 3D Tracking",
+      "Cross-Camera Correspondence",
+      "Geometry Evaluation"
+    ],
+    "datasets": [
+      "TAPVid-MV",
+      "DROID",
+      "EgoExo4D",
+      "Harmony4D",
+      "PACE",
+      "Hi4D",
+      "Waymo Open Dataset",
+      "Perpetua"
+    ],
+    "summary": "以多台同步运动相机中的长期三维点轨迹为基准，区分对应关系与几何恢复造成的误差，涵盖道路驾驶、人类活动与机器人操作。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2609.01899v3",
+      "note": "§4 与附录从七个来源建立 228 段多机位序列。驾驶部分用 Waymo 激光雷达与三个相机视角建立 50 段轨迹，其余来源用于跨域比较。"
+    }
+  },
+  {
     "id": "2608-19536",
     "name": "CVSD-Reg",
     "title": "CVSD-Reg: Cross-Modal Visual Semantic Prior Distillation for Robust LiDAR Registration",
@@ -46209,6 +47981,55 @@
     }
   },
   {
+    "id": "2605-22189",
+    "name": "Unified Risk Map",
+    "track": "perception-other",
+    "year": 2026,
+    "published": "2026-05",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2605.22189",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-26",
+    "citationURL": null,
+    "doi": "10.1109/LRA.2026.3666393",
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No author implementation verified in this pass.",
+    "codeCheckedAt": "2026-12-26",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "title": "Learning A Unified Risk Map for Autonomous Driving in Partially Observable Environments",
+    "authors": [
+      "Jie Jia",
+      "Yaofeng Su",
+      "Zeyu Bao",
+      "Yun Hong",
+      "Bingzhao Gao",
+      "Zhongxue Gan",
+      "Wenchao Ding"
+    ],
+    "submitted": "2026-05-21",
+    "tags": [
+      "Occlusion-Aware Prediction",
+      "Risk Map Learning",
+      "Partial Observability"
+    ],
+    "datasets": [
+      "Waymo Open Motion Dataset",
+      "Derived occlusion and risk labels"
+    ],
+    "summary": "把交通流风险与潜在碰撞风险组织在同一空间表示中，在遮挡区域难以预测单车精确轨迹时，为自车规划提供风险信息。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2605.22189v1",
+      "note": "实验部分以 WOMD 交叉口场景生成视野遮挡和风险监督，沿参考轨迹比较部分观测下的开环风险估计。"
+    }
+  },
+  {
     "id": "2605-18921",
     "name": "Constraint-Verified HD Maps",
     "title": "Geo-Data-Driven HD Map Generation Workflow with Integrated Reference-Free Constraint-Based Verification",
@@ -46411,6 +48232,56 @@
     "citationCheckedAt": "2026-12-08",
     "citationURL": null,
     "updated": "2026-12-04"
+  },
+  {
+    "id": "2605-05014",
+    "name": "CARD",
+    "track": "perception-other",
+    "year": 2026,
+    "published": "2026-05",
+    "venue": "CVPR 2026",
+    "paper": "https://arxiv.org/abs/2605.05014",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-26",
+    "citationURL": null,
+    "project": "https://card.content.cariad.digital",
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No author implementation verified in this pass.",
+    "codeCheckedAt": "2026-12-26",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "updated": "2026-05-07",
+    "title": "CARD: A Multi-Modal Automotive Dataset for Dense 3D Reconstruction in Challenging Road Topography",
+    "authors": [
+      "Gasser Elazab",
+      "Frank Neuhaus",
+      "Tilman Koß",
+      "Malte Splietker",
+      "Aditya Date",
+      "Michael Unterreiner",
+      "Maximilian Jansen",
+      "Olaf Hellwich"
+    ],
+    "submitted": "2026-05-06",
+    "tags": [
+      "Road Topography",
+      "Dense Depth Completion",
+      "Multimodal Reconstruction"
+    ],
+    "datasets": [
+      "CARD"
+    ],
+    "summary": "集中采集坑洼、减速带和不规则路面，用多传感器重建的细粒度几何真值比较单目、双目与深度补全模型识别路面起伏的能力。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2605.05014v2",
+      "note": "§3 与基准实验使用自采多传感器道路序列建立准稠密真值，开展深度零样本评测、微调和深度补全训练测试，单独保留时序场景。"
+    }
   },
   {
     "id": "2605-11594",
@@ -47194,6 +49065,105 @@
     }
   },
   {
+    "id": "2603-03848",
+    "name": "DIACC",
+    "track": "perception-other",
+    "year": 2026,
+    "published": "2026-03",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2603.03848",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-26",
+    "citationURL": null,
+    "doi": "10.1109/TITS.2026.3722278",
+    "code": "https://github.com/lzxphhh/DIACC",
+    "openSource": true,
+    "codeStatus": "released",
+    "codeNote": "Public implementation or benchmark source tree checked via author link. Code not executed.",
+    "codeCheckedAt": "2026-12-26",
+    "githubRepo": "https://github.com/lzxphhh/DIACC",
+    "githubRepoRole": "implementation",
+    "updated": "2026-12-24",
+    "title": "Dual-Interaction-Aware Cooperative Control Strategy for Alleviating Mixed Traffic Congestion",
+    "authors": [
+      "Zhengxuan Liu",
+      "Yuxin Cai",
+      "Yijing Wang",
+      "Xiangkun He",
+      "Chen Lv",
+      "Zhiqiang Zuo"
+    ],
+    "submitted": "2026-03-04",
+    "tags": [
+      "Mixed Traffic Control",
+      "Multi-Agent Reinforcement Learning",
+      "Action Refinement"
+    ],
+    "datasets": [
+      "SUMO",
+      "TransSimHub",
+      "Synthetic bottleneck traffic"
+    ],
+    "summary": "联合建模自动车之间以及自动车与人驾车辆之间的相互作用，用先验规则修正强化学习动作，测试混合交通瓶颈中的通行效率。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2603.03848v2",
+      "note": "§V 在 SUMO 与 TransSimHub 构建缩减车道的瓶颈，改变人驾风格比例及自动车占比训练和比较控制策略。"
+    }
+  },
+  {
+    "id": "2603-02413",
+    "name": "TruckDrive",
+    "track": "perception-other",
+    "year": 2026,
+    "published": "2026-03",
+    "venue": "CVPR 2026",
+    "paper": "https://arxiv.org/abs/2603.02413",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-26",
+    "citationURL": null,
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No author implementation verified in this pass.",
+    "codeCheckedAt": "2026-12-26",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "updated": "2026-03-31",
+    "title": "TruckDrive: Long-Range Autonomous Highway Driving Dataset",
+    "authors": [
+      "Filippo Ghilotti",
+      "Edoardo Palladin",
+      "Samuel Brucker",
+      "Adam Sigal",
+      "Mario Bijelic",
+      "Felix Heide"
+    ],
+    "submitted": "2026-03-02",
+    "tags": [
+      "Long-Range Highway Perception",
+      "Truck Sensor Fusion",
+      "3D Detection"
+    ],
+    "datasets": [
+      "TruckDrive",
+      "nuScenes and KITTI leaderboard results"
+    ],
+    "summary": "面向重卡制动距离长的需求采集高速公路多模态数据，按距离评估二维与三维检测、深度和场景重建，分析远处小目标带来的误差。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2603.02413v2",
+      "note": "数据采集与基准实验以 TruckDrive 统一划分训练和验证高速远距感知，另查 nuScenes、KITTI 历年榜单作为背景对照。"
+    }
+  },
+  {
     "id": "2603-01007",
     "name": "Dr.Occ",
     "track": "perception-other",
@@ -47461,6 +49431,52 @@
     "citationStatus": "unavailable",
     "citationCheckedAt": "2026-10-25",
     "citationURL": null
+  },
+  {
+    "id": "2511-06804",
+    "name": "AgentSUMO",
+    "track": "perception-other",
+    "year": 2025,
+    "published": "2025-11",
+    "venue": "arXiv 2025",
+    "paper": "https://arxiv.org/abs/2511.06804",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-26",
+    "citationURL": null,
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No author implementation verified in this pass.",
+    "codeCheckedAt": "2026-12-26",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "updated": "2026-12-24",
+    "title": "AgentSUMO: An Agentic Framework for Interactive Simulation Scenario Generation in SUMO via Large Language Models",
+    "authors": [
+      "Minwoo Jeong",
+      "Jeeyun Chang",
+      "Yoonjin Yoon"
+    ],
+    "submitted": "2025-11-10",
+    "tags": [
+      "Agentic Simulation",
+      "Scenario Generation",
+      "Signal Control"
+    ],
+    "datasets": [
+      "SUMO",
+      "Seoul and Manhattan road networks",
+      "NYC TLC yellow taxi trips"
+    ],
+    "summary": "把自然语言交通管理目标转为可执行的微观仿真，通过参数校验和反复比较信号方案，检验路口优化是否会恶化周边路网。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2511.06804v2",
+      "note": "实验及案例在首尔、曼哈顿路网验证场景生成，纽约活动散场案例以 TLC 的 32480 次出租车行程构建出行需求。"
+    }
   },
   {
     "id": "2511-08439",
@@ -48001,6 +50017,55 @@
     }
   },
   {
+    "id": "2508-10838",
+    "name": "MAGIC",
+    "track": "perception-other",
+    "year": 2025,
+    "published": "2025-08",
+    "venue": "arXiv 2025",
+    "paper": "https://arxiv.org/abs/2508.10838",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-26",
+    "citationURL": null,
+    "openSource": false,
+    "codeStatus": "pending",
+    "codeNote": "Author repository showed only README.md. No implementation verified.",
+    "codeCheckedAt": "2026-12-26",
+    "githubRepo": "https://github.com/xxxupeng/MAGIC",
+    "githubRepoRole": "pending-implementation",
+    "updated": "2026-12-24",
+    "title": "MAGIC: Learning from Visibility Asymmetry for Unsupervised Stereo Matching",
+    "authors": [
+      "Peng Xu",
+      "Zhiyu Xiang"
+    ],
+    "submitted": "2025-08-14",
+    "tags": [
+      "Unsupervised Stereo",
+      "Occlusion Reasoning",
+      "Multi-Baseline Geometry"
+    ],
+    "datasets": [
+      "MBS20K",
+      "CARLA",
+      "KITTI 2015",
+      "KITTI 2012",
+      "Middlebury",
+      "ETH3D",
+      "DrivingStereo"
+    ],
+    "summary": "利用多基线相机之间遮挡可见性的差异提供视差监督，比较双目模型在遮挡区域和不同天气下的深度估计表现。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2508.10838v4",
+      "note": "数据构建与评测用 CARLA 五相机合成 MBS20K 预训练，在五个真实基准检验迁移，并在 KITTI 进行双目及扩增视图微调。"
+    }
+  },
+  {
     "id": "2508-01778",
     "name": "DiffSemanticFusion",
     "title": "DiffSemanticFusion: Semantic Raster BEV Fusion for Autonomous Driving via Online HD Map Diffusion",
@@ -48314,6 +50379,79 @@
     "citationStatus": "unavailable",
     "citationCheckedAt": "2026-10-25",
     "citationURL": null
+  },
+  {
+    "id": "2507-12462",
+    "name": "SpatialTrackerV2",
+    "track": "perception-other",
+    "year": 2025,
+    "published": "2025-07",
+    "venue": "arXiv 2025",
+    "paper": "https://arxiv.org/abs/2507.12462",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-26",
+    "citationURL": null,
+    "code": "https://github.com/henry123-boy/SpaTrackerV2",
+    "openSource": true,
+    "codeStatus": "released",
+    "codeNote": "Public implementation or benchmark source tree checked via author link. Code not executed.",
+    "codeCheckedAt": "2026-12-26",
+    "githubRepo": "https://github.com/henry123-boy/SpaTrackerV2",
+    "githubRepoRole": "implementation",
+    "updated": "2026-12-24",
+    "title": "SpatialTrackerV2: 3D Point Tracking Made Easy",
+    "authors": [
+      "Yuxi Xiao",
+      "Jianyuan Wang",
+      "Nan Xue",
+      "Nikita Karaev",
+      "Yuri Makarov",
+      "Bingyi Kang",
+      "Xing Zhu",
+      "Hujun Bao",
+      "Yujun Shen",
+      "Xiaowei Zhou"
+    ],
+    "submitted": "2025-07-16",
+    "tags": [
+      "3D Point Tracking",
+      "Camera Motion Estimation",
+      "Depth Supervision"
+    ],
+    "datasets": [
+      "Kubric",
+      "PointOdyssey",
+      "Dynamic Replica",
+      "VKITTI",
+      "TartanAir",
+      "Spring",
+      "DL3DV",
+      "BEDLAM",
+      "MVS-Synth",
+      "CO3Dv2",
+      "COP3D",
+      "WildRGBD",
+      "ScanNet++",
+      "OmniObject3D",
+      "HOI4D",
+      "Ego4D",
+      "Stereo4D",
+      "TAPVid-3D (Aria, DriveTrack, PStudio)",
+      "KITTI",
+      "TUM Dynamics",
+      "Bonn",
+      "Sintel"
+    ],
+    "summary": "将世界坐标中的点运动拆成场景深度、自车位姿及目标运动，联合训练单目三维跟踪器，在 DriveTrack 等序列比较跟踪误差。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2507.12462v3",
+      "note": "§3.3 用前三项提供完整轨迹监督，VKITTI 至 OmniObject3D 提供深度，HOI4D、Ego4D、Stereo4D 提供位姿或弱监督。§4 用 TAPVid-3D 测跟踪，KITTI 等测动态重建。"
+    }
   },
   {
     "id": "2507-18522",
@@ -48716,6 +50854,102 @@
       "status": "verified",
       "source": "https://arxiv.org/pdf/2505.14842v2",
       "note": "方法与结果章节在固定式模拟器上布置三种对向车辆侵入轨迹，记录参与者制动、转向与碰撞结果，用于构建人类避险参照。"
+    }
+  },
+  {
+    "id": "2504-11506",
+    "name": "Data-Light Cultural Alignment",
+    "track": "perception-other",
+    "year": 2025,
+    "published": "2025-04",
+    "venue": "arXiv 2025",
+    "paper": "https://arxiv.org/abs/2504.11506",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-26",
+    "citationURL": null,
+    "code": "https://github.com/DelvinYang/Human-inspired-OpenCode",
+    "openSource": true,
+    "codeStatus": "released",
+    "codeNote": "Public implementation or benchmark source tree checked via author link. Code not executed.",
+    "codeCheckedAt": "2026-12-26",
+    "githubRepo": "https://github.com/DelvinYang/Human-inspired-OpenCode",
+    "githubRepoRole": "implementation",
+    "updated": "2026-12-24",
+    "title": "Human-inspired Data-light Cultural Alignment for Cross-regional Deployment of Autonomous Vehicles",
+    "authors": [
+      "Junjie Yang",
+      "Hongliang Lu",
+      "Ziyi Shi",
+      "Hai Yang"
+    ],
+    "submitted": "2025-04-15",
+    "tags": [
+      "Cross-Regional Deployment",
+      "Driving Style Transfer",
+      "Inverse Reinforcement Learning"
+    ],
+    "datasets": [
+      "AD4CHE",
+      "SinD",
+      "NGSIM",
+      "CitySim",
+      "highD",
+      "inD"
+    ],
+    "summary": "分离可跨地区迁移的驾驶能力和受当地习惯影响的决策偏好，通过少量本地轨迹调整策略，比较不同地区道路行为差异。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2504.11506v3",
+      "note": "表 1 和跨区域实验分别使用中国、美国、德国的高速和城市自然驾驶轨迹，比较不同目标区域数据预算下的适应表现。"
+    }
+  },
+  {
+    "id": "2504-01336",
+    "name": "DL-NMPC-SD",
+    "track": "perception-other",
+    "year": 2025,
+    "published": "2025-04",
+    "venue": "arXiv 2025",
+    "paper": "https://arxiv.org/abs/2504.01336",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-26",
+    "citationURL": null,
+    "doi": "10.1109/TNNLS.2025.3549816",
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No author implementation verified in this pass.",
+    "codeCheckedAt": "2026-12-26",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "title": "Inverse RL Scene Dynamics Learning for Nonlinear Predictive Control in Autonomous Vehicles",
+    "authors": [
+      "Sorin Grigorescu",
+      "Mihai Zaha"
+    ],
+    "submitted": "2025-04-02",
+    "tags": [
+      "Inverse Reinforcement Learning",
+      "Scene Dynamics",
+      "Nonlinear MPC"
+    ],
+    "datasets": [
+      "GridSim",
+      "RovisLab AMTU",
+      "Volkswagen Passat road recordings"
+    ],
+    "summary": "从时序距离观测和专家示范中学习场景对车辆运动的影响，用逆强化学习改进非线性预测控制器并测试实际导航。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2504.01336v1",
+      "note": "§IV 及实验章节用 GridSim 和实测观测、车辆状态及专家轨迹学习补偿项，评测含 AMTU 室内外试验与全尺寸车辆道路验证。"
     }
   },
   {
@@ -49186,6 +51420,55 @@
       "status": "verified",
       "source": "https://arxiv.org/pdf/2011.00054v1",
       "note": "Scenario-Based Testing、仿真与部署判断章节说明如何从路测提取场景、用封闭场地验证并回放仿真。未发布独立训练集。"
+    }
+  },
+  {
+    "id": "2006-06412",
+    "name": "Human Driving with GAIL",
+    "track": "perception-other",
+    "year": 2020,
+    "published": "2020-06",
+    "venue": "arXiv 2020",
+    "paper": "https://arxiv.org/abs/2006.06412",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-26",
+    "citationURL": null,
+    "doi": "10.1109/TITS.2022.3227738",
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No author implementation verified in this pass.",
+    "codeCheckedAt": "2026-12-26",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "updated": "2023-02-07",
+    "title": "Modeling Human Driving Behavior through Generative Adversarial Imitation Learning",
+    "authors": [
+      "Raunak Bhattacharyya",
+      "Blake Wulfe",
+      "Derek Phillips",
+      "Alex Kuefler",
+      "Jeremy Morton",
+      "Ransalu Senanayake",
+      "Mykel Kochenderfer"
+    ],
+    "submitted": "2020-06-10",
+    "tags": [
+      "Generative Adversarial Imitation Learning",
+      "Driver Behavior Modeling",
+      "Traffic Simulation"
+    ],
+    "datasets": [
+      "NGSIM US-101"
+    ],
+    "summary": "用生成对抗模仿学习建立随机驾驶行为模型，检验交通仿真中策略生成的车辆运动及长期驾驶特征与真实轨迹的一致性。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2006.06412v2",
+      "note": "问题定义与实验部分使用 NGSIM 的 US-101 高速轨迹作为人驾示范，训练并比较生成策略和真实运动统计。"
     }
   }
 ]
