@@ -2,7 +2,7 @@
   "checkedAt": "2026-10-09",
   "scope": "Per-paper repository identity and release-availability audit. Repository roots and README release statements were inspected; implementations were not executed. A no-match result is not proof that no public implementation exists. Third-party paper lists and same-name repositories were not treated as author code.",
   "coverage": {
-    "papers": 1215,
+    "papers": 1237,
     "repositoryNameSearches": 85,
     "identifierFileSearches": 78,
     "repositoryRootChecks": 166,
@@ -21977,6 +21977,300 @@
         "https://arxiv.org/abs/2507.12462",
         "https://arxiv.org/pdf/2507.12462v3",
         "https://github.com/henry123-boy/SpaTrackerV2"
+      ]
+    },
+    "2612-27493": {
+      "checkedAt": "2026-12-27",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.27493",
+        "https://arxiv.org/pdf/2612.27493v1"
+      ]
+    },
+    "2210-08061": {
+      "checkedAt": "2026-12-27",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2210.08061",
+        "https://arxiv.org/pdf/2210.08061v1"
+      ]
+    },
+    "2001-09113": {
+      "checkedAt": "2026-12-27",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2001.09113",
+        "https://arxiv.org/pdf/2001.09113v1"
+      ]
+    },
+    "2105-08169": {
+      "checkedAt": "2026-12-27",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2105.08169",
+        "https://arxiv.org/pdf/2105.08169v2"
+      ]
+    },
+    "1801-06523": {
+      "checkedAt": "2026-12-27",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/1801.06523",
+        "https://arxiv.org/pdf/1801.06523v1"
+      ]
+    },
+    "2503-03262": {
+      "checkedAt": "2026-12-27",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/AV-Lab/Trajectory_Prediction_Models_Zoo",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Author resource with training and evaluation scripts for the accompanying prediction toolkit. No execution test.",
+      "evidence": [
+        "https://arxiv.org/abs/2503.03262",
+        "https://arxiv.org/pdf/2503.03262v3",
+        "https://github.com/AV-Lab/Trajectory_Prediction_Models_Zoo"
+      ]
+    },
+    "2505-09074": {
+      "checkedAt": "2026-12-27",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2505.09074",
+        "https://arxiv.org/pdf/2505.09074v4",
+        "https://trends-in-motion-prediction-2025.github.io/"
+      ]
+    },
+    "2108-02753": {
+      "checkedAt": "2026-12-27",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2108.02753",
+        "https://arxiv.org/pdf/2108.02753v1"
+      ]
+    },
+    "2509-08302": {
+      "checkedAt": "2026-12-27",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2509.08302",
+        "https://arxiv.org/pdf/2509.08302v1"
+      ]
+    },
+    "2610-22450": {
+      "checkedAt": "2026-12-27",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2610.22450",
+        "https://arxiv.org/pdf/2610.22450v1"
+      ]
+    },
+    "2011-00892": {
+      "checkedAt": "2026-12-27",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2011.00892",
+        "https://arxiv.org/pdf/2011.00892v2"
+      ]
+    },
+    "2505-14881": {
+      "checkedAt": "2026-12-27",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/TrafficComposer/TrafficComposer",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Author resource with trafficcomposer and benchmark directories. No execution test.",
+      "evidence": [
+        "https://arxiv.org/abs/2505.14881",
+        "https://arxiv.org/pdf/2505.14881v2",
+        "https://github.com/TrafficComposer/TrafficComposer"
+      ]
+    },
+    "2101-06554": {
+      "checkedAt": "2026-12-27",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2101.06554",
+        "https://arxiv.org/pdf/2101.06554v1"
+      ]
+    },
+    "2205-00376": {
+      "checkedAt": "2026-12-27",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2205.00376",
+        "https://arxiv.org/pdf/2205.00376v2",
+        "https://nullmax-vision.github.io"
+      ]
+    },
+    "2106-11037": {
+      "checkedAt": "2026-12-27",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2106.11037",
+        "https://arxiv.org/pdf/2106.11037v3",
+        "https://once-for-auto-driving.github.io/index.html"
+      ]
+    },
+    "2502-16389": {
+      "checkedAt": "2026-12-27",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2502.16389",
+        "https://arxiv.org/pdf/2502.16389v1"
+      ]
+    },
+    "1910-07738": {
+      "checkedAt": "2026-12-27",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/1910.07738",
+        "https://arxiv.org/pdf/1910.07738v2"
+      ]
+    },
+    "2505-14053": {
+      "checkedAt": "2026-12-27",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2505.14053",
+        "https://arxiv.org/pdf/2505.14053v2"
+      ]
+    },
+    "2603-24989": {
+      "checkedAt": "2026-12-27",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2603.24989",
+        "https://arxiv.org/pdf/2603.24989v1"
+      ]
+    },
+    "2604-27414": {
+      "checkedAt": "2026-12-27",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2604.27414",
+        "https://arxiv.org/pdf/2604.27414v1"
+      ]
+    },
+    "2605-10858": {
+      "checkedAt": "2026-12-27",
+      "codeStatus": "released",
+      "codeScope": "partial",
+      "repository": "https://github.com/worldbench/WorldLens",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Author resource with worldbench and tools directories for the benchmark, coverage of later extensions not established. No execution test.",
+      "evidence": [
+        "https://arxiv.org/abs/2605.10858",
+        "https://arxiv.org/pdf/2605.10858v1",
+        "https://github.com/worldbench/WorldLens",
+        "https://worldbench.github.io/worldlens"
+      ]
+    },
+    "2307-01492": {
+      "checkedAt": "2026-12-27",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/NVlabs/FB-BEV",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Author resource with mmdet3d and occupancy_configs directories. No execution test.",
+      "evidence": [
+        "https://arxiv.org/abs/2307.01492",
+        "https://arxiv.org/pdf/2307.01492v1",
+        "https://github.com/NVlabs/FB-BEV"
       ]
     }
   },
