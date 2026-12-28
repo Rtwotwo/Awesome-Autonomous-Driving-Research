@@ -2,7 +2,7 @@
   "checkedAt": "2026-10-09",
   "scope": "Per-paper repository identity and release-availability audit. Repository roots and README release statements were inspected; implementations were not executed. A no-match result is not proof that no public implementation exists. Third-party paper lists and same-name repositories were not treated as author code.",
   "coverage": {
-    "papers": 1237,
+    "papers": 1250,
     "repositoryNameSearches": 85,
     "identifierFileSearches": 78,
     "repositoryRootChecks": 166,
@@ -22271,6 +22271,180 @@
         "https://arxiv.org/abs/2307.01492",
         "https://arxiv.org/pdf/2307.01492v1",
         "https://github.com/NVlabs/FB-BEV"
+      ]
+    },
+    "2609-21404": {
+      "checkedAt": "2026-12-28",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2609.21404",
+        "https://arxiv.org/pdf/2609.21404v1"
+      ]
+    },
+    "2609-07420": {
+      "checkedAt": "2026-12-28",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/2tianyao1/ViCross",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Author repository with scripts and swift source directories. No execution test.",
+      "evidence": [
+        "https://arxiv.org/abs/2609.07420",
+        "https://arxiv.org/pdf/2609.07420v1",
+        "https://github.com/2tianyao1/ViCross"
+      ]
+    },
+    "2607-09428": {
+      "checkedAt": "2026-12-28",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2607.09428",
+        "https://arxiv.org/pdf/2607.09428v1"
+      ]
+    },
+    "2512-05482": {
+      "checkedAt": "2026-12-28",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/mm1129/concept_based_rare_detector_2025",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Author repository with projects/detect_rare_images and package configuration. No execution test.",
+      "evidence": [
+        "https://arxiv.org/abs/2512.05482",
+        "https://arxiv.org/pdf/2512.05482v1",
+        "https://github.com/mm1129/concept_based_rare_detector_2025"
+      ]
+    },
+    "2509-16478": {
+      "checkedAt": "2026-12-28",
+      "codeStatus": "pending",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "Data availability statement announces a Figshare replication package. Implementation not verified.",
+      "evidence": [
+        "https://arxiv.org/abs/2509.16478",
+        "https://arxiv.org/pdf/2509.16478v2"
+      ]
+    },
+    "2501-11260": {
+      "checkedAt": "2026-12-28",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "Author resource lists, no model implementation verified.",
+      "evidence": [
+        "https://arxiv.org/abs/2501.11260",
+        "https://arxiv.org/pdf/2501.11260v4",
+        "https://github.com/FengZicai/AwesomeWMAD",
+        "https://github.com/FengZicai/WMAD-Benchmarks"
+      ]
+    },
+    "2405-09049": {
+      "checkedAt": "2026-12-28",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2405.09049",
+        "https://arxiv.org/pdf/2405.09049v2"
+      ]
+    },
+    "2403-17373": {
+      "checkedAt": "2026-12-28",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2403.17373",
+        "https://arxiv.org/pdf/2403.17373v1"
+      ]
+    },
+    "2401-12888": {
+      "checkedAt": "2026-12-28",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "Author resource lists, no model implementation verified.",
+      "evidence": [
+        "https://arxiv.org/abs/2401.12888",
+        "https://arxiv.org/pdf/2401.12888v2",
+        "https://github.com/LincanLi98/Awesome-Data-Centric-Autonomous-Driving"
+      ]
+    },
+    "2306-01917": {
+      "checkedAt": "2026-12-28",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/2306.01917",
+        "https://arxiv.org/pdf/2306.01917v1"
+      ]
+    },
+    "1812-05389": {
+      "checkedAt": "2026-12-28",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/1812.05389",
+        "https://arxiv.org/pdf/1812.05389v1"
+      ]
+    },
+    "1807-08415": {
+      "checkedAt": "2026-12-28",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/1807.08415",
+        "https://arxiv.org/pdf/1807.08415v2"
+      ]
+    },
+    "1708-06374": {
+      "checkedAt": "2026-12-28",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "No author implementation verified in this pass.",
+      "evidence": [
+        "https://arxiv.org/abs/1708.06374",
+        "https://arxiv.org/pdf/1708.06374v6"
       ]
     }
   },

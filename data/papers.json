@@ -4291,6 +4291,50 @@
     }
   },
   {
+    "id": "2609-21404",
+    "name": "SC-IMM Teacher",
+    "track": "e2e",
+    "year": 2026,
+    "published": "2026-09",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2609.21404",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-28",
+    "citationURL": null,
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No author implementation verified in this pass.",
+    "codeCheckedAt": "2026-12-28",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "title": "Stabilizing Trajectory Outputs in End-to-End Autonomous Driving via SC-IMM Based Teacher Signals",
+    "authors": [
+      "Siewoo Kim",
+      "Seung-Hyun Kong"
+    ],
+    "submitted": "2026-09-18",
+    "tags": [
+      "端到端规划",
+      "交互多模型滤波",
+      "轨迹稳定性"
+    ],
+    "datasets": [
+      "CARLA",
+      "PDM-Lite 专家轨迹",
+      "Town12 自建百条短路线"
+    ],
+    "summary": "训练时将专家轨迹分解成路径和速度，用考虑场景条件的运动模型生成辅助标签。推理沿用原控制器，以闭环路线检验抖动和碰撞变化。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2609.21404v1",
+      "note": "闭环实验与图 3 使用 PDM-Lite 采集训练序列，按场景生成路径、速度与模式监督，在 Town12 的 100 条约 300 米路线测驾驶表现与平顺性。"
+    }
+  },
+  {
     "id": "2609-31383",
     "name": "ECO",
     "title": "Guiding End-to-End Driving Models with Endpoint-Constrained Trajectory Optimization",
@@ -4324,24 +4368,28 @@
   {
     "id": "2609-26618",
     "name": "NavSafe-∞",
-    "title": "NavSafe-∞: Benchmarking Closed-Loop Driving Safety in Photorealistic Environments",
+    "title": "NavSafe-$\\infty$: Benchmarking Closed-Loop Driving Safety in Photorealistic Environments",
     "track": "e2e",
     "year": 2026,
     "published": "2026-09",
     "venue": "2026",
     "tags": [
-      "Closed-Loop Benchmark",
-      "Photorealistic Simulation",
-      "Safety Evaluation"
+      "闭环安全评测",
+      "交互事件",
+      "三维高斯重建"
     ],
     "datasets": [
-      "NavSafe-∞"
+      "NavSafe-∞（28 类共 280 个场景）",
+      "NAVSIM",
+      "nuPlan",
+      "NVIDIA NRE/NuRec",
+      "扰动与恢复演示"
     ],
     "paper": "https://arxiv.org/abs/2609.26618",
     "openSource": true,
     "codeStatus": "released",
     "stars": 31,
-    "summary": "NavSafe-∞ provides 280 photorealistic closed-loop scenarios across 28 event types, with explicit success and failure criteria. Evaluating 20 end-to-end policies exposes gaps between open-loop gains and interactive safety, including limited recovery and reward-hacking behaviors.",
+    "summary": "在可交互的实景重建环境中逐类定义事件成功和失败条件，比较规划器的离线得分与实际闭环表现，并研究偏离原轨迹后的恢复能力。",
     "zoteroKey": "bao_navsafe-infty_2026",
     "codeCheckedAt": "2026-10-09",
     "code": "https://github.com/VAIL-UCLA/NavSafe-infty",
@@ -4352,7 +4400,26 @@
     "citationURL": "https://openalex.org/W7214111511",
     "githubRepo": "https://github.com/VAIL-UCLA/NavSafe-infty",
     "githubRepoRole": "implementation",
-    "githubStarsCheckedAt": "2026-10-09"
+    "githubStarsCheckedAt": "2026-10-09",
+    "updated": "2026-10-04",
+    "authors": [
+      "Yuxin Bao",
+      "Hongwei Ruan",
+      "Luobin Wang",
+      "Seth Z. Zhao",
+      "Ziyang Leng",
+      "Zihan Zhang",
+      "Yu Zeng",
+      "Rowan McAllister",
+      "Henrik Christensen",
+      "Bolei Zhou"
+    ],
+    "submitted": "2026-09-22",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2609.26618v2",
+      "note": "基准构建、评测及附录列出逐事件重建环境及恢复轨迹，比较 NAVSIM 与闭环安全表现。附录以 nuPlan 标签筛选场景，G.1 还列出 Waymo 日志接口，仅支持读取不算实测集。"
+    }
   },
   {
     "id": "2609-21486",
@@ -5643,11 +5710,13 @@
     "published": "2026-01",
     "venue": "2026",
     "tags": [
-      "Lateral-Longitudinal Planning",
-      "Path-Conditioned Planning"
+      "端到端规划",
+      "横纵向对齐",
+      "分布变化评测"
     ],
     "datasets": [
       "Bench2Drive",
+      "CARLA",
       "Fail2Drive",
       "nuScenes"
     ],
@@ -5658,7 +5727,7 @@
     "code": "https://github.com/YanhaoWu/AlignDrive",
     "project": "https://yanhaowu.github.io/AlignDrive/",
     "codeStatus": "pending",
-    "summary": "AlignDrive couples lateral path choice with speed planning: longitudinal motion is predicted along the selected path rather than independently. It also augments training with rare collision-avoidance situations, improving coordination and reported performance on Bench2Drive and Fail2Drive.",
+    "summary": "让横向路径选择与纵向速度估计相互约束，减少两者独立预测造成的轨迹冲突，分别检验常规闭环驾驶和未见场景的泛化。",
     "citationCount": 0,
     "citationSource": "OpenAlex",
     "citationStatus": "available",
@@ -5668,7 +5737,25 @@
     "githubRepo": "https://github.com/YanhaoWu/AlignDrive",
     "githubRepoRole": "pending-implementation",
     "githubStarsCheckedAt": "2026-10-09",
-    "codeCheckedAt": "2026-10-09"
+    "codeCheckedAt": "2026-10-09",
+    "updated": "2026-10-22",
+    "authors": [
+      "Yanhao Wu",
+      "Haoyang Zhang",
+      "Fei He",
+      "Rui Wu",
+      "Yanhu Shan",
+      "Congpei Qiu",
+      "Liang Gao",
+      "Wei Ke",
+      "Tong Zhang"
+    ],
+    "submitted": "2026-01-05",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2601.01762v5",
+      "note": "附录列出 950 段训练和 50 段验证，§4.1 在 Bench2Drive 的 220 条测试路线闭环评估，以 Fail2Drive 成对路线测试泛化，在 nuScenes 进行真实数据开环评测。"
+    }
   },
   {
     "id": "2601-03460",
@@ -14261,12 +14348,14 @@
     "published": "2026-01",
     "venue": "2026",
     "tags": [
-      "Scene-to-Goal Reasoning",
-      "Hierarchical Planning",
-      "3D Grounding"
+      "端到端驾驶",
+      "场景到目标分层推理",
+      "占用辅助监督"
     ],
     "datasets": [
-      "NAVSIM"
+      "NAVSIM navtrain",
+      "NAVSIM navtest",
+      "占用标签和点云衍生监督"
     ],
     "paper": "https://arxiv.org/abs/2601.05640",
     "openSource": true,
@@ -14274,7 +14363,7 @@
     "zoteroKey": "li_sgdrive_2026",
     "code": "https://github.com/LogosRoboticsGroup/SGDrive",
     "codeStatus": "released",
-    "summary": "SGDrive structures driving reasoning around a scene-agent-goal hierarchy: understand the overall context, focus on safety-critical agents, then formulate short-term goals before acting. This hierarchy is designed to make a general VLM's representations more useful for 3D driving.",
+    "summary": "将驾驶决策拆成场景理解、参与者交互与目标推断，借助几何预测提供空间监督，检验分层表征对纯相机轨迹规划的贡献。",
     "citationCount": 0,
     "citationSource": "OpenAlex",
     "citationStatus": "available",
@@ -14283,7 +14372,25 @@
     "githubRepo": "https://github.com/LogosRoboticsGroup/SGDrive",
     "githubRepoRole": "implementation",
     "githubStarsCheckedAt": "2026-10-09",
-    "codeCheckedAt": "2026-10-09"
+    "codeCheckedAt": "2026-10-09",
+    "updated": "2026-01-12",
+    "authors": [
+      "Jingyu Li",
+      "Junjie Wu",
+      "Dongnan Hu",
+      "Xiangkai Huang",
+      "Bin Sun",
+      "Zhihui Hao",
+      "Xianpeng Lang",
+      "Xiatian Zhu",
+      "Li Zhang"
+    ],
+    "submitted": "2026-01-09",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2601.05640v2",
+      "note": "方法与实验章节用 navtrain 训练验证、navtest 测试，几何分支使用占用真值或点云生成的占用监督。"
+    }
   },
   {
     "id": "2601-05611",
@@ -16226,19 +16333,22 @@
     "published": "2023-12",
     "venue": "2023",
     "tags": [
-      "Multimodal LLM",
-      "Behavior Planning",
-      "Closed-Loop Driving"
+      "多模态语言模型",
+      "行为规划",
+      "决策状态对齐"
     ],
     "datasets": [
-      "CARLA Town05Long"
+      "CARLA 八地图自采驾驶数据（280 小时）",
+      "决策状态与解释标注",
+      "CARLA Town05 Long",
+      "Apollo"
     ],
     "paper": "https://arxiv.org/abs/2312.09245",
     "code": "https://github.com/OpenGVLab/DriveMLM",
     "openSource": false,
     "stars": 184,
     "codeStatus": "pending",
-    "summary": "DriveMLM connects multimodal language decisions to standard behavioral-planning states, enabling an LLM to make explainable closed-loop decisions within existing driving stacks.",
+    "summary": "这份技术报告将多模态模型的输出约束为规划模块能够执行的行为状态，利用驾驶规则与用户指令生成决策及理由，再接入仿真闭环评估。",
     "citationCount": 40,
     "citationSource": "OpenAlex",
     "citationStatus": "available",
@@ -16248,7 +16358,27 @@
     "githubRepo": "https://github.com/OpenGVLab/DriveMLM",
     "githubRepoRole": "pending-implementation",
     "githubStarsCheckedAt": "2026-10-09",
-    "codeCheckedAt": "2026-10-09"
+    "codeCheckedAt": "2026-10-09",
+    "doi": "10.1007/s44267-025-00095-w",
+    "updated": "2025-12-17",
+    "authors": [
+      "Erfei Cui",
+      "Wenhai Wang",
+      "Zhiqi Li",
+      "Jiangwei Xie",
+      "Haoming Zou",
+      "Hanming Deng",
+      "Gen Luo",
+      "Lewei Lu",
+      "Xizhou Zhu",
+      "Jifeng Dai"
+    ],
+    "submitted": "2023-12-14",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2312.09245v3",
+      "note": "数据采集与闭环实验用八张地图上的驾驶记录构建决策和解释监督，接入 Apollo 在 Town05 Long 测试。"
+    }
   },
   {
     "id": "2312-07488",
@@ -21451,12 +21581,15 @@
     "submitted": "2026-11-05",
     "venue": "arXiv 2026",
     "tags": [
-      "Persistent World Memory",
-      "Online Reinforcement Learning",
-      "Long-Horizon Simulation"
+      "驾驶世界模型",
+      "场景记忆",
+      "在线强化学习"
     ],
     "datasets": [
-      "nuScenes"
+      "nuScenes",
+      "自采 12.18 万段驾驶视频",
+      "350 段长时评测集",
+      "定位关联视觉参考库"
     ],
     "paper": "https://arxiv.org/abs/2611.07939",
     "project": "https://fudan-generative-vision.github.io/WAM-Sim/",
@@ -21464,7 +21597,7 @@
     "codeStatus": "not-found",
     "codeNote": "Official project page has Code and Hugging Face labels but no actionable resource links; omit the GitHub icon.",
     "stars": null,
-    "summary": "Anchors driving video rollouts with persistent road, scene and instance memory, then refines generated rollouts with online flow-matching reinforcement learning.",
+    "summary": "利用持久的道路、场景与物体记忆约束视频生成，再从模型自己生成的视频中学习。评测关注遮挡、视角改变和长时间推演后目标是否保持一致。",
     "codeCheckedAt": "2026-11-15",
     "githubRepo": null,
     "githubRepoRole": null,
@@ -21473,7 +21606,13 @@
     "citationSource": "OpenAlex",
     "citationStatus": "unavailable",
     "citationCheckedAt": "2026-11-15",
-    "citationURL": null
+    "citationURL": null,
+    "updated": "2026-11-20",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2611.07939v2",
+      "note": "实验数据章节用 nuScenes 的 700 个训练与 150 个验证场景进行标准评测。自采约千小时视频配套目标框、地图、GPS 与描述，另用 350 段测长时一致性。"
+    }
   },
   {
     "id": "2611-07912",
@@ -27181,6 +27320,51 @@
     "githubRepoRole": "implementation",
     "githubStarsCheckedAt": "2026-10-09",
     "codeCheckedAt": "2026-10-09"
+  },
+  {
+    "id": "2501-11260",
+    "name": "WMAD Survey",
+    "track": "world-model",
+    "year": 2025,
+    "published": "2025-01",
+    "venue": "arXiv 2025",
+    "paper": "https://arxiv.org/abs/2501.11260",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-28",
+    "citationURL": null,
+    "project": "https://github.com/FengZicai/AwesomeWMAD",
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "Author resource lists, no model implementation verified.",
+    "codeCheckedAt": "2026-12-28",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "updated": "2025-09-10",
+    "title": "A Survey of World Models for Autonomous Driving",
+    "authors": [
+      "Tuo Feng",
+      "Wenguan Wang",
+      "Yi Yang"
+    ],
+    "submitted": "2025-01-20",
+    "tags": [
+      "驾驶世界模型综述",
+      "生成表征",
+      "规划评测"
+    ],
+    "datasets": [
+      "驾驶世界模型论文与原文评测结果"
+    ],
+    "summary": "从场景表示和未来状态生成梳理驾驶世界模型，比较不同模态的预测任务及评测指标，分析预测质量与下游规划表现的关系。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2501.11260v4",
+      "note": "§6 汇总原论文报告的数值，按视频、点云、占用生成和轨迹规划梳理基准。未把被综述论文使用的数据列为独立训练集。"
+    }
   },
   {
     "id": "2501-14729",
@@ -48195,6 +48379,52 @@
     }
   },
   {
+    "id": "2609-07420",
+    "name": "ViCross",
+    "track": "perception-other",
+    "year": 2026,
+    "published": "2026-09",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2609.07420",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-28",
+    "citationURL": null,
+    "code": "https://github.com/2tianyao1/ViCross",
+    "openSource": true,
+    "codeStatus": "released",
+    "codeNote": "Author repository with scripts and swift source directories. No execution test.",
+    "codeCheckedAt": "2026-12-28",
+    "githubRepo": "https://github.com/2tianyao1/ViCross",
+    "githubRepoRole": "implementation",
+    "title": "Unified Vision-Centric Pedestrian Crossing Action Prediction via Adaptive Patch Projection and Proactive Spatial Rectification",
+    "authors": [
+      "Yao Tian",
+      "Le Yang",
+      "Binglu Wang"
+    ],
+    "submitted": "2026-09-07",
+    "tags": [
+      "行人过街预测",
+      "自适应图像分块",
+      "空间校正"
+    ],
+    "datasets": [
+      "JAAD_beh",
+      "JAAD_all",
+      "PIE"
+    ],
+    "summary": "在高分辨率驾驶画面中为远处行人分配更合适的图像块，再校正行人的空间位置。作者对比三个划分，分析纯视觉方案对不同过街情境的适应性。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2609.07420v1",
+      "note": "实验章节按行为子集、全体行人与 PIE 的划分分别训练和评测过街动作分类，比较视觉输入与多源方法。"
+    }
+  },
+  {
     "id": "2609-04777",
     "name": "AV Incident Management Exercises",
     "track": "perception-other",
@@ -48840,6 +49070,50 @@
       "status": "verified",
       "source": "https://arxiv.org/pdf/2607.14203v3",
       "note": "训练与 §5.1–5.3 用雷达辅助几何监督，Waymo 对比重建，内部留出集测试消融及 AlpaSim 闭环集成。"
+    }
+  },
+  {
+    "id": "2607-09428",
+    "name": "Multimodal Scenario Search",
+    "track": "perception-other",
+    "year": 2026,
+    "published": "2026-07",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2607.09428",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-28",
+    "citationURL": null,
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No author implementation verified in this pass.",
+    "codeCheckedAt": "2026-12-28",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "title": "Multimodal Scenario Similarity Search for Autonomous Driving",
+    "authors": [
+      "Tamás Matuszka",
+      "András Tamásy",
+      "Balázs Szolár"
+    ],
+    "submitted": "2026-07-10",
+    "tags": [
+      "数据挖掘",
+      "场景相似度检索",
+      "运动表征"
+    ],
+    "datasets": [
+      "扩展版 aiMotive Multimodal Dataset",
+      "行车训练序列（超过 30 万段）"
+    ],
+    "summary": "将视觉外观和自车运动结合检索相似路况，减少画面相似但交互不同的误匹配，重点分析加塞、行人横穿、转弯及排队场景。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2607.09428v1",
+      "note": "§4.1 以扩展集的 13 类场景构建检索基准，重点测七类动态交互。消融实验比较训练序列规模及自车运动特征。"
     }
   },
   {
@@ -50661,6 +50935,48 @@
     "citationURL": null
   },
   {
+    "id": "2512-05482",
+    "name": "Concept-Based Rare Detection",
+    "track": "perception-other",
+    "year": 2025,
+    "published": "2025-12",
+    "venue": "arXiv 2025",
+    "paper": "https://arxiv.org/abs/2512.05482",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-28",
+    "citationURL": null,
+    "code": "https://github.com/mm1129/concept_based_rare_detector_2025",
+    "openSource": true,
+    "codeStatus": "released",
+    "codeNote": "Author repository with projects/detect_rare_images and package configuration. No execution test.",
+    "codeCheckedAt": "2026-12-28",
+    "githubRepo": "https://github.com/mm1129/concept_based_rare_detector_2025",
+    "githubRepoRole": "implementation",
+    "title": "Concept-based Explainable Data Mining with VLM for 3D Detection",
+    "authors": [
+      "Mai Tsujimoto"
+    ],
+    "submitted": "2025-12-05",
+    "tags": [
+      "长尾数据挖掘",
+      "视觉语言概念",
+      "三维目标检测"
+    ],
+    "datasets": [
+      "nuScenes"
+    ],
+    "summary": "用视觉语言模型把图像转成可解释的概念，按概念选择稀有目标样本训练点云检测器，分析在减少训练数据时哪些长尾类别能够受益。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2512.05482v1",
+      "note": "方法、实验与附录以 nuScenes 图像提取语义概念并筛选对应点云训练样本，比较不同采样预算下的三维检测。"
+    }
+  },
+  {
     "id": "2512-03510",
     "name": "CSMapping",
     "track": "perception-other",
@@ -51047,6 +51363,55 @@
     "citationStatus": "unavailable",
     "citationCheckedAt": "2026-10-25",
     "citationURL": null
+  },
+  {
+    "id": "2509-16478",
+    "name": "CoCoMagic",
+    "track": "perception-other",
+    "year": 2025,
+    "published": "2025-09",
+    "venue": "arXiv 2025",
+    "paper": "https://arxiv.org/abs/2509.16478",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-28",
+    "citationURL": null,
+    "openSource": false,
+    "codeStatus": "pending",
+    "codeNote": "Data availability statement announces a Figshare replication package. Implementation not verified.",
+    "codeCheckedAt": "2026-12-28",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "doi": "10.1145/3821438",
+    "updated": "2026-05-14",
+    "title": "Constrained Co-evolutionary Metamorphic Differential Testing for Autonomous Systems with an Interpretability Approach",
+    "authors": [
+      "Hossein Yousefizadeh",
+      "Shenghui Gu",
+      "Lionel C. Briand",
+      "Ali Nasr"
+    ],
+    "submitted": "2025-09-20",
+    "tags": [
+      "版本回归测试",
+      "协同进化",
+      "蜕变测试"
+    ],
+    "datasets": [
+      "CARLA",
+      "InterFuser 原版与重训版",
+      "增采仿真训练集",
+      "行为差异标注与问卷"
+    ],
+    "summary": "用约束搜索构造有关联的驾驶情境，对比同一驾驶系统重训前后的行为。解释模型提炼触发严重差异的场景条件，帮助定位版本回归。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2509.16478v2",
+      "note": "实验设置和数据可用性章节用仿真采集流程补充训练数据以产生新版本，以场景差异记录训练解释器并通过问卷评估。"
+    }
   },
   {
     "id": "2509-08302",
@@ -52673,6 +53038,151 @@
     }
   },
   {
+    "id": "2405-09049",
+    "name": "Perception Without Vision",
+    "track": "perception-other",
+    "year": 2024,
+    "published": "2024-05",
+    "venue": "arXiv 2024",
+    "paper": "https://arxiv.org/abs/2405.09049",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-28",
+    "citationURL": null,
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No author implementation verified in this pass.",
+    "codeCheckedAt": "2026-12-28",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "updated": "2024-05-20",
+    "title": "Perception Without Vision for Trajectory Prediction: Ego Vehicle Dynamics as Scene Representation for Efficient Active Learning in Autonomous Driving",
+    "authors": [
+      "Ross Greer",
+      "Mohan Trivedi"
+    ],
+    "submitted": "2024-05-15",
+    "tags": [
+      "主动学习",
+      "自车动力学",
+      "轨迹预测"
+    ],
+    "datasets": [
+      "nuScenes"
+    ],
+    "summary": "在标注其他参与者之前，先根据自车的运动状态选取有代表性的片段。研究检验这种低成本筛选能否改善有限预算下的轨迹预测。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2405.09049v2",
+      "note": "实验在 nuScenes 中用自车轨迹和动态状态筛选训练场景，与随机采样比较不同标注预算下的预测表现。"
+    }
+  },
+  {
+    "id": "2403-17373",
+    "name": "AIDE",
+    "track": "perception-other",
+    "year": 2024,
+    "published": "2024-03",
+    "venue": "arXiv 2024",
+    "paper": "https://arxiv.org/abs/2403.17373",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-28",
+    "citationURL": null,
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No author implementation verified in this pass.",
+    "codeCheckedAt": "2026-12-28",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "title": "AIDE: An Automatic Data Engine for Object Detection in Autonomous Driving",
+    "authors": [
+      "Mingfu Liang",
+      "Jong-Chyi Su",
+      "Samuel Schulter",
+      "Sparsh Garg",
+      "Shiyu Zhao",
+      "Ying Wu",
+      "Manmohan Chandraker"
+    ],
+    "submitted": "2024-03-26",
+    "tags": [
+      "自动数据闭环",
+      "开放世界目标检测",
+      "新类挖掘"
+    ],
+    "datasets": [
+      "Mapillary",
+      "Cityscapes",
+      "nuImages",
+      "BDD100K",
+      "Waymo Open Dataset",
+      "KITTI",
+      "COCO"
+    ],
+    "summary": "从道路图像中定位检测器遗漏的目标，检索相似样本并更新检测模型。通过隐藏五类目标的标签，比较自动挖掘和监督学习发现新类别的能力。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2403.17373v1",
+      "note": "§4.1 前六个来源联合训练初始检测器，隐藏 Mapillary 和 nuImages 的五类标签模拟新目标。COCO 用于类别词表及候选框组件预训练。"
+    }
+  },
+  {
+    "id": "2401-12888",
+    "name": "Data-Centric Evolution",
+    "track": "perception-other",
+    "year": 2024,
+    "published": "2024-01",
+    "venue": "arXiv 2024",
+    "paper": "https://arxiv.org/abs/2401.12888",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-28",
+    "citationURL": null,
+    "project": "https://github.com/LincanLi98/Awesome-Data-Centric-Autonomous-Driving",
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "Author resource lists, no model implementation verified.",
+    "codeCheckedAt": "2026-12-28",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "updated": "2024-01-26",
+    "title": "Data-Centric Evolution in Autonomous Driving: A Comprehensive Survey of Big Data System, Data Mining, and Closed-Loop Technologies",
+    "authors": [
+      "Lincan Li",
+      "Wei Shao",
+      "Wei Dong",
+      "Yijun Tian",
+      "Qiming Zhang",
+      "Kaixiang Yang",
+      "Wenjie Zhang"
+    ],
+    "submitted": "2024-01-23",
+    "tags": [
+      "数据闭环综述",
+      "场景挖掘",
+      "数据系统"
+    ],
+    "datasets": [
+      "自动驾驶大数据系统与产业案例文献"
+    ],
+    "summary": "沿数据采集、存储、检索、标注和模型更新梳理自动驾驶数据系统，比较公开数据集的演变与车队实际运行中困难样本的发现方法。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2401.12888v2",
+      "note": "§2–3 及数据挖掘、产业案例部分比较公开基准和闭环系统的文献，不涉及独立模型训练。"
+    }
+  },
+  {
     "id": "2310-04259",
     "name": "Competent Driver IDM",
     "track": "perception-other",
@@ -52811,6 +53321,53 @@
       "status": "verified",
       "source": "https://arxiv.org/pdf/2306.17682v1",
       "note": "标准版图与研究问题章节用文中列举的标准及在研文件归纳主题，涵盖安全论证、行为评估与虚拟测试，无独立车辆实验。"
+    }
+  },
+  {
+    "id": "2306-01917",
+    "name": "Waymo Safety Case",
+    "track": "perception-other",
+    "year": 2023,
+    "published": "2023-06",
+    "venue": "arXiv 2023",
+    "paper": "https://arxiv.org/abs/2306.01917",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-28",
+    "citationURL": null,
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No author implementation verified in this pass.",
+    "codeCheckedAt": "2026-12-28",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "title": "Building a Credible Case for Safety: Waymo's Approach for the Determination of Absence of Unreasonable Risk",
+    "authors": [
+      "Francesca Favaro",
+      "Laura Fraade-Blanar",
+      "Scott Schnelle",
+      "Trent Victor",
+      "Mauricio Peña",
+      "Johan Engstrom",
+      "John Scanlon",
+      "Kris Kusano",
+      "Dan Smith"
+    ],
+    "submitted": "2023-06-02",
+    "tags": [
+      "安全论证",
+      "风险接受准则",
+      "证据可信度"
+    ],
+    "datasets": [],
+    "summary": "Waymo 说明如何把自动驾驶系统的安全主张拆成可检查的要求，审查支撑证据和论证结构，并识别确认偏差与选择性报告对可信度的影响。",
+    "datasetVerification": {
+      "status": "not-applicable",
+      "source": "https://arxiv.org/pdf/2306.01917v1",
+      "note": "正文标注 2023 年 3 月。§3–4 展示论证结构与证据评估方法，未报告独立训练或测试数据集。"
     }
   },
   {
@@ -53570,6 +54127,102 @@
     }
   },
   {
+    "id": "1812-05389",
+    "name": "Safely Entering the Deep",
+    "track": "perception-other",
+    "year": 2018,
+    "published": "2018-12",
+    "venue": "arXiv 2018",
+    "paper": "https://arxiv.org/abs/1812.05389",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-28",
+    "citationURL": null,
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No author implementation verified in this pass.",
+    "codeCheckedAt": "2026-12-28",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "title": "Safely Entering the Deep: A Review of Verification and Validation for Machine Learning and a Challenge Elicitation in the Automotive Industry",
+    "authors": [
+      "Markus Borg",
+      "Cristofer Englund",
+      "Krzysztof Wnuk",
+      "Boris Duran",
+      "Christoffer Levandowski",
+      "Shenjian Gao",
+      "Yanwen Tan",
+      "Henrik Kaijser",
+      "Henrik Lönn",
+      "Jonas Törnqvist"
+    ],
+    "submitted": "2018-12-13",
+    "tags": [
+      "汽车感知安全",
+      "机器学习验证",
+      "行业调研"
+    ],
+    "datasets": [
+      "机器学习安全验证文献",
+      "瑞典汽车行业专家研讨记录"
+    ],
+    "summary": "从汽车行业专家研讨和文献中归纳深度感知系统的验证难题，讨论数据依赖与传统功能安全流程之间的冲突，以及系统级安全措施。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/1812.05389v1",
+      "note": "§3 从 14 篇种子论文前后向追溯至 64 篇，通过汽车行业研讨会核对感知验证难点。"
+    }
+  },
+  {
+    "id": "1807-08415",
+    "name": "Driving Encounter Clustering",
+    "track": "perception-other",
+    "year": 2018,
+    "published": "2018-07",
+    "venue": "arXiv 2018",
+    "paper": "https://arxiv.org/abs/1807.08415",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-28",
+    "citationURL": null,
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No author implementation verified in this pass.",
+    "codeCheckedAt": "2026-12-28",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "doi": "10.1109/TIV.2020.2973550",
+    "updated": "2019-03-16",
+    "title": "Clustering of Driving Encounter Scenarios Using Connected Vehicle Trajectories",
+    "authors": [
+      "Wenshuo Wang",
+      "Aditya Ramesh",
+      "Ding Zhao"
+    ],
+    "submitted": "2018-07-23",
+    "tags": [
+      "交互场景挖掘",
+      "轨迹相似度",
+      "无监督聚类"
+    ],
+    "datasets": [
+      "Safety Pilot Model Deployment (SPMD)"
+    ],
+    "summary": "把相遇车辆的轨迹表示为可比较的交互过程，按运动模式聚类自然驾驶片段，为自动驾驶系统检索和划分多车交互场景提供依据。",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/1807.08415v2",
+      "note": "数据与实验章节从美国安娜堡车联网记录选取约 1900 辆车的十万次行程，提取交互轨迹用于聚类和比较。"
+    }
+  },
+  {
     "id": "1801-06523",
     "name": "Surround Vehicle Maneuvers",
     "track": "perception-other",
@@ -53611,6 +54264,48 @@
       "status": "verified",
       "source": "https://arxiv.org/pdf/1801.06523v1",
       "note": "数据采集与实验部分从约 45 分钟行车视频提取轨迹，标注十类机动，用于机动分类和运动预测。"
+    }
+  },
+  {
+    "id": "1708-06374",
+    "name": "RSS",
+    "track": "perception-other",
+    "year": 2017,
+    "published": "2017-08",
+    "venue": "arXiv 2017",
+    "paper": "https://arxiv.org/abs/1708.06374",
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-28",
+    "citationURL": null,
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "No author implementation verified in this pass.",
+    "codeCheckedAt": "2026-12-28",
+    "githubRepo": null,
+    "githubRepoRole": null,
+    "updated": "2018-10-27",
+    "title": "On a Formal Model of Safe and Scalable Self-driving Cars",
+    "authors": [
+      "Shai Shalev-Shwartz",
+      "Shaked Shammah",
+      "Amnon Shashua"
+    ],
+    "submitted": "2017-08-21",
+    "tags": [
+      "责任敏感安全",
+      "安全距离",
+      "形式化规划"
+    ],
+    "datasets": [],
+    "summary": "Mobileye 用安全距离和合理响应定义车辆之间的责任边界，讨论如何把这些规则用于规划，并分析感知错误会怎样影响安全验证所需的样本规模。",
+    "datasetVerification": {
+      "status": "not-applicable",
+      "source": "https://arxiv.org/pdf/1708.06374v6",
+      "note": "安全定义及感知验证章节推导车辆交互条件与验证规模，估算的驾驶时数属于理论需求，未作为独立实验语料。"
     }
   }
 ]

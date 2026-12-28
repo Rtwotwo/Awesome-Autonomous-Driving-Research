@@ -1,34 +1,34 @@
 {
-  "lastRun": "2026-12-27",
+  "lastRun": "2026-12-28",
   "lastCompleteSuccess": null,
   "status": "partial-source-coverage",
   "sources": {
     "ADFeed": {
-      "lastAttempt": "2026-12-27",
+      "lastAttempt": "2026-12-28",
       "lastSuccessfulCoverage": null,
       "status": "incomplete",
       "retryFrom": "2026-11-21"
     },
     "具身智能之心": {
-      "lastAttempt": "2026-12-27",
+      "lastAttempt": "2026-12-28",
       "lastSuccessfulCoverage": null,
       "status": "incomplete",
       "retryFrom": "2026-11-21"
     },
     "物理AI之心": {
-      "lastAttempt": "2026-12-27",
+      "lastAttempt": "2026-12-28",
       "lastSuccessfulCoverage": null,
       "status": "incomplete",
       "retryFrom": "2026-11-21"
     },
     "量子位": {
-      "lastAttempt": "2026-12-27",
+      "lastAttempt": "2026-12-28",
       "lastSuccessfulCoverage": null,
       "status": "incomplete",
       "retryFrom": "2026-11-21"
     },
     "智驾数据挖掘": {
-      "lastAttempt": "2026-12-27",
+      "lastAttempt": "2026-12-28",
       "lastSuccessfulCoverage": null,
       "status": "incomplete",
       "retryFrom": "2026-11-21"
@@ -873,8 +873,26 @@
     "2601-05611",
     "2601-01528",
     "2511-00088",
-    "2309-17080"
+    "2309-17080",
+    "2609-21404",
+    "2609-07420",
+    "2607-09428",
+    "2512-05482",
+    "2509-16478",
+    "2501-11260",
+    "2405-09049",
+    "2403-17373",
+    "2401-12888",
+    "2306-01917",
+    "1812-05389",
+    "1807-08415",
+    "1708-06374",
+    "2611-07939",
+    "2609-26618",
+    "2601-05640",
+    "2601-01762",
+    "2312-09245"
   ],
-  "audit": "data/daily-discovery-audit-2026-12-27.json",
-  "lastValidatedUpdate": "2026-12-27"
+  "audit": "data/daily-discovery-audit-2026-12-28.json",
+  "lastValidatedUpdate": "2026-12-28"
 }
