@@ -31,9 +31,11 @@ for (const n of news) {
   for (const d of [n.published,n.discovered]) assert(/^\d{4}-\d{2}-\d{2}$/.test(d) && !isNaN(Date.parse(d)));
   assert(n.published <= n.discovered, 'Future publication');
   assert(typeof n.backfill === 'boolean');
+  if (n.paperId) assert(papersById.has(n.paperId), 'Unknown catalog reference: ' + n.paperId);
   if (n.type === 'paper') {
     const paper = papersById.get(n.paperId);
     assert(paper, 'Unknown paper');
+    assert(paper.githubRepo, 'Ordinary paper requires a GitHub repository: ' + n.paperId);
     if (n.discovered >= annotationStart) validateAnnotation(paper);
   }
 }

@@ -212,6 +212,7 @@ function tagsFor(title, abstract, track) {
 const rawEntries = parseBibtex(source);
 const seen = new Set();
 const papers = [];
+let pendingReviews = 0;
 
 for (const entry of rawEntries) {
   const title = clean(entry.title);
@@ -233,6 +234,11 @@ for (const entry of rawEntries) {
   const existing = (arxiv && existingByArxiv.get(arxiv)) || existingByTitle.get(titleKey(title)) || existingByDOI.get(clean(entry.doi || '').toLowerCase()) || existingById.get(
     (arxiv || entry.key).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
   );
+  // Bibliographic metadata alone cannot establish a public repository or a report issuer.
+  if (!existing) {
+    pendingReviews++;
+    continue;
+  }
   const track = existing?.track || classifiedTrack;
   const paperUrl = existing?.paper || generatedPaperUrl;
   const resolvedArxiv = arxiv || paperUrl.match(/arxiv\.org\/abs\/(\d{4}\.\d{4,5})/i)?.[1] || '';
@@ -285,6 +291,7 @@ for (const paper of existingPapers) {
   }
 }
 
+if (pendingReviews) console.log('Awaiting repository or report review:', pendingReviews);
 const trackOrder = { e2e: 0, vla: 1, 'world-model': 2, rsi: 3, 'perception-other': 4 };
 papers.sort((a, b) =>
   trackOrder[a.track] - trackOrder[b.track]

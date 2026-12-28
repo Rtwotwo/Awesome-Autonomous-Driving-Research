@@ -197,11 +197,6 @@
       "url": "https://github.com/Kguo-cs/iPad",
       "checkedAt": "2026-10-09"
     },
-    "fudan-zvg/BridgeAD": {
-      "stars": 111,
-      "url": "https://github.com/fudan-zvg/BridgeAD",
-      "checkedAt": "2026-10-09"
-    },
     "nullmax-vision/HiP-AD": {
       "stars": 140,
       "url": "https://github.com/nullmax-vision/HiP-AD",
@@ -295,11 +290,6 @@
     "ZebinX/DriveVLA-M0": {
       "stars": 33,
       "url": "https://github.com/ZebinX/DriveVLA-M0",
-      "checkedAt": "2026-10-09"
-    },
-    "hzx122/DEFT-RLVR": {
-      "stars": 40,
-      "url": "https://github.com/hzx122/DEFT-RLVR",
       "checkedAt": "2026-10-09"
     },
     "RYNing/Awesome-Post-Training-In-Autonomous-Driving-Papers": {
@@ -397,11 +387,6 @@
       "url": "https://github.com/MSunDYY/SparseOccVLA",
       "checkedAt": "2026-10-09"
     },
-    "LogosRoboticsGroup/SGDrive": {
-      "stars": 76,
-      "url": "https://github.com/LogosRoboticsGroup/SGDrive",
-      "checkedAt": "2026-10-09"
-    },
     "pqh22/ColaVLA": {
       "stars": 67,
       "url": "https://github.com/pqh22/ColaVLA",
@@ -430,11 +415,6 @@
     "nvidia-cosmos/cosmos-predict2.5": {
       "stars": 1378,
       "url": "https://github.com/nvidia-cosmos/cosmos-predict2.5",
-      "checkedAt": "2026-10-09"
-    },
-    "pixeli99/ReflectDrive": {
-      "stars": 35,
-      "url": "https://github.com/pixeli99/ReflectDrive",
       "checkedAt": "2026-10-09"
     },
     "ucla-mobility/AutoVLA": {
@@ -582,11 +562,6 @@
       "url": "https://github.com/wyddmw/GeoWorldAD",
       "checkedAt": "2026-10-09"
     },
-    "LogosRoboticsGroup/Metis": {
-      "stars": 18,
-      "url": "https://github.com/LogosRoboticsGroup/Metis",
-      "checkedAt": "2026-10-09"
-    },
     "nv-tlabs/omni-dreams": {
       "stars": 346,
       "url": "https://github.com/nv-tlabs/omni-dreams",
@@ -635,11 +610,6 @@
     "youngzhou1999/DriveDreamer-Policy": {
       "stars": 60,
       "url": "https://github.com/youngzhou1999/DriveDreamer-Policy",
-      "checkedAt": "2026-10-09"
-    },
-    "LogosRoboticsGroup/UniWorldVLA": {
-      "stars": 30,
-      "url": "https://github.com/LogosRoboticsGroup/UniWorldVLA",
       "checkedAt": "2026-10-09"
     },
     "yuantianyuan01/FastWAM": {
@@ -762,11 +732,6 @@
       "url": "https://github.com/OpenDriveLab/DriveAGI",
       "checkedAt": "2026-10-09"
     },
-    "fudan-zvg/WoVoGen": {
-      "stars": 114,
-      "url": "https://github.com/fudan-zvg/WoVoGen",
-      "checkedAt": "2026-10-09"
-    },
     "BraveGroup/Drive-WM": {
       "stars": 439,
       "url": "https://github.com/BraveGroup/Drive-WM",
@@ -835,6 +800,36 @@
     "data-and-decision-lab/self-improving-RL": {
       "stars": 6,
       "url": "https://github.com/data-and-decision-lab/self-improving-RL",
+      "checkedAt": "2026-10-09"
+    },
+    "LogosIntelligenceLab/BridgeAD": {
+      "stars": 111,
+      "url": "https://github.com/LogosIntelligenceLab/BridgeAD",
+      "checkedAt": "2026-10-09"
+    },
+    "ZYT-AIM/DEFT-RLVR": {
+      "stars": 40,
+      "url": "https://github.com/ZYT-AIM/DEFT-RLVR",
+      "checkedAt": "2026-10-09"
+    },
+    "LogosIntelligenceLab/SGDrive": {
+      "stars": 76,
+      "url": "https://github.com/LogosIntelligenceLab/SGDrive",
+      "checkedAt": "2026-10-09"
+    },
+    "LogosIntelligenceLab/Metis": {
+      "stars": 18,
+      "url": "https://github.com/LogosIntelligenceLab/Metis",
+      "checkedAt": "2026-10-09"
+    },
+    "LogosIntelligenceLab/UniWorldVLA": {
+      "stars": 30,
+      "url": "https://github.com/LogosIntelligenceLab/UniWorldVLA",
+      "checkedAt": "2026-10-09"
+    },
+    "LogosIntelligenceLab/WoVoGen": {
+      "stars": 114,
+      "url": "https://github.com/LogosIntelligenceLab/WoVoGen",
       "checkedAt": "2026-10-09"
     }
   }

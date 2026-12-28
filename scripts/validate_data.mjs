@@ -37,6 +37,7 @@ function unique(items, label) {
 }
 
 unique(papers, 'papers'); unique(datasets, 'datasets'); unique(benchmarks, 'benchmarks'); unique(leaderboard, 'leaderboard');
+const dailyNews = await readJson('data/news.json');
 const newsIds = new Set();
 const paperIds = new Set(papers.map(p => p.id));
 const papersById = new Map(papers.map(p => [p.id, p]));
@@ -91,9 +92,18 @@ for (const item of Array.isArray(previews) ? previews : []) {
       || item.companies.some(company => !industryNews.watchlist.includes(company))) errors.push(`${label}: official project and company announcement required`);
   if (typeof item.highlight !== 'string' || item.highlight.length < 20 || item.highlight.length > 180) errors.push(`${label}: highlight must be 20-180 characters`);
 }
+// Outside the industry index, an explicit issuer distinguishes reports from affiliations.
+const issuedReports = new Set(dailyNews
+  .filter(item => ['technical-report', 'whitepaper'].includes(item.type)
+    && item.paperId && item.issuer?.trim() && item.issuer === item.company
+    && item.verification?.includes('https://') && https(item.url))
+  .map(item => item.paperId));
 const benchmarkIds = new Set(benchmarks.map((item) => item.id));
 for (const paper of papers) {
-  const repository = paper.githubRepo?.match(/^https:\/\/github\.com\/([^/]+\/[^/#?]+)\/?$/i)?.[1];
+  const repository = paper.githubRepo?.match(/^https:\/\/github\.com\/([a-z0-9][a-z0-9-]*\/(?!\.{1,2}\/?$)[a-z0-9_.-]+)\/?$/i)?.[1];
+  if (!repository && !officialReports.has(paper.id) && !issuedReports.has(paper.id)) {
+    errors.push('paper ' + paper.id + ': a public paper-specific GitHub repository is required');
+  }
   const stars = repository && starRecords.get(repository.toLowerCase());
   const audit = githubAudit.records?.[paper.id];
   if (paper.githubRepo && !repository) errors.push(`paper ${paper.id}: invalid GitHub repository URL`);
@@ -122,6 +132,9 @@ for (const paper of papers) {
   if (paper.codeStatus === 'not-found' && paper.code) errors.push(`paper ${paper.id}: unverified code must not have a code link`);
   if (paper.stars !== null && (!Number.isInteger(paper.stars) || paper.stars < 0)) errors.push(`paper ${paper.id}: invalid stars`);
   for (const field of ['paper','code','project','githubRepo']) if (paper[field] && !https(paper[field])) errors.push(`paper ${paper.id}: ${field} must use https`);
+}
+for (const id of Object.keys(citationCache.records || {})) {
+  if (!paperIds.has(id)) errors.push('orphan citation record: ' + id);
 }
 if (Object.keys(githubAudit.records || {}).length !== papers.length) errors.push('repository audit must contain exactly one record per paper');
 for (const track of ['e2e','vla','world-model','rsi','perception-other']) {
