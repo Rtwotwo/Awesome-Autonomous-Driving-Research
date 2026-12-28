@@ -648,6 +648,20 @@
     "backfill": true
   },
   {
+    "id": "2106-11037",
+    "type": "paper",
+    "paperId": "2106-11037",
+    "company": "Huawei",
+    "title": "One Million Scenes for Autonomous Driving: ONCE Dataset",
+    "published": "2021-06-21",
+    "discovered": "2026-12-27",
+    "url": "https://arxiv.org/abs/2106.11037",
+    "summary": "构建含大规模未标注行车数据的三维感知基准，统一对比自监督、半监督检测及跨域适配，分析增加无标签样本后的收益。",
+    "status": "verified-primary-metadata",
+    "verification": "arXiv version history and PDF evidence checked, no replication. https://arxiv.org/pdf/2106.11037v3",
+    "backfill": true
+  },
+  {
     "id": "2612-41410",
     "type": "paper",
     "paperId": "2612-41410",
@@ -1191,6 +1205,20 @@
     "summary": "研究同一交通视频对应多条相似查询时检索指标的不确定性，量化忽略样本相关性对模型性能比较的影响。",
     "status": "verified-primary-metadata",
     "verification": "arXiv version history and relevant PDF sections checked, no replication. https://arxiv.org/pdf/2612.10224v3",
+    "backfill": true
+  },
+  {
+    "id": "2610-01905",
+    "type": "paper",
+    "paperId": "2610-01905",
+    "company": null,
+    "title": "MapLightning: Online Vectorized HD Map Construction with 1D Map Tokens",
+    "published": "2026-10-01",
+    "discovered": "2026-12-24",
+    "url": "https://arxiv.org/abs/2610.01905",
+    "summary": "用一维地图标记压缩稠密鸟瞰特征，直接预测道路矢量元素，比较推理速度和排除地理重叠后的泛化精度。",
+    "status": "verified-primary-metadata",
+    "verification": "arXiv version history and relevant PDF sections checked, no replication. https://arxiv.org/pdf/2610.01905v2",
     "backfill": true
   },
   {
@@ -3408,6 +3436,48 @@
     "verification": "Official abstract and metadata verified; no full-text or replication audit.",
     "backfill": true,
     "paperId": "2612-13599"
+  },
+  {
+    "id": "2612-13143",
+    "title": "A robust and efficient vehicle velocity estimation pipeline based on short-term memory with object simplification",
+    "type": "paper",
+    "company": null,
+    "published": "2026-12-08",
+    "discovered": "2026-12-10",
+    "url": "https://arxiv.org/abs/2612.13143",
+    "summary": "结合目标检测、短期记忆编码和混合神经网络估计车辆径向及切向速度；用运动数字及驾驶场景测试时序表示、光照噪声鲁棒性和计算成本。 仅摘要及元数据核验，未复现实验。",
+    "status": "verified-primary-metadata",
+    "verification": "Official abstract and metadata verified; no full-text or replication audit.",
+    "backfill": true,
+    "paperId": "2612-13143"
+  },
+  {
+    "id": "2612-13112",
+    "title": "YoJo: Low-Cost Verification and Correction of Road Map Attributes from Driving Video",
+    "type": "paper",
+    "company": null,
+    "published": "2026-12-08",
+    "discovered": "2026-12-10",
+    "url": "https://arxiv.org/abs/2612.13112",
+    "summary": "用固定选项视觉决策与OCR交叉核验驾驶视频中的道路属性，再关联OpenStreetMap并交由人工确认修正；证据来自四次自采驾驶和两个公开视频。仅摘要与元数据核验。",
+    "status": "verified-primary-metadata",
+    "verification": "Official abstract and metadata verified; no full-text or replication audit.",
+    "backfill": true,
+    "paperId": "2612-13112"
+  },
+  {
+    "id": "2612-12293",
+    "title": "RAPID: Route-Conditioned Diffusion for Controllable Motion Generation",
+    "type": "paper",
+    "company": null,
+    "published": "2026-12-08",
+    "discovered": "2026-12-10",
+    "url": "https://arxiv.org/abs/2612.12293",
+    "summary": "在增量Frenet空间中结合路线条件、运动先验和联合扩散生成多车轨迹；在Argoverse 2及WOMD评估运动真实性、道路一致性，并研究闭环及难例生成。 仅摘要及元数据核验，未复现实验。",
+    "status": "verified-primary-metadata",
+    "verification": "Official abstract and metadata verified; no full-text or replication audit.",
+    "backfill": true,
+    "paperId": "2612-12293"
   },
   {
     "id": "2608-01755-v3-20261210",

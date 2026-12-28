@@ -6725,6 +6725,46 @@
       "checkedAt": "2026-12-28",
       "status": "unavailable",
       "note": "Citation count not refreshed in this pass."
+    },
+    "2106-11037": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-27",
+      "status": "unavailable",
+      "note": "Citation count not refreshed in this pass."
+    },
+    "2610-01905": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-24",
+      "status": "unavailable",
+      "note": "Citation count not refreshed in this pass."
+    },
+    "2612-12293": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-10",
+      "status": "unavailable",
+      "note": "Not queried this pass; count unknown."
+    },
+    "2612-13112": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-10",
+      "status": "unavailable",
+      "note": "Not queried this pass; count unknown."
+    },
+    "2612-13143": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-10",
+      "status": "unavailable",
+      "note": "Not queried this pass; count unknown."
     }
   },
   "failures": []

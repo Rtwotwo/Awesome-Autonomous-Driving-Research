@@ -169,9 +169,9 @@ function analysisMarkup(paper) {
   ).join('');
   const code = paper.code
     ? externalLink(paper.code, paper.codeStatus === 'pending' ? 'Open official repository (code pending) ↗' : paper.codeScope === 'partial' ? 'Open released component ↗' : 'Open implementation ↗', 'detail-resource-link')
-    : (paper.openSource
-      ? '<span class="resource-state">The catalog marks public code as available but does not record a direct repository link.</span>'
-      : '<span class="resource-state">No released implementation link is recorded in the current catalog.</span>');
+    : (paper.githubRepo
+      ? externalLink(paper.githubRepo, paper.codeStatus === 'pending' ? 'Open project repository (code pending) ↗' : 'Open project repository ↗', 'detail-resource-link')
+      : '<span class="resource-state">No GitHub repository is listed for this report.</span>');
   const source = externalLink(paper.paper, 'Read the original paper ↗', 'button primary detail-source');
   const project = externalLink(paper.project, 'Project page ↗', 'button secondary');
   const saved = readSaved().has(paper.id);

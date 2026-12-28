@@ -4,7 +4,7 @@ Contributions of papers, datasets, benchmarks, and reproducible results are welc
 
 ## Adding a Paper
 
-The source of truth is `data/papers.json`. Add a verified paper to the appropriate track, together with a repository-audit record and an explicit citation availability record. Then run `npm run readme` and `npm run validate`. An optional Zotero BibTeX import preserves existing curated records:
+The source of truth is `data/papers.json`. Add a verified paper to the appropriate track, together with a repository-audit record and an explicit citation availability record. Then run `npm run readme` and `npm run validate`. Zotero sync updates previously reviewed records only. Submit new papers for review before synchronizing.
 
 ```bash
 node scripts/sync_zotero.mjs path/to/Autonomous-Driving.bib
@@ -15,9 +15,13 @@ An eligible paper must:
 - directly address end-to-end autonomous driving, driving world models, vision-language-action driving, recursive self-improvement, or perception and supporting driving research;
 - provide an arXiv, conference, or publisher page;
 - have a title, year, and source that can be independently verified;
-- use an author-maintained project or repository when code links are included.
+- provide a public GitHub repository maintained by the authors or their organization for this work.
 
-Use one primary track per paper: `e2e`, `vla`, `world-model`, `rsi`, or `perception-other`. Keep each track newest first and do not add topic subcategories. A promised release can be `pending` without a repository URL; mark a release as `released` only after verifying actual implementation files. Scope-limited releases use `codeScope: "partial"` with a short explanation. Discovery articles are leads; cite primary paper and author sources for catalog facts.
+Enter the repository home URL in `githubRepo` and document the source and repository in `data/github-audit.json`. A dedicated project site repository, README, data or partial release qualifies. A user profile, project URL alone, unrelated repository or inaccessible link does not.
+
+Verified corporate technical reports and full corporate white papers are exempt. Record issuer evidence in `reportEvidence` for company reports in the industry index. For other company reports, document the publisher in `issuer` and `company` and link the primary evidence in `verification` in `data/news.json`. Company affiliation alone does not qualify.
+
+Use one primary track per paper: `e2e`, `vla`, `world-model`, `rsi`, or `perception-other`. Keep each track newest first and do not add topic subcategories. A planned release in a verified repository can be `pending`. Mark a release as `released` only after verifying actual implementation files. Scope-limited releases use `codeScope: "partial"` with a short explanation. Discovery articles are leads; cite primary paper and author sources for catalog facts.
 
 ## Maintaining Industry Research News
 
