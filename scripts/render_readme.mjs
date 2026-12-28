@@ -1,3 +1,4 @@
+import { archiveFile, renderArchive, tracks } from './paper_archive.mjs';
 import { readFile, writeFile } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -8,13 +9,7 @@ const [papers, datasets, benchmarks, industryNews] = await Promise.all([
   readJson('papers.json'), readJson('datasets.json'), readJson('benchmarks.json'), readJson('industry-news.json')
 ]);
 
-const tracks = [
-  ['e2e', 'End-to-End Autonomous Driving'],
-  ['vla', 'Vision-Language-Action Models'],
-  ['world-model', 'Driving World Models'],
-  ['rsi', 'Recursive Self-Improvement for Autonomous Driving'],
-  ['perception-other', 'Perception & Other Driving Research']
-];
+const archive = renderArchive(await readJson('papers-without-github.json'), papers);
 const datasetCategories = [
   'Perception and Multimodal Understanding',
   'Motion, Planning, and Cooperative Driving',
@@ -116,6 +111,7 @@ readme += '**Benchmarks** · ' + benchmarkCategories.map(title=>`[${title}](#${a
 readme += '[Paper Studio](paper-studio/README.md) · Local paper-to-WeChat workspace ([noncommercial source license](paper-studio/LICENSE)).\n\n';
 readme += '[Link audit](data/github-audit.json) · [Discovery history](data/adfeed-audit.json) · [Media discoveries](data/media-discovery-audit.json) · [License](#license)\n\n</details>\n\n';
 readme += '## Papers\n\n';
+readme += `[Papers without a verified GitHub repository](${archiveFile}) · Separate reading list\n\n`;
 readme += '![Paper](assets/icons/paper.svg) Paper · ![GitHub](assets/icons/github.svg) GitHub · ![Project](assets/icons/project.svg) Project · ![Pending](assets/icons/github-pending.svg) Pending · ![Partial](assets/icons/github-partial.svg) Partial. Each regular paper links to a public GitHub repository. A repository may contain only documentation, data, or partial code. Verified corporate technical reports and white papers are also included without a repository.\n\n';
 readme += '<sub>Newest first · 2024 and earlier grouped together · Dataset names verified against papers; unknowns left blank.</sub>\n\n';
 
@@ -189,4 +185,5 @@ readme += '\n## Acknowledgements\n\n';
 readme += 'We thank the maintainers of [GE2EAD](https://github.com/AutoLab-SAI-SJTU/GE2EAD), [GenAI4AD](https://github.com/taco-group/GenAI4AD), and [ReCogDrive](https://github.com/xiaomi-research/recogdrive) for their research collections and dataset references, which helped inform this catalog. We also acknowledge [ADFeed](https://mp.weixin.qq.com/s/Q1ez7hgkQ8gLLI1T-XvJlA) as an editorial discovery reference and [Awesome World Models](https://github.com/LMD0311/Awesome-World-Model) for discovery leads. Catalog facts and release status are verified against primary paper and author sources. Please consult the original projects for their own licenses and access terms.\n';
 
 await writeFile(join(root, 'README.md'), readme, 'utf8');
+await writeFile(join(root, archiveFile), archive, 'utf8');
 console.log(`Rendered README for ${papers.length} papers, ${datasets.length} datasets, and ${benchmarks.length} benchmarks.`);

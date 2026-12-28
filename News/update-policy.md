@@ -4,11 +4,19 @@
 
 ## GitHub 收录要求
 
-普通论文只收录有可公开访问、可核验且与该论文直接对应的作者或官方 GitHub 仓库的条目。优先参考 ADFeed 推文，追溯论文原文、项目页和仓库。githubRepo 填 https://github.com/owner/repo 形式的仓库主页，在 github-audit 中记录证据。暂不设开源程度门槛，README、项目页、数据、资源、部分实现和待发布的公开仓库均可入库。按事实标注代码状态，不能把有仓库写成已开源实现。仅有 GitHub 个人或组织主页、无对应仓库的 github.io、无关旧作、非 GitHub 链接或失效链接不符合条件。无合格仓库的普通论文仅留在待核查记录，不进入论文库、当前 News、首页或当日日报的收录名单。后续查到有效仓库可重新收录。不得从历史日报、审计或旧工作区批量恢复已清理条目。
+主目录普通论文只收录有可公开访问、可核验且与该论文直接对应的作者或官方 GitHub 仓库的条目。优先参考 ADFeed 推文，追溯论文原文、项目页和仓库。githubRepo 填 https://github.com/owner/repo 形式的仓库主页，在 github-audit 中记录证据。暂不设开源程度门槛，README、项目页、数据、资源、部分实现和待发布的公开仓库均可入库。按事实标注代码状态，不能把有仓库写成已开源实现。仅有 GitHub 个人或组织主页、无对应仓库的 github.io、无关旧作、非 GitHub 链接或失效链接不符合条件。
 
 大厂正式技术报告和有完整正文的企业技术白皮书单独收录，不要求 GitHub。须核实发行主体、原始正文与报告类型，保留草稿标记。仅有公司作者署名的普通论文仍需 GitHub。历史日报和审计保留当时的记录。
 
 公司专栏以 industry-news.json 的 company-technical-report 及 reportEvidence 为依据。其他企业报告须在 news.json 使用 technical-report 或 whitepaper，填写 company、issuer 和 verification，注明发行证据。issuer 只用于已确认的发行方。未关联论文的独立白皮书可单列。仅有作者单位、比赛报告或系列论文不能自动豁免。
+
+## 暂无已核实官方 GitHub 仓库的论文
+
+已核实原文、尚无合格官方 GitHub 仓库的普通论文，单独维护在 data/papers-without-github.json，运行 npm run readme 生成 PAPERS_WITHOUT_GITHUB.md。按方向和年份展示英文题名、原文链接、发表信息、具体 Focus 和已确认的数据集名称，缺失数据集留空。README 只放清单入口，分表论文不进入主库、当前 News、首页或主库计数。未核实原文的线索仅进审计。每日复查分表的仓库进展，确认有效仓库后在同一次提交中从分表移除并补齐主库、仓库审计、引用与适用的 News 记录。按 ID、arXiv、DOI、规范标题跨表查重。不得从历史日报、审计或旧工作区批量恢复到主库。
+
+按主目录的原文、相关性、日期与数据集标准审核分表。缺少仓库不等于未开源。其他平台有代码、作者计划发布、链接失效或尚未核实仓库归属的论文都可以进入分表。不得把正式的企业报告或白皮书因无仓库移出主目录。主目录仓库短暂无法访问时先重试并复核迁移情况。
+
+分表当前清单以 data/papers-without-github.json 为准。github-audit.json 中 2026-12-28 的 pendingRepositoryReview 是拆分时的编号快照。生成后检查两份 Markdown，分表增减与转入主库数量应单列，避免重复计数。
 
 ## 每日检索与核验
 
@@ -18,11 +26,11 @@
 
 从各来源上次成功覆盖时间向前重叠七天；首次十四天。失败来源保留待补查时间。记录实际页数、查询、候选、去重、排除和未核验数。原始日期、修订日期、报道日期和发现日期分别记录；历史补录明确标记。按 arXiv ID、DOI、规范标题去重。
 
-论文更新 data/papers.json 及 github-audit/citations 配套数据，保留现有顺序，未知星标和引用量为 null。代码链接须官方来源；仓库仅文档或承诺发布不能标 released。company 需原文作者单位或作者官方页证据。公司论文同时入 News，正式技术报告按实际类型标记；技术报告草稿保留草稿状态。
+主目录论文更新 data/papers.json 及 github-audit/citations 配套数据，保留现有顺序，未知星标和引用量为 null。代码链接须官方来源；仓库仅文档或承诺发布不能标 released。company 需原文作者单位或作者官方页证据。主目录公司论文同时入 News，正式技术报告按实际类型标记；技术报告草稿保留草稿状态。
 
 每篇新增或修订论文都要标注核心 Focus 和使用的数据集。按论文的方法、实验、数据可用性声明和附录核对，必要时查作者官方项目页。使用 `tags` 写具体任务和核心方法，使用 `datasets` 列出实际使用的训练、验证、测试、辅助监督、仿真和自建数据及基准。综述文献语料、地图来源和模拟环境需说明实际用途。只在相关工作中提及的数据集不可算作实际使用。
 
-同时填写 `datasetVerification`，包含 `status`、原文或作者官方来源链接 `source`、章节及用途说明 `note`。已核实且列出了数据集时用 `verified`。原文确认不涉及独立实验数据时用 `not-applicable` 并说明原因。原文未披露或尚未取得完整证据时用 `unconfirmed`，保留已核实的数据集（如有），在说明和检索审计记录待补查的部分。发布前逐条对照本轮论文 ID，日报显示 Focus、数据集或核验状态，并链接证据。
+同时填写 `datasetVerification`，包含 `status`、原文或作者官方来源链接 `source`、章节及用途说明 `note`。已核实且列出了数据集时用 `verified`。原文确认不涉及独立实验数据时用 `not-applicable` 并说明原因。原文未披露或尚未取得完整证据时用 `unconfirmed`，保留已核实的数据集（如有），在说明和检索审计记录待补查的部分。发布前逐条对照本轮论文 ID，主目录日报显示 Focus、数据集或核验状态，并链接证据。分表的核验依据记在分表数据或当日审计。
 
 data/news.json 仅允许 paper、technical-report、whitepaper。论文必须有 paperId；每条含 title、published、discovered、url、summary、verification、backfill。未核验线索仅进审计待核验区。News/YYYY-MM-DD.md 与 News/README.md 同步更新，保留历史。
 

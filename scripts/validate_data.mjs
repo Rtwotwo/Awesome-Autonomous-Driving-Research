@@ -1,3 +1,4 @@
+import { archiveFile, renderArchive } from './paper_archive.mjs';
 import { readFile, readdir } from 'node:fs/promises';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -170,5 +171,11 @@ for (const file of await readdir(submissionDir)) {
   checkEntry(JSON.parse(await readFile(join(submissionDir, file), 'utf8')), `submission ${file}`);
 }
 
+const archiveEntries = await readJson('data/papers-without-github.json');
+const archive = await readFile(join(root, archiveFile), 'utf8');
+if (archive.replaceAll('\r\n', '\n') !== renderArchive(archiveEntries, papers)) {
+  errors.push(archiveFile + ' is out of date. Run npm run readme.');
+}
 if (errors.length) { console.error(`Validation failed (${errors.length})\n- ${errors.join('\n- ')}`); process.exit(1); }
+console.log('Supplementary list checked: ' + archiveEntries.length + ' papers.');
 console.log(`Validation passed: ${papers.length} papers, ${datasets.length} datasets, ${benchmarks.length} benchmarks, ${leaderboard.length} leaderboard entries.`);

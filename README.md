@@ -80,6 +80,8 @@ E2E: end-to-end driving. VLA: vision-language-action models. RSI: explicit itera
 
 ## Papers
 
+[Papers without a verified GitHub repository](PAPERS_WITHOUT_GITHUB.md) · Separate reading list
+
 ![Paper](assets/icons/paper.svg) Paper · ![GitHub](assets/icons/github.svg) GitHub · ![Project](assets/icons/project.svg) Project · ![Pending](assets/icons/github-pending.svg) Pending · ![Partial](assets/icons/github-partial.svg) Partial. Each regular paper links to a public GitHub repository. A repository may contain only documentation, data, or partial code. Verified corporate technical reports and white papers are also included without a repository.
 
 <sub>Newest first · 2024 and earlier grouped together · Dataset names verified against papers; unknowns left blank.</sub>

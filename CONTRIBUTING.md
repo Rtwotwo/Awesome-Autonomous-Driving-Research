@@ -10,7 +10,7 @@ The source of truth is `data/papers.json`. Add a verified paper to the appropria
 node scripts/sync_zotero.mjs path/to/Autonomous-Driving.bib
 ```
 
-An eligible paper must:
+A paper in the main catalog must meet these criteria.
 
 - directly address end-to-end autonomous driving, driving world models, vision-language-action driving, recursive self-improvement, or perception and supporting driving research;
 - provide an arXiv, conference, or publisher page;
@@ -22,6 +22,14 @@ Enter the repository home URL in `githubRepo` and document the source and reposi
 Verified corporate technical reports and full corporate white papers are exempt. Record issuer evidence in `reportEvidence` for company reports in the industry index. For other company reports, document the publisher in `issuer` and `company` and link the primary evidence in `verification` in `data/news.json`. Company affiliation alone does not qualify.
 
 Use one primary track per paper: `e2e`, `vla`, `world-model`, `rsi`, or `perception-other`. Keep each track newest first and do not add topic subcategories. A planned release in a verified repository can be `pending`. Mark a release as `released` only after verifying actual implementation files. Scope-limited releases use `codeScope: "partial"` with a short explanation. Discovery articles are leads; cite primary paper and author sources for catalog facts.
+
+## Papers without a verified GitHub repository
+
+Use the [separate reading list](PAPERS_WITHOUT_GITHUB.md) for relevant papers with verified primary sources when no paper-specific public GitHub repository has been confirmed. This includes papers with code hosted elsewhere. Keep unverified leads in the discovery audit.
+
+Edit `data/papers-without-github.json`. Each entry needs `id`, `track`, `title`, `published` (YYYY or YYYY-MM), `venue`, the primary `paper` URL, `tags` for the research focus, and `datasets` for confirmed names. Use an empty array for unknown datasets. Include the method `name`, `submitted` date and `doi` when available. Record evidence for new dataset annotations in the entry or daily audit.
+
+When a repository qualifies, move the work to `data/papers.json` and add the required audit, citation and applicable News records in the same change. Keep its ID. Run `npm run readme` to generate both Markdown files and `npm run validate` to check for stale output and duplicate records across lists.
 
 ## Maintaining Industry Research News
 
