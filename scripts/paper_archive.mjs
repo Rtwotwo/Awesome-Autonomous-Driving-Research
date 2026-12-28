@@ -37,6 +37,14 @@ function validateEntries(entries, main) {
         !validLabels(p.tags) || !p.tags.length || !validLabels(p.datasets) || p.githubRepo) {
       throw new Error(`Invalid supplementary paper: ${p.id}`);
     }
+    const v = p.datasetVerification;
+    if (!validLabels(p.authors) || !p.authors.length ||
+        !['verified', 'unconfirmed', 'not-applicable'].includes(v?.status) ||
+        !/^https:\/\/[^\s<>|]+$/.test(v.source) || !requiredText(v.note) ||
+        (v.status === 'verified' && !p.datasets.length) ||
+        (v.status === 'not-applicable' && p.datasets.length)) {
+      throw new Error(`Missing authors or inconsistent dataset evidence for ${p.id}`);
+    }
     for (const key of identities(p)) {
       if (seen.has(key)) throw new Error(`Supplementary paper ${p.id} duplicates ${seen.get(key)} (${key})`);
       seen.set(key, p.id);
@@ -49,14 +57,22 @@ function paperRow(p) {
   const title = p.name && p.name !== p.title ? `<br><sub>${cell(p.title)}</sub>` : '';
   const focus = p.tags.map(cell).join(' · ');
   const datasets = p.datasets.map(cell).join(', ');
-  return `| ${link}${title} | ${cell(p.venue)} | <sub>${focus}</sub> | ${datasets} |`;
+  const { status, source } = p.datasetVerification;
+  const check = { verified: 'Verified', unconfirmed: 'Pending review', 'not-applicable': 'No independent data' }[status];
+  const notes = [
+    p.review === 'abstract' && 'Initial check: abstract',
+    p.availabilityNote && cell(p.availabilityNote)
+  ].filter(Boolean);
+  const note = notes.length ? `<br><sub>${notes.join(' · ')}</sub>` : '';
+  const date = p.submitted || p.publicationDate || p.published;
+  return `| ${link}${title}${note} | ${cell(p.venue)}<br><sub>${cell(date)}</sub> | <sub>${focus}</sub> | ${datasets} | [${check}](<${source}>) |`;
 }
 
 export function renderArchive(entries, main) {
   validateEntries(entries, main);
   const lines = [
     '# Papers without a verified GitHub repository', '',
-    '[← Main catalog](README.md#papers) · [Submission guidelines](CONTRIBUTING.md#adding-a-paper)', '',
+    '[← Main catalog](README.md#papers) · [Author lists and dataset notes](data/papers-without-github.json) · [Submission guidelines](CONTRIBUTING.md#papers-without-a-verified-github-repository)', '',
     `These **${entries.length} papers** have a primary source but no verified public GitHub repository for the work. Code may be available elsewhere. Select a paper name to read the original publication.`, '',
     'Once a public repository is verified, the paper moves to the main catalog. Official corporate reports and white papers can appear there without a repository.', '',
     '## Research tracks', '',
@@ -75,11 +91,11 @@ export function renderArchive(entries, main) {
       const group = papers.filter(p => p.published.startsWith(year));
       sections.push(`<details${year === papers[0].published.slice(0, 4) ? ' open' : ''}>`,
         `<summary><strong>${year}</strong> · ${group.length} paper${group.length === 1 ? '' : 's'}</summary>`, '',
-        '| **Method / Paper** | **Venue** | **Focus** | **Datasets** |', '|---|---|---|---|',
+        '| **Method / Paper** | **Venue / Date** | **Focus** | **Datasets** | **Dataset check** |', '|---|---|---|---|---|',
         ...group.map(paperRow), '', '</details>', '');
     }
     sections.push('[Back to research tracks](#research-tracks)', '');
   }
-  lines.push('', 'Years follow the original publication record. A later venue date may differ. Blank dataset cells indicate that no dataset name was recorded.', '', ...sections);
+  lines.push('', 'Dates show the first submission where available, otherwise the publication date or month. A later venue date may differ. An initial abstract check covers the abstract and metadata only.', '', 'Follow the dataset check link to the source. **Pending review** means the evidence is incomplete, even when names are listed. A blank cell with **No independent data** indicates that the paper reports no independent experimental data.', '', ...sections);
   return lines.join('\n');
 }

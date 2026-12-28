@@ -27,7 +27,7 @@ Use one primary track per paper: `e2e`, `vla`, `world-model`, `rsi`, or `percept
 
 Use the [separate reading list](PAPERS_WITHOUT_GITHUB.md) for relevant papers with verified primary sources when no paper-specific public GitHub repository has been confirmed. This includes papers with code hosted elsewhere. Keep unverified leads in the discovery audit.
 
-Edit `data/papers-without-github.json`. Each entry needs `id`, `track`, `title`, `published` (YYYY or YYYY-MM), `venue`, the primary `paper` URL, `tags` for the research focus, and `datasets` for confirmed names. Use an empty array for unknown datasets. Include the method `name`, `submitted` date and `doi` when available. Record evidence for new dataset annotations in the entry or daily audit.
+Edit `data/papers-without-github.json`. Each entry needs `id`, `track`, `title`, `published` (YYYY or YYYY-MM), `venue`, the primary `paper` URL, `tags` for the research focus, and `datasets` for confirmed names. Use an empty array for unknown datasets. Include the method `name`, `submitted` date and `doi` when available. Include the full `authors` list and `datasetVerification` with a source URL, a note on data usage, and a status of `verified`, `unconfirmed` or `not-applicable`. Use `review: "abstract"` when only the abstract and metadata were checked. The dataset check links to its source separately.
 
 When a repository qualifies, move the work to `data/papers.json` and add the required audit, citation and applicable News records in the same change. Keep its ID. Run `npm run readme` to generate both Markdown files and `npm run validate` to check for stale output and duplicate records across lists.
 

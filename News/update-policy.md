@@ -12,7 +12,7 @@
 
 ## 暂无已核实官方 GitHub 仓库的论文
 
-已核实原文、尚无合格官方 GitHub 仓库的普通论文，单独维护在 data/papers-without-github.json，运行 npm run readme 生成 PAPERS_WITHOUT_GITHUB.md。按方向和年份展示英文题名、原文链接、发表信息、具体 Focus 和已确认的数据集名称，缺失数据集留空。README 只放清单入口，分表论文不进入主库、当前 News、首页或主库计数。未核实原文的线索仅进审计。每日复查分表的仓库进展，确认有效仓库后在同一次提交中从分表移除并补齐主库、仓库审计、引用与适用的 News 记录。按 ID、arXiv、DOI、规范标题跨表查重。不得从历史日报、审计或旧工作区批量恢复到主库。
+已核实原文、尚无合格官方 GitHub 仓库的普通论文，单独维护在 data/papers-without-github.json，运行 npm run readme 生成 PAPERS_WITHOUT_GITHUB.md。按方向和年份展示英文题名、原文链接、发表信息、具体 Focus 和已确认的数据集名称，缺失数据集留空，另列数据集核验状态并链接依据。分表保留完整作者和日期，仅核实摘要和元数据时填写 `review` 为 `abstract`。README 只放清单入口，分表论文不进入主库、当前 News、首页或主库计数。未核实原文的线索仅进审计。每日复查分表的仓库进展，确认有效仓库后在同一次提交中从分表移除并补齐主库、仓库审计、引用与适用的 News 记录。按 ID、arXiv、DOI、规范标题跨表查重。不得从历史日报、审计或旧工作区批量恢复到主库。
 
 按主目录的原文、相关性、日期与数据集标准审核分表。缺少仓库不等于未开源。其他平台有代码、作者计划发布、链接失效或尚未核实仓库归属的论文都可以进入分表。不得把正式的企业报告或白皮书因无仓库移出主目录。主目录仓库短暂无法访问时先重试并复核迁移情况。
 
@@ -30,7 +30,7 @@
 
 每篇新增或修订论文都要标注核心 Focus 和使用的数据集。按论文的方法、实验、数据可用性声明和附录核对，必要时查作者官方项目页。使用 `tags` 写具体任务和核心方法，使用 `datasets` 列出实际使用的训练、验证、测试、辅助监督、仿真和自建数据及基准。综述文献语料、地图来源和模拟环境需说明实际用途。只在相关工作中提及的数据集不可算作实际使用。
 
-同时填写 `datasetVerification`，包含 `status`、原文或作者官方来源链接 `source`、章节及用途说明 `note`。已核实且列出了数据集时用 `verified`。原文确认不涉及独立实验数据时用 `not-applicable` 并说明原因。原文未披露或尚未取得完整证据时用 `unconfirmed`，保留已核实的数据集（如有），在说明和检索审计记录待补查的部分。发布前逐条对照本轮论文 ID，主目录日报显示 Focus、数据集或核验状态，并链接证据。分表的核验依据记在分表数据或当日审计。
+同时填写 `datasetVerification`，包含 `status`、原文或作者官方来源链接 `source`、章节及用途说明 `note`。已核实且列出了数据集时用 `verified`。原文确认不涉及独立实验数据时用 `not-applicable` 并说明原因。原文未披露或尚未取得完整证据时用 `unconfirmed`，保留已核实的数据集（如有），在说明和检索审计记录待补查的部分。发布前逐条对照本轮论文 ID，主目录日报显示 Focus、数据集或核验状态，并链接证据。分表条目同样填写 `datasetVerification`，当日审计可补充记录。
 
 data/news.json 仅允许 paper、technical-report、whitepaper。论文必须有 paperId；每条含 title、published、discovered、url、summary、verification、backfill。未核验线索仅进审计待核验区。News/YYYY-MM-DD.md 与 News/README.md 同步更新，保留历史。
 
