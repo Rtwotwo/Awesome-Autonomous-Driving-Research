@@ -1,0 +1,5562 @@
+{
+  "checkedAt": "2026-12-29",
+  "coverageComplete": false,
+  "windowStart": "2026-11-21",
+  "academicOverlapStart": "2026-12-21",
+  "catalogBefore": 540,
+  "catalogAfter": 565,
+  "supplementBefore": 710,
+  "supplementAfter": 707,
+  "candidateCount": 728,
+  "added": 17,
+  "revised": 0,
+  "promoted": [
+    "2612-40796",
+    "2612-34776",
+    "2612-29142",
+    "2612-21097",
+    "2612-19481",
+    "2608-16354",
+    "2511-06804",
+    "2403-02877"
+  ],
+  "supplementAdded": [
+    "2612-41685",
+    "2612-08629",
+    "2612-03602",
+    "2612-32475",
+    "g-vtm-ijcai-2026"
+  ],
+  "supplementAnnotations": [
+    "2609-20756",
+    "2510-13108"
+  ],
+  "versionChanges": [
+    "2612-40796"
+  ],
+  "companyPapersVerified": 10,
+  "newFormalCompanyReports": 2,
+  "reportBreakdown": {
+    "promotedTechnicalReports": [
+      "2612-40796"
+    ],
+    "standalone": [
+      "zoox-safety-case-framework-2026"
+    ],
+    "sameDayReleases": 0
+  },
+  "counts": {
+    "mainNew": 17,
+    "mainRevised": 0,
+    "moved": 8,
+    "supplementNew": 5,
+    "supplementReannotated": 2,
+    "unchangedExisting": 378,
+    "excluded": 318
+  },
+  "counting": "按可匹配原文的论文 ID 统计，转入优先于版本更新。另计 1 份独立企业报告。未核线索及日期、数据补查队列可与存量重合，不纳入论文漏斗。",
+  "duplicates": [
+    "2411-13807",
+    "2504-11506",
+    "2507-12462",
+    "2508-10838",
+    "2509-00789",
+    "2512-06865",
+    "2512-23421",
+    "2512-23983",
+    "2512-24331",
+    "2601-01528",
+    "2601-03460",
+    "2601-03519",
+    "2601-04453",
+    "2601-04714",
+    "2601-05640",
+    "2601-06474",
+    "2603-03848",
+    "2605-10426",
+    "2605-10564",
+    "2605-11594",
+    "2605-11596",
+    "2605-22089",
+    "2605-23163",
+    "2608-10413",
+    "2609-01899",
+    "2609-26618",
+    "2610-35850",
+    "2611-00828",
+    "2611-00833",
+    "2611-07939",
+    "2611-12319",
+    "2611-12382",
+    "2611-35994",
+    "2612-00358",
+    "2612-00592",
+    "2612-00716",
+    "2612-00927",
+    "2612-00943",
+    "2612-00987",
+    "2612-01231",
+    "2612-01252",
+    "2612-01351",
+    "2612-01352",
+    "2612-01487",
+    "2612-01597",
+    "2612-01612",
+    "2612-01752",
+    "2612-01806",
+    "2612-02001",
+    "2612-02196",
+    "2612-02281",
+    "2612-02303",
+    "2612-02311",
+    "2612-02389",
+    "2612-02676",
+    "2612-02720",
+    "2612-02742",
+    "2612-02816",
+    "2612-02825",
+    "2612-02878",
+    "2612-02961",
+    "2612-02973",
+    "2612-03058",
+    "2612-03080",
+    "2612-03194",
+    "2612-03417",
+    "2612-03628",
+    "2612-03675",
+    "2612-03686",
+    "2612-03708",
+    "2612-03793",
+    "2612-03804",
+    "2612-04146",
+    "2612-04169",
+    "2612-04347",
+    "2612-04395",
+    "2612-04397",
+    "2612-04460",
+    "2612-04661",
+    "2612-04672",
+    "2612-04922",
+    "2612-05038",
+    "2612-05187",
+    "2612-05215",
+    "2612-05240",
+    "2612-05243",
+    "2612-05381",
+    "2612-05393",
+    "2612-05416",
+    "2612-05501",
+    "2612-05634",
+    "2612-05727",
+    "2612-05977",
+    "2612-06007",
+    "2612-06035",
+    "2612-06316",
+    "2612-06581",
+    "2612-06583",
+    "2612-06674",
+    "2612-06771",
+    "2612-06901",
+    "2612-06910",
+    "2612-06961",
+    "2612-07001",
+    "2612-07032",
+    "2612-07060",
+    "2612-07204",
+    "2612-07278",
+    "2612-07348",
+    "2612-07716",
+    "2612-07859",
+    "2612-07925",
+    "2612-08070",
+    "2612-08131",
+    "2612-08255",
+    "2612-08386",
+    "2612-08390",
+    "2612-08529",
+    "2612-08782",
+    "2612-08793",
+    "2612-08855",
+    "2612-09020",
+    "2612-09397",
+    "2612-09568",
+    "2612-09675",
+    "2612-09686",
+    "2612-09726",
+    "2612-10035",
+    "2612-10094",
+    "2612-10347",
+    "2612-10382",
+    "2612-10383",
+    "2612-10497",
+    "2612-10538",
+    "2612-10540",
+    "2612-10750",
+    "2612-10841",
+    "2612-10842",
+    "2612-11085",
+    "2612-11112",
+    "2612-11204",
+    "2612-11222",
+    "2612-11451",
+    "2612-11530",
+    "2612-11668",
+    "2612-11749",
+    "2612-12009",
+    "2612-12136",
+    "2612-12175",
+    "2612-12224",
+    "2612-12323",
+    "2612-12332",
+    "2612-12541",
+    "2612-12596",
+    "2612-12849",
+    "2612-12963",
+    "2612-13112",
+    "2612-13148",
+    "2612-13257",
+    "2612-13455",
+    "2612-13518",
+    "2612-13599",
+    "2612-13616",
+    "2612-13712",
+    "2612-13933",
+    "2612-14063",
+    "2612-14102",
+    "2612-14180",
+    "2612-14208",
+    "2612-14212",
+    "2612-14275",
+    "2612-14304",
+    "2612-14306",
+    "2612-14329",
+    "2612-14504",
+    "2612-14576",
+    "2612-14706",
+    "2612-14725",
+    "2612-14907",
+    "2612-14923",
+    "2612-15134",
+    "2612-15210",
+    "2612-15290",
+    "2612-15629",
+    "2612-16215",
+    "2612-16385",
+    "2612-16394",
+    "2612-16599",
+    "2612-17071",
+    "2612-17126",
+    "2612-17647",
+    "2612-17894",
+    "2612-17896",
+    "2612-17955",
+    "2612-18155",
+    "2612-18174",
+    "2612-18347",
+    "2612-18840",
+    "2612-19361",
+    "2612-19363",
+    "2612-19520",
+    "2612-19701",
+    "2612-19899",
+    "2612-20007",
+    "2612-20116",
+    "2612-20277",
+    "2612-20349",
+    "2612-20403",
+    "2612-20440",
+    "2612-20678",
+    "2612-20706",
+    "2612-20986",
+    "2612-21380",
+    "2612-21471",
+    "2612-21626",
+    "2612-21749",
+    "2612-22137",
+    "2612-22443",
+    "2612-22613",
+    "2612-22690",
+    "2612-22746",
+    "2612-22782",
+    "2612-22840",
+    "2612-23065",
+    "2612-23304",
+    "2612-23337",
+    "2612-23374",
+    "2612-23407",
+    "2612-23484",
+    "2612-23725",
+    "2612-23936",
+    "2612-23959",
+    "2612-24035",
+    "2612-24126",
+    "2612-24207",
+    "2612-24487",
+    "2612-24727",
+    "2612-24736",
+    "2612-24753",
+    "2612-24759",
+    "2612-24861",
+    "2612-25011",
+    "2612-25028",
+    "2612-25046",
+    "2612-25174",
+    "2612-25196",
+    "2612-25437",
+    "2612-25487",
+    "2612-25559",
+    "2612-25573",
+    "2612-25768",
+    "2612-25979",
+    "2612-26043",
+    "2612-26093",
+    "2612-26110",
+    "2612-26194",
+    "2612-26305",
+    "2612-26376",
+    "2612-26504",
+    "2612-26754",
+    "2612-27150",
+    "2612-27206",
+    "2612-27239",
+    "2612-27416",
+    "2612-27493",
+    "2612-27577",
+    "2612-27727",
+    "2612-27831",
+    "2612-27969",
+    "2612-28003",
+    "2612-28023",
+    "2612-28074",
+    "2612-28093",
+    "2612-28101",
+    "2612-28250",
+    "2612-28405",
+    "2612-28453",
+    "2612-28455",
+    "2612-28461",
+    "2612-28500",
+    "2612-28604",
+    "2612-28607",
+    "2612-28637",
+    "2612-28852",
+    "2612-28976",
+    "2612-29206",
+    "2612-29249",
+    "2612-29367",
+    "2612-29442",
+    "2612-29585",
+    "2612-29683",
+    "2612-29704",
+    "2612-29900",
+    "2612-29948",
+    "2612-29987",
+    "2612-30103",
+    "2612-30158",
+    "2612-30189",
+    "2612-30211",
+    "2612-30298",
+    "2612-30369",
+    "2612-30519",
+    "2612-30617",
+    "2612-30683",
+    "2612-30791",
+    "2612-31415",
+    "2612-31432",
+    "2612-31463",
+    "2612-31585",
+    "2612-31747",
+    "2612-31971",
+    "2612-31991",
+    "2612-32028",
+    "2612-32080",
+    "2612-32394",
+    "2612-32398",
+    "2612-32457",
+    "2612-32613",
+    "2612-32739",
+    "2612-33195",
+    "2612-33376",
+    "2612-34088",
+    "2612-34149",
+    "2612-34213",
+    "2612-34399",
+    "2612-34413",
+    "2612-34448",
+    "2612-34621",
+    "2612-34715",
+    "2612-34888",
+    "2612-34945",
+    "2612-35290",
+    "2612-35513",
+    "2612-35707",
+    "2612-35927",
+    "2612-36222",
+    "2612-36250",
+    "2612-36469",
+    "2612-36624",
+    "2612-36641",
+    "2612-36909",
+    "2612-37025",
+    "2612-37446",
+    "2612-37560",
+    "2612-37685",
+    "2612-37756",
+    "2612-37975",
+    "2612-37990",
+    "2612-38055",
+    "2612-38325",
+    "2612-38342",
+    "2612-38396",
+    "2612-38555",
+    "2612-38559",
+    "2612-38685",
+    "2612-39391",
+    "2612-39400",
+    "2612-39539",
+    "2612-39590",
+    "2612-39846",
+    "2612-39849",
+    "2612-40135",
+    "2612-40144",
+    "2612-40282",
+    "2612-40291",
+    "2612-40339",
+    "2612-40347",
+    "2612-40627",
+    "2612-40652",
+    "2612-40837",
+    "2612-40852",
+    "2612-40879",
+    "2612-41130",
+    "2612-41272",
+    "2612-41273",
+    "2612-41410",
+    "2612-41456",
+    "self-improving-autonomous-vehicles-real-world-rl-2026"
+  ],
+  "excluded": [
+    {
+      "id": "2612-39884",
+      "title": "SwiftRTC: Accelerating Real-Time Chunking in World Action Models Without Retraining",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-40079",
+      "title": "PiP-X revisited: Online global feedback motion planning in dynamic workspaces using forward reachable funnels",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-40204",
+      "title": "NeuROAM: A Dataset for Large-Scale, Heterogeneous, Multi-Robot SLAM with Real Communication Measurements",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-40310",
+      "title": "Minimum-Time Escape from the Conic Field of View of a Differential-Drive Pursuer",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-40455",
+      "title": "Duo-Branch Fuzzy System via DDPG with Shared Rewards for Batch and Neighbor Decisions in Motion Planning",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-40758",
+      "title": "Hi-H2H: Human Motion Mid-Training for Data-Efficient Humanoid Learning",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-41434",
+      "title": "ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-41448",
+      "title": "Motion World Models for Robot Control",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-39901",
+      "title": "LiZARD: Probabilistic Implicit LiDAR Mapping with Non-Carving Distance Priors",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2606-17598",
+      "title": "MuseVLA: Adaptive Multimodal Sensing for Robotic Manipulation",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2608-28075",
+      "title": "Deciding If, When, and Where to Replan for Robust Manipulation",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2609-22332",
+      "title": "AffordanceWAM: Affordance-Aware Joint World-Action Modeling for Robot Manipulation",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2611-14918",
+      "title": "DIVAL: Diffeomorphic Vector-Field Alignment for Nonholonomic Motion Planning",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2611-17394",
+      "title": "Agentic-Teacher: An Agentic Data Engine for Failure-Driven VLA Post-Training",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-06199",
+      "title": "Toccata: Scaling Dexterous Hand-Object Tracking with Physics Simulation Gradients",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-12589",
+      "title": "RoboRAS: A Unified Calibration and Domain Randomization System for Zero-Shot Sim-to-Real",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-36514",
+      "title": "HingeTrace: Learning Transferable 3D Motion Guidance for Articulated Object Manipulation",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2605-18407",
+      "title": "Qumus: Realization of An Embodied AI Quantum Material Experimentalist",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2607-25989",
+      "title": "Untangling Co-Drift: Proactive Multi-Intent Failure Prediction and Root-Cause Disambiguation for Self-Driving Networks",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-39900",
+      "title": "SpecGS: Frequency-Spatial Support Coupled Gaussian Splatting for Memory-Efficient Large-Scale Scene Reconstruction",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-40600",
+      "title": "Miss-Rate-Oriented Candidate Scoring for Human Trajectory Prediction",
+      "reason": "以人类驾驶或行人行为为主，未核到自动驾驶系统上的直接实验。"
+    },
+    {
+      "id": "2612-40857",
+      "title": "Adaptive Multi-Primitive Splatting for 3D Scene Reconstruction",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2011-12001",
+      "title": "Canonical Voting: Towards Robust Oriented Bounding Box Detection in 3D Scenes",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2609-36598",
+      "title": "Beyond Legibility: Benchmarking Visual Text Rendering and In-Place Editing in Unified Video Generation",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-00730",
+      "title": "Metric Depth Extrapolation Beyond Sensing Range via Boundary-Referenced Geometric Transport",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-01074",
+      "title": "A Vision Model for Localisation and Motion Prediction in Autonomous Guidewire Navigation",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-01138",
+      "title": "BiWAM: A Lightweight Bimanual World-Action Model with Causal Interaction Modeling",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-01672",
+      "title": "AeroOcc: Geometry-Aware 4D Occupancy Generation for Aerial World Modeling",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-02020",
+      "title": "World Action Models Are Strong Semi-Supervised Imitation Learners",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-02077",
+      "title": "LeanWAM: Lean Imagination for Efficient World Action Model Training",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-03578",
+      "title": "Complete3D: Unified 3D Scene Reconstruction and Completion",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-03749",
+      "title": "GyroViBA: Gyroscope-Guided Correspondence and Differentiable Bundle Adjustment for Visual Odometry",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-03768",
+      "title": "Action-aware visual steering for world-action models",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-03795",
+      "title": "MotionCast: Motion Forecasting for Dynamic Memory in Real-Time World Models",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-04359",
+      "title": "WAMderer: Spatially Grounded World-Action Model for Coherent Traversals",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-05301",
+      "title": "Multi-Object Vector Sketch Animation via Occlusion Resolution and Motion Planning Choreography",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-06653",
+      "title": "GazeWAM: Intent-Aware Egocentric World Action Models",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-07129",
+      "title": "LiV3R: Unified Feed-Forward Transformer for Universal Registration Across LiDAR and Vision",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-07930",
+      "title": "Spectral-Aware Multi-Object Tracking in Harsh Aerial Perception Domains",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-07983",
+      "title": "ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-08176",
+      "title": "Learning LiDAR-Derived Tree Geometry From RGB-D Toward Leaf Area Estimation",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-08637",
+      "title": "TeamEgoWAM: A Joint World-Action Model for Egocentric Teams",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-09356",
+      "title": "STAROcc: Structural Semantic Attraction-Resistant Modeling for Indoor Open-Vocabulary Occupancy Prediction",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-09524",
+      "title": "ParS3R: Feed-Forward Part-Aware Hierarchical Semantic 3D Scene Reconstruction",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-09727",
+      "title": "Response-Guided Content Takeover for Multimodal Object Tracking under Abrupt Illumination Degradation",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-10215",
+      "title": "T-LRM: teporal-aware LRM for multi-view dynamic scene reconstruction",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-10299",
+      "title": "ScanRepair: Benchmarking Agentic Recovery of Missing Surfaces in LiDAR Scans",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-10974",
+      "title": "Evaluation of a Cross-Domain SSL-Pretrained Point-Cloud Encoder on Aerial LiDAR",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-11034",
+      "title": "VibeShaping: Visual-Physical 3D Scene Reconstruction from a Single Image",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-11224",
+      "title": "Peekaboo: Visibility-Adaptive World-Action Models for Occlusion-Robust UAV Tracking",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-11273",
+      "title": "MVC-EM: Adapting Semantic Segmentation for Multi-View Consistency via LiDAR Geometry and Cross-View Self-Training",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-11311",
+      "title": "Motion Prior Conditioning for Visual Trajectory Forecasting",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-12068",
+      "title": "One-VIO: Intrinsics and Extrinsics Calibration-Free Learned Visual-Inertial Odometry for Any Lens",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-12140",
+      "title": "Defocus-Informed Monocular Metric Depth Estimation with a Large-Scale Light-Field Dataset",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-12151",
+      "title": "FGA-WAM: Flexible Grounded Acceleration Across Autoregressive and Non-Autoregressive World Action Models through Joint Video-Action Signals",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-14082",
+      "title": "Fused LiDAR-Altimeter Hazard Segmentation for Europa Landing Under Radiation-Degraded Sensing Conditions",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-14084",
+      "title": "Dr.Agent: Agentic Scene Reconstruction Using Differentiable Rendering",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-14191",
+      "title": "How Missing Labels Change Focal-Loss Comparisons in Pedestrian Attribute Recognition",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-14879",
+      "title": "DAGR-WAM: Delayed Action-Gradient Release for World Action Models",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-14935",
+      "title": "Learning from Competing Memories for Egocentric 3D Object Tracking",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-16481",
+      "title": "ResWAM: Causal Tracing and Restoring of Action Errors in Adversarial World Action Models",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-16972",
+      "title": "Think Like Doctor Strange: Marginalizing over Imagined Futures in Latent World-Action Models",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-17098",
+      "title": "INSIGHTS: a High-Density, Multi-Metropolitan-Scale Aerial LiDAR Dataset for Transportation Digital Twins",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-17158",
+      "title": "Dwell3R: Streaming 4D Human-Scene Reconstruction with Persistent Spatiotemporal Memory",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-17240",
+      "title": "PRIMA: Plausible Human-Object-Scene Reconstruction with Interaction-Guided Multi-modal Agents",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-01127",
+      "title": "GCP: A Safety-Aware, Payment-Agnostic Commerce Protocol for Automotive and Mobility Agents",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-01440",
+      "title": "DreamPulse: Multi-Rate RGB-Event Sensing for World Action Models",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-05939",
+      "title": "ESTA-Mem: Compiling Multi-Agent Trajectories into Auditable Memory for High-Resolution Visual Reasoning",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-06838",
+      "title": "One-Step LSTM Beam Prediction for Vehicular mmWave Links Using SUMO Mobility Traces",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-10340",
+      "title": "Bridge-WAM: Bridging Predictive World Modeling and One-Step Vision-Language-Action Control",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-11458",
+      "title": "ACUC-FM: Anchored Contextual UtilityCalibrated Flow Matching for Multi-Agent Interactive Trajectory Prediction",
+      "reason": "以人类驾驶或行人行为为主，未核到自动驾驶系统上的直接实验。"
+    },
+    {
+      "id": "2612-12362",
+      "title": "Adaptive Traffic Signal Control at the Pingit Intersection: A Comparative Study of Deep Q-Network and Deep Deterministic Policy Gradient Methods",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-13080",
+      "title": "False-Green-Aware AI Triage for Pedestrian Head-Protection CAE in Early Vehicle Design",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-16191",
+      "title": "HydraLTV: Heterogeneous Behavior-Conditioned Diffusion for Lifetime Value Prediction in Ride-Hailing Platforms",
+      "reason": "原始题名或摘要未确立自动驾驶研究任务或直接车辆实验。"
+    },
+    {
+      "id": "2612-16401",
+      "title": "From Monolithic Optimization to Deterministic Governance: The Main Driver and Trust Guarantee for Stably Exceeding Experts in Agentic GraphRAG",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-19736",
+      "title": "Light the Corners: Slot-Memories Control Information Highways over Loops",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-22716",
+      "title": "SOLID: Slot-Oriented Learning with Instance Denoising for Vehicle Routing Problems",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-31313",
+      "title": "DispatchEvolve: Autonomous Policy Evolution for Industrial Ride-Hailing Dispatch Engines with Multi-Objective Constraints",
+      "reason": "侧重车队配送、派单、GPS 路径或路口信号控制，未确认车辆自主驾驶或车载评测。"
+    },
+    {
+      "id": "2612-31674",
+      "title": "Learning Action-Conditioned World Model through Point Trajectory Forecasting",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-33673",
+      "title": "IZ-TSP100: An Offline Dataset for Traffic Signal Control with Bus Priority at 100 IntersectionZoo Intersections",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-34862",
+      "title": "One-Step Paired Transport Is Regression: Bridge Matching and Boundary Supervision in Dense Inertial Odometry",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-40308",
+      "title": "Continuous Compliance and Automated Assurance for Agentic AI Systems",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-40394",
+      "title": "DECANT What You Distill: Trait-Agnostic Removal of Subliminal Traits via Drift-Guided Adapter Pruning",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-40629",
+      "title": "Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-40874",
+      "title": "How Can Existing Lab Instruments Become Self-Driving? A First Look at KVM-Based Computer-Use Agents",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2505-02130",
+      "title": "Attention Mechanisms Perspective: Exploring LLM Processing of Graph-Structured Data",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2611-06280",
+      "title": "DyPSI: Dynamic Physics Sensing via Joint Field and Sensor-Trajectory Generation",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-36246",
+      "title": "Feeling Better Is Not Relating Better: Dynamic Working-Alliance Evaluation for Multi-Turn Emotional Support",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2611-25191",
+      "title": "Blind Spots Travel, Knowledge Stays Home: How LLM Judges Teach Different Models to Withhold the Same Facts",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-23073",
+      "title": "H2MTP: Hierarchical Hyperbolic Learning with Predictive Route Contrast for Trajectory Prediction",
+      "reason": "侧重车队配送、派单、GPS 路径或路口信号控制，未确认车辆自主驾驶或车载评测。"
+    },
+    {
+      "id": "2612-38860",
+      "title": "The Bitter Lesson in Retrosynthesis: Minimal Agent Shells vs. Specialized LLM Harnesses",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-01717",
+      "title": "Bad Driver, Bad Car or Bad Road? Fair Fuel Attribution from Mixed Fleet Telematics",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-02197",
+      "title": "Spatiotemporally Robust Motion Planning for STL Tasks using Mixed-Integer Linear Programming",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-05510",
+      "title": "Unified Open-Source Framework for Macroscopic Traffic Flow Modelling on Highway Networks",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-08709",
+      "title": "Distance-Aware THz Spectrum and Multi-Path Scheduling for RIS-Assisted 6G V2X Sidelink",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-18486",
+      "title": "Constrained Torque-Level Formation Control of Differential-Drive Wheeled Mobile Robots via Consensus-Based Feedback Linearised MPC",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-20509",
+      "title": "COLREGs-aware Event-triggered Planning for Collision Avoidance and Route Recovery of Maritime Autonomous Surface Ships",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-20595",
+      "title": "A BiGaN CSI Drive with Modular Construction for a High-speed Motor",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-22675",
+      "title": "Finite-Horizon Linear Quadratic Tracking Control of Two-Dimensional Pedestrian Flow",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-27626",
+      "title": "Vehicle-to-home discharging halves the impacts of electrification on United States distribution grids",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-28116",
+      "title": "Transport-Aware Digital-Model based Distributed Control Approach for Job Shops with Autonomous Vehicles",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-35828",
+      "title": "Optimizing the Restoration of Stranded Electric Vehicles Using Mobile Energy Storage Systems and Vehicle-to-Vehicle Charging",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-36601",
+      "title": "Model Predictive Online Trajectory Planning for Transient-Aware Energy Management of Fuel Cell Plug-in Hybrid Electric Vehicles",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-37382",
+      "title": "Data-Driven Model-Free Robust Performance Refinement of Dual-Stage Hard Disk Drive Controllers",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-38551",
+      "title": "Cross-Scenario Power System Trajectory Prediction With Hierarchical Neural Structured Differential Equations",
+      "reason": "原始题名或摘要未确立自动驾驶研究任务或直接车辆实验。"
+    },
+    {
+      "id": "2612-06188",
+      "title": "Autonomous navigation of interconnected tethered drones in a partially known environment with obstacles",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-06821",
+      "title": "Formal Verification of Neural ODE for Safety Evaluation in Autonomous Vehicles: PhD Thesis",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-18443",
+      "title": "Supply-side delivery risk changes the value of electric vehicle demand flexibility and vehicle-to-grid technology in Europe",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-21472",
+      "title": "Physics-Aware World Model and Grouped MPPI Control for Product Firing Quality in a Roller Kiln Physics Twin",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-29463",
+      "title": "Android Automotive for Software-Defined Vehicles: An Assessment of Capabilities, Limitations, and Future Directions",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-33983",
+      "title": "Toward Autonomous Navigation for Agriculture Robots in Orchard Farming",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-33989",
+      "title": "Autonomous Navigation for Human-Following Robots Based on Optimized Position Tracking",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-37964",
+      "title": "Low-Energy Trajectory Generation in the Circular Restricted Three Body Problem via Minimal Geodesics of a Randers Metric",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-03778",
+      "title": "Where Self-Hosted Fine-Tuning Overtakes Frontier In-Context Learning: A Measured Crossover on a Bounded Classification Task",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-05210",
+      "title": "SpecWAM: Unlocking Real-Time World Action Models in One GPU-Hour with Draft-and-Correct Decoding",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-05231",
+      "title": "When Does Fine-Tuning Overtake Prompting? An Accuracy and Cost Analysis of Small Language Models on Narrow Tasks",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-06381",
+      "title": "Clustering-Based Real-Time Traffic Accident Prediction with Explainable AI for Improved Risk Assessment",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-07453",
+      "title": "CM-FTL: Federated Transfer Learning for Cross-Metric Trajectory Similarity Computation in Road Networks",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-09035",
+      "title": "Federated Short-Term Trajectory Forecasting for Data-Sparse Vessels in New York Harbor",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-10893",
+      "title": "Joint Interpretability-Guided Pruning and Near-Optimal Weight Quantisation for Deep Vehicular Channel Estimators",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-12524",
+      "title": "Blind spots and strengths of LLMs in predicting chemical reaction conditions and incompatibilities",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-16676",
+      "title": "TFPP-LLM: Temporal-Frequency Poly-Scale Patching for LLM-Based Topology-Agnostic Mobile Traffic Forecasting",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-18233",
+      "title": "CrashDefNet: Autoregressive Crash Prediction on Finite Element Meshes with Contact and Material State in the Loop",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-19422",
+      "title": "Generative Aircraft Trajectory Prediction with Flow Matching Conditioned on Air Traffic Control Transcription",
+      "reason": "原始题名或摘要未确立自动驾驶研究任务或直接车辆实验。"
+    },
+    {
+      "id": "2612-19719",
+      "title": "Validation-Selected Post-Hoc Calibration of Joint Crash Risk in Multi-Asset Scenario Generators",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-19939",
+      "title": "A Hyper-Metaheuristic for Vehicle Routing Problem with Drones",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-20115",
+      "title": "From Permutations to Plans: A Controlled Study of Supervised Construction for Fleet-Constrained Vehicle Routing",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-23444",
+      "title": "A multi-region AIS dataset with temporally aligned maritime context for vessel trajectory forecasting",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-17691",
+      "title": "HArMo: Keypose-Guided Hand Articulated Motion Forecasting in Egocentric Views",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-18033",
+      "title": "3D-GIFs: 3D Gaussian Infrared Fields for Multisensory Scene Reconstruction",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-18449",
+      "title": "Fast Inference, Better Generalization: Region-Aware Supervision for World Action Models",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-18544",
+      "title": "How Much Annotation Does Automatic Road Condition Scoring Need? A Compact Action-Camera Dataset and Kilometer-Level Validation of the Brazilian Maintenance Condition Index",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-18889",
+      "title": "MALiBU3D: A Multitask Aerial LiDAR Benchmark for Large-Scale 3D Scene Understanding",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-19585",
+      "title": "Learning-Based Adaptive Use of Appearance Features for Efficient Multi-Object Tracking",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-20292",
+      "title": "Coloring Plato's Cave: Generative Single-View 3D Reconstruction from RGB and Two-Bounce LiDAR",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-20893",
+      "title": "SynHMR: Synergistic Joint-Mesh Modeling for LiDAR-based Human Mesh Reconstruction",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-21439",
+      "title": "Class-Structured Optimal Transport Flow Matching for Joint Classification of Hyperspectral and LiDAR Data",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-21654",
+      "title": "WAMU: Understanding How World Action Models Use Video Representations to Generalize",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-22313",
+      "title": "Learning Event Perturbation Field for Continuous Event Stream-Based Object Tracking",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-22628",
+      "title": "DEMO: Deep patch proposal network and multi-factor optimization for event-inertial odometry",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-23870",
+      "title": "LargeGS: Efficient Gaussian Splatting Training for Large-Scale UAV Scene Reconstruction",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-24441",
+      "title": "EgoAhead: Egocentric Human Motion Understanding with Joint Video-Motion Prediction",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-27072",
+      "title": "Towards Performance Evaluation of Object Tracking for Rapid Drone Motion in LWIR",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-30000",
+      "title": "Learning World Dynamics from Deblurring Discrepancy for Hand Trajectory Prediction",
+      "reason": "原始题名或摘要未确立自动驾驶研究任务或直接车辆实验。"
+    },
+    {
+      "id": "2612-30659",
+      "title": "Can Action-Free Vision Mislead World-Action Models?",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-30853",
+      "title": "Trajectory-Aware Universal Adversarial Attack against Query-Based Multi-Object Tracking",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-32426",
+      "title": "VoronoiFlow: Diverse yet Realistic Human Motion Prediction via Multi-Hypothesis Flow Matching",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-32854",
+      "title": "AMGF3D: Adaptive Multi-scale Gated Fusion for Robust Indoor RGB-D 3D Object Detection",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-32863",
+      "title": "Non-Player Track Removal Using Group-Level Spatial and Motion Features for Multi-Object Tracking in Sports Videos",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-33297",
+      "title": "Beyond Single-Agent Tricks: Harnessing Multi-Agent Synergy for Self-Supervised Collaborative 3D Object Detection",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-33359",
+      "title": "DINOv3.AVS: Aligning then Adapting DINOv3 with Modality-Customized Experts for Audio-Visual Segmentation",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-33724",
+      "title": "UniCross: Unified Understanding and Generation across Satellite and Street Views",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-34189",
+      "title": "Motion Planning Before Pixel Synthesis in Image-to-Video Generation",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-34406",
+      "title": "DCSCI: A LiDAR-derived index of canopy structural complexity based on spherical directional representation",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-34593",
+      "title": "Complementary Views, Unified Descriptions: Cross-View Semantic Multi-Object Tracking",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-35077",
+      "title": "CPTFNet: Category-Prototype Guided Attention and Task-Feedback Correction Network for HSI-LiDAR Classification",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-35116",
+      "title": "The Noise Blind Spot in Detecting Targeted Transfer Attacks on Vision-Language Models",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-35271",
+      "title": "Synthetic-to-real machine learning enables retrieval of forest leaf area index from UAV LiDAR",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-35890",
+      "title": "Measuring the Value of Interaction Modeling in Human Trajectory Prediction",
+      "reason": "以人类驾驶或行人行为为主，未核到自动驾驶系统上的直接实验。"
+    },
+    {
+      "id": "2612-36341",
+      "title": "Visual Memory as Evidence: Persistent Task-State Reasoning in World-Action Models",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-36812",
+      "title": "Knowledge Graph-Guided Distillation for Modality-Incomplete RGB-Event Pedestrian Attribute Recognition",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-36925",
+      "title": "CoRe-WAM: Condition-Aligned Distillation and Recurrent Action Refinement for Efficient World-Action Models",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-38290",
+      "title": "QIRTrack: Quality-Identity Routing for Single Object Tracking",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-38684",
+      "title": "4D-FAR: Fast and Robust 4D Non-rigid Point Cloud Registration from Sparse Correspondences",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-36753",
+      "title": "HA-WAM: Hierarchical and Asymmetric Representation Supervision for V-JEPA World-Action Models",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-36907",
+      "title": "HighwayRAG: Compiling Entity-Mediated Walks into a Passage Graph for Millisecond Multi-Hop Retrieval",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-39582",
+      "title": "Intuit-WAM: An Intuition-First World Action Model That Predicts Only What Its Memory Lacks",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-01342",
+      "title": "GSWAM: A Unified Gaussian World Action Model for Robotic Manipulation",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-02972",
+      "title": "Revisiting Autoregressive GCNs for Vehicle Routing Problems",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-07980",
+      "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-09055",
+      "title": "IoT and Enterprise Architecture Synergy: Driving Industrial Process Optimization",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-09558",
+      "title": "SpikeWAM: Spike-Based World Action Model",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-29520",
+      "title": "Post-training World Models for Control",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-29612",
+      "title": "Action-coordinate world models for precise control from offline data",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-10903",
+      "title": "Generative Trajectory Forecasting and Relational Graph Reinforcement Learning for Scalable mmWave RIS Allocation",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-11791",
+      "title": "RoT-WAM: Refinement of Transitions for World-Action Models",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-16581",
+      "title": "CDO: Conditioning Deformation Operators for Adaptive Multi-Task Trajectory Generation",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-17052",
+      "title": "Diagnose Before You Distill: Few-Step World-Action Models Without Training",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-17808",
+      "title": "Critical phase-field fracture dynamics learnt by fine-tuning vision transformers with crack driving forces",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-26749",
+      "title": "Anomaly detection in tree-structured datasets for application in industrial automotive design for crashworthiness",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-25164",
+      "title": "Toward Low-Altitude Electromagnetic Embodied Intelligence:An Ultra-Broad-Spectrum World Action Modeling Framework",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-04658",
+      "title": "Does Celebrity Political Endorsement Drive Political Participation? A Quasi-Experimental Study of Taylor Swift's 2024 Endorsement",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-09242",
+      "title": "Societal and organisational drivers in AI safety",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-39453",
+      "title": "RayMRT: A GPU-accelerated model for city-scale pedestrian mean radiant temperature mapping",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-28468",
+      "title": "NoticeMore: Human-GenAI Co-Reflection on Classroom Challenges and Teachers' Blind Spots",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-36289",
+      "title": "Scalable Multi-object Tracking with STARS: A Structured Trans-dimensional Rao-Blackwellised Gibbs Sampler",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-02029",
+      "title": "Belief-Aware World Models for Proactive Resource Selection in NR-V2X Sidelink Networks",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-19041",
+      "title": "A Collision-Free MAC Scheme for Improved Information Freshness in a Congested Platoon of Connected Vehicles",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-25725",
+      "title": "Open RAN-Enabled Vehicular Edge Computing with Dual-Timescale Robust Offloading",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-34068",
+      "title": "Asymptotic Critical Transmission Radii in 1D Spatial Vehicular Ad Hoc Networks",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-40678",
+      "title": "Handover-Enabled Multi-Timescale Service Offloading in Vehicular Edge Computing",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-00321",
+      "title": "CU on the Other Side: Breaking the 5G Control/User Plane Boundary",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-13218",
+      "title": "Securing the Lifeline: Enforcing Read and Write Access Control in Vehicular Safety Services",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-19864",
+      "title": "Are We Testing the Target or the Stub? A Study of LLM-Generated Fuzz Harnesses for Autonomous Driving Software Stack",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-16775",
+      "title": "An Industry Experience on Exploring Attack Scenario Generation for Automotive Ethernet: Focus on DoIP",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-41162",
+      "title": "FPGA-Accelerated Channel Emulation for End-to-End Wireless Digital Twins: From Ray-Traced CIRs to Live 5G KPIs",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-33364",
+      "title": "Democritus: Hierarchical Semantic Post-Training for World-Action Models",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-32223",
+      "title": "Act by Drawing: Robot Actions as Pixels for World Action Models",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-29867",
+      "title": "Drift-WAM: Tailoring Video and Action Objectives for One-Step World-Action Models",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-39231",
+      "title": "MARO: Bounding Heading Drift in Single-Chip Radar Odometry with Indoor Walls",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-38731",
+      "title": "Task and Motion Planning on Scene Graphs for Long-Horizon Object Rearrangement",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-38068",
+      "title": "WAM-Guard: Three Weak Signals Make a Stronger Failure Monitor for World Action Models",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-35510",
+      "title": "Adaptability-Aware Task and Motion Planning for Reliable Execution under Uncertainty",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-35237",
+      "title": "CPAR: Current-Anchored Future Prediction with Progressive Action Refinement for World Action Models",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-35153",
+      "title": "REARVIEW: A Memory-Augmented World-Action Model with Key-Moment Lookahead for Humanoid Whole-Body Manipulation",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-34891",
+      "title": "FoCo-WAM: Force-Enhanced Counterfactual World Action Models for LLM-Based Robot Agents",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-33783",
+      "title": "Beyond Nominal Payload: Flow-Matching based Robotic Trajectory Generation with Payload Conditioning",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-33169",
+      "title": "Experimental Study of Trajectory Planning for Positional Accuracy in Delta Parallel Robot",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-31010",
+      "title": "Learning-Based Cost Functions for Improved Autonomous Navigation in Confined Terrains",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-30622",
+      "title": "TacMimic: Tactile-Aware World Model Is All You Need for Dexterous Hand-Object Tracking Control",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-30257",
+      "title": "STANCE: Contact-Routed World Models for Differentiable Humanoid Control",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-30207",
+      "title": "Dexterous In-Hand Reorientation via Proprioceptive World Action Model",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-29539",
+      "title": "STAGE-WAM: Hierarchical Generative Replay for Continual Robot Learning with World Action Models",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-39417",
+      "title": "Co-Evolving Large Language Model with Vehicle Routing Solver: An LLM-Evolved Hybrid Genetic Search",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-39139",
+      "title": "LLM Squid Game: A Factorial Benchmark for Measuring Functional Self-Preservation Drive in Large Language Models",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-32260",
+      "title": "Depth-Shallow Alignment: Diagnosing Safety Blind Spots in Recurrent-Depth Models",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-40642",
+      "title": "eTorch-QNN: An Open and Extendable Low-Bit LLM Deployment Framework with ExecuTorch and QNN on Qualcomm NPUs",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-00726",
+      "title": "Rest-to-rest time-optimal trajectories for differential drive vehicles with bounded wheel accelerations: finite switching, switch patterns and a numerical synthesis",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-00916",
+      "title": "DexLaWAM: Geometry-Grounded Latent World Action Model for Dexterous Manipulation",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-01086",
+      "title": "Contact-WAM: Unifying Geometry and Touch in World Action Models",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-01719",
+      "title": "DyWAM: World Action Models with Imagination Dynamics for Efficient Robotic Manipulation",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-01879",
+      "title": "Control Trajectory Learning for World Action Models via Hierarchical Action-Structured Predictive Alignment",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-03011",
+      "title": "To Imagine Is to Decide: Post-Training World-Action Models with Hierarchical Credit Assignment",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-03374",
+      "title": "UA-WAM: Unified Action Representation For World Action Model",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-03426",
+      "title": "MemE-WAM: Memory-Efficient World Action Models with Multiscale Context and Latent Transition Supervision",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-03681",
+      "title": "A Principled Methodology for Motion Planning of Novel Robots: A Case Study on the Multi-Stable Robot",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-04330",
+      "title": "Rehearse Before You Act: Closed-Loop Scene Reconstruction for Robotic Manipulation",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-04842",
+      "title": "Learning Visual Navigation Policies through Differentiable Motion Prediction",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-04854",
+      "title": "CoKIO: Command-Conditioned Kinematic-Inertial Odometry with Visual Fusion for Quadruped Robots",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-04886",
+      "title": "Continual Imitation Learning in World Action Models: Understanding Forgetting Across Modules",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-05318",
+      "title": "Taming First-Order Gradients in Differentiable World Models for Agile Humanoid Control",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-05971",
+      "title": "Next-WAM: Any-to-any World Action Model for Robotic Manipulation",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-06153",
+      "title": "Aligning Imagination to Action: Self-Imagination Post-Training for World Action Models",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-06836",
+      "title": "$Φ$-WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language Manipulation",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-07090",
+      "title": "MaD-WAM: Unified Masked Discrete World-Action Modeling",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-07966",
+      "title": "A Simple World Action Model",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-08581",
+      "title": "EdgeWAM: An Efficient One-Step World Action Model for Low-Cost Edge Device Manipulation",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-09138",
+      "title": "THING: Driving Frozen Vision-Based Robot Policies by Active Touch",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-09653",
+      "title": "TouchWAM: Unification Unlocks Scale for Tactile Dexterous World Action Models",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-09718",
+      "title": "DexWAM: Learning General Dexterous World Action Model from Egocentric Human Data",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-09755",
+      "title": "CityLoop: Sandbox for Tool-Grounded Urban Navigation",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-10741",
+      "title": "WE-Dream: Generalizable Humanoid World-Action Models with Latent-Action Pretraining and Routed Attention",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-11841",
+      "title": "StateWAM: Persistent World State for World Action Models",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-11911",
+      "title": "Watching the Demo, or Ignoring It? Demonstration-Faithful In-Context Imitation for World Action Models",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-12528",
+      "title": "Exploring Visual Representations for World-Action Models",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-12606",
+      "title": "Bridging the Near-Field Blind Spot: Phase-Selective Geometric Guidance for Dexterous VLAs",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-12970",
+      "title": "PokeVIO: 1-bit Deep Patch-based Fully Differentiable Visual-Inertial Odometry",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-12981",
+      "title": "AeroWAM: Progress-Aware World Action Model for Long-Horizon Aerial Vision-Language Navigation",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-13298",
+      "title": "What Do Continual World Action Models Actually Forget?",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-13438",
+      "title": "LeapBot-CE: Learning Cloud-Edge Interfaces for Asynchronous World Action Models",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-13532",
+      "title": "Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-14810",
+      "title": "Tube Certified Motion Planning with Bounded Disturbances via Graphs of Convex Sets",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-14844",
+      "title": "PAD-WAM: Predict As Needed in World Action Model",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-15069",
+      "title": "Lend Me Your Hands: Exploring Egocentric-Only Pretraining of World Action Models",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-15125",
+      "title": "UniIO: Unified Cross-Platform Inertial Odometry via Self-Supervised Motion Representation Learning",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-15177",
+      "title": "Atom-0.5: Continual Pretraining of World Action Models from Human Egocentric and Robot Data",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-15277",
+      "title": "Steer-S1: Scaling World-Action Models via Steerability Pretraining",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-16256",
+      "title": "GeoAlign-WAM: A 4D World Action Model for Generalizable and Robust Robot Manipulation Using Video Foundation Prior",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-16356",
+      "title": "Unified-RUA: Unifying Multimodal Reasoning and Continuous Trajectory Generation in a Robot-Use Agent",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-16671",
+      "title": "BriLL: Bridging the Perception Gap in LiDAR Height Maps for Humanoid Locomotion",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-18007",
+      "title": "σ-Shift: Rethinking Flow Initialization for One-Step Action Generation in World-Action Models",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-18403",
+      "title": "WorldMemory: Unifying Recall and Prediction in World Action Models",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-18940",
+      "title": "Asymptotically Optimal Sampling-Based Motion Planning by Anytime Incremental Lazy Bidirectional Heuristic Search",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-19314",
+      "title": "Robotic Reward-R1: RL-Based Reward Model Training for World-Model-Driven VLA Policy",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-19458",
+      "title": "Real-Time Volumetric Prediction of Intrinsic Tissue Deformation in 4D Optical Coherence Tomography for Robot Motion Planning",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-20047",
+      "title": "MonoS6VO: Efficient Mamba-Based Monocular Visual Odometry for Forest Environments",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-20225",
+      "title": "Deletion Tuning for JEPA World Models: Subtractive Adaptation for Robot Control",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-20826",
+      "title": "DuplexWAM: Memory Deserves Its Own Expert in World Action Models",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-21728",
+      "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-22048",
+      "title": "SumDiff: Sum-of-Costs Guided Diffusion for Collision-Free Motion Planning",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-22349",
+      "title": "SuperDexGen: Generating Dexterous Manipulation Demonstrations from Egocentric Human Videos via Hand-Object Tracking and Contact-Guided Curriculum Learning",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-24268",
+      "title": "When to Observe Again: Adaptive Execution Horizons for World Action Models",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-24271",
+      "title": "From States to Transitions: Revisiting Representation Alignment in World-Action Models",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-24430",
+      "title": "QR Code Relocalization of Mobile Robots in 2D LiDAR Maps Using Depth-Based SVD Plane Normal Estimation",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-24553",
+      "title": "Distillation-Based CTDE for Collaborative Transportation of Unknown Objects Across Team Sizes with Local Collision Avoidance",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-24777",
+      "title": "Predicting Semantic Latents for Robust and Efficient World-Action Models",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-24836",
+      "title": "Mind the Cache: Agentic KV Memory Control for World Action Models",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-24998",
+      "title": "Grounding Dexterous World Action Models in Physical Representations",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-26008",
+      "title": "LARO: Look-Ahead and Roll-Out with a Dual-Mode World-Action Model for Visual Navigation",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-26488",
+      "title": "CoLa-WAM: Learning Compact Task-Aware Latents for Real-Time World Action Models",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-27170",
+      "title": "You Only Denoise Once: $L_1$ Fine-Tuning for One-Step Action Prediction in World Action Models",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-27525",
+      "title": "LOFT-Sim: A Fast-Time Traffic Simulator for Aggregate-Based Urban Air Mobility Operations over Structured Airspace",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-28160",
+      "title": "GoWAM: World Action Models with Subgoal Imagination",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-28282",
+      "title": "EgoFusion: Joint Head-Wrist Visual-Inertial Odometry in the Wild",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-28387",
+      "title": "GAF-WAM: Geometry-Aligned Features for Direct Geometric Conditioning within the Action Expert in World Action Models",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-28804",
+      "title": "SpikeWAM: Spiking World-Action Model for Efficient Closed-Loop Planning",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-29101",
+      "title": "Multi-Robot Pushing with Differential Drive Dynamics in Cluttered Scenes",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-29141",
+      "title": "Spec-WAM: Efficient World-Action Models with Feedback-Grounded Speculative Inference",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-29342",
+      "title": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-29375",
+      "title": "WAMology: What Matters in World Action Modeling",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-29045",
+      "title": "Detecting microplate batch effects during closed-loop experiments in AI self-driving laboratories",
+      "reason": "与上一轮已排除条目同一编号，本次目录未发现改变相关性的线索。"
+    },
+    {
+      "id": "2612-41525",
+      "title": "Back to State: Explicit Physical State World Models for Continuous Control",
+      "reason": "原始题名或摘要未确立自动驾驶研究任务或直接车辆实验。"
+    },
+    {
+      "id": "2612-41679",
+      "title": "PACE: Proxy-Assisted Continuous Exploration for UAV Active Scene Reconstruction",
+      "reason": "原始题名或摘要未确立自动驾驶研究任务或直接车辆实验。"
+    },
+    {
+      "id": "2612-24974",
+      "title": "ArguSway: Priors, Not Arguments, Drive Stance Change in Multi-Agent Political Debate Between Large Language Models",
+      "reason": "原始题名或摘要未确立自动驾驶研究任务或直接车辆实验。"
+    },
+    {
+      "id": "2612-39982",
+      "title": "Multimodal Agentic AI for Unified Attack Identification in ISAC Systems",
+      "reason": "原始题名或摘要未确立自动驾驶研究任务或直接车辆实验。"
+    },
+    {
+      "id": "2612-04733",
+      "title": "PriVELA: Privacy-Preserving Vehicular Location Analytics with Secure Multi-Party Computation",
+      "reason": "原始题名或摘要未确立自动驾驶研究任务或直接车辆实验。"
+    },
+    {
+      "id": "2612-05114",
+      "title": "Typographic Response Jailbreak: A Safety Blind Spot in Image Editing Models",
+      "reason": "原始题名或摘要未确立自动驾驶研究任务或直接车辆实验。"
+    },
+    {
+      "id": "2612-09923",
+      "title": "Towards Zero-Trust Security in the Network Slicing for 6G Autonomous Vehicular Systems",
+      "reason": "原始题名或摘要未确立自动驾驶研究任务或直接车辆实验。"
+    },
+    {
+      "id": "2612-10023",
+      "title": "Replay Attack Resilience in Automotive CAN and CAN FD Networks : An Evaluation Framework for ECU Resets and Software Updates",
+      "reason": "原始题名或摘要未确立自动驾驶研究任务或直接车辆实验。"
+    },
+    {
+      "id": "2612-15500",
+      "title": "SSTO: Secure and Stable Task Offloading Scheme for Blockchain-Enabled Vehicular Edge Computing",
+      "reason": "原始题名或摘要未确立自动驾驶研究任务或直接车辆实验。"
+    },
+    {
+      "id": "2612-40198",
+      "title": "Everett: Exact and Efficient State Restoration for Autoregressive World Models",
+      "reason": "原始题名或摘要未确立自动驾驶研究任务或直接车辆实验。"
+    },
+    {
+      "id": "2612-03357",
+      "title": "Rank Count, Placement and Decomposition: Strong Scaling of an Automotive RANS Case on the AMD EPYC 9655 Nodes of HoreKa 2",
+      "reason": "原始题名或摘要未确立自动驾驶研究任务或直接车辆实验。"
+    },
+    {
+      "id": "2612-09723",
+      "title": "Cost-Utility Trade-Off in Multi-Vehicle Routing: An Approximation Algorithm for k-Penalized Multi-Depot Multiple TSP",
+      "reason": "原始题名或摘要未确立自动驾驶研究任务或直接车辆实验。"
+    },
+    {
+      "id": "2610-38898",
+      "title": "Learning Latent Fields in Multiobject Tracking",
+      "reason": "原始题名或摘要未确立自动驾驶研究任务或直接车辆实验。"
+    },
+    {
+      "id": "2612-01371",
+      "title": "Measurement and Characterization of Dual-Band Vehicle-to-Vehicle Millimeter-Wave Propagation Channels at 60 and 80 GHz",
+      "reason": "原始题名或摘要未确立自动驾驶研究任务或直接车辆实验。"
+    },
+    {
+      "id": "2612-25187",
+      "title": "World Model-based Control Communication Co-design for Multi-Loop WNCSs",
+      "reason": "原始题名或摘要未确立自动驾驶研究任务或直接车辆实验。"
+    },
+    {
+      "id": "2612-37445",
+      "title": "Learning Bundle Auctions for KV-Cache Trading Across Handovers in Vehicular Edge LLM Services",
+      "reason": "原始题名或摘要未确立自动驾驶研究任务或直接车辆实验。"
+    },
+    {
+      "id": "2612-05018",
+      "title": "Variable Platooning for Modular Autonomous Vehicles in Last-Mile Logistics",
+      "reason": "侧重车队配送、派单、GPS 路径或路口信号控制，未确认车辆自主驾驶或车载评测。"
+    },
+    {
+      "id": "2612-22600",
+      "title": "Motorcycle Lane Filtering and Lane Splitting in the United States: Protocol, Search Results, and Preliminary Findings of a PRISMA-Based Systematic Review, with a Primary-Source Census of State Law in 51 Jurisdictions",
+      "reason": "原始题名或摘要未确立自动驾驶研究任务或直接车辆实验。"
+    },
+    {
+      "id": "2612-30750",
+      "title": "Simulating the perfect mismatch: How looking away while driving causes front-to-rear crashes",
+      "reason": "以人类驾驶或行人行为为主，未核到自动驾驶系统上的直接实验。"
+    },
+    {
+      "id": "2612-40555",
+      "title": "SUMO-MP: An Open, Unified, and Extensible Framework for Max-Pressure Traffic Signal Control",
+      "reason": "侧重车队配送、派单、GPS 路径或路口信号控制，未确认车辆自主驾驶或车载评测。"
+    },
+    {
+      "id": "2612-41342",
+      "title": "The Operational Value of Learned Traffic Information in Electric Vehicle Routing and Recharging",
+      "reason": "原始题名或摘要未确立自动驾驶研究任务或直接车辆实验。"
+    },
+    {
+      "id": "2612-08486",
+      "title": "Macro-Micro Tucker Decomposition with Adaptive Historical Dependencies for Online Traffic Prediction",
+      "reason": "原始题名或摘要未确立自动驾驶研究任务或直接车辆实验。"
+    },
+    {
+      "id": "2612-14527",
+      "title": "No room at the parcel locker? Multi-period vehicle routing with stochastic pickup times",
+      "reason": "原始题名或摘要未确立自动驾驶研究任务或直接车辆实验。"
+    },
+    {
+      "id": "2612-15533",
+      "title": "Algorithms for Parking and Dispatching Electric Buses",
+      "reason": "原始题名或摘要未确立自动驾驶研究任务或直接车辆实验。"
+    },
+    {
+      "id": "2612-32988",
+      "title": "Beyond Fixed Parking Depots in On-Demand Transportation: The Base Loop for Coordinated Fleet Deployment",
+      "reason": "原始题名或摘要未确立自动驾驶研究任务或直接车辆实验。"
+    },
+    {
+      "id": "2612-36508",
+      "title": "Efficient trajectory planning of a UR5e manipulator around a single spherical obstacle with help of geometric algebras",
+      "reason": "原始题名或摘要未确立自动驾驶研究任务或直接车辆实验。"
+    },
+    {
+      "id": "2612-28855",
+      "title": "Lanes-in-Angle: Two-Dimensional Angle-Division Multiplexing for Chip-to-Chip Links",
+      "reason": "原始题名或摘要未确立自动驾驶研究任务或直接车辆实验。"
+    }
+  ],
+  "pending": [
+    {
+      "id": "10.1109/TASE.2026.3759971",
+      "title": "Dream2Plan: A Reinforcement Learning-Based Hierarchical Planning Framework for Autonomous Driving in Complex Scenarios via World Models",
+      "reason": "Secondary listing found; original DOI page unavailable, original abstract not verified."
+    },
+    {
+      "title": "WeRide GENESIS 2.0",
+      "url": "https://ir.weride.ai/news-releases/news-release-details/weride-unveils-genesis-20-advancing-world-models-reconstructing",
+      "reason": "December 9 announcement only. Recheck for full report."
+    },
+    {
+      "title": "NWM 3.0",
+      "url": "https://www.nio.com/news/20261125001",
+      "reason": "NIO announcement verified through public search. No full technical report found."
+    },
+    {
+      "title": "MachEmbodied-World",
+      "reason": "Physical AI archive lead. Verify exact original paper and driving relevance."
+    },
+    {
+      "id": "nature-2026-s41586-026-11374-x",
+      "title": "The safety and scalability trade-off over 20 years of autonomous driving",
+      "reason": "Already in catalog. Dataset verification remains incomplete. Publisher access requires subscription."
+    },
+    {
+      "title": "九识高阶防御驾驶",
+      "url": "https://zelostech.com.cn/news/g12ps1pf4rysnmfgnamtb9t7.html",
+      "reason": "未取得可核验的独立论文或技术报告全文。"
+    },
+    {
+      "title": "XPeng WorldGPT",
+      "url": "https://worldgpt-1.github.io/",
+      "reason": "Official project still says technical report coming soon. Do not count as a report."
+    },
+    {
+      "title": "Swiss Re 220.7 million miles Waymo study",
+      "url": "https://www.swissre.com/reinsurance/insights/waymo-safety.html",
+      "reason": "2026-12-10 研究介绍链接至申请表，未取得报告正文。"
+    },
+    {
+      "id": "2512.10958",
+      "reason": "§7.1.3 和 §14 已复查，行人数据引文与 KITTI、Waymo 等具体用途还需逐项对应。扩展论文 2605.10858 单列。"
+    },
+    {
+      "title": "RecEdit-Drive: 3D Reconstruction-Guided Spatiotemporal Video Editing for Autonomous Driving Scenes",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Wu_RecEdit-Drive_3D_Reconstruction-Guided_Spatiotemporal_Video_Editing_for_Autonomous_Driving_Scenes_CVPR_2026_paper.html",
+      "reason": "CVF 原文与 Crossref DOI 匹配，出版信息仅精确到月，具体发布日期和初投时间待核。",
+      "doi": "10.1109/cvpr54509.2026.02371",
+      "publishedMonth": "2026-06"
+    },
+    {
+      "title": "RAG-TP: A General Framework for Vehicle Trajectory Prediction via Retrieval-Augmented Generation",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Wang_RAG-TP_A_General_Framework_for_Vehicle_Trajectory_Prediction_via_Retrieval-Augmented_CVPR_2026_paper.html",
+      "reason": "CVF 原文与 Crossref DOI 匹配，出版信息仅精确到月，具体发布日期和初投时间待核。",
+      "doi": "10.1109/cvpr54509.2026.02320",
+      "publishedMonth": "2026-06"
+    },
+    {
+      "title": "Towards Stealthy and Effective Backdoor Attacks on Lane Detection: A Naturalistic Data Poisoning Approach",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Liao_Towards_Stealthy_and_Effective_Backdoor_Attacks_on_Lane_Detection_A_CVPR_2026_paper.html",
+      "reason": "CVF 原文与 Crossref DOI 匹配，出版信息仅精确到月，具体发布日期和初投时间待核。",
+      "doi": "10.1109/cvpr54509.2026.03260",
+      "publishedMonth": "2026-06"
+    },
+    {
+      "title": "Test-Time 3D Occupancy Prediction",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Test-Time_3D_Occupancy_Prediction_CVPR_2026_paper.html",
+      "reason": "CVF 原文与 Crossref DOI 匹配，出版信息仅精确到月，具体发布日期和初投时间待核。",
+      "doi": "10.1109/cvpr54509.2026.03330",
+      "publishedMonth": "2026-06"
+    },
+    {
+      "title": "Perceiving the Near, Reasoning the Distant: Coherent Long-Horizon Trajectory Prediction for Autonomous Driving",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Hu_Perceiving_the_Near_Reasoning_the_Distant_Coherent_Long-Horizon_Trajectory_Prediction_CVPR_2026_paper.html",
+      "reason": "CVF 原文与 Crossref DOI 匹配，出版信息仅精确到月，具体发布日期和初投时间待核。",
+      "doi": "10.1109/cvpr54509.2026.02321",
+      "publishedMonth": "2026-06"
+    },
+    {
+      "title": "Beyond Rule-Based Agents: Active Markov Games for Realistic Multi-Agent Interaction in Autonomous Driving",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Gui_Beyond_Rule-Based_Agents_Active_Markov_Games_for_Realistic_Multi-Agent_Interaction_CVPR_2026_paper.html",
+      "reason": "CVF 原文与 Crossref DOI 匹配，出版信息仅精确到月，具体发布日期和初投时间待核。",
+      "doi": "10.1109/cvpr54509.2026.01000",
+      "publishedMonth": "2026-06"
+    },
+    {
+      "title": "CareDrive-V2",
+      "id": "2612.30189",
+      "reason": "技术报告已收录，原文没有机构署名，待核发行主体。"
+    },
+    {
+      "title": "物理AI之心提及的 55 套系统综述",
+      "reason": "仅相对日期，尚未匹配原文。"
+    },
+    {
+      "id": "2609.39601",
+      "title": "GroundingPI",
+      "reason": "复查 §3.2 与附录 A.3 仍未找到预训练混合数据完整清单。"
+    },
+    {
+      "title": "Seed-World 1.0 Preview",
+      "media": "量子位",
+      "mediaDate": "2026-12-17",
+      "archive": "https://tech.sinsc.com/media/rss-mp-lzl/page/2",
+      "reason": "仅见产品预告，待查正式原文及驾驶实验。"
+    },
+    {
+      "title": "CloudRobo-WM1.2",
+      "media": "量子位",
+      "mediaDate": "2026-11-20",
+      "archive": "https://tech.sinsc.com/media/rss-mp-lzl/page/7",
+      "reason": "产品发布线索，尚未核到含道路驾驶实验的原始报告。"
+    },
+    {
+      "id": "2605.10858",
+      "title": "Is Your Driving World Model an All-Around Player?",
+      "reason": "图 7 用 Gen3C 未见视频测试零样本评分。人工评测和自动评估章节使用生成视频及 26808 条评分与解释记录。底层来源未完整核实，待补查。",
+      "url": "https://arxiv.org/pdf/2605.10858v1"
+    },
+    {
+      "id": "2609.00111",
+      "title": "Qwen-Drive-1.0: An Initial Step towards a Vision-Language Foundation Model for Autonomous Driving",
+      "reason": "表 3 对比通用推理、识别和空间理解能力。§2.3 和评测章节用公开与自建问答做指令训练，nuScenes、OpenScene 测感知，NAVSIM、PAI-AV 和 WOD-E2E 提供规划监督，AlpaSim 测闭环。通用训练混合数据待补查。",
+      "url": "https://arxiv.org/pdf/2609.00111v1"
+    },
+    {
+      "id": "2606.02800",
+      "title": "Cosmos 3: Omnimodal World Models for Physical AI",
+      "reason": "驾驶数据章节用 Hyperion 记录与 Nexar 视频做驾驶理解和事件定位，用 MADS 提供三维定位监督，另列合成驾驶资源。§6.1 测问答、碰撞及停车行为。仅核驾驶部分，完整预训练配比待查。",
+      "url": "https://arxiv.org/pdf/2606.02800v4"
+    },
+    {
+      "title": "Implementing the RSS Model on NHTSA Pre-Crash Scenarios",
+      "url": "https://static.mobileye.com/website/corporate/rss/rss_on_nhtsa.pdf",
+      "reason": "Mobileye 白皮书全文 24 页，按 NHTSA 37 类事故前情境分析 RSS。仅取得文件创建时间，缺精确公开日期。"
+    },
+    {
+      "title": "Waymo Safety Report",
+      "url": "https://storage.googleapis.com/waymo-prod-cdn/uploads/d1623d42ed7aaea46993c22ea7e50612-Waymo_Safety_Report_02-2021.pdf",
+      "reason": "全文封面仅注明 2021 年 2 月，未核到确切首发日。"
+    },
+    {
+      "title": "Safety Performance of the Waymo Rider-Only Automated Driving System at One Million Miles",
+      "url": "https://storage.googleapis.com/waymo-uploads/files/documents/safety/Safety%20Performance%20of%20Waymo%20RO%20at%201M%20miles.pdf",
+      "reason": "Waymo 研究论文，原始日期和论文对应仓库尚未核实。"
+    },
+    {
+      "title": "Interpreting Safety Outcomes",
+      "url": "https://storage.googleapis.com/waymo-prod-cdn/uploads/ecc0033d86be3edaaccadaf8c6879cb4-Interpreting_Safety_Outcomes-_Waymo___s_Performance_Evaluation_in_the_Context_of_a_Broader_Determination_of_Safety_Readiness.pdf",
+      "reason": "ISTDM 会议论文，会议区间不代替首发日期，待核对原始论文身份。"
+    },
+    {
+      "title": "Vision Zero",
+      "url": "https://static.mobileye.com/website/corporate/rss/vision_zero_with_map.pdf",
+      "reason": "Mobileye 原文仅给出年份，待核期刊版本和发布日期。"
+    }
+  ],
+  "sourceCoverage": [
+    {
+      "source": "ADFeed",
+      "attempted": [
+        "https://www.jintiankansha.com/column/HW4Hx23mHq?type=recent&page=1",
+        "https://www.jintiankansha.com/column/HW4Hx23mHq?type=recent&page=2",
+        "https://www.jintiankansha.com/column/HW4Hx23mHq?type=recent&page=3",
+        "https://www.jintiankansha.com/column/HW4Hx23mHq?type=recent&page=4"
+      ],
+      "pagesRead": 4,
+      "pagesWithListings": 4,
+      "status": "incomplete",
+      "retryFrom": "2026-11-21",
+      "matchedExamples": {
+        "Fast-dDrive": "2605-23163",
+        "LVDrive": "2605-22089",
+        "HorizonDrive": "2605-11596",
+        "DeepSight": "2605-10564",
+        "PointForward": "2605-11594",
+        "CoWorld-VLA": "2605-10426",
+        "SparseOccVLA": "2601-06474",
+        "ThinkDrive": "2601-04714",
+        "SGDrive": "2601-05640",
+        "UniDrive-WM": "2601-04453",
+        "FROST-Drive": "2601-03460",
+        "DrivingGen": "2601-01528",
+        "OFF-EMMA": "2601-03519",
+        "DriveLaW": "2512-23421",
+        "LVLDrive": "2512-24331",
+        "DriveExplorer": "2512-23983"
+      },
+      "matchedExampleCount": 16,
+      "mediaDates": null,
+      "note": "归档首屏显示六个月前，历史线索与双表匹配。"
+    },
+    {
+      "source": "具身智能之心",
+      "attempted": [
+        "https://www.x-techcon.com/author/189.html?page=1",
+        "https://www.x-techcon.com/author/189.html?page=2",
+        "https://www.x-techcon.com/author/189.html?page=3"
+      ],
+      "pagesRead": 0,
+      "pagesWithListings": 0,
+      "status": "incomplete",
+      "retryFrom": "2026-11-21",
+      "matchedExamples": {},
+      "matchedExampleCount": 0,
+      "mediaDates": null,
+      "note": "公开归档三次访问均未取得正文。"
+    },
+    {
+      "source": "物理AI之心",
+      "attempted": [
+        "https://www.jintiankansha.com/column/KoaJGso2E0?type=recent&page=1",
+        "https://www.jintiankansha.com/column/KoaJGso2E0?type=recent&page=2",
+        "https://www.jintiankansha.com/column/KoaJGso2E0?type=recent&page=3",
+        "https://www.jintiankansha.com/column/KoaJGso2E0?type=recent&page=4",
+        "https://www.jintiankansha.com/column/KoaJGso2E0?type=recent&page=5",
+        "https://www.jintiankansha.com/column/KoaJGso2E0?type=recent&page=6"
+      ],
+      "pagesRead": 6,
+      "pagesWithListings": 5,
+      "status": "incomplete",
+      "retryFrom": "2026-11-21",
+      "matchedExamples": {
+        "LoopDrive": "2612-06316",
+        "AutoVLA-D": "2611-12382",
+        "WAM-Sim": "2611-07939",
+        "OSWAM": "2610-35850",
+        "DriveVLA-M0": "2608-10413",
+        "NavSafe": "2609-26618"
+      },
+      "matchedExampleCount": 6,
+      "mediaDates": null,
+      "note": "第六页无文章，前五页使用相对时间。"
+    },
+    {
+      "source": "量子位",
+      "attempted": [
+        "https://tech.sinsc.com/media/rss-mp-lzl",
+        "https://tech.sinsc.com/media/rss-mp-lzl/page/2",
+        "https://tech.sinsc.com/media/rss-mp-lzl/page/3",
+        "https://tech.sinsc.com/media/rss-mp-lzl/page/4",
+        "https://tech.sinsc.com/media/rss-mp-lzl/page/5",
+        "https://tech.sinsc.com/media/rss-mp-lzl/page/6",
+        "https://tech.sinsc.com/media/rss-mp-lzl/page/7",
+        "https://tech.sinsc.com/media/rss-mp-lzl/page/8",
+        "https://tech.sinsc.com/media/rss-mp-lzl/page/9",
+        "https://tech.sinsc.com/media/rss-mp-lzl/page/10"
+      ],
+      "pagesRead": 10,
+      "pagesWithListings": 10,
+      "status": "incomplete",
+      "retryFrom": "2026-11-21",
+      "matchedExamples": {
+        "ReMind": "2611-35994"
+      },
+      "matchedExampleCount": 1,
+      "mediaDates": null,
+      "note": "首屏标记 12 月 28 日更新，第九页到 11 月 19 日，复查第十页。"
+    },
+    {
+      "source": "智驾数据挖掘",
+      "attempted": [],
+      "pagesRead": 0,
+      "pagesWithListings": 0,
+      "status": "incomplete",
+      "retryFrom": "2026-11-21",
+      "matchedExamples": {},
+      "matchedExampleCount": 0,
+      "mediaDates": null,
+      "note": "分别检索智驾数据挖掘及智驾具身数据挖掘，未核到可连续分页的公开源。"
+    }
+  ],
+  "queries": [
+    "\"ADFeed\" 公众号 自动驾驶 论文 世界模型 VLA 2026年12月 after:2026-11-20 before:2026-12-30",
+    "\"具身智能之心\" 公众号 自动驾驶 论文 世界模型 VLA 2026年12月 after:2026-11-20 before:2026-12-30",
+    "\"物理AI之心\" 公众号 自动驾驶 论文 世界模型 VLA 2026年12月 after:2026-11-20 before:2026-12-30",
+    "\"量子位\" 公众号 自动驾驶 论文 世界模型 VLA 2026年12月 after:2026-11-20 before:2026-12-30",
+    "\"智驾数据挖掘\" 公众号 自动驾驶 论文 世界模型 VLA 2026年12月 after:2026-11-20 before:2026-12-30",
+    "\"智驾具身数据挖掘\" 公众号 自动驾驶 论文 世界模型 VLA 2026年12月 after:2026-11-20 before:2026-12-30",
+    "site:arxiv.org/abs/2612 \"autonomous driving\" \"Dec 2026\" end-to-end VLA after:2026-12-24",
+    "site:arxiv.org/abs/2612 \"autonomous driving\" \"world model\" driving simulation after:2026-12-20",
+    "site:arxiv.org/abs/2612 driving data mining autonomous vehicle data engine curation long tail after:2026-12-20",
+    "site:arxiv.org/abs/2612 autonomous driving perception prediction planning safety after:2026-12-20",
+    "site:arxiv.org \"technical report\" \"autonomous driving\" December 2026 robotaxi Baidu Waymo NVIDIA Xiaomi after:2026-11-20",
+    "2026年12月 自动驾驶 白皮书 技术报告 pdf 蔚来 华为 小鹏 智驾 世界模型 闭环",
+    "site:waymo.com safety autonomous driving white paper technical report filetype:pdf 2026 rider safety",
+    "site:github.com autonomous driving github VLA \"2612.\" Drive github end to end autonomous driving OpenDrive December 2026",
+    "site:github.com \"autonomous driving\" planning world models \"2026.12\" code release December 2026",
+    "site:github.com \"autonomous driving\" 2026 CVPR data mining hard scenario collection long tail curation github repository nuScenes",
+    "site:github.com autonomous driving planning CARLA nuPlan conference 2026 \"official\" ICLR 2026 end to end",
+    "site:github.com autonomous driving world models \"official\" 2026 CVPR driving video generation 3D gaussian",
+    "site:zoox.com filetype:pdf safety report Zoox 2026 autonomous vehicle report release safety case",
+    "site:waymo.com \"white paper\" safety waymo pdf safety case 2025 2026",
+    "site:mobileye.com \"Implementing the RSS Model on NHTSA\" release \"white paper\" date 2020",
+    "site:github.com \"DriveCache\" \"ReAL-AD\" github \"UniDWM\" driving",
+    "\"Zoox Safety Case Framework\" August 2026 release date August 12 whitepaper site:zoox.com",
+    "\"Zoox\" \"Safety Case Framework\" released  August 2026 filetype:pdf announcement date",
+    "site:waymo.com/research/ \"Waymo Safety Report\" \"2021\" February date",
+    "site:waymo.com \"Interpreting Safety Outcomes\" \"Waymo\" safety whitepaper date",
+    "site:waymo.com safety whitepaper \"safety performance\" 1 million rider only miles date report",
+    "site:zoox.com \"safety case\" 2026 release August 13 framework",
+    "site:arxiv.org 2612 2026 12 28 29 \"autonomous driving\" planning report",
+    "\"Zoox\" \"Safety Case Framework\" 2026 August released framework site:linkedin.com/posts/zoox",
+    "\"Zoox\" \"safety case framework\" release 2026 August robotaxi August 2026 site:zoox.com/news",
+    "\"Waymo\" \"Safety Report\" 2021 \"February\" 2021 released \"February 25\" updated pdf 2021 -blog",
+    "site:arxiv.org autonomous driving \"technical report\" self-driving \"Technical Report\" 2026 motors robotaxi WeRide Li Auto sensors safety",
+    "site:arxiv.org autonomous \"technical report\" autonomous driving \"Technical Report\" Waymo self-driving safety first 2025 self-driving validation framework",
+    "site:arxiv.org \"technical report\" 2026 \"autonomous driving\" NVIDIA Cosmos sensor simulation \"technical report\" driving generation Alpamayo",
+    "site:arxiv.org \"technical report\" autonomous driving world model 2026 end to end from automaker China mobileye Xpeng Xiaomi report",
+    "site:openaccess.thecvf.com \"Reliable Policy Transfer\" deep reinforcement driving CVPR 2026 dataset CARLA",
+    "\"SHARC-Drive\" autonomous simulation github \"Kinematic spectral preview\"",
+    "\"Unified Sensor Simulation for Autonomous Driving\" github paper authors repository IJCAI",
+    "\"Visual Implicit Geometry Transformer for Autonomous Driving\" github paper",
+    "\"G-VTM\" multimodal vehicle trajectory IJCAI project github",
+    "\"ActiveAD\" \"Siyu Sun\" authors CVPR 2026 Shanghai jiaotong github",
+    "\"K-risk\" dataset driving scenarios arxiv paper github autonomous driving risk llm",
+    "site:openaccess.thecvf.com \"Borhan\" \"Reliable Policy Transfer\" \"Jie Chen\" pages June 2026",
+    "site:openaccess.thecvf.com \"ActiveAD\" \"Siyu Sun\" CVPR 2026",
+    "site:github.com Diffusion Planner ZhengYinan-AIR flexible guidance official 2501.15564",
+    "site:openaccess.thecvf.com \"Reliable Policy Transfer\" Town10HD transfer Town02 \"Town05\" route trained CARLA dataset",
+    "site:github.com ActiveAD Han Lu Thinklab sjtu activead planning 2403.02877 authors",
+    "site:arxiv.org/abs/2612.40796 \"ORIGIN-0\" ZYT AI Team",
+    "\"ORIGIN-0\" ZYT site:github.com/zyt-aim/ORIGIN-0 report"
+  ],
+  "screeningPatterns": [
+    "driving|autonomous vehicle|autonomous car|driverless|traffic (agent|scenario|scene|simulat|accident|participant|conflict)|vehicle (trajectory|control|platoon|navigation|motion|localization)|road (scene|user|agent|traffic|network|safety)|on.road|roadside|highway|lane (chang|keep|detect)|car.following|\\bV2[XVPI]|\\bCAVs?\\b|\\bADAS\\b|HD map|autonomous racing|vehicle.to.|automotive|roadway|urban navigation|drivable|self.driv|connected vehicles|automated vehicles|\\bAVs\\b|carla\\b|nuScenes|nuPlan|waymo|KITTI|bench2drive|navsim|OpenDrive|BEVFormer|pedestrian detection|3D object detection|bird.s.eye.view|4d occupancy|trajectory forecasting|motion prediction|collision avoidance|parking|intersection management|dashcam|road object|traffic sign|traffic light|drift stabilization|drivevla|drivebench|driveworld|worlddrive|multi.agent traj|camera.to.lidar|crash (detect|predict)|lanelet|street scene|sim2real.*LiDAR|autonomous driv|self.driving|ego.vehicle|driver monitor|camera.radar|driv(e|ing).(agent|world|policy|sim)|lidar (detection|segmentation|odometry)|road (mapping|perception|hazard)|traffic video|metric depth|3d (multi.object|tracking)|ground vehicle|road.vehicle|closed.loop driv|3d lane|occupancy prediction|driv.*VLA|end.to.end plann|motion planning|driving scene|off.road|autonomous ground|drivability|roadway|road agents|vehicular|traffic (light|participant|scene|simulator)|3d (?:visual |object )?tracking|multiview driv|visual odometry|car.follow|motion forecasting|motion planning|urban driv|trajectory planning|4D radar|driving|traffic accident|vehicle interaction|HD mapping| LiDAR |traffic (trajectory|participants|prediction)|driver assistance|intersection (negotiation|safety)|road agent|driver behavior|occupancy forecasting|point cloud registration|multi.sensor fusion|vehicular|road geometry|drivesim|pedestrian (intent|trajectory)|traffic collision|automated parking|end.to.end autonomous|overtak|lane.marking|ego.trajectory|traffic participants|road.obstacle|autonomous navigation|intersection crossing|crosswalk|carla|autonomous mobility|multi.vehicle|roadside perception",
+    "\\b(lidar|autoware|car.following|vehicle re.identification|cars|pedestrians?|highway|V2X|road (surface|marking|condition)|street.view|odometry|lanes?|ego.motion|vehicle.motion|traffic (signal|speed|surveillance)|driver fatigue|radar.camera|autodrive|driv(e|er)(?:[a-z]{2,})?)\\b|3D occupancy|motion forecast|multiview generation|occupancy flow|camera rig|world.action model|urban scenes|drivetrain|automated parking|driver behavio|road markings|accident anticipation|urban traffic|object tracking|world model.*control|dash.cam|vehicle localization|crash risk|vehicle dynamics|vehicle routing|road hazard|spatiotemporal traffic|mobile mapping|ego pose|surround.view|traffic light|scene flow|LiDAR segmentation|LiDAR detection|multi-agent prediction|traffic forecasting|trajectory generation|scene reconstruction|multiview stereo|urban driving|road extraction|road segmentation|mobile lidar|lane topology|vehicle safety|surround view|HD mapping|driver monitoring|automated driving|driver assistance|motion planning|trajectory planning|blind spot|pedestrian trajectory|3d scene understanding|road topology|traffic signs|vehicle detection|V2V|street.scene|parking space|vehicle dynamics|driving.simulat|drivable area|vehicle platoon|radar odometry|taxi fleet|autonomous truck|lane graph|street view|corner case mining|urban traffic|car crash|driver intent|traffic flow simulation|collision warning|traffic collision|4D occupancy|vehicle tracking|car.following|surround.view|driver attention|vehicle odometry|traffic conflict|road users|high.definition map|cooperative perception|driver takeover|street scenes|steering control|traveling vehicles|mobile mapping|pedestrian (?:intention|motion|forecast|trajectory)|urban traffic|driving video|driverless|lane.boundary|road anomaly|road damage|parking assistance|traffic sign|traffic signal|highway merging|HDMap|HD.map|autonomous truck|trajectory planning for vehicles|traffic flow prediction|pedestrian crossing|driver monitoring|radar odometry|roadside LiDAR|driving policy|road segmentation|vehicle re.identification|vehicle (?:re-identification|speed estimation|detection|behavior|trajectory|routing for autonomous)|crosswalk|traffic forecasting|radar.camera|intelligent transportation|road surface|parking slot|road boundary|lane marking|drivable area|onboard camera|in.cabin|pedestrian safety|driver drowsiness|driver distraction|lane.free|pedestrian intent|pedestrian behavior|dashcam|traffic accident|autonomous mobility|multi.agent motion forecasting|driver state|egomotion estimation|camera.lidar|visual odometry|urban driving|traffic lights|driving behavior|traffic crash|curb detection|traffic scene|motorway|road network|robotaxi|lane.level|driving.behaviour|car.to.car|traffic.safety|vehicle.path|traffic.scene|mining.driving|ADAS|automated.mobility|drive.world|driving.polic|lidar.odometry|sensor2sensor|street.scene|trajectory.retrieval|scenario.mining|3d.detection|ride.hailing|road crash|obstacle.avoidance|V2I|collision.risk|pedestrian.intent|trajectory.predict|3d.scene.reconstruct|long.tail.scenario|radar.odometry|cooperative.percept|motion.planner|car.driver|traffic.environment|car.control|lane.free|road.segment|urban.driving|vehicle.benchmark|road.intersection"
+  ],
+  "indexRows": 39129,
+  "indexUniqueIds": 20979,
+  "indexCandidates": 681,
+  "officialListPages": [
+    {
+      "url": "https://arxiv.org/list/cs.RO/new",
+      "header": [
+        "Showing new listings for Friday, 25 December 2026"
+      ],
+      "records": 134,
+      "matches": [
+        "2612.39849",
+        "2612.39884",
+        "2612.40079",
+        "2612.40135",
+        "2612.40144",
+        "2612.40204",
+        "2612.40282",
+        "2612.40310",
+        "2612.40455",
+        "2612.40758",
+        "2612.40852",
+        "2612.40879",
+        "2612.41434",
+        "2612.41448",
+        "2612.39846",
+        "2612.39901",
+        "2612.40652",
+        "2612.40796",
+        "2606.17598",
+        "2608.28075",
+        "2609.22332",
+        "2611.14918",
+        "2611.17394",
+        "2612.06199",
+        "2612.12589",
+        "2612.36514",
+        "2504.11506",
+        "2603.03848",
+        "2605.18407",
+        "2607.25989",
+        "2612.20403"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/cs.CV/new",
+      "header": [
+        "Showing new listings for Friday, 25 December 2026"
+      ],
+      "records": 301,
+      "matches": [
+        "2612.39846",
+        "2612.39900",
+        "2612.39901",
+        "2612.40291",
+        "2612.40339",
+        "2612.40600",
+        "2612.40652",
+        "2612.40857",
+        "2612.41130",
+        "2612.41273",
+        "2612.41410",
+        "2612.41456",
+        "2612.39849",
+        "2612.40282",
+        "2612.40796",
+        "2011.12001",
+        "2507.12462",
+        "2508.10838",
+        "2609.01899",
+        "2609.36598",
+        "2611.00828",
+        "2611.00833",
+        "2612.34448",
+        "2612.38396",
+        "2606.17598",
+        "2609.22332",
+        "2611.12319",
+        "2612.20403",
+        "2612.36514"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/cs.CV/2026-12?show=2000",
+      "header": [],
+      "records": 2000,
+      "matches": [
+        "2612.00358",
+        "2612.00716",
+        "2612.00730",
+        "2612.00927",
+        "2612.00943",
+        "2612.00987",
+        "2612.01074",
+        "2612.01138",
+        "2612.01231",
+        "2612.01252",
+        "2612.01351",
+        "2612.01487",
+        "2612.01597",
+        "2612.01612",
+        "2612.01672",
+        "2612.01752",
+        "2612.02020",
+        "2612.02077",
+        "2612.02196",
+        "2612.02676",
+        "2612.02742",
+        "2612.02816",
+        "2612.02878",
+        "2612.02961",
+        "2612.03080",
+        "2612.03417",
+        "2612.03578",
+        "2612.03628",
+        "2612.03675",
+        "2612.03708",
+        "2612.03749",
+        "2612.03768",
+        "2612.03793",
+        "2612.03795",
+        "2612.04146",
+        "2612.04169",
+        "2612.04347",
+        "2612.04359",
+        "2612.04395",
+        "2612.04661",
+        "2612.04672",
+        "2612.04922",
+        "2612.05038",
+        "2612.05240",
+        "2612.05243",
+        "2612.05301",
+        "2612.05381",
+        "2612.05416",
+        "2612.05501",
+        "2612.05634",
+        "2612.05727",
+        "2612.05977",
+        "2612.06007",
+        "2612.06316",
+        "2612.06581",
+        "2612.06583",
+        "2612.06653",
+        "2612.06674",
+        "2612.06771",
+        "2612.06901",
+        "2612.06961",
+        "2612.07060",
+        "2612.07129",
+        "2612.07278",
+        "2612.07716",
+        "2612.07930",
+        "2612.07983",
+        "2612.08131",
+        "2612.08176",
+        "2612.08255",
+        "2612.08390",
+        "2612.08529",
+        "2612.08637",
+        "2612.08782",
+        "2612.09020",
+        "2612.09356",
+        "2612.09524",
+        "2612.09726",
+        "2612.09727",
+        "2612.10094",
+        "2612.10215",
+        "2612.10299",
+        "2612.10382",
+        "2612.10383",
+        "2612.10497",
+        "2612.10750",
+        "2612.10841",
+        "2612.10974",
+        "2612.11034",
+        "2612.11112",
+        "2612.11222",
+        "2612.11224",
+        "2612.11273",
+        "2612.11311",
+        "2612.12068",
+        "2612.12136",
+        "2612.12140",
+        "2612.12151",
+        "2612.12175",
+        "2612.12224",
+        "2612.12323",
+        "2612.12332",
+        "2612.12541",
+        "2612.12596",
+        "2612.12849",
+        "2612.12963",
+        "2612.13148",
+        "2612.13455",
+        "2612.13599",
+        "2612.14063",
+        "2612.14082",
+        "2612.14084",
+        "2612.14102",
+        "2612.14180",
+        "2612.14191",
+        "2612.14208",
+        "2612.14275",
+        "2612.14504",
+        "2612.14576",
+        "2612.14879",
+        "2612.14907",
+        "2612.14935",
+        "2612.15210",
+        "2612.15290",
+        "2612.16394",
+        "2612.16481",
+        "2612.16972",
+        "2612.17098",
+        "2612.17126",
+        "2612.17158",
+        "2612.17240"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/cs.AI/2026-12?show=2000",
+      "header": [],
+      "records": 2000,
+      "matches": [
+        "2612.01127",
+        "2612.01440",
+        "2612.02720",
+        "2612.05939",
+        "2612.06838",
+        "2612.10340",
+        "2612.11458",
+        "2612.12362",
+        "2612.13080",
+        "2612.13112",
+        "2612.14304",
+        "2612.14725",
+        "2612.16191",
+        "2612.16401",
+        "2612.19736",
+        "2612.22716",
+        "2612.24736",
+        "2612.28976",
+        "2612.30158",
+        "2612.30683",
+        "2612.31313",
+        "2612.31674",
+        "2612.32739",
+        "2612.33673",
+        "2612.34862"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/cs.AI/new",
+      "header": [
+        "Showing new listings for Friday, 25 December 2026"
+      ],
+      "records": 401,
+      "matches": [
+        "2612.40308",
+        "2612.40347",
+        "2612.40394",
+        "2612.40629",
+        "2612.40796",
+        "2612.40837",
+        "2612.40874",
+        "2612.39884",
+        "2612.41273",
+        "2505.02130",
+        "2611.06280",
+        "2612.36246",
+        "2511.06804",
+        "2605.18407",
+        "2609.22332",
+        "2611.25191",
+        "2612.23073",
+        "2612.36514",
+        "2612.38860"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/eess.SY/2026-12?show=2000",
+      "header": [],
+      "records": 768,
+      "matches": [
+        "2612.01717",
+        "2612.02197",
+        "2612.02389",
+        "2612.02973",
+        "2612.05510",
+        "2612.07859",
+        "2612.08070",
+        "2612.08709",
+        "2612.14706",
+        "2612.18486",
+        "2612.20509",
+        "2612.20595",
+        "2612.22675",
+        "2612.23304",
+        "2612.23725",
+        "2612.27416",
+        "2612.27626",
+        "2612.28116",
+        "2612.28455",
+        "2612.32613",
+        "2612.35828",
+        "2612.35927",
+        "2612.36601",
+        "2612.37382",
+        "2612.38551",
+        "2612.39391",
+        "2612.02311",
+        "2612.06188",
+        "2612.06821",
+        "2612.11451",
+        "2612.18443",
+        "2612.21472",
+        "2612.23337",
+        "2612.24035",
+        "2612.26754",
+        "2612.28453",
+        "2612.28852",
+        "2612.29463",
+        "2612.33983",
+        "2612.33989",
+        "2612.37964",
+        "2612.40079",
+        "2612.40455"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/cs.LG/2026-12?show=2000",
+      "header": [],
+      "records": 2000,
+      "matches": [
+        "2612.02281",
+        "2612.03686",
+        "2612.03778",
+        "2612.05187",
+        "2612.05210",
+        "2612.05231",
+        "2612.06381",
+        "2612.06821",
+        "2612.07453",
+        "2612.08855",
+        "2612.09035",
+        "2612.10893",
+        "2612.11749",
+        "2612.12524",
+        "2612.13518",
+        "2612.15134",
+        "2612.16215",
+        "2612.16676",
+        "2612.17647",
+        "2612.18233",
+        "2612.18347",
+        "2612.19422",
+        "2612.19719",
+        "2612.19899",
+        "2612.19939",
+        "2612.20115",
+        "2612.23073",
+        "2612.23444",
+        "2612.28405",
+        "2612.28453",
+        "2612.28500"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/cs.SY/2026-12?show=2000",
+      "header": [],
+      "records": 768,
+      "matches": [
+        "2612.01717",
+        "2612.02197",
+        "2612.02389",
+        "2612.02973",
+        "2612.05510",
+        "2612.07859",
+        "2612.08070",
+        "2612.08709",
+        "2612.14706",
+        "2612.18486",
+        "2612.20509",
+        "2612.20595",
+        "2612.22675",
+        "2612.23304",
+        "2612.23725",
+        "2612.27416",
+        "2612.27626",
+        "2612.28116",
+        "2612.28455",
+        "2612.32613",
+        "2612.35828",
+        "2612.35927",
+        "2612.36601",
+        "2612.37382",
+        "2612.38551",
+        "2612.39391",
+        "2612.02311",
+        "2612.06188",
+        "2612.06821",
+        "2612.11451",
+        "2612.18443",
+        "2612.21472",
+        "2612.23337",
+        "2612.24035",
+        "2612.26754",
+        "2612.28453",
+        "2612.28852",
+        "2612.29463",
+        "2612.33983",
+        "2612.33989",
+        "2612.37964",
+        "2612.40079",
+        "2612.40455"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/cs.CV/2026-12?skip=2000&show=2000",
+      "header": [],
+      "records": 2000,
+      "matches": [
+        "2612.17691",
+        "2612.17894",
+        "2612.17896",
+        "2612.18033",
+        "2612.18155",
+        "2612.18449",
+        "2612.18544",
+        "2612.18840",
+        "2612.18889",
+        "2612.19585",
+        "2612.19701",
+        "2612.20007",
+        "2612.20292",
+        "2612.20349",
+        "2612.20440",
+        "2612.20678",
+        "2612.20893",
+        "2612.21097",
+        "2612.21380",
+        "2612.21439",
+        "2612.21471",
+        "2612.21626",
+        "2612.21654",
+        "2612.21749",
+        "2612.22137",
+        "2612.22313",
+        "2612.22443",
+        "2612.22613",
+        "2612.22628",
+        "2612.22746",
+        "2612.23065",
+        "2612.23374",
+        "2612.23870",
+        "2612.24126",
+        "2612.24207",
+        "2612.24441",
+        "2612.24861",
+        "2612.25011",
+        "2612.25437",
+        "2612.25573",
+        "2612.25768",
+        "2612.25979",
+        "2612.26043",
+        "2612.26093",
+        "2612.26194",
+        "2612.26376",
+        "2612.26504",
+        "2612.27072",
+        "2612.27150",
+        "2612.27206",
+        "2612.27577",
+        "2612.27727",
+        "2612.27831",
+        "2612.27969",
+        "2612.28003",
+        "2612.28023",
+        "2612.28074",
+        "2612.28093",
+        "2612.28461",
+        "2612.28607",
+        "2612.28637",
+        "2612.29142",
+        "2612.29206",
+        "2612.29442",
+        "2612.29704",
+        "2612.29900",
+        "2612.29948",
+        "2612.29987",
+        "2612.30000",
+        "2612.30103",
+        "2612.30211",
+        "2612.30659",
+        "2612.30791",
+        "2612.30853",
+        "2612.31463",
+        "2612.31747",
+        "2612.31971",
+        "2612.32028",
+        "2612.32394",
+        "2612.32398",
+        "2612.32426",
+        "2612.32854",
+        "2612.32863",
+        "2612.33195",
+        "2612.33297",
+        "2612.33359",
+        "2612.33724",
+        "2612.34189",
+        "2612.34213",
+        "2612.34399",
+        "2612.34406",
+        "2612.34448",
+        "2612.34593",
+        "2612.34715",
+        "2612.34888",
+        "2612.35077",
+        "2612.35116",
+        "2612.35271",
+        "2612.35290",
+        "2612.35513",
+        "2612.35707",
+        "2612.35890",
+        "2612.36250",
+        "2612.36341",
+        "2612.36624",
+        "2612.36641",
+        "2612.36812",
+        "2612.36909",
+        "2612.36925",
+        "2612.37025",
+        "2612.37990",
+        "2612.38290",
+        "2612.38325",
+        "2612.38396",
+        "2612.38559",
+        "2612.38684",
+        "2612.38685",
+        "2612.39400",
+        "2612.39900",
+        "2612.39901",
+        "2612.40291",
+        "2612.40339",
+        "2612.40600",
+        "2612.40652",
+        "2612.40857",
+        "2612.41130",
+        "2612.41273"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/cs.AI/2026-12?skip=2000&show=2000",
+      "header": [],
+      "records": 2000,
+      "matches": [
+        "2612.36222",
+        "2612.36753",
+        "2612.36907",
+        "2612.39582",
+        "2612.40837",
+        "2612.40874",
+        "2612.01342",
+        "2612.01672",
+        "2612.02816",
+        "2612.02878",
+        "2612.02972",
+        "2612.03768",
+        "2612.03793",
+        "2612.03795",
+        "2612.05243",
+        "2612.05416",
+        "2612.05634",
+        "2612.06007",
+        "2612.06583",
+        "2612.06674",
+        "2612.07060",
+        "2612.07453",
+        "2612.07980",
+        "2612.08176",
+        "2612.08637",
+        "2612.09055",
+        "2612.09558",
+        "2612.10215",
+        "2612.11034",
+        "2612.11311",
+        "2612.12009",
+        "2612.12323",
+        "2612.14102",
+        "2612.14180",
+        "2612.14191",
+        "2612.15210",
+        "2612.17071",
+        "2612.17126",
+        "2612.18449"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/cs.LG/2026-12?skip=2000&show=2000",
+      "header": [],
+      "records": 2000,
+      "matches": [
+        "2612.29520",
+        "2612.29612",
+        "2612.30519",
+        "2612.31991",
+        "2612.34413",
+        "2612.41272",
+        "2612.01074",
+        "2612.02020",
+        "2612.02303",
+        "2612.06583",
+        "2612.07060",
+        "2612.07204",
+        "2612.08176",
+        "2612.08255",
+        "2612.08529",
+        "2612.10035",
+        "2612.10903",
+        "2612.11034",
+        "2612.11204",
+        "2612.11311",
+        "2612.11791",
+        "2612.12009",
+        "2612.12151",
+        "2612.12596",
+        "2612.13080",
+        "2612.13712",
+        "2612.16191",
+        "2612.16581",
+        "2612.17052",
+        "2612.17808"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/cs.MA/2026-12?show=2000",
+      "header": [],
+      "records": 320,
+      "matches": [
+        "2612.32080",
+        "2612.02973",
+        "2612.06188",
+        "2612.09397",
+        "2612.11749",
+        "2612.22690",
+        "2612.23725",
+        "2612.30298"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/cs.HC/new",
+      "header": [
+        "Showing new listings for Friday, 25 December 2026"
+      ],
+      "records": 39,
+      "matches": [
+        "2511.06804"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/cs.CE/2026-12?show=2000",
+      "header": [],
+      "records": 259,
+      "matches": [
+        "2612.26749",
+        "2612.32080"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/eess.IV/2026-12?show=2000",
+      "header": [],
+      "records": 263,
+      "matches": [
+        "2612.10497",
+        "2612.25164",
+        "2612.35290"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/cs.GR/2026-12?show=2000",
+      "header": [],
+      "records": 222,
+      "matches": [
+        "2612.07983",
+        "2612.11034",
+        "2612.23870",
+        "2612.27727",
+        "2612.40857"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/eess.SY/new",
+      "header": [
+        "Showing new listings for Friday, 25 December 2026"
+      ],
+      "records": 43,
+      "matches": [
+        "2612.40079",
+        "2612.40455",
+        "2603.03848",
+        "2611.14918"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/cs.CY/2026-12?show=2000",
+      "header": [],
+      "records": 478,
+      "matches": [
+        "2612.04658",
+        "2612.09242",
+        "2612.23936",
+        "2612.39453",
+        "2612.13616",
+        "2612.14304",
+        "2612.27493",
+        "2612.31432",
+        "2612.32080"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/cs.HC/2026-12?show=2000",
+      "header": [],
+      "records": 609,
+      "matches": [
+        "2612.10842",
+        "2612.13616",
+        "2612.14212",
+        "2612.20986",
+        "2612.28468",
+        "2612.37975",
+        "2612.00592",
+        "2612.14304",
+        "2612.14923",
+        "2612.23936",
+        "2612.32613",
+        "2612.33989"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/stat.ML/2026-12?show=2000",
+      "header": [],
+      "records": 680,
+      "matches": [
+        "2612.02303",
+        "2612.29612",
+        "2612.31415",
+        "2612.36289"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/cs.NI/2026-12?show=2000",
+      "header": [],
+      "records": 336,
+      "matches": [
+        "2612.02029",
+        "2612.10903",
+        "2612.13712",
+        "2612.19041",
+        "2612.20277",
+        "2612.25487",
+        "2612.25725",
+        "2612.30617",
+        "2612.34068",
+        "2612.40627",
+        "2612.40678",
+        "2612.00321",
+        "2612.08386",
+        "2612.11668",
+        "2612.13218",
+        "2612.16676",
+        "2612.33376"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/cs.MM/2026-12?show=2000",
+      "header": [],
+      "records": 132,
+      "matches": []
+    },
+    {
+      "url": "https://arxiv.org/list/cs.SE/2026-12?show=2000",
+      "header": [],
+      "records": 731,
+      "matches": [
+        "2612.04397",
+        "2612.19361",
+        "2612.19864",
+        "2612.29463",
+        "2612.03778",
+        "2612.04395",
+        "2612.16775"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/cs.CY/new",
+      "header": [
+        "Showing new listings for Friday, 25 December 2026"
+      ],
+      "records": 25,
+      "matches": [
+        "2511.06804"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/cs.AR/2026-12?show=2000",
+      "header": [],
+      "records": 342,
+      "matches": []
+    },
+    {
+      "url": "https://arxiv.org/list/cs.LG/new",
+      "header": [
+        "Showing new listings for Friday, 25 December 2026"
+      ],
+      "records": 365,
+      "matches": [
+        "2612.41272",
+        "2612.40600",
+        "2504.11506",
+        "2612.20403",
+        "2612.23073",
+        "2612.38860",
+        "2607.25989",
+        "2611.00828",
+        "2611.00833",
+        "2611.12319",
+        "2611.25191"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/cs.MA/new",
+      "header": [
+        "Showing new listings for Friday, 25 December 2026"
+      ],
+      "records": 29,
+      "matches": [
+        "2603.03848"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/cs.CE/new",
+      "header": [
+        "Showing new listings for Friday, 25 December 2026"
+      ],
+      "records": 17,
+      "matches": []
+    },
+    {
+      "url": "https://arxiv.org/list/eess.IV/new",
+      "header": [
+        "Showing new listings for Friday, 25 December 2026"
+      ],
+      "records": 23,
+      "matches": []
+    },
+    {
+      "url": "https://arxiv.org/list/cs.GR/new",
+      "header": [
+        "Showing new listings for Friday, 25 December 2026"
+      ],
+      "records": 17,
+      "matches": [
+        "2612.40857",
+        "2611.12319"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/cs.NI/new",
+      "header": [
+        "Showing new listings for Friday, 25 December 2026"
+      ],
+      "records": 14,
+      "matches": [
+        "2612.40627",
+        "2612.40678",
+        "2612.41162",
+        "2607.25989"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/cs.CV/recent?show=2000",
+      "header": [
+        "Fri, 25 Dec 2026 (showing 153 of 153 entries )"
+      ],
+      "records": 1200,
+      "matches": [
+        "2612.41273",
+        "2612.41130",
+        "2612.40857",
+        "2612.40652",
+        "2612.40600",
+        "2612.40339",
+        "2612.40291",
+        "2612.39901",
+        "2612.39900",
+        "2612.40282",
+        "2612.39849",
+        "2612.39400",
+        "2612.38685",
+        "2612.38684",
+        "2612.38559",
+        "2612.38396",
+        "2612.38325",
+        "2612.38290",
+        "2612.37990",
+        "2612.38342",
+        "2612.37756",
+        "2612.37025",
+        "2612.36925",
+        "2612.36909",
+        "2612.36812",
+        "2612.36641",
+        "2612.36624",
+        "2612.36341",
+        "2612.36250",
+        "2612.35890",
+        "2612.35707",
+        "2612.37685",
+        "2612.37560",
+        "2612.35513",
+        "2612.35290",
+        "2612.35271",
+        "2612.35116",
+        "2612.35077",
+        "2612.34888",
+        "2612.34715",
+        "2612.34593",
+        "2612.34448",
+        "2612.34406",
+        "2612.34399",
+        "2612.34213",
+        "2612.34189",
+        "2612.33724",
+        "2612.33359",
+        "2612.33297",
+        "2612.33195",
+        "2612.32863",
+        "2612.32854",
+        "2612.32426",
+        "2612.32398",
+        "2612.32394",
+        "2612.32028",
+        "2612.31971",
+        "2612.31747",
+        "2612.31463",
+        "2612.34945",
+        "2612.34776",
+        "2612.34621",
+        "2612.34149",
+        "2612.33364",
+        "2612.32739",
+        "2612.32613",
+        "2612.32223",
+        "2612.31991",
+        "2612.31585",
+        "2612.30853",
+        "2612.30791",
+        "2612.30659",
+        "2612.30211",
+        "2612.30103",
+        "2612.30000",
+        "2612.29987",
+        "2612.29948",
+        "2612.29900",
+        "2612.29704",
+        "2612.30683",
+        "2612.30519",
+        "2612.29867",
+        "2612.29585"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/cs.RO/recent?show=2000",
+      "header": [
+        "Fri, 25 Dec 2026 (showing 89 of 89 entries )"
+      ],
+      "records": 583,
+      "matches": [
+        "2612.41448",
+        "2612.40879",
+        "2612.40852",
+        "2612.40455",
+        "2612.40310",
+        "2612.40282",
+        "2612.40079",
+        "2612.39884",
+        "2612.39849",
+        "2612.40652",
+        "2612.39901",
+        "2612.39590",
+        "2612.39231",
+        "2612.38731",
+        "2612.38555",
+        "2612.38342",
+        "2612.38068",
+        "2612.38055",
+        "2612.38685",
+        "2612.37756",
+        "2612.37685",
+        "2612.37560",
+        "2612.37446",
+        "2612.36469",
+        "2612.36753",
+        "2612.36624",
+        "2612.36341",
+        "2612.35890",
+        "2612.35707",
+        "2612.35510",
+        "2612.35237",
+        "2612.35153",
+        "2612.34945",
+        "2612.34891",
+        "2612.34776",
+        "2612.34621",
+        "2612.34088",
+        "2612.33989",
+        "2612.33983",
+        "2612.33783",
+        "2612.33364",
+        "2612.33169",
+        "2612.32457",
+        "2612.32223",
+        "2612.31585",
+        "2612.35513",
+        "2612.34399",
+        "2612.33195",
+        "2612.32028",
+        "2612.31010",
+        "2612.30622",
+        "2612.30369",
+        "2612.30298",
+        "2612.30257",
+        "2612.30207",
+        "2612.30189",
+        "2612.29867",
+        "2612.29585",
+        "2612.29539",
+        "2612.30683",
+        "2612.30158",
+        "2612.29900",
+        "2612.29704",
+        "2612.29612"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/cs.AI/recent?show=2000",
+      "header": [
+        "Fri, 25 Dec 2026 (showing 240 of 240 entries )"
+      ],
+      "records": 1608,
+      "matches": [
+        "2612.40874",
+        "2612.40837",
+        "2612.41273",
+        "2612.39884",
+        "2612.39582",
+        "2612.39539",
+        "2612.39417",
+        "2612.39139",
+        "2612.38684",
+        "2612.37756",
+        "2612.36907",
+        "2612.36753",
+        "2612.36222",
+        "2612.36250",
+        "2612.35890",
+        "2612.33989",
+        "2612.34862",
+        "2612.33673",
+        "2612.32739",
+        "2612.31674",
+        "2612.35077",
+        "2612.34776",
+        "2612.34715",
+        "2612.34413",
+        "2612.34399",
+        "2612.33359",
+        "2612.32394",
+        "2612.32260",
+        "2612.31463",
+        "2612.31313",
+        "2612.30683",
+        "2612.30158",
+        "2612.30211",
+        "2612.30189",
+        "2612.29900",
+        "2612.29683",
+        "2612.29585"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/cs.SD/new",
+      "header": [
+        "Showing new listings for Friday, 25 December 2026"
+      ],
+      "records": 21,
+      "matches": []
+    },
+    {
+      "url": "https://arxiv.org/list/cs.LG/recent?show=2000",
+      "header": [
+        "Fri, 25 Dec 2026 (showing 177 of 177 entries )"
+      ],
+      "records": 1494,
+      "matches": [
+        "2612.41272",
+        "2612.40600",
+        "2612.39539",
+        "2612.39417",
+        "2612.38555",
+        "2612.36925",
+        "2612.34413",
+        "2612.31991",
+        "2612.34149",
+        "2612.31415",
+        "2612.30519",
+        "2612.29612",
+        "2612.29520",
+        "2612.30211",
+        "2612.29900"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/eess.SY/recent?show=2000",
+      "header": [
+        "Fri, 25 Dec 2026 (showing 29 of 29 entries )"
+      ],
+      "records": 196,
+      "matches": [
+        "2612.40455",
+        "2612.40079",
+        "2612.39391",
+        "2612.38551",
+        "2612.37964",
+        "2612.37382",
+        "2612.36601",
+        "2612.35927",
+        "2612.35828",
+        "2612.32613",
+        "2612.33989",
+        "2612.33983",
+        "2612.29463"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/cs.AR/new",
+      "header": [
+        "Showing new listings for Friday, 25 December 2026"
+      ],
+      "records": 18,
+      "matches": [
+        "2612.40642"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/cs.SE/new",
+      "header": [
+        "Showing new listings for Friday, 25 December 2026"
+      ],
+      "records": 31,
+      "matches": []
+    },
+    {
+      "url": "https://arxiv.org/list/cs.MM/new",
+      "header": [
+        "Showing new listings for Friday, 25 December 2026"
+      ],
+      "records": 11,
+      "matches": []
+    },
+    {
+      "url": "https://arxiv.org/list/stat.ML/new",
+      "header": [
+        "Showing new listings for Friday, 25 December 2026"
+      ],
+      "records": 44,
+      "matches": []
+    },
+    {
+      "url": "https://arxiv.org/list/cs.RO/2026-12?show=2000",
+      "header": [],
+      "records": 2000,
+      "matches": [
+        "2612.00726",
+        "2612.00916",
+        "2612.01086",
+        "2612.01342",
+        "2612.01352",
+        "2612.01719",
+        "2612.01806",
+        "2612.01879",
+        "2612.02001",
+        "2612.02311",
+        "2612.03011",
+        "2612.03058",
+        "2612.03194",
+        "2612.03374",
+        "2612.03426",
+        "2612.03681",
+        "2612.03804",
+        "2612.04330",
+        "2612.04460",
+        "2612.04842",
+        "2612.04854",
+        "2612.04886",
+        "2612.05215",
+        "2612.05318",
+        "2612.05393",
+        "2612.05971",
+        "2612.06035",
+        "2612.06153",
+        "2612.06188",
+        "2612.06199",
+        "2612.06836",
+        "2612.06910",
+        "2612.07001",
+        "2612.07032",
+        "2612.07090",
+        "2612.07204",
+        "2612.07348",
+        "2612.07925",
+        "2612.07966",
+        "2612.07980",
+        "2612.08581",
+        "2612.08793",
+        "2612.09138",
+        "2612.09397",
+        "2612.09568",
+        "2612.09653",
+        "2612.09675",
+        "2612.09686",
+        "2612.09718",
+        "2612.09755",
+        "2612.10347",
+        "2612.10538",
+        "2612.10540",
+        "2612.10741",
+        "2612.11085",
+        "2612.11204",
+        "2612.11451",
+        "2612.11530",
+        "2612.11668",
+        "2612.11791",
+        "2612.11841",
+        "2612.11911",
+        "2612.12009",
+        "2612.12528",
+        "2612.12606",
+        "2612.12970",
+        "2612.12981",
+        "2612.13257",
+        "2612.13298",
+        "2612.13438",
+        "2612.13532",
+        "2612.13933",
+        "2612.14306",
+        "2612.14329",
+        "2612.14810",
+        "2612.14844",
+        "2612.15069",
+        "2612.15125",
+        "2612.15177",
+        "2612.15277",
+        "2612.15629",
+        "2612.16256",
+        "2612.16356",
+        "2612.16385",
+        "2612.16581",
+        "2612.16599",
+        "2612.16671",
+        "2612.17052",
+        "2612.17071",
+        "2612.17955",
+        "2612.18007",
+        "2612.18174",
+        "2612.18403",
+        "2612.18940",
+        "2612.19314",
+        "2612.19363",
+        "2612.19458",
+        "2612.19481",
+        "2612.19520",
+        "2612.20047",
+        "2612.20116",
+        "2612.20225",
+        "2612.20706",
+        "2612.20826",
+        "2612.21472",
+        "2612.21728",
+        "2612.22048",
+        "2612.22349",
+        "2612.22690",
+        "2612.22782",
+        "2612.22840",
+        "2612.23337",
+        "2612.23407",
+        "2612.23484",
+        "2612.23959",
+        "2612.24035",
+        "2612.24268",
+        "2612.24271",
+        "2612.24430",
+        "2612.24487",
+        "2612.24553",
+        "2612.24727",
+        "2612.24753",
+        "2612.24759",
+        "2612.24777",
+        "2612.24836",
+        "2612.24998",
+        "2612.25028",
+        "2612.25046",
+        "2612.25164",
+        "2612.25196",
+        "2612.25559",
+        "2612.26008",
+        "2612.26110",
+        "2612.26305",
+        "2612.26488",
+        "2612.26754",
+        "2612.27170",
+        "2612.27239",
+        "2612.27525",
+        "2612.28101",
+        "2612.28160",
+        "2612.28250",
+        "2612.28282",
+        "2612.28387",
+        "2612.28604",
+        "2612.28804",
+        "2612.28852",
+        "2612.29101",
+        "2612.29141",
+        "2612.29249",
+        "2612.29342",
+        "2612.29367",
+        "2612.29375",
+        "2612.29539",
+        "2612.29585",
+        "2612.29867",
+        "2612.30189",
+        "2612.30207",
+        "2612.30257",
+        "2612.30298",
+        "2612.30369",
+        "2612.30622",
+        "2612.31010",
+        "2612.31585",
+        "2612.32223",
+        "2612.32457",
+        "2612.33169",
+        "2612.33364",
+        "2612.33783",
+        "2612.33983",
+        "2612.33989",
+        "2612.34088",
+        "2612.34621",
+        "2612.34776",
+        "2612.34891",
+        "2612.34945",
+        "2612.35153",
+        "2612.35237",
+        "2612.35510",
+        "2612.36469",
+        "2612.37446",
+        "2612.37560",
+        "2612.37685",
+        "2612.38055",
+        "2612.38068",
+        "2612.38342",
+        "2612.38555",
+        "2612.38731",
+        "2612.39231",
+        "2612.39590",
+        "2612.39849",
+        "2612.39884",
+        "2612.40079",
+        "2612.40282",
+        "2612.40310",
+        "2612.40455",
+        "2612.40852",
+        "2612.40879",
+        "2612.41448",
+        "2612.41626",
+        "2612.41685",
+        "2612.00592",
+        "2612.00730",
+        "2612.01074",
+        "2612.01138",
+        "2612.01597",
+        "2612.01612",
+        "2612.01672",
+        "2612.02020",
+        "2612.02077",
+        "2612.02720",
+        "2612.02878",
+        "2612.02973",
+        "2612.03578",
+        "2612.03749",
+        "2612.05187",
+        "2612.05381",
+        "2612.05977",
+        "2612.06316",
+        "2612.06821",
+        "2612.07129",
+        "2612.07930",
+        "2612.08070",
+        "2612.08637",
+        "2612.10340",
+        "2612.11112",
+        "2612.11749",
+        "2612.12068",
+        "2612.13112",
+        "2612.13518",
+        "2612.13616",
+        "2612.14063",
+        "2612.14082",
+        "2612.14180"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/cs.AI/2026-12?skip=4000&show=2000",
+      "header": [],
+      "records": 1648,
+      "matches": [
+        "2612.19864",
+        "2612.19939",
+        "2612.20225",
+        "2612.23073",
+        "2612.23484",
+        "2612.23936",
+        "2612.25487",
+        "2612.25573",
+        "2612.25979",
+        "2612.26488",
+        "2612.27239",
+        "2612.28500",
+        "2612.29045",
+        "2612.29249",
+        "2612.29342",
+        "2612.29367",
+        "2612.29375",
+        "2612.29585",
+        "2612.29683",
+        "2612.29900",
+        "2612.30189",
+        "2612.30211",
+        "2612.31463",
+        "2612.32260",
+        "2612.32394",
+        "2612.33359",
+        "2612.33989",
+        "2612.34399",
+        "2612.34413",
+        "2612.34715",
+        "2612.34776",
+        "2612.35077",
+        "2612.35890",
+        "2612.36250",
+        "2612.37756",
+        "2612.38684",
+        "2612.39139",
+        "2612.39417",
+        "2612.39539",
+        "2612.39884",
+        "2612.41273"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/cs.LG/2026-12?skip=4000&show=2000",
+      "header": [],
+      "records": 1379,
+      "matches": [
+        "2612.19314",
+        "2612.20678",
+        "2612.21097",
+        "2612.21380",
+        "2612.21472",
+        "2612.22716",
+        "2612.23407",
+        "2612.24441",
+        "2612.24487",
+        "2612.24736",
+        "2612.26376",
+        "2612.27577",
+        "2612.28804",
+        "2612.29142",
+        "2612.29367",
+        "2612.29375",
+        "2612.29900",
+        "2612.30211",
+        "2612.31415",
+        "2612.34149",
+        "2612.36925",
+        "2612.38555",
+        "2612.39417",
+        "2612.39539",
+        "2612.40600"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/cs.CV/2026-12?skip=4000&show=2000",
+      "header": [],
+      "records": 787,
+      "matches": [
+        "2612.01086",
+        "2612.01342",
+        "2612.01719",
+        "2612.01879",
+        "2612.02720",
+        "2612.03011",
+        "2612.03058",
+        "2612.03194",
+        "2612.04460",
+        "2612.04886",
+        "2612.05187",
+        "2612.05971",
+        "2612.07032",
+        "2612.07090",
+        "2612.07348",
+        "2612.07966",
+        "2612.08581",
+        "2612.09138",
+        "2612.10347",
+        "2612.10538",
+        "2612.10540",
+        "2612.11085",
+        "2612.11911",
+        "2612.12009",
+        "2612.12528",
+        "2612.13298",
+        "2612.13532",
+        "2612.13933",
+        "2612.14329",
+        "2612.15277",
+        "2612.18007",
+        "2612.19314",
+        "2612.21728",
+        "2612.22782",
+        "2612.22840",
+        "2612.23959",
+        "2612.24727",
+        "2612.24753",
+        "2612.24836",
+        "2612.25174",
+        "2612.25196",
+        "2612.26488",
+        "2612.27170",
+        "2612.28101",
+        "2612.28250",
+        "2612.29367",
+        "2612.29375",
+        "2612.29585",
+        "2612.29867",
+        "2612.30519",
+        "2612.30683",
+        "2612.31585",
+        "2612.31991",
+        "2612.32223",
+        "2612.32613",
+        "2612.32739",
+        "2612.33364",
+        "2612.34149",
+        "2612.34621",
+        "2612.34776",
+        "2612.34945",
+        "2612.37560",
+        "2612.37685",
+        "2612.37756",
+        "2612.38342",
+        "2612.39849",
+        "2612.40282"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/cs.RO/2026-12?skip=2000&show=2000",
+      "header": [],
+      "records": 239,
+      "matches": [
+        "2612.14082",
+        "2612.14180",
+        "2612.14212",
+        "2612.14304",
+        "2612.14725",
+        "2612.14879",
+        "2612.14923",
+        "2612.15210",
+        "2612.17691",
+        "2612.17894",
+        "2612.20678",
+        "2612.20986",
+        "2612.21380",
+        "2612.21654",
+        "2612.22313",
+        "2612.22628",
+        "2612.22746",
+        "2612.23870",
+        "2612.26043",
+        "2612.26376",
+        "2612.27577",
+        "2612.27969",
+        "2612.28003",
+        "2612.28455",
+        "2612.28607",
+        "2612.29142",
+        "2612.29206",
+        "2612.29612",
+        "2612.29704",
+        "2612.29900",
+        "2612.30158",
+        "2612.30683",
+        "2612.32028",
+        "2612.33195",
+        "2612.34399",
+        "2612.35513",
+        "2612.35707",
+        "2612.35890",
+        "2612.36341",
+        "2612.36624",
+        "2612.36753",
+        "2612.37756",
+        "2612.38685",
+        "2612.39901",
+        "2612.40652",
+        "2612.41525",
+        "2612.41679"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/cs.CL/new",
+      "header": [
+        "Showing new listings for Friday, 25 December 2026"
+      ],
+      "records": 208,
+      "matches": [
+        "2611.25191",
+        "2505.02130",
+        "2611.00833"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/cs.CL/2026-12?show=2000",
+      "header": [],
+      "records": 2000,
+      "matches": [
+        "2612.24974",
+        "2612.32260",
+        "2612.39139",
+        "2612.07060"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/cs.SY/new",
+      "header": [
+        "Showing new listings for Friday, 25 December 2026"
+      ],
+      "records": 43,
+      "matches": [
+        "2612.40079",
+        "2612.40455",
+        "2603.03848",
+        "2611.14918"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/cs.IR/new",
+      "header": [
+        "Showing new listings for Friday, 25 December 2026"
+      ],
+      "records": 33,
+      "matches": []
+    },
+    {
+      "url": "https://arxiv.org/list/cs.IR/2026-12?show=2000",
+      "header": [],
+      "records": 466,
+      "matches": [
+        "2612.36907"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/cs.CR/new",
+      "header": [
+        "Showing new listings for Friday, 25 December 2026"
+      ],
+      "records": 72,
+      "matches": [
+        "2612.39982",
+        "2612.40308",
+        "2612.40629"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/cs.CR/2026-12?show=2000",
+      "header": [],
+      "records": 1119,
+      "matches": [
+        "2612.00321",
+        "2612.02825",
+        "2612.04733",
+        "2612.05114",
+        "2612.09055",
+        "2612.09923",
+        "2612.10023",
+        "2612.13218",
+        "2612.16775",
+        "2612.27493",
+        "2612.29683",
+        "2612.33376",
+        "2612.37756",
+        "2612.00358",
+        "2612.15500",
+        "2612.30853",
+        "2612.34888"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/cs.DC/new",
+      "header": [
+        "Showing new listings for Friday, 25 December 2026"
+      ],
+      "records": 38,
+      "matches": [
+        "2612.40198",
+        "2611.12319"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/cs.DC/2026-12?show=2000",
+      "header": [],
+      "records": 672,
+      "matches": [
+        "2612.03357",
+        "2612.15500",
+        "2612.34149",
+        "2612.09035",
+        "2612.13518"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/cs.ET/new",
+      "header": [
+        "Showing new listings for Friday, 25 December 2026"
+      ],
+      "records": 6,
+      "matches": []
+    },
+    {
+      "url": "https://arxiv.org/list/cs.ET/2026-12?show=2000",
+      "header": [],
+      "records": 156,
+      "matches": [
+        "2612.10035",
+        "2612.32475",
+        "2612.39539",
+        "2612.09055",
+        "2612.11668",
+        "2612.13218",
+        "2612.23374",
+        "2612.32613",
+        "2612.33376"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/cs.DS/new",
+      "header": [
+        "Showing new listings for Friday, 25 December 2026"
+      ],
+      "records": 46,
+      "matches": []
+    },
+    {
+      "url": "https://arxiv.org/list/cs.DS/2026-12?show=2000",
+      "header": [],
+      "records": 602,
+      "matches": [
+        "2612.09723"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/cs.NE/new",
+      "header": [
+        "Showing new listings for Friday, 25 December 2026"
+      ],
+      "records": 10,
+      "matches": []
+    },
+    {
+      "url": "https://arxiv.org/list/cs.NE/2026-12?show=2000",
+      "header": [],
+      "records": 176,
+      "matches": [
+        "2612.02972",
+        "2612.09558",
+        "2612.39417",
+        "2612.28804"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/eess.SP/new",
+      "header": [
+        "Showing new listings for Friday, 25 December 2026"
+      ],
+      "records": 32,
+      "matches": [
+        "2612.40678",
+        "2610.38898"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/eess.SP/2026-12?show=2000",
+      "header": [],
+      "records": 622,
+      "matches": [
+        "2612.01371",
+        "2612.03602",
+        "2612.08629",
+        "2612.25174",
+        "2612.25187",
+        "2612.36289",
+        "2612.00987",
+        "2612.10893",
+        "2612.12224",
+        "2612.19481",
+        "2612.33983",
+        "2612.33989",
+        "2612.37445",
+        "2612.40678"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/physics.soc-ph/new",
+      "header": [
+        "Showing new listings for Friday, 25 December 2026"
+      ],
+      "records": 7,
+      "matches": []
+    },
+    {
+      "url": "https://arxiv.org/list/physics.soc-ph/2026-12?show=2000",
+      "header": [],
+      "records": 174,
+      "matches": [
+        "2612.05018",
+        "2612.22600",
+        "2612.30750",
+        "2612.31432",
+        "2612.05510"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/math.OC/new",
+      "header": [
+        "Showing new listings for Friday, 25 December 2026"
+      ],
+      "records": 75,
+      "matches": [
+        "2612.40555",
+        "2612.41342",
+        "2612.40079",
+        "2612.40310"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/math.OC/2026-12?show=2000",
+      "header": [],
+      "records": 1013,
+      "matches": [
+        "2612.08486",
+        "2612.14527",
+        "2612.15533",
+        "2612.32988",
+        "2612.36508",
+        "2612.40555",
+        "2612.41342",
+        "2612.00726",
+        "2612.02197",
+        "2612.19939",
+        "2612.22675",
+        "2612.37382",
+        "2612.40079",
+        "2612.40310"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/physics.app-ph/new",
+      "header": [
+        "Showing new listings for Friday, 25 December 2026"
+      ],
+      "records": 18,
+      "matches": []
+    },
+    {
+      "url": "https://arxiv.org/list/physics.app-ph/2026-12?show=2000",
+      "header": [],
+      "records": 292,
+      "matches": [
+        "2612.28855"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/cs.DB/new",
+      "header": [
+        "Showing new listings for Friday, 25 December 2026"
+      ],
+      "records": 15,
+      "matches": []
+    },
+    {
+      "url": "https://arxiv.org/list/cs.DB/2026-12?show=2000",
+      "header": [],
+      "records": 250,
+      "matches": [
+        "2612.37446"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/cs.CL/2026-12?skip=2000&show=2000",
+      "header": [],
+      "records": 409,
+      "matches": [
+        "2612.25011",
+        "2612.25768"
+      ]
+    }
+  ],
+  "rss": [
+    {
+      "url": "https://rss.arxiv.org/rss/cs.AI",
+      "status": 200,
+      "items": {},
+      "date": "Mon, 28 Dec 2026 00:00:00 -0500"
+    },
+    {
+      "url": "https://rss.arxiv.org/rss/cs.CV",
+      "status": 200,
+      "items": {},
+      "date": "Mon, 28 Dec 2026 00:00:00 -0500"
+    },
+    {
+      "url": "https://rss.arxiv.org/rss/cs.GR",
+      "status": 200,
+      "items": {},
+      "date": "Mon, 28 Dec 2026 00:00:00 -0500"
+    },
+    {
+      "url": "https://rss.arxiv.org/rss/cs.LG",
+      "status": 200,
+      "items": {},
+      "date": "Mon, 28 Dec 2026 00:00:00 -0500"
+    },
+    {
+      "url": "https://rss.arxiv.org/rss/cs.MA",
+      "status": 200,
+      "items": {},
+      "date": "Mon, 28 Dec 2026 00:00:00 -0500"
+    },
+    {
+      "url": "https://rss.arxiv.org/rss/cs.MM",
+      "status": 200,
+      "items": {},
+      "date": "Mon, 28 Dec 2026 00:00:00 -0500"
+    },
+    {
+      "url": "https://rss.arxiv.org/rss/cs.RO",
+      "status": 200,
+      "items": {},
+      "date": "Mon, 28 Dec 2026 00:00:00 -0500"
+    },
+    {
+      "url": "https://rss.arxiv.org/rss/cs.SY",
+      "status": 200,
+      "items": {},
+      "date": "Mon, 28 Dec 2026 00:00:00 -0500"
+    },
+    {
+      "url": "https://rss.arxiv.org/rss/eess.IV",
+      "status": 200,
+      "items": {},
+      "date": "Mon, 28 Dec 2026 00:00:00 -0500"
+    },
+    {
+      "url": "https://rss.arxiv.org/rss/eess.SY",
+      "status": 200,
+      "items": {},
+      "date": "Mon, 28 Dec 2026 00:00:00 -0500"
+    }
+  ],
+  "versions": {
+    "rechecked": [
+      "2504.11506",
+      "2507.12462",
+      "2508.10838",
+      "2511.06804",
+      "2603.03848",
+      "2609.01899",
+      "2611.00828",
+      "2611.00833",
+      "2611.12319",
+      "2612.20403",
+      "2612.34448",
+      "2612.37025",
+      "2612.37446",
+      "2612.37560",
+      "2612.37685",
+      "2612.37756",
+      "2612.37975",
+      "2612.37990",
+      "2612.38055",
+      "2612.38325",
+      "2612.38342",
+      "2612.38396",
+      "2612.38555",
+      "2612.38559",
+      "2612.38685",
+      "2612.39391",
+      "2612.39400",
+      "2612.39539",
+      "2612.39590",
+      "2612.39846",
+      "2612.39849",
+      "2612.40135",
+      "2612.40144",
+      "2612.40282",
+      "2612.40291",
+      "2612.40339",
+      "2612.40347",
+      "2612.40627",
+      "2612.40652",
+      "2612.40796",
+      "2612.40837",
+      "2612.40852",
+      "2612.40879",
+      "2612.41130",
+      "2612.41272",
+      "2612.41273",
+      "2612.41410",
+      "2612.41456"
+    ],
+    "changes": [
+      "2612.40796"
+    ]
+  },
+  "conferenceScreen": {
+    "index": "https://www.ijcai.org/proceedings/2026/",
+    "pagesRead": 1,
+    "matched": [
+      "2602-05617",
+      "2602-05573",
+      "g-vtm-ijcai-2026",
+      "self-improving-autonomous-vehicles-real-world-rl-2026"
+    ],
+    "fullText": [
+      "https://www.ijcai.org/proceedings/2026/0168.pdf",
+      "https://www.ijcai.org/proceedings/2026/0179.pdf",
+      "https://www.ijcai.org/proceedings/2026/0360.pdf"
+    ],
+    "cvpr": "直接访问 CVF 受限。通过公开索引的 CVPR 论文首页、方法、表 1 与 §4.1 核对 Reliable Policy Transfer，核对作者仓库。会议仅精确到月，未虚构发现前的日期。CogDriver 与分表 2509-00789 同一项。"
+  },
+  "companyPages": [
+    {
+      "url": "https://waymo.com/research/",
+      "http": 200,
+      "read": true
+    },
+    {
+      "url": "https://waymo.com/safety/research/",
+      "http": 200,
+      "read": true
+    },
+    {
+      "url": "https://research.nvidia.com/index.php/research-area/autonomous-vehicles",
+      "http": 200,
+      "read": true
+    },
+    {
+      "url": "https://amap-cvlab.github.io/ABot-World/",
+      "http": 200,
+      "read": true
+    },
+    {
+      "url": "https://www.weride.ai/",
+      "http": 200,
+      "read": true
+    },
+    {
+      "url": "https://ir.weride.ai/news-releases/news-release-details/weride-unveils-genesis-20-advancing-world-models-reconstructing",
+      "http": 200,
+      "read": true
+    },
+    {
+      "url": "https://www.zdjszx.com/",
+      "http": 200,
+      "read": true
+    },
+    {
+      "url": "https://www.xiaopeng.com/tech_research.html",
+      "http": 200,
+      "read": true
+    },
+    {
+      "url": "https://zelostech.com.cn/news/g12ps1pf4rysnmfgnamtb9t7.html",
+      "http": 200,
+      "read": true
+    },
+    {
+      "url": "https://worldgpt-1.github.io/",
+      "http": 200,
+      "read": true
+    },
+    {
+      "url": "https://x-foresight-1.github.io/en/",
+      "http": 200,
+      "read": true
+    },
+    {
+      "url": "https://xp-x-mind.github.io/en/",
+      "http": 200,
+      "read": true
+    },
+    {
+      "url": "https://doi.org/10.1109/TASE.2026.3759971",
+      "http": 202,
+      "read": false
+    },
+    {
+      "url": "https://www.swissre.com/reinsurance/insights/waymo-safety.html",
+      "http": 200,
+      "read": true
+    },
+    {
+      "url": "https://www.mobileye.com/technology/responsibility-sensitive-safety/",
+      "http": 200,
+      "read": true
+    },
+    {
+      "url": "https://www.nvidia.com/en-us/self-driving-cars/",
+      "http": 200,
+      "read": true
+    },
+    {
+      "url": "https://waymo.com/safety/",
+      "http": 200,
+      "read": true
+    },
+    {
+      "url": "https://www.wayve.ai/research/",
+      "http": 403,
+      "read": false
+    },
+    {
+      "url": "https://www.mobileye.com/research/",
+      "http": 404,
+      "read": false
+    },
+    {
+      "url": "https://www.tesla.com/VehicleSafetyReport",
+      "http": 403,
+      "read": false
+    },
+    {
+      "url": "https://developer.nvidia.com/drive",
+      "http": 200,
+      "read": true
+    },
+    {
+      "url": "https://www.huawei.com/en/technology-insights/industry-insights/technology/",
+      "http": 404,
+      "read": false
+    },
+    {
+      "url": "https://zoox.com/safety/",
+      "http": 200,
+      "read": true
+    }
+  ],
+  "companyDocuments": [
+    "https://zoox.com/assets/1786550724-zoox-safety-case-framework-2026.pdf",
+    "https://storage.googleapis.com/waymo-prod-cdn/uploads/ecc0033d86be3edaaccadaf8c6879cb4-Interpreting_Safety_Outcomes-_Waymo___s_Performance_Evaluation_in_the_Context_of_a_Broader_Determination_of_Safety_Readiness.pdf",
+    "https://storage.googleapis.com/waymo-uploads/files/documents/safety/Safety%20Performance%20of%20Waymo%20RO%20at%201M%20miles.pdf",
+    "https://storage.googleapis.com/waymo-prod-cdn/uploads/d1623d42ed7aaea46993c22ea7e50612-Waymo_Safety_Report_02-2021.pdf",
+    "https://static.mobileye.com/website/corporate/rss/vision_zero_with_map.pdf"
+  ],
+  "companyEvidence": {
+    "2605-28544": "Didi Chuxing",
+    "2603-15185": "Mercedes-Benz AG",
+    "2510-14677": "Bosch",
+    "2509-23589": "Bosch",
+    "2506-09981": "NVIDIA Research / Xiaomi EV",
+    "2506-09042": "NVIDIA",
+    "2506-07826": "Zenseact",
+    "2501-15564": "HAOMO.AI",
+    "2106-11810": "Motional",
+    "2612-40796": "Zhuoyu Technology (ZYT)",
+    "2608-16354": "Great Wall Motor"
+  },
+  "repoReview": {
+    "archiveSize": 710,
+    "cachedArxivRecords": 701,
+    "cachedFullTextFiles": 336,
+    "projectAndRepoLeads": 19,
+    "checks": [
+      {
+        "source": "2508.10567",
+        "url": "https://phi-wol.github.io/sparcad",
+        "http": 404
+      },
+      {
+        "source": "2508.10567",
+        "url": "https://github.com/phi-wol/sparcad",
+        "http": 404
+      },
+      {
+        "source": "2612.05634",
+        "url": "https://github.com/msls38/DriveSink",
+        "http": 404
+      },
+      {
+        "source": "2611.24376",
+        "url": "https://ophd-hahao.github.io/projects",
+        "http": 404
+      },
+      {
+        "source": "2509.00789",
+        "url": "https://ocean-luna.github.io/CogDriver.github.io",
+        "http": 404
+      },
+      {
+        "source": "2509.00789",
+        "url": "https://github.com/ocean-luna/CogDriver.github.io",
+        "http": 404
+      },
+      {
+        "source": "2507.12499",
+        "url": "https://4dvlab.github.io/project_page",
+        "http": 404
+      },
+      {
+        "source": "2507.12499",
+        "url": "https://4dvlab.github.io/project",
+        "http": 404
+      },
+      {
+        "source": "2310.01412",
+        "url": "https://tonyxuqaq.github.io/projects",
+        "http": 404
+      },
+      {
+        "source": "2612.27727",
+        "url": "https://github.com/Irautak/Panoramic_rec4D",
+        "http": 404
+      },
+      {
+        "source": "2608.16354",
+        "url": "https://github.com/Florian-yang/DriveCache",
+        "http": 200
+      },
+      {
+        "source": "2602.01536",
+        "url": "https://github.com/Say2L/UniDWM",
+        "http": 404
+      },
+      {
+        "source": "2612.34776",
+        "url": "https://github.com/NoctYang/AutoRSI",
+        "http": 200
+      },
+      {
+        "source": "2609.20756",
+        "url": "https://01dami23.github.io/opted/",
+        "http": 200
+      },
+      {
+        "source": "2609.20756",
+        "url": "https://github.com/01dami23/opted",
+        "http": 404
+      },
+      {
+        "source": "2612.40144",
+        "url": "https://michigan-traffic-lab.github.io/mgi_testing/",
+        "http": 200
+      },
+      {
+        "source": "2612.40144",
+        "url": "https://github.com/michigan-traffic-lab/mgi_testing",
+        "http": 404
+      },
+      {
+        "source": "2612.29142",
+        "url": "https://ucr-vision-and-learning-group.github.io/EMCoP/",
+        "http": 200
+      },
+      {
+        "source": "2612.29142",
+        "url": "https://github.com/ucr-vision-and-learning-group/EMCoP",
+        "http": 200
+      },
+      {
+        "source": "2612.21097",
+        "url": "https://github.com/wooseong97/LiRA-Merge",
+        "http": 200
+      },
+      {
+        "source": "2612.19481",
+        "url": "https://github.com/H-IAAC/simulated_driving_behavior",
+        "http": 200
+      },
+      {
+        "source": "2612.07001",
+        "url": "https://smrg-aist.github.io/proj_mz_apc/",
+        "http": 200
+      },
+      {
+        "source": "2612.07001",
+        "url": "https://github.com/smrg-aist/proj_mz_apc",
+        "http": 404
+      },
+      {
+        "source": "2612.10383",
+        "url": "https://zackh2002.github.io/RoadSplat_HomePage/",
+        "http": 200
+      },
+      {
+        "source": "2612.10383",
+        "url": "https://github.com/zackh2002/RoadSplat_HomePage",
+        "http": 404
+      },
+      {
+        "source": "2511.06804",
+        "url": "https://github.com/urban-ai-institute/kra35-prismx-agentsumo",
+        "http": 200
+      },
+      {
+        "source": "2510.13108",
+        "url": "https://song-jingyu.github.io/DriveCritic/",
+        "http": 200
+      },
+      {
+        "source": "2510.13108",
+        "url": "https://github.com/song-jingyu/DriveCritic",
+        "http": 404
+      }
+    ],
+    "additionalChecks": "按作者主页、会议正文、更新后的 PDF 和项目说明补查。原有待核列表保留为拆分日快照。仓库返回 404 仅表示本次未核实。",
+    "designatedBranch": "https://github.com/pwintz/sharc/tree/sharc-drive-v1",
+    "G-VTM": "https://github.com/zxyhaclyon/G-VTM returned HTTP 404."
+  },
+  "entries": [
+    {
+      "id": "2612-41626",
+      "title": "SHARC-Drive: Hardware-Aware Simulation for Real-Time Autonomous Driving",
+      "paper": "https://arxiv.org/abs/2612.41626",
+      "submitted": "2026-12-25",
+      "published": "2026-12",
+      "tags": [
+        "Hardware-aware control",
+        "Deadline misses",
+        "Closed-loop co-simulation"
+      ],
+      "datasets": [
+        "CARLA Town10HD",
+        "SHARC",
+        "Scarab",
+        "libmpc++ nonlinear MPC"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/pdf/2612.41626v1",
+        "note": "实验在 Town10HD 右转、前车刹停和行人横穿三类场景中运行非线性 MPC，Scarab 从指令轨迹估算控制延迟并反馈至 CARLA。"
+      },
+      "githubRepo": "https://github.com/pwintz/sharc",
+      "codeStatus": "released"
+    },
+    {
+      "id": "2605-28544",
+      "title": "DriveWAM: Video Generative Priors Enable Scalable World-Action Modeling for Autonomous Driving",
+      "paper": "https://arxiv.org/abs/2605.28544",
+      "submitted": "2026-05-27",
+      "published": "2026-05",
+      "tags": [
+        "World-action modeling",
+        "Joint flow matching",
+        "Autoregressive planning"
+      ],
+      "datasets": [
+        "NAVSIM v1 (OpenScene)",
+        "PhysicalAI-Autonomous-Vehicles"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/pdf/2605.28544v1",
+        "note": "实验在 OpenScene 衍生的 NAVSIM v1 上训练和评测规划，另以 PhysicalAI-AV 前视片段及自车运动训练，留出 1,000 段评测。"
+      },
+      "githubRepo": "https://github.com/chenshi3/DriveWAM",
+      "codeStatus": "released"
+    },
+    {
+      "id": "2603-15185",
+      "title": "What Matters for Scalable and Robust Learning in End-to-End Driving Planners?",
+      "paper": "https://arxiv.org/abs/2603.15185",
+      "submitted": "2026-03-16",
+      "published": "2026-03",
+      "tags": [
+        "BEV planning",
+        "Imitation learning",
+        "Data scaling"
+      ],
+      "datasets": [
+        "CARLA Leaderboard 2.0 routes",
+        "PDM-Lite expert demonstrations",
+        "Bench2Drive",
+        "NAVSIM (navtest)"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/pdf/2603.15185v1",
+        "note": "实验用 PDM-Lite 重新采集 CARLA 多相机专家示范，Bench2Drive 的 220 条路线做闭环测试，NAVSIM 的 navtest 用于真实场景规划评测。"
+      },
+      "githubRepo": "https://github.com/dmholtz/bevad",
+      "codeStatus": "released"
+    },
+    {
+      "id": "2510-14677",
+      "title": "When Planners Meet Reality: How Learned, Reactive Traffic Agents Shift nuPlan Benchmarks",
+      "paper": "https://arxiv.org/abs/2510.14677",
+      "submitted": "2025-10-16",
+      "published": "2025-10",
+      "tags": [
+        "Reactive traffic simulation",
+        "Planner ranking",
+        "SMART behavior modeling"
+      ],
+      "datasets": [
+        "nuPlan (train150k, Val14, Test14-hard)",
+        "interPlan",
+        "Waymo Open Motion Dataset"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/pdf/2510.14677v1",
+        "note": "实验用 nuPlan 和 WOMD 对比训练交通智能体，在 Val14、Test14-hard 与 interPlan 变道场景比较自车规划器。"
+      },
+      "githubRepo": "https://github.com/boschresearch/interactive-closed-loop",
+      "codeStatus": "released"
+    },
+    {
+      "id": "2509-23589",
+      "title": "BridgeDrive: Diffusion Bridge Policy for Closed-Loop Trajectory Planning in Autonomous Driving",
+      "paper": "https://arxiv.org/abs/2509.23589",
+      "submitted": "2025-09-28",
+      "updated": "2026-03-05",
+      "published": "2025-09",
+      "tags": [
+        "Diffusion bridge policy",
+        "Closed-loop planning",
+        "Trajectory generation"
+      ],
+      "datasets": [
+        "CARLA Leaderboard 2.0 (PDM-Lite demonstrations)",
+        "Bench2Drive",
+        "NAVSIM (navtest)"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/pdf/2509.23589v4",
+        "note": "§4 以 Zimmerlin 等人基于 PDM-Lite 收集并筛选的示范训练，在 Bench2Drive 闭环评测，另用 NAVSIM navtest 评估规划。"
+      },
+      "githubRepo": "https://github.com/ShuLiu-ETHZ/BridgeDrive",
+      "codeStatus": "released"
+    },
+    {
+      "id": "2508-18397",
+      "title": "Mining the Long Tail: A Comparative Study of Data-Centric Criticality Metrics for Robust Offline Reinforcement Learning in Autonomous Motion Planning",
+      "paper": "https://arxiv.org/abs/2508.18397",
+      "submitted": "2025-08-25",
+      "updated": "2025-09-16",
+      "published": "2025-08",
+      "tags": [
+        "Critical scenario mining",
+        "Offline reinforcement learning",
+        "Nonuniform sampling"
+      ],
+      "datasets": [
+        "Waymo Open Motion Dataset v1.2",
+        "Waymax"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/pdf/2508.18397v2",
+        "note": "数据与仿真章节用 WOMD 日志生成训练状态和专家动作，Waymax 在 1,000 个留出场景评估七个策略。"
+      },
+      "githubRepo": "https://github.com/AntonioAlgaida/LongTailOfflineRL",
+      "codeStatus": "released"
+    },
+    {
+      "id": "2506-09981",
+      "title": "ReSim: Reliable World Simulation for Autonomous Driving",
+      "paper": "https://arxiv.org/abs/2506.09981",
+      "submitted": "2025-06-11",
+      "updated": "2026-04-28",
+      "published": "2025-06",
+      "tags": [
+        "Action-conditioned video",
+        "Simulation reward learning",
+        "Counterfactual rollouts"
+      ],
+      "datasets": [
+        "OpenDV",
+        "NAVSIM",
+        "CARLA (Bench2Drive routes)",
+        "nuScenes",
+        "Waymo Open Dataset"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/pdf/2506.09981v2",
+        "note": "§2、评测与附录用 OpenDV 学视频预测，用 NAVSIM 和 CARLA 带动作轨迹联合训练，Bench2Drive 路线供奖励学习，nuScenes 与 Waymo 评估视频质量和动作控制。"
+      },
+      "githubRepo": "https://github.com/OpenDriveLab/ReSim",
+      "codeStatus": "released"
+    },
+    {
+      "id": "2506-09042",
+      "title": "Cosmos-Drive-Dreams: Scalable Synthetic Driving Data Generation with World Foundation Models",
+      "paper": "https://arxiv.org/abs/2506.09042",
+      "submitted": "2025-06-10",
+      "updated": "2025-06-18",
+      "published": "2025-06",
+      "tags": [
+        "Synthetic driving data",
+        "Map and LiDAR conditioning",
+        "Long-tail augmentation"
+      ],
+      "datasets": [
+        "NVIDIA Real Driving Scene (RDS)",
+        "RDS-HQ",
+        "RDS-Bench (Policy, VRU/left)",
+        "Waymo Open Dataset (OpenLane split)",
+        "Cosmos-Drive-Dreams synthetic videos"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/pdf/2506.09042v3",
+        "note": "§2–4 从 NVIDIA 行车视频进行后训练，在 RDS-HQ 与 Waymo 生成变体，用 RDS-Bench 等独立测试集，评估增强样本对车道、目标检测和策略学习的影响。"
+      },
+      "githubRepo": "https://github.com/nv-tlabs/Cosmos-Drive-Dreams",
+      "codeStatus": "released"
+    },
+    {
+      "id": "2506-07826",
+      "title": "R3D2: Realistic 3D Asset Insertion via Diffusion for Autonomous Driving Simulation",
+      "paper": "https://arxiv.org/abs/2506.07826",
+      "submitted": "2025-06-09",
+      "updated": "2026-04-19",
+      "published": "2025-06",
+      "tags": [
+        "3D asset insertion",
+        "Diffusion rendering",
+        "Driving simulation"
+      ],
+      "datasets": [
+        "R3D3",
+        "Waymo Open Dataset",
+        "Waymo Open Dataset Object Assets",
+        "PandaSet",
+        "TRELLIS assets"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/pdf/2506.07826v2",
+        "note": "§3.1 以 Waymo 及其对象资产构建 R3D3 配对训练数据，实验另用 PandaSet 和 TRELLIS 资产评估跨域插入。"
+      },
+      "githubRepo": "https://github.com/zenseact/R3D2",
+      "codeStatus": "released"
+    },
+    {
+      "id": "2505-20981",
+      "title": "RefAV: Towards Planning-Centric Scenario Mining",
+      "paper": "https://arxiv.org/abs/2505.20981",
+      "submitted": "2025-05-27",
+      "updated": "2025-12-27",
+      "published": "2025-05",
+      "tags": [
+        "Scenario mining",
+        "Referring multi-object tracking",
+        "Language-guided retrieval"
+      ],
+      "datasets": [
+        "Argoverse 2 Sensor",
+        "RefAV",
+        "AV2 forecasting challenge tracks"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/pdf/2505.20981v3",
+        "note": "数据集与实验章节在 AV2 Sensor 的 1,000 段日志上建立 RefAV 标注，并复用 AV2 预测挑战的跟踪结果测试语言检索与时空定位。"
+      },
+      "githubRepo": "https://github.com/CainanD/RefAV",
+      "codeStatus": "released"
+    },
+    {
+      "id": "2501-15564",
+      "title": "Diffusion-Based Planning for Autonomous Driving with Flexible Guidance",
+      "paper": "https://arxiv.org/abs/2501.15564",
+      "submitted": "2025-01-26",
+      "updated": "2025-02-09",
+      "published": "2025-01",
+      "tags": [
+        "Diffusion planning",
+        "Flexible guidance",
+        "Joint trajectory prediction"
+      ],
+      "datasets": [
+        "nuPlan (Val14, Test14, Test14-hard)",
+        "Delivery vehicle logs (200 hours)"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/pdf/2501.15564v2",
+        "note": "实验与附录在 nuPlan 的三种划分进行反应式与非反应式闭环评估，另用 200 小时自采配送车日志测试迁移。"
+      },
+      "githubRepo": "https://github.com/ZhengYinan-AIR/Diffusion-Planner",
+      "codeStatus": "released"
+    },
+    {
+      "id": "2405-20323",
+      "title": "S³Gaussian: Self-Supervised Street Gaussians for Autonomous Driving",
+      "paper": "https://arxiv.org/abs/2405.20323",
+      "submitted": "2024-05-30",
+      "published": "2024-05",
+      "tags": [
+        "Dynamic street reconstruction",
+        "Self-supervised decomposition",
+        "3D Gaussian splatting"
+      ],
+      "datasets": [
+        "Waymo Open Dataset (NOTR Dynamic32 and Static32)"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/pdf/2405.20323v1",
+        "note": "§4.1 使用 Waymo-NOTR 的 Dynamic32 和 Static32 共 64 个场景，分别评测重建和新视角合成。"
+      },
+      "githubRepo": "https://github.com/nnanhuang/S3Gaussian",
+      "codeStatus": "released"
+    },
+    {
+      "id": "2106-11810",
+      "title": "NuPlan: A closed-loop ML-based planning benchmark for autonomous vehicles",
+      "paper": "https://arxiv.org/abs/2106.11810",
+      "submitted": "2021-06-22",
+      "updated": "2022-02-04",
+      "published": "2021-06",
+      "tags": [
+        "Planning benchmark",
+        "Reactive simulation",
+        "Scenario-based metrics"
+      ],
+      "datasets": [
+        "nuPlan driving logs and maps",
+        "nuPlan closed-loop simulator"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/pdf/2106.11810v4",
+        "note": "§3–5 介绍波士顿、匹兹堡、拉斯维加斯与新加坡的行车日志、地图和闭环评测设计。数据规模为文中发布计划，未当作已完成实验量。"
+      },
+      "githubRepo": "https://github.com/motional/nuplan-devkit",
+      "codeStatus": "released"
+    },
+    {
+      "id": "borhan-reliable-policy-transfer-2026",
+      "title": "Reliable Policy Transfer for Safety-Aware End-to-End Driving with Deep Reinforcement Learning",
+      "paper": "https://openaccess.thecvf.com/content/CVPR2026/html/Borhan_Reliable_Policy_Transfer_for_Safety-Aware_End-to-End_Driving_with_Deep_Reinforcement_CVPR_2026_paper.html",
+      "published": "2026-06",
+      "tags": [
+        "End-to-end reinforcement learning",
+        "Uncertainty calibration",
+        "Cross-town policy transfer"
+      ],
+      "datasets": [
+        "CARLA 0.9.15 (Town10HD, Town02, Town05)"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://openaccess.thecvf.com/content/CVPR2026/papers/Borhan_Reliable_Policy_Transfer_for_Safety-Aware_End-to-End_Driving_with_Deep_Reinforcement_CVPR_2026_paper.pdf",
+        "note": "CVPR 正文 §4.1、表 1 与迁移实验以 Town10HD 为源域，Town02 做跨城迁移，Town05 做零样本测试。出版日期仅精确到月。"
+      },
+      "githubRepo": "https://github.com/szu-ai/safe-driving-drl",
+      "codeStatus": "released"
+    },
+    {
+      "id": "2602-05617",
+      "title": "Unified Sensor Simulation for Autonomous Driving",
+      "paper": "https://arxiv.org/abs/2602.05617",
+      "submitted": "2026-02-05",
+      "published": "2026-02",
+      "tags": [
+        "Sensor simulation",
+        "Rolling shutter",
+        "LiDAR rendering"
+      ],
+      "datasets": [
+        "Waymo Open Dataset",
+        "Argoverse 2",
+        "PandaSet"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://www.ijcai.org/proceedings/2026/0168.pdf",
+        "note": "实验以三套道路数据测试相机图像与激光雷达渲染，同时评估运动和传感器畸变。"
+      },
+      "githubRepo": "https://github.com/avision-team/XSIM",
+      "codeStatus": "released"
+    },
+    {
+      "id": "2602-05573",
+      "title": "Visual Implicit Geometry Transformer for Autonomous Driving",
+      "paper": "https://arxiv.org/abs/2602.05573",
+      "submitted": "2026-02-05",
+      "published": "2026-02",
+      "tags": [
+        "Continuous occupancy",
+        "Implicit geometry",
+        "Surround-view perception"
+      ],
+      "datasets": [
+        "nuScenes",
+        "ONCE",
+        "Waymo Open Dataset",
+        "Argoverse 2",
+        "nuPlan",
+        "Occ3D-nuScenes"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://www.ijcai.org/proceedings/2026/0179.pdf",
+        "note": "实验按相同比例从五套驾驶数据采样训练，用 Occ3D-nuScenes 等评估三维占据预测。"
+      },
+      "githubRepo": "https://github.com/avision-team/ViGT",
+      "codeStatus": "released"
+    },
+    {
+      "id": "2607-07103",
+      "title": "A knowledge-augmented dataset of high-risk driving scenarios with LLM annotations for autonomous driving",
+      "paper": "https://arxiv.org/abs/2607.07103",
+      "submitted": "2026-07-08",
+      "published": "2026-07",
+      "tags": [
+        "High-risk scenario mining",
+        "Driver risk fields",
+        "LLM event annotation"
+      ],
+      "datasets": [
+        "K-Risk",
+        "highD",
+        "inD",
+        "rounD",
+        "CitySim ExpresswayA and FreewayB",
+        "NGSIM I-80",
+        "Argoverse 2 Motion Forecasting",
+        "Waymo Open Motion Dataset",
+        "Waymo Open Perception",
+        "MicroSimACC",
+        "OpenACC (Casale, Vicolungo, AstaZero, ZalaZONE)",
+        "Ultra-AV (CATS ACC, Platoon and UWM, Central Ohio single- and two-vehicle data, Vanderbilt ACC)"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/pdf/2607.07103v1",
+        "note": "方法与数据可用性部分列出 6 个人驾来源与 14 个自动驾驶或辅助驾驶来源，提取高风险事件并对部分样本验证决策建议。以论文版本为准，仓库事件数与初稿有别。"
+      },
+      "githubRepo": "https://github.com/benmagnifico/K-Risk",
+      "codeStatus": "released"
+    }
+  ],
+  "transfers": [
+    {
+      "id": "2612-40796",
+      "title": "ORIGIN-0: Embracing Action-Centric Physical AI Pretraining",
+      "paper": "https://arxiv.org/abs/2612.40796",
+      "submitted": "2026-12-24",
+      "updated": "2026-12-25",
+      "published": "2026-12",
+      "tags": [
+        "Action-centric pretraining",
+        "Latent dynamics prediction",
+        "Cross-embodiment transfer"
+      ],
+      "datasets": [
+        "Argoverse 2",
+        "comma1M",
+        "CoVLA",
+        "DrivingDojo",
+        "KITScenes-LongTail",
+        "MAN TruckScenes",
+        "nuPlan",
+        "nuScenes",
+        "PhysicalAI-AV",
+        "TruckDrive",
+        "Waymo Open Dataset",
+        "WOD-E2E",
+        "ZOD",
+        "IVPA-Driving",
+        "IVPA-Cycling",
+        "IVPA-Pedestrian",
+        "EgoPet",
+        "RoboSense",
+        "GrandTour",
+        "VLN-CE (R2R, RxR)",
+        "Habitat",
+        "DROID",
+        "OXE (BC-Z, Fractal, Bridge)",
+        "RoboMIND",
+        "InternData-A1",
+        "LIBERO",
+        "ABC-130k",
+        "AgiBotWorld-Beta",
+        "RoboMIND 2.0",
+        "Galaxea Open-World",
+        "RoboCOIN",
+        "RoboDojo",
+        "RoboTwin 2.0",
+        "LIBERO-Plus",
+        "AlpaSim",
+        "Isaac Sim",
+        "Real robot navigation and manipulation trials"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/pdf/2612.40796v2",
+        "note": "§5.1 与 §6 将行车日志、IVPA 伪动作视频、导航和操作数据用于联合预训练。WOD-E2E 微调与开环评测，AlpaSim 零样本闭环测试。nuPlan、PhysicalAI-AV、Waymo 用于像素解码，另测操作基准及实体机器人。"
+      },
+      "githubRepo": "https://github.com/ZYT-AIM/ORIGIN-0",
+      "codeStatus": "not-found"
+    },
+    {
+      "id": "2612-34776",
+      "title": "AutoRSI: Recursive Self-Improvement for End-to-End Autonomous Driving",
+      "paper": "https://arxiv.org/abs/2612.34776",
+      "submitted": "2026-12-21",
+      "published": "2026-12",
+      "tags": [
+        "End-to-end planning",
+        "Future motion retrieval",
+        "Recursive score correction"
+      ],
+      "datasets": [
+        "NAVSIM v1",
+        "NAVSIM v2",
+        "NAVTEST"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/pdf/2612.34776v1",
+        "note": "方法及实验用 85109 个训练场景构建候选经验并递归校正，在 NAVTEST 测试 v1 规划得分，另用 v2 计分设置验证。"
+      },
+      "githubRepo": "https://github.com/NoctYang/AutoRSI",
+      "codeStatus": "pending"
+    },
+    {
+      "id": "2612-29142",
+      "title": "EMCoP: Efficient Multi-Task Cooperative Perception",
+      "paper": "https://arxiv.org/abs/2612.29142",
+      "submitted": "2026-12-17",
+      "published": "2026-12",
+      "tags": [
+        "Cooperative Perception",
+        "Communication Scheduling",
+        "Multi-Task Learning"
+      ],
+      "datasets": [
+        "V2X-Sim",
+        "CARLA",
+        "Multi-agent LiDAR sequences"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/pdf/2612.29142v1",
+        "note": "实验用 V2X-Sim 的多车仿真点云评估协同感知，并用固定感知网络检验通信选择。"
+      },
+      "githubRepo": "https://github.com/UCR-Vision-and-Learning-Group/EMCoP",
+      "codeStatus": "released"
+    },
+    {
+      "id": "2612-21097",
+      "title": "LiRA-Merge: Online Model Merging for Test-Time Modality Rebalancing in LiDAR-RADAR 3D Detection",
+      "paper": "https://arxiv.org/abs/2612.21097",
+      "submitted": "2026-12-13",
+      "published": "2026-12",
+      "tags": [
+        "LiDAR–Radar 3D Detection",
+        "Online Model Merging",
+        "Test-Time Adaptation"
+      ],
+      "datasets": [
+        "K-Radar",
+        "View of Delft",
+        "nuScenes",
+        "Simulated modality masks"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/pdf/2612.21097v1",
+        "note": "§4.1 用源域时间窗及缺失掩码训练路由模块，在 K-Radar 检查天气变化，三套数据均测试传感器模态缺失，不使用目标标签更新。"
+      },
+      "githubRepo": "https://github.com/wooseong97/LiRA-Merge",
+      "codeStatus": "pending"
+    },
+    {
+      "id": "2612-19481",
+      "title": "Evaluating the Realism, Utility, Diversity and Coherence of Synthetic Inertial Driving Data from CARLA and SUMO",
+      "paper": "https://arxiv.org/abs/2612.19481",
+      "submitted": "2026-12-11",
+      "published": "2026-12",
+      "tags": [
+        "Driving Behavior Recognition",
+        "Simulation Fidelity",
+        "Synthetic Data Utility"
+      ],
+      "datasets": [
+        "CARLA",
+        "SUMO",
+        "UAH-DriveSet"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/pdf/2612.19481v1",
+        "note": "实验用两种交通模拟器生成惯性驾驶数据，以 UAH-DriveSet 为实测参照，比较统计真实性和加入合成样本后的识别效果。"
+      },
+      "githubRepo": "https://github.com/H-IAAC/simulated_driving_behavior",
+      "codeStatus": "released"
+    },
+    {
+      "id": "2608-16354",
+      "title": "DriveCache: Action-Aware Cache for Efficient Driving World Model Inference",
+      "paper": "https://arxiv.org/abs/2608.16354",
+      "submitted": "2026-08-17",
+      "updated": "2026-12-13",
+      "published": "2026-08",
+      "tags": [
+        "Action-Conditioned Video",
+        "Diffusion Inference",
+        "Adaptive Feature Caching"
+      ],
+      "datasets": [
+        "DrivingGen",
+        "nuScenes validation",
+        "Full inference calibration outputs"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/pdf/2608.16354v2",
+        "note": "评测协议在 DrivingGen 的 222 个场景以十个种子测试两种 Wan 配置，在 nuScenes 全部 150 个验证场景测试 Epona，使用完整推理结果对照。"
+      },
+      "githubRepo": "https://github.com/Florian-yang/DriveCache",
+      "codeStatus": "pending"
+    },
+    {
+      "id": "2511-06804",
+      "title": "AgentSUMO: An Agentic Framework for Interactive Simulation Scenario Generation in SUMO via Large Language Models",
+      "paper": "https://arxiv.org/abs/2511.06804",
+      "submitted": "2025-11-10",
+      "updated": "2026-12-24",
+      "published": "2025-11",
+      "tags": [
+        "Agentic Simulation",
+        "Scenario Generation",
+        "Signal Control"
+      ],
+      "datasets": [
+        "SUMO",
+        "Seoul and Manhattan road networks",
+        "NYC TLC yellow taxi trips"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/pdf/2511.06804v2",
+        "note": "实验及案例在首尔、曼哈顿路网验证场景生成，纽约活动散场案例以 TLC 的 32480 次出租车行程构建出行需求。"
+      },
+      "githubRepo": "https://github.com/urban-ai-institute/kra35-prismx-agentsumo",
+      "codeStatus": "released"
+    },
+    {
+      "id": "2403-02877",
+      "title": "ActiveAD: Planning-Oriented Active Learning for End-to-End Autonomous Driving",
+      "paper": "https://arxiv.org/abs/2403.02877",
+      "submitted": "2024-03-05",
+      "published": "2024-03",
+      "tags": [
+        "Active learning",
+        "Planning-oriented sample selection",
+        "Collision risk scoring"
+      ],
+      "datasets": [
+        "nuScenes",
+        "CARLA Town05 Short/Long"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://openaccess.thecvf.com/content/CVPR2026/papers/Lu_ActiveAD_Planning-Oriented_Active_Learning_for_End-to-End_Autonomous_Driving_CVPR_2026_paper.pdf",
+        "note": "CVPR 补充 CARLA 闭环任务，arXiv 方法与实验在 nuScenes 训练池迭代选择标注样本，以轨迹与碰撞指标比较不同标注预算。 预印本与会议版作者表不同，会议版署名另存。"
+      },
+      "githubRepo": "https://github.com/Thinklab-SJTU/ActiveAD",
+      "codeStatus": "not-found"
+    }
+  ],
+  "supplementEntries": [
+    {
+      "id": "2612-41685",
+      "title": "Kinematic Spectral Preview: Compact Curvature Encoding for Learning-Based Path Tracking in Automated Driving",
+      "paper": "https://arxiv.org/abs/2612.41685",
+      "submitted": "2026-12-25",
+      "published": "2026-12",
+      "tags": [
+        "Path tracking",
+        "Spectral curvature encoding",
+        "Sim-to-real steering"
+      ],
+      "datasets": [
+        "Pacejka single-track simulation",
+        "Lemniscate and procedurally generated tracks",
+        "Held-out curve geometries",
+        "JAC Yiwei 3 road tests"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/pdf/2612.41685v1",
+        "note": "§IV 用双纽线和随机直弯组合训练，在独立的非光滑弯道、复合路径及两条道路路线评估。§V 用江淮钇为 3 实车验证。"
+      }
+    },
+    {
+      "id": "2612-08629",
+      "title": "Resolution-Aware Graph Clustering With Doppler-Consistent Temporal Recovery for Multi-Radar Automotive Tracking",
+      "paper": "https://arxiv.org/abs/2612.08629",
+      "submitted": "2026-12-05",
+      "published": "2026-12",
+      "tags": [
+        "Automotive radar tracking",
+        "Resolution-aware graph clustering",
+        "Doppler temporal recovery"
+      ],
+      "datasets": [
+        "RadarScenes (130 training and 28 validation sequences)"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/pdf/2612.08629v1",
+        "note": "实验用训练序列拟合跟踪器的目标生成分类器，在全部 28 个验证序列上评估聚类和多目标跟踪。"
+      }
+    },
+    {
+      "id": "2612-03602",
+      "title": "Integrated Sensing and Communication for Connected Autonomous Vehicles: From Theory to Practice",
+      "paper": "https://arxiv.org/abs/2612.03602",
+      "submitted": "2026-12-02",
+      "published": "2026-12",
+      "tags": [
+        "Vehicular sensing and communication",
+        "MIMO-OFDM modeling",
+        "Validation survey"
+      ],
+      "datasets": [
+        "Vehicular ISAC research literature",
+        "3GPP, 5GAA and ETSI requirements"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/pdf/2612.03602v1",
+        "note": "综述将标准要求与车载感知通信文献对照，按数据、仿真、原型和外场试验分层评述。仅在对比表中出现的基准未列作实际训练数据。"
+      }
+    },
+    {
+      "id": "2612-32475",
+      "title": "Are Electric Vehicle Platoons More Vulnerable to Cyberattacks? Policy Implications of Fleet Electrification",
+      "paper": "https://arxiv.org/abs/2612.32475",
+      "submitted": "2026-12-19",
+      "published": "2026-12",
+      "tags": [
+        "Adaptive cruise control",
+        "Mixed-fleet platoons",
+        "Longitudinal stability"
+      ],
+      "datasets": [
+        "OpenACC leader trajectories",
+        "Calibrated car-following simulations"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/pdf/2612.32475v1",
+        "note": "§3、§5–6 以 OpenACC 领车轨迹驱动车队模型，比较电动车和燃油车跟驰参数对车队稳定性的影响。"
+      }
+    },
+    {
+      "id": "g-vtm-ijcai-2026",
+      "title": "G-VTM: A Multimodal Vision-Trajectory Model for Generalized Vehicle Trajectory Prediction",
+      "paper": "https://www.ijcai.org/proceedings/2026/360",
+      "published": "2026",
+      "tags": [
+        "Cross-junction trajectory prediction",
+        "Visual context",
+        "Few-shot transfer"
+      ],
+      "datasets": [
+        "SinD-Tianjin",
+        "inD-Bendplatz",
+        "rounD-Neuweiler"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://www.ijcai.org/proceedings/2026/0360.pdf",
+        "note": "§5 用信控、无信控路口和环岛轨迹比较跨场景少样本与零样本预测。会议元数据仅给出年份。"
+      }
+    }
+  ],
+  "annotationChanges": [
+    {
+      "id": "2609-20756",
+      "title": "OPTED: On-Policy Fine-Tuning for End-to-End Driving using a Render-Free Teacher",
+      "paper": "https://arxiv.org/abs/2609.20756",
+      "submitted": "2026-09-17",
+      "published": "2026-09",
+      "tags": [
+        "On-policy driving distillation",
+        "Privileged teacher",
+        "Closed-loop fine-tuning"
+      ],
+      "datasets": [
+        "NVIDIA PhysicalAI-AV NuRec",
+        "AlpaSim",
+        "nuPlan",
+        "CARLA and nuScenes (student pretraining)"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/pdf/2609.20756v1",
+        "note": "实验与附录在 AlpaSim 重渲染 NuRec 行车场景，比较闭环后训练，并在 NuRec 与 nuPlan 测试开环误差。学生模型预训练还分别使用 CARLA 或 nuScenes。"
+      }
+    },
+    {
+      "id": "2510-13108",
+      "title": "DriveCritic: Towards Context-Aware, Human-Aligned Evaluation for Autonomous Driving with Vision-Language Models",
+      "paper": "https://arxiv.org/abs/2510.13108",
+      "submitted": "2025-10-15",
+      "updated": "2026-03-12",
+      "published": "2025-10",
+      "tags": [
+        "Context-aware trajectory evaluation",
+        "Human preference labels",
+        "Vision-language critic"
+      ],
+      "datasets": [
+        "NAVSIM (OpenScene)",
+        "DriveCritic (5,730 trajectory pairs)"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://arxiv.org/pdf/2510.13108v2",
+        "note": "§III–IV 从 NAVSIM 场景中筛选需要结合上下文判断的轨迹对，用 5,730 对轨迹及人工偏好评估视觉语言评分器。"
+      }
+    }
+  ],
+  "standalone": [
+    {
+      "id": "zoox-safety-case-framework-2026",
+      "type": "technical-report",
+      "paperId": null,
+      "company": "Zoox",
+      "issuer": "Zoox",
+      "title": "Zoox Safety Case Framework",
+      "published": "2026-08-12",
+      "discovered": "2026-12-29",
+      "url": "https://zoox.com/assets/1786550724-zoox-safety-case-framework-2026.pdf",
+      "summary": "Zoox 将自动驾驶行为、车辆平台和运营三类风险合并，用发生碰撞、伤害或死亡事件的间隔里程衡量风险，说明软硬件和运营变更前的安全审核流程。",
+      "status": "verified-primary-source",
+      "verification": "Zoox 12-page framework, pages 4–11. https://zoox.com/assets/1786550724-zoox-safety-case-framework-2026.pdf | The issuer explicitly announced its first public release on 2026-08-12. https://www.linkedin.com/posts/zoox-inc_thisiszoox-autonomousvehicles-robotaxi-activity-7493335887162945537-yGHZ",
+      "backfill": true,
+      "tags": [
+        "Safety case",
+        "Operational design domain",
+        "Quantitative risk assessment"
+      ],
+      "datasets": [
+        "NHTSA CRSS",
+        "NHTSA FARS",
+        "SHRP2",
+        "FHWA annual vehicle miles traveled",
+        "Zoox road logs and simulations"
+      ],
+      "datasetVerification": {
+        "status": "verified",
+        "source": "https://zoox.com/assets/1786550724-zoox-safety-case-framework-2026.pdf",
+        "note": "第 4–11 页用事故、死亡、自然驾驶和道路里程资料建立人类驾驶基线，结合车队日志和仿真估算目标运行域风险。"
+      }
+    }
+  ],
+  "limitations": [
+    "公众号归档未证明完整连续，保留 11 月 21 日起的补查窗口。媒体相对时间不作发布日期。",
+    "月表、近期列表和 RSS 的更新时间不同。最新列表标为 12 月 25 日，12 月 28 日的 RSS 无条目。358 个存量匹配项对照缓存版本，另回查部分最新元数据。",
+    "作者列表与版本日期按来源区分。ActiveAD 会议版与预印本署名不同。K-Risk 的仓库与论文样本数量不同，沿用论文数据范围。",
+    "未将宣传稿、博客、二次解读或项目预告作为论文或报告收录。仅核对有关原文段落、作者与仓库文件，没有复现实验。"
+  ]
+}

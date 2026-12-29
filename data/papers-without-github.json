@@ -1,90 +1,5 @@
 [
   {
-    "id": "2612-40796",
-    "track": "e2e",
-    "name": "ORIGIN-0",
-    "title": "ORIGIN-0: Embracing Action-Centric Physical AI Pretraining",
-    "published": "2026-12",
-    "submitted": "2026-12-24",
-    "venue": "arXiv 2026",
-    "paper": "https://arxiv.org/abs/2612.40796",
-    "tags": [
-      "Action-Centric Pretraining",
-      "Joint Embedding Prediction",
-      "Cross-Embodiment Transfer"
-    ],
-    "datasets": [
-      "Argoverse 2",
-      "comma1M",
-      "CoVLA",
-      "DrivingDojo",
-      "KITScenes-LongTail",
-      "MAN TruckScenes",
-      "nuPlan",
-      "nuScenes",
-      "PhysicalAI-AV",
-      "TruckDrive",
-      "Waymo Open Dataset",
-      "WOD-E2E",
-      "ZOD",
-      "IVPA-Driving",
-      "IVPA-Cycling",
-      "IVPA-Pedestrian",
-      "EgoPet",
-      "RoboSense",
-      "GrandTour",
-      "VLN-CE (R2R, RxR)",
-      "Habitat",
-      "DROID",
-      "OXE (BC-Z, Fractal, Bridge)",
-      "RoboMIND",
-      "InternData-A1",
-      "LIBERO",
-      "ABC-130k",
-      "AgiBotWorld-Beta",
-      "RoboMIND 2.0",
-      "Galaxea Open-World",
-      "RoboCOIN",
-      "RoboDojo",
-      "RoboTwin 2.0",
-      "LIBERO-Plus",
-      "AlpaSim",
-      "Isaac Sim",
-      "Real robot navigation and manipulation trials"
-    ],
-    "authors": [
-      "Zikang Zhou",
-      "Chantong Wang",
-      "Hongxin Chen",
-      "Liang Zhong",
-      "Yangxin Wu",
-      "Yiming Wan",
-      "Bin Zhang",
-      "Ruixiang Sun",
-      "Yi Sun",
-      "Kai Liang",
-      "Ruoyu Chen",
-      "Hua Hu",
-      "Xingtai Gui",
-      "Chuangrong Chen",
-      "Jianming Li",
-      "Hao Sun",
-      "Haokun Wang",
-      "Linjunhao Xiao",
-      "Lu Zhang",
-      "Wei Zhang",
-      "Zhaoyuan Zou",
-      "Zichao Guo",
-      "Peiliang Li",
-      "Xiaozhi Chen"
-    ],
-    "datasetVerification": {
-      "status": "verified",
-      "source": "https://arxiv.org/pdf/2612.40796v1",
-      "note": "§5.1 与 §6 将行车日志、IVPA 伪动作视频、导航和操作数据用于联合预训练。WOD-E2E 微调与开环评测，AlpaSim 零样本闭环测试。nuPlan、PhysicalAI-AV、Waymo 用于像素解码，另测操作基准及实体机器人。"
-    }
-  },
-  {
     "id": "2612-40291",
     "track": "e2e",
     "name": "SpecDrive",
@@ -3255,39 +3170,6 @@
       "status": "unconfirmed",
       "note": "Original dataset evidence is incomplete. Recheck the experiment settings and data sources.",
       "source": "https://arxiv.org/abs/2503.10434"
-    }
-  },
-  {
-    "id": "2403-02877",
-    "track": "e2e",
-    "name": "ActiveAD",
-    "title": "ActiveAD: Planning-Oriented Active Learning for End-to-End Autonomous Driving",
-    "published": "2024-03",
-    "submitted": "2024-03-05",
-    "venue": "CVPR 2026",
-    "paper": "https://arxiv.org/abs/2403.02877",
-    "tags": [
-      "Active learning",
-      "Planning-oriented sample selection",
-      "Collision risk scoring"
-    ],
-    "datasets": [
-      "nuScenes",
-      "CARLA Town05 Short/Long"
-    ],
-    "authors": [
-      "Han Lu",
-      "Xiaosong Jia",
-      "Yichen Xie",
-      "Siyu Sun",
-      "Wenlong Liao",
-      "Xiaokang Yang",
-      "Junchi Yan"
-    ],
-    "datasetVerification": {
-      "status": "verified",
-      "source": "https://openaccess.thecvf.com/content/CVPR2026/papers/Lu_ActiveAD_Planning-Oriented_Active_Learning_for_End-to-End_Autonomous_Driving_CVPR_2026_paper.pdf",
-      "note": "CVPR 补充 CARLA 闭环任务，arXiv 方法与实验在 nuScenes 训练池迭代选择标注样本，以轨迹与碰撞指标比较不同标注预算。"
     }
   },
   {
@@ -9380,42 +9262,6 @@
     }
   },
   {
-    "id": "2608-16354",
-    "track": "world-model",
-    "name": "DriveCache",
-    "title": "DriveCache: Action-Aware Cache for Efficient Driving World Model Inference",
-    "published": "2026-08",
-    "submitted": "2026-08-17",
-    "venue": "arXiv 2026",
-    "paper": "https://arxiv.org/abs/2608.16354",
-    "tags": [
-      "Action-Conditioned Video",
-      "Diffusion Inference",
-      "Adaptive Feature Caching"
-    ],
-    "datasets": [
-      "DrivingGen",
-      "nuScenes validation",
-      "Full inference calibration outputs"
-    ],
-    "authors": [
-      "Jianchun Yang",
-      "Jian Liang",
-      "Xianda Guo",
-      "Pinhan Fu",
-      "Yanlun Peng",
-      "Conglang Zhang",
-      "Wenke Huang",
-      "Mang Ye"
-    ],
-    "updated": "2026-12-13",
-    "datasetVerification": {
-      "status": "verified",
-      "source": "https://arxiv.org/pdf/2608.16354v2",
-      "note": "评测协议在 DrivingGen 的 222 个场景以十个种子测试两种 Wan 配置，在 nuScenes 全部 150 个验证场景测试 Epona，使用完整推理结果对照。"
-    }
-  },
-  {
     "id": "2608-22187",
     "track": "world-model",
     "name": "BehaviorWorldGen",
@@ -10399,38 +10245,6 @@
     }
   },
   {
-    "id": "2612-34776",
-    "track": "rsi",
-    "name": "AutoRSI",
-    "title": "AutoRSI: Recursive Self-Improvement for End-to-End Autonomous Driving",
-    "published": "2026-12",
-    "submitted": "2026-12-21",
-    "venue": "arXiv 2026",
-    "paper": "https://arxiv.org/abs/2612.34776",
-    "tags": [
-      "End-to-end planning",
-      "Future motion retrieval",
-      "Recursive score correction"
-    ],
-    "datasets": [
-      "NAVSIM v1",
-      "NAVSIM v2",
-      "NAVTEST"
-    ],
-    "authors": [
-      "Jiwei Yang",
-      "Zhengxian Chen",
-      "Pengyi Xiao",
-      "Chaosheng Huang",
-      "Jun Li"
-    ],
-    "datasetVerification": {
-      "status": "verified",
-      "source": "https://arxiv.org/pdf/2612.34776v1",
-      "note": "方法及实验用 85109 个训练场景构建候选经验并递归校正，在 NAVTEST 测试 v1 规划得分，另用 v2 计分设置验证。"
-    }
-  },
-  {
     "id": "2612-16385",
     "track": "rsi",
     "name": "DriveSurgeon",
@@ -10927,14 +10741,15 @@
     "venue": "arXiv 2026",
     "paper": "https://arxiv.org/abs/2609.20756",
     "tags": [
-      "On-Policy Fine-Tuning",
-      "Privileged Teacher",
-      "Reinforcement Learning"
+      "On-policy driving distillation",
+      "Privileged teacher",
+      "Closed-loop fine-tuning"
     ],
     "datasets": [
-      "Waymo Open Motion Dataset",
-      "NVIDIA NuRec",
-      "AlpaSim"
+      "NVIDIA PhysicalAI-AV NuRec",
+      "AlpaSim",
+      "nuPlan",
+      "CARLA and nuScenes (student pretraining)"
     ],
     "authors": [
       "Damiano Da Col",
@@ -10948,9 +10763,9 @@
     ],
     "submitted": "2026-09-17",
     "datasetVerification": {
-      "status": "unconfirmed",
-      "note": "Original dataset evidence is incomplete. Recheck the experiment settings and data sources.",
-      "source": "https://arxiv.org/abs/2609.20756"
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2609.20756v1",
+      "note": "实验与附录在 AlpaSim 重渲染 NuRec 行车场景，比较闭环后训练，并在 NuRec 与 nuPlan 测试开环误差。学生模型预训练还分别使用 CARLA 或 nuScenes。"
     }
   },
   {
@@ -11286,6 +11101,128 @@
       "status": "unconfirmed",
       "note": "Original dataset evidence is incomplete. Recheck the experiment settings and data sources.",
       "source": "https://doi.org/10.1016/j.trc.2022.103656"
+    }
+  },
+  {
+    "id": "2612-41685",
+    "track": "perception-other",
+    "name": "Kinematic Spectral Preview",
+    "title": "Kinematic Spectral Preview: Compact Curvature Encoding for Learning-Based Path Tracking in Automated Driving",
+    "published": "2026-12",
+    "submitted": "2026-12-25",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.41685",
+    "authors": [
+      "Xinyu Wang",
+      "Bingli Zhang",
+      "Zhihao Lin",
+      "Dezong Zhao",
+      "Yafei Wang",
+      "Chongfeng Wei"
+    ],
+    "tags": [
+      "Path tracking",
+      "Spectral curvature encoding",
+      "Sim-to-real steering"
+    ],
+    "datasets": [
+      "Pacejka single-track simulation",
+      "Lemniscate and procedurally generated tracks",
+      "Held-out curve geometries",
+      "JAC Yiwei 3 road tests"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.41685v1",
+      "note": "§IV 用双纽线和随机直弯组合训练，在独立的非光滑弯道、复合路径及两条道路路线评估。§V 用江淮钇为 3 实车验证。"
+    }
+  },
+  {
+    "id": "2612-08629",
+    "track": "perception-other",
+    "name": "Multi-Radar Graph Clustering",
+    "title": "Resolution-Aware Graph Clustering With Doppler-Consistent Temporal Recovery for Multi-Radar Automotive Tracking",
+    "published": "2026-12",
+    "submitted": "2026-12-05",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.08629",
+    "authors": [
+      "Honglin He",
+      "Minti Liu"
+    ],
+    "tags": [
+      "Automotive radar tracking",
+      "Resolution-aware graph clustering",
+      "Doppler temporal recovery"
+    ],
+    "datasets": [
+      "RadarScenes (130 training and 28 validation sequences)"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.08629v1",
+      "note": "实验用训练序列拟合跟踪器的目标生成分类器，在全部 28 个验证序列上评估聚类和多目标跟踪。"
+    }
+  },
+  {
+    "id": "2612-03602",
+    "track": "perception-other",
+    "name": "ISAC for Connected Autonomous Vehicles",
+    "title": "Integrated Sensing and Communication for Connected Autonomous Vehicles: From Theory to Practice",
+    "published": "2026-12",
+    "submitted": "2026-12-02",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.03602",
+    "authors": [
+      "Mohamed Ababsa",
+      "Soheyb Ribouh",
+      "Yassin El Hillali",
+      "Atika Rivenq"
+    ],
+    "tags": [
+      "Vehicular sensing and communication",
+      "MIMO-OFDM modeling",
+      "Validation survey"
+    ],
+    "datasets": [
+      "Vehicular ISAC research literature",
+      "3GPP, 5GAA and ETSI requirements"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.03602v1",
+      "note": "综述将标准要求与车载感知通信文献对照，按数据、仿真、原型和外场试验分层评述。仅在对比表中出现的基准未列作实际训练数据。"
+    }
+  },
+  {
+    "id": "2612-32475",
+    "track": "perception-other",
+    "name": "ACC Platoon Stability",
+    "title": "Are Electric Vehicle Platoons More Vulnerable to Cyberattacks? Policy Implications of Fleet Electrification",
+    "published": "2026-12",
+    "submitted": "2026-12-19",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.32475",
+    "authors": [
+      "Gabriel Geffen",
+      "Mingfeng Shang",
+      "Agrim Sachdeva",
+      "Gondy Leroy",
+      "Yao-Jan Wu"
+    ],
+    "tags": [
+      "Adaptive cruise control",
+      "Mixed-fleet platoons",
+      "Longitudinal stability"
+    ],
+    "datasets": [
+      "OpenACC leader trajectories",
+      "Calibrated car-following simulations"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.32475v1",
+      "note": "§3、§5–6 以 OpenACC 领车轨迹驱动车队模型，比较电动车和燃油车跟驰参数对车队稳定性的影响。"
     }
   },
   {
@@ -12879,39 +12816,6 @@
     }
   },
   {
-    "id": "2612-29142",
-    "track": "perception-other",
-    "name": "EMCoP",
-    "title": "EMCoP: Efficient Multi-Task Cooperative Perception",
-    "published": "2026-12",
-    "submitted": "2026-12-17",
-    "venue": "arXiv 2026",
-    "paper": "https://arxiv.org/abs/2612.29142",
-    "tags": [
-      "Cooperative Perception",
-      "Communication Scheduling",
-      "Multi-Task Learning"
-    ],
-    "datasets": [
-      "V2X-Sim",
-      "CARLA",
-      "Multi-agent LiDAR sequences"
-    ],
-    "authors": [
-      "Advait Gupta",
-      "Hasin Us Sami",
-      "Basak Guler",
-      "Hang Qiu",
-      "Srikanth Krishnamurthy",
-      "Amit Roy-Chowdhury"
-    ],
-    "datasetVerification": {
-      "status": "verified",
-      "source": "https://arxiv.org/pdf/2612.29142v1",
-      "note": "实验用 V2X-Sim 的多车仿真点云评估协同感知，并用固定感知网络检验通信选择。"
-    }
-  },
-  {
     "id": "2612-28852",
     "track": "perception-other",
     "name": "Timestep Sampling MPPI",
@@ -14285,37 +14189,6 @@
     }
   },
   {
-    "id": "2612-21097",
-    "track": "perception-other",
-    "name": "LiRA-Merge",
-    "title": "LiRA-Merge: Online Model Merging for Test-Time Modality Rebalancing in LiDAR-RADAR 3D Detection",
-    "published": "2026-12",
-    "submitted": "2026-12-13",
-    "venue": "arXiv 2026",
-    "paper": "https://arxiv.org/abs/2612.21097",
-    "tags": [
-      "LiDAR–Radar 3D Detection",
-      "Online Model Merging",
-      "Test-Time Adaptation"
-    ],
-    "datasets": [
-      "K-Radar",
-      "View of Delft",
-      "nuScenes",
-      "Simulated modality masks"
-    ],
-    "authors": [
-      "Wooseong Jeong",
-      "Yujeong Chae",
-      "Kuk-Jin Yoon"
-    ],
-    "datasetVerification": {
-      "status": "verified",
-      "source": "https://arxiv.org/pdf/2612.21097v1",
-      "note": "§4.1 用源域时间窗及缺失掩码训练路由模块，在 K-Radar 检查天气变化，三套数据均测试传感器模态缺失，不使用目标标签更新。"
-    }
-  },
-  {
     "id": "2612-20986",
     "track": "perception-other",
     "name": "Personalized Gaze Monitoring",
@@ -14562,36 +14435,6 @@
       "status": "verified",
       "source": "https://arxiv.org/pdf/2612.18174v1",
       "note": "§III–IV 用六个越野场景测试模拟全地形车，每种方法 150 次试验，另有差速地面车户外测试。GOOSE-2D 仅用于对照模型预训练。"
-    }
-  },
-  {
-    "id": "2612-19481",
-    "track": "perception-other",
-    "name": "Synthetic Inertial Driving Data",
-    "title": "Evaluating the Realism, Utility, Diversity and Coherence of Synthetic Inertial Driving Data from CARLA and SUMO",
-    "published": "2026-12",
-    "submitted": "2026-12-11",
-    "venue": "arXiv 2026",
-    "paper": "https://arxiv.org/abs/2612.19481",
-    "tags": [
-      "Driving Behavior Recognition",
-      "Simulation Fidelity",
-      "Synthetic Data Utility"
-    ],
-    "datasets": [
-      "CARLA",
-      "SUMO",
-      "UAH-DriveSet"
-    ],
-    "authors": [
-      "Renan Florencio",
-      "Silvio Roberto Fernandes de Araujo",
-      "Paula Dornhofer Paro Costa"
-    ],
-    "datasetVerification": {
-      "status": "verified",
-      "source": "https://arxiv.org/pdf/2612.19481v1",
-      "note": "实验用两种交通模拟器生成惯性驾驶数据，以 UAH-DriveSet 为实测参照，比较统计真实性和加入合成样本后的识别效果。"
     }
   },
   {
@@ -21340,6 +21183,43 @@
     }
   },
   {
+    "id": "g-vtm-ijcai-2026",
+    "name": "G-VTM",
+    "title": "G-VTM: A Multimodal Vision-Trajectory Model for Generalized Vehicle Trajectory Prediction",
+    "paper": "https://www.ijcai.org/proceedings/2026/360",
+    "track": "perception-other",
+    "venue": "IJCAI 2026",
+    "published": "2026",
+    "doi": "10.24963/ijcai.2026/360",
+    "authors": [
+      "Xinyue Zhang",
+      "Letian Gong",
+      "Yan Lin",
+      "Jinjun Cheng",
+      "Junlin Zhang",
+      "Guanyu Yao",
+      "Shengnan Guo",
+      "Youfang Lin",
+      "Shaojiang Wang",
+      "Huaiyu Wan"
+    ],
+    "tags": [
+      "Cross-junction trajectory prediction",
+      "Visual context",
+      "Few-shot transfer"
+    ],
+    "datasets": [
+      "SinD-Tianjin",
+      "inD-Bendplatz",
+      "rounD-Neuweiler"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://www.ijcai.org/proceedings/2026/0360.pdf",
+      "note": "§5 用信控、无信控路口和环岛轨迹比较跨场景少样本与零样本预测。会议元数据仅给出年份。"
+    }
+  },
+  {
     "id": "2512-23585",
     "track": "perception-other",
     "name": "DIF",
@@ -21366,37 +21246,6 @@
       "status": "unconfirmed",
       "note": "Original dataset evidence is incomplete. Recheck the experiment settings and data sources.",
       "source": "https://arxiv.org/abs/2512.23585"
-    }
-  },
-  {
-    "id": "2511-06804",
-    "track": "perception-other",
-    "name": "AgentSUMO",
-    "title": "AgentSUMO: An Agentic Framework for Interactive Simulation Scenario Generation in SUMO via Large Language Models",
-    "published": "2025-11",
-    "submitted": "2025-11-10",
-    "venue": "arXiv 2025",
-    "paper": "https://arxiv.org/abs/2511.06804",
-    "tags": [
-      "Agentic Simulation",
-      "Scenario Generation",
-      "Signal Control"
-    ],
-    "datasets": [
-      "SUMO",
-      "Seoul and Manhattan road networks",
-      "NYC TLC yellow taxi trips"
-    ],
-    "authors": [
-      "Minwoo Jeong",
-      "Jeeyun Chang",
-      "Yoonjin Yoon"
-    ],
-    "updated": "2026-12-24",
-    "datasetVerification": {
-      "status": "verified",
-      "source": "https://arxiv.org/pdf/2511.06804v2",
-      "note": "实验及案例在首尔、曼哈顿路网验证场景生成，纽约活动散场案例以 TLC 的 32480 次出租车行程构建出行需求。"
     }
   },
   {
@@ -21468,13 +21317,13 @@
     "venue": "ICRA 2026",
     "paper": "https://arxiv.org/abs/2510.13108",
     "tags": [
-      "Evaluation",
-      "Human preferences",
-      "Vision-language model"
+      "Context-aware trajectory evaluation",
+      "Human preference labels",
+      "Vision-language critic"
     ],
     "datasets": [
-      "NAVSIM",
-      "DriveCritic"
+      "NAVSIM (OpenScene)",
+      "DriveCritic (5,730 trajectory pairs)"
     ],
     "authors": [
       "Jingyu Song",
@@ -21490,9 +21339,9 @@
     "submitted": "2025-10-15",
     "updated": "2026-03-12",
     "datasetVerification": {
-      "status": "unconfirmed",
-      "note": "Original dataset evidence is incomplete. Recheck the experiment settings and data sources.",
-      "source": "https://arxiv.org/abs/2510.13108"
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2510.13108v2",
+      "note": "§III–IV 从 NAVSIM 场景中筛选需要结合上下文判断的轨迹对，用 5,730 对轨迹及人工偏好评估视觉语言评分器。"
     }
   },
   {

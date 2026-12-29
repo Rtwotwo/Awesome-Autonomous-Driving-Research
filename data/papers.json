@@ -1,5 +1,107 @@
 [
   {
+    "id": "2612-40796",
+    "track": "e2e",
+    "name": "ORIGIN-0",
+    "title": "ORIGIN-0: Embracing Action-Centric Physical AI Pretraining",
+    "published": "2026-12",
+    "submitted": "2026-12-24",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.40796",
+    "tags": [
+      "Action-centric pretraining",
+      "Latent dynamics prediction",
+      "Cross-embodiment transfer"
+    ],
+    "datasets": [
+      "Argoverse 2",
+      "comma1M",
+      "CoVLA",
+      "DrivingDojo",
+      "KITScenes-LongTail",
+      "MAN TruckScenes",
+      "nuPlan",
+      "nuScenes",
+      "PhysicalAI-AV",
+      "TruckDrive",
+      "Waymo Open Dataset",
+      "WOD-E2E",
+      "ZOD",
+      "IVPA-Driving",
+      "IVPA-Cycling",
+      "IVPA-Pedestrian",
+      "EgoPet",
+      "RoboSense",
+      "GrandTour",
+      "VLN-CE (R2R, RxR)",
+      "Habitat",
+      "DROID",
+      "OXE (BC-Z, Fractal, Bridge)",
+      "RoboMIND",
+      "InternData-A1",
+      "LIBERO",
+      "ABC-130k",
+      "AgiBotWorld-Beta",
+      "RoboMIND 2.0",
+      "Galaxea Open-World",
+      "RoboCOIN",
+      "RoboDojo",
+      "RoboTwin 2.0",
+      "LIBERO-Plus",
+      "AlpaSim",
+      "Isaac Sim",
+      "Real robot navigation and manipulation trials"
+    ],
+    "authors": [
+      "Zikang Zhou",
+      "Chantong Wang",
+      "Hongxin Chen",
+      "Liang Zhong",
+      "Yangxin Wu",
+      "Yiming Wan",
+      "Bin Zhang",
+      "Ruixiang Sun",
+      "Yi Sun",
+      "Kai Liang",
+      "Ruoyu Chen",
+      "Hua Hu",
+      "Xingtai Gui",
+      "Chuangrong Chen",
+      "Jianming Li",
+      "Hao Sun",
+      "Haokun Wang",
+      "Linjunhao Xiao",
+      "Lu Zhang",
+      "Wei Zhang",
+      "Zhaoyuan Zou",
+      "Zichao Guo",
+      "Peiliang Li",
+      "Xiaozhi Chen"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.40796v2",
+      "note": "§5.1 与 §6 将行车日志、IVPA 伪动作视频、导航和操作数据用于联合预训练。WOD-E2E 微调与开环评测，AlpaSim 零样本闭环测试。nuPlan、PhysicalAI-AV、Waymo 用于像素解码，另测操作基准及实体机器人。"
+    },
+    "updated": "2026-12-25",
+    "year": 2026,
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-29",
+    "citationURL": null,
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "Official report and project website files. No model implementation verified.",
+    "codeCheckedAt": "2026-12-29",
+    "githubRepo": "https://github.com/ZYT-AIM/ORIGIN-0",
+    "githubRepoRole": "project-page",
+    "summary": "用同一预训练目标预测下一时刻的潜在状态和动作，在闭环驾驶、导航和操作任务间测试迁移能力。",
+    "project": "https://zyt-aim.github.io/ORIGIN-0/"
+  },
+  {
     "id": "2612-41410",
     "name": "GeoPlan",
     "track": "e2e",
@@ -1651,6 +1753,53 @@
     "githubStarsCheckedAt": "2026-10-09"
   },
   {
+    "id": "borhan-reliable-policy-transfer-2026",
+    "name": "Reliable Policy Transfer",
+    "title": "Reliable Policy Transfer for Safety-Aware End-to-End Driving with Deep Reinforcement Learning",
+    "track": "e2e",
+    "venue": "CVPR 2026",
+    "published": "2026-06",
+    "doi": "10.1109/cvpr54509.2026.02997",
+    "paper": "https://openaccess.thecvf.com/content/CVPR2026/html/Borhan_Reliable_Policy_Transfer_for_Safety-Aware_End-to-End_Driving_with_Deep_Reinforcement_CVPR_2026_paper.html",
+    "authors": [
+      "Uddin Md. Borhan",
+      "Arif Raza",
+      "Zhiliang Lin",
+      "Lu Wang",
+      "Jianqiang Li",
+      "Jie Chen"
+    ],
+    "tags": [
+      "End-to-end reinforcement learning",
+      "Uncertainty calibration",
+      "Cross-town policy transfer"
+    ],
+    "datasets": [
+      "CARLA 0.9.15 (Town10HD, Town02, Town05)"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://openaccess.thecvf.com/content/CVPR2026/papers/Borhan_Reliable_Policy_Transfer_for_Safety-Aware_End-to-End_Driving_with_Deep_Reinforcement_CVPR_2026_paper.pdf",
+      "note": "CVPR 正文 §4.1、表 1 与迁移实验以 Town10HD 为源域，Town02 做跨城迁移，Town05 做零样本测试。出版日期仅精确到月。"
+    },
+    "year": 2026,
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-29",
+    "citationURL": null,
+    "openSource": true,
+    "codeStatus": "released",
+    "codeNote": "Implementation files visible in the author-linked repository. No code was run.",
+    "codeCheckedAt": "2026-12-29",
+    "githubRepo": "https://github.com/szu-ai/safe-driving-drl",
+    "githubRepoRole": "implementation",
+    "summary": "让同一不确定性信号控制注意力和策略探索，在跨城测试中检查模型能否适应天气和交通变化。",
+    "code": "https://github.com/szu-ai/safe-driving-drl"
+  },
+  {
     "id": "neo-ad-cvprw-2026",
     "name": "NeoAD",
     "title": "Drive Like Humans, Plan Like Machines: An Explicit Sense and Safety Aware Autonomous Driving Framework",
@@ -2009,6 +2158,56 @@
     "codeNote": "Official shared RAD/RAD-2 repository. Released scripts are labeled RAD core components; a RAD-2-specific implementation was not verified.",
     "githubStarsCheckedAt": "2026-10-09",
     "codeCheckedAt": "2026-10-09"
+  },
+  {
+    "id": "2603-15185",
+    "track": "e2e",
+    "name": "BevAD",
+    "title": "What Matters for Scalable and Robust Learning in End-to-End Driving Planners?",
+    "published": "2026-03",
+    "submitted": "2026-03-16",
+    "venue": "CVPR Findings 2026",
+    "paper": "https://arxiv.org/abs/2603.15185",
+    "authors": [
+      "David Holtz",
+      "Niklas Hanselmann",
+      "Simon Doll",
+      "Marius Cordts",
+      "Bernt Schiele"
+    ],
+    "tags": [
+      "BEV planning",
+      "Imitation learning",
+      "Data scaling"
+    ],
+    "datasets": [
+      "CARLA Leaderboard 2.0 routes",
+      "PDM-Lite expert demonstrations",
+      "Bench2Drive",
+      "NAVSIM (navtest)"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2603.15185v1",
+      "note": "实验用 PDM-Lite 重新采集 CARLA 多相机专家示范，Bench2Drive 的 220 条路线做闭环测试，NAVSIM 的 navtest 用于真实场景规划评测。"
+    },
+    "year": 2026,
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-29",
+    "citationURL": null,
+    "openSource": true,
+    "codeStatus": "released",
+    "codeNote": "Implementation files visible in the author-linked repository. No code was run.",
+    "codeCheckedAt": "2026-12-29",
+    "githubRepo": "https://github.com/dmholtz/bevad",
+    "githubRepoRole": "implementation",
+    "summary": "BevAD compares how bird’s-eye view features, the planner head and expert data volume affect driving. It evaluates closed-loop behavior on Bench2Drive and tests transfer to real driving logs on NAVSIM.",
+    "project": "https://dmholtz.github.io/bevad/",
+    "code": "https://github.com/dmholtz/bevad"
   },
   {
     "id": "2603-25968",
@@ -2750,6 +2949,104 @@
     "githubStarsCheckedAt": "2026-10-09"
   },
   {
+    "id": "2509-23589",
+    "track": "e2e",
+    "name": "BridgeDrive",
+    "title": "BridgeDrive: Diffusion Bridge Policy for Closed-Loop Trajectory Planning in Autonomous Driving",
+    "published": "2025-09",
+    "submitted": "2025-09-28",
+    "venue": "ICLR 2026",
+    "paper": "https://arxiv.org/abs/2509.23589",
+    "authors": [
+      "Shu Liu",
+      "Wenlin Chen",
+      "Weihao Li",
+      "Zheng Wang",
+      "Lijin Yang",
+      "Jianing Huang",
+      "Yipin Zhang",
+      "Zhongzhan Huang",
+      "Ze Cheng",
+      "Hao Yang"
+    ],
+    "tags": [
+      "Diffusion bridge policy",
+      "Closed-loop planning",
+      "Trajectory generation"
+    ],
+    "datasets": [
+      "CARLA Leaderboard 2.0 (PDM-Lite demonstrations)",
+      "Bench2Drive",
+      "NAVSIM (navtest)"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2509.23589v4",
+      "note": "§4 以 Zimmerlin 等人基于 PDM-Lite 收集并筛选的示范训练，在 Bench2Drive 闭环评测，另用 NAVSIM navtest 评估规划。"
+    },
+    "updated": "2026-03-05",
+    "year": 2025,
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-29",
+    "citationURL": null,
+    "openSource": true,
+    "codeStatus": "released",
+    "codeNote": "Implementation files visible in the author-linked repository. No code was run.",
+    "codeCheckedAt": "2026-12-29",
+    "githubRepo": "https://github.com/ShuLiu-ETHZ/BridgeDrive",
+    "githubRepoRole": "implementation",
+    "summary": "BridgeDrive learns a diffusion bridge from initial plans to expert trajectories. It evaluates recovery and planning in CARLA and compares performance on NAVSIM.",
+    "code": "https://github.com/ShuLiu-ETHZ/BridgeDrive"
+  },
+  {
+    "id": "2508-18397",
+    "track": "e2e",
+    "name": "Mining the Long Tail",
+    "title": "Mining the Long Tail: A Comparative Study of Data-Centric Criticality Metrics for Robust Offline Reinforcement Learning in Autonomous Motion Planning",
+    "published": "2025-08",
+    "submitted": "2025-08-25",
+    "venue": "arXiv 2025",
+    "paper": "https://arxiv.org/abs/2508.18397",
+    "authors": [
+      "Antonio Guillen-Perez"
+    ],
+    "tags": [
+      "Critical scenario mining",
+      "Offline reinforcement learning",
+      "Nonuniform sampling"
+    ],
+    "datasets": [
+      "Waymo Open Motion Dataset v1.2",
+      "Waymax"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2508.18397v2",
+      "note": "数据与仿真章节用 WOMD 日志生成训练状态和专家动作，Waymax 在 1,000 个留出场景评估七个策略。"
+    },
+    "updated": "2025-09-16",
+    "year": 2025,
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-29",
+    "citationURL": null,
+    "openSource": true,
+    "codeStatus": "released",
+    "codeNote": "Implementation files visible in the author-linked repository. No code was run.",
+    "codeCheckedAt": "2026-12-29",
+    "githubRepo": "https://github.com/AntonioAlgaida/LongTailOfflineRL",
+    "githubRepoRole": "implementation",
+    "summary": "The study compares how sampling critical timesteps or entire high-risk scenarios affects offline reinforcement learning. Seven policies trained on Waymo motion logs are evaluated in Waymax.",
+    "code": "https://github.com/AntonioAlgaida/LongTailOfflineRL"
+  },
+  {
     "id": "2508-05402",
     "name": "DistillDrive",
     "title": "DistillDrive: End-to-End Multi-Mode Autonomous Driving Distillation by Isomorphic Hetero-Source Planning Model",
@@ -3298,6 +3595,61 @@
     "codeCheckedAt": "2026-10-09"
   },
   {
+    "id": "2501-15564",
+    "track": "e2e",
+    "name": "Diffusion Planner",
+    "title": "Diffusion-Based Planning for Autonomous Driving with Flexible Guidance",
+    "published": "2025-01",
+    "submitted": "2025-01-26",
+    "venue": "ICLR 2025",
+    "paper": "https://arxiv.org/abs/2501.15564",
+    "authors": [
+      "Yinan Zheng",
+      "Ruiming Liang",
+      "Kexin Zheng",
+      "Jinliang Zheng",
+      "Liyuan Mao",
+      "Jianxiong Li",
+      "Weihao Gu",
+      "Rui Ai",
+      "Shengbo Eben Li",
+      "Xianyuan Zhan",
+      "Jingjing Liu"
+    ],
+    "tags": [
+      "Diffusion planning",
+      "Flexible guidance",
+      "Joint trajectory prediction"
+    ],
+    "datasets": [
+      "nuPlan (Val14, Test14, Test14-hard)",
+      "Delivery vehicle logs (200 hours)"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2501.15564v2",
+      "note": "实验与附录在 nuPlan 的三种划分进行反应式与非反应式闭环评估，另用 200 小时自采配送车日志测试迁移。"
+    },
+    "updated": "2025-02-09",
+    "year": 2025,
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-29",
+    "citationURL": null,
+    "openSource": true,
+    "codeStatus": "released",
+    "codeNote": "Implementation files visible in the author-linked repository. No code was run.",
+    "codeCheckedAt": "2026-12-29",
+    "githubRepo": "https://github.com/ZhengYinan-AIR/Diffusion-Planner",
+    "githubRepoRole": "implementation",
+    "summary": "Diffusion Planner models the joint trajectories of the ego vehicle and nearby road users. It tests guidance at inference time on nuPlan and a separate collection of delivery vehicle logs.",
+    "project": "https://zhengyinan-air.github.io/Diffusion-Planner/",
+    "code": "https://github.com/ZhengYinan-AIR/Diffusion-Planner"
+  },
+  {
     "id": "2411-15139",
     "name": "DiffusionDrive",
     "title": "DiffusionDrive: Truncated Diffusion Model for End-to-End Autonomous Driving",
@@ -3433,6 +3785,66 @@
     "githubRepoRole": "implementation",
     "githubStarsCheckedAt": "2026-10-09",
     "codeCheckedAt": "2026-10-09"
+  },
+  {
+    "id": "2403-02877",
+    "track": "e2e",
+    "name": "ActiveAD",
+    "title": "ActiveAD: Planning-Oriented Active Learning for End-to-End Autonomous Driving",
+    "published": "2024-03",
+    "submitted": "2024-03-05",
+    "venue": "CVPR 2026",
+    "paper": "https://arxiv.org/abs/2403.02877",
+    "tags": [
+      "Active learning",
+      "Planning-oriented sample selection",
+      "Collision risk scoring"
+    ],
+    "datasets": [
+      "nuScenes",
+      "CARLA Town05 Short/Long"
+    ],
+    "authors": [
+      "Han Lu",
+      "Xiaosong Jia",
+      "Yichen Xie",
+      "Wenlong Liao",
+      "Xiaokang Yang",
+      "Junchi Yan"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://openaccess.thecvf.com/content/CVPR2026/papers/Lu_ActiveAD_Planning-Oriented_Active_Learning_for_End-to-End_Autonomous_Driving_CVPR_2026_paper.pdf",
+      "note": "CVPR 补充 CARLA 闭环任务，arXiv 方法与实验在 nuScenes 训练池迭代选择标注样本，以轨迹与碰撞指标比较不同标注预算。 预印本与会议版作者表不同，会议版署名另存。"
+    },
+    "conferenceVersion": {
+      "venue": "CVPR 2026",
+      "authors": [
+        "Han Lu",
+        "Xiaosong Jia",
+        "Yichen Xie",
+        "Siyu Sun",
+        "Wenlong Liao",
+        "Xiaokang Yang",
+        "Junchi Yan"
+      ],
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Lu_ActiveAD_Planning-Oriented_Active_Learning_for_End-to-End_Autonomous_Driving_CVPR_2026_paper.pdf"
+    },
+    "year": 2024,
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-29",
+    "citationURL": null,
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "The public repository contains a README. Implementation not verified.",
+    "codeCheckedAt": "2026-12-29",
+    "githubRepo": "https://github.com/Thinklab-SJTU/ActiveAD",
+    "githubRepoRole": "documentation",
+    "summary": "ActiveAD ranks unlabeled driving scenes by planning error, collision risk and prediction uncertainty. It compares the value of labeling selected examples against other sampling strategies on fixed annotation budgets."
   },
   {
     "id": "2402-10441",
@@ -11413,6 +11825,57 @@
     "code": "https://github.com/jinyangwang427/SV-WAM"
   },
   {
+    "id": "2608-16354",
+    "track": "world-model",
+    "name": "DriveCache (world model)",
+    "title": "DriveCache: Action-Aware Cache for Efficient Driving World Model Inference",
+    "published": "2026-08",
+    "submitted": "2026-08-17",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2608.16354",
+    "tags": [
+      "Action-Conditioned Video",
+      "Diffusion Inference",
+      "Adaptive Feature Caching"
+    ],
+    "datasets": [
+      "DrivingGen",
+      "nuScenes validation",
+      "Full inference calibration outputs"
+    ],
+    "authors": [
+      "Jianchun Yang",
+      "Jian Liang",
+      "Xianda Guo",
+      "Pinhan Fu",
+      "Yanlun Peng",
+      "Conglang Zhang",
+      "Wenke Huang",
+      "Mang Ye"
+    ],
+    "updated": "2026-12-13",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2608.16354v2",
+      "note": "评测协议在 DrivingGen 的 222 个场景以十个种子测试两种 Wan 配置，在 nuScenes 全部 150 个验证场景测试 Epona，使用完整推理结果对照。"
+    },
+    "year": 2026,
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-29",
+    "citationURL": null,
+    "openSource": false,
+    "codeStatus": "pending",
+    "codeNote": "The authors announce a future release. Only documentation or project assets were visible.",
+    "codeCheckedAt": "2026-12-29",
+    "githubRepo": "https://github.com/Florian-yang/DriveCache",
+    "githubRepoRole": "pending-implementation",
+    "summary": "DriveCache uses planned actions to decide when a video world model can reuse intermediate features. The study tests whether faster generation preserves the response to steering and other changes in ego motion."
+  },
+  {
     "id": "2608-02953",
     "name": "CounterWeather",
     "track": "world-model",
@@ -12432,6 +12895,55 @@
     }
   },
   {
+    "id": "2605-28544",
+    "track": "world-model",
+    "name": "DriveWAM",
+    "title": "DriveWAM: Video Generative Priors Enable Scalable World-Action Modeling for Autonomous Driving",
+    "published": "2026-05",
+    "submitted": "2026-05-27",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/abs/2605.28544",
+    "authors": [
+      "Chen Shi",
+      "Jinrui Xu",
+      "Shaoshuai Shi",
+      "Kehua Sheng",
+      "Bo Zhang",
+      "Li Jiang"
+    ],
+    "tags": [
+      "World-action modeling",
+      "Joint flow matching",
+      "Autoregressive planning"
+    ],
+    "datasets": [
+      "NAVSIM v1 (OpenScene)",
+      "PhysicalAI-Autonomous-Vehicles"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2605.28544v1",
+      "note": "实验在 OpenScene 衍生的 NAVSIM v1 上训练和评测规划，另以 PhysicalAI-AV 前视片段及自车运动训练，留出 1,000 段评测。"
+    },
+    "year": 2026,
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-29",
+    "citationURL": null,
+    "openSource": true,
+    "codeStatus": "released",
+    "codeNote": "Implementation files visible in the author-linked repository. No code was run.",
+    "codeCheckedAt": "2026-12-29",
+    "githubRepo": "https://github.com/chenshi3/DriveWAM",
+    "githubRepoRole": "implementation",
+    "summary": "DriveWAM adapts a video model to predict future frames and driving actions together. The experiments compare planning performance across training scales on NAVSIM and PhysicalAI-AV.",
+    "project": "https://chenshi3.github.io/drivewam.github.io/",
+    "code": "https://github.com/chenshi3/DriveWAM"
+  },
+  {
     "id": "2605-10858",
     "name": "WorldLens-26K",
     "track": "world-model",
@@ -13298,6 +13810,55 @@
     "citationCheckedAt": "2026-11-15",
     "citationURL": null,
     "codeScope": "partial"
+  },
+  {
+    "id": "2602-05617",
+    "track": "world-model",
+    "name": "XSIM",
+    "title": "Unified Sensor Simulation for Autonomous Driving",
+    "published": "2026-02",
+    "submitted": "2026-02-05",
+    "venue": "IJCAI 2026",
+    "paper": "https://arxiv.org/abs/2602.05617",
+    "authors": [
+      "Nikolay Patakin",
+      "Arsenii Shirokov",
+      "Anton Konushin",
+      "Dmitry Senushkin"
+    ],
+    "tags": [
+      "Sensor simulation",
+      "Rolling shutter",
+      "LiDAR rendering"
+    ],
+    "datasets": [
+      "Waymo Open Dataset",
+      "Argoverse 2",
+      "PandaSet"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://www.ijcai.org/proceedings/2026/0168.pdf",
+      "note": "实验以三套道路数据测试相机图像与激光雷达渲染，同时评估运动和传感器畸变。"
+    },
+    "doi": "10.24963/ijcai.2026/168",
+    "proceedings": "https://www.ijcai.org/proceedings/2026/168",
+    "year": 2026,
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-29",
+    "citationURL": null,
+    "openSource": true,
+    "codeStatus": "released",
+    "codeNote": "Implementation files visible in the author-linked repository. No code was run.",
+    "codeCheckedAt": "2026-12-29",
+    "githubRepo": "https://github.com/avision-team/XSIM",
+    "githubRepoRole": "implementation",
+    "summary": "XSIM models image formation and LiDAR returns in a shared dynamic scene. Its rolling-shutter model accounts for sensor and object motion during capture.",
+    "code": "https://github.com/avision-team/XSIM"
   },
   {
     "id": "2602-21333",
@@ -14376,6 +14937,196 @@
     "citationURL": null
   },
   {
+    "id": "2506-09981",
+    "track": "world-model",
+    "name": "ReSim",
+    "title": "ReSim: Reliable World Simulation for Autonomous Driving",
+    "published": "2025-06",
+    "submitted": "2025-06-11",
+    "venue": "NeurIPS 2025",
+    "paper": "https://arxiv.org/abs/2506.09981",
+    "authors": [
+      "Jiazhi Yang",
+      "Kashyap Chitta",
+      "Shenyuan Gao",
+      "Long Chen",
+      "Yuqian Shao",
+      "Xiaosong Jia",
+      "Hongyang Li",
+      "Andreas Geiger",
+      "Xiangyu Yue",
+      "Li Chen"
+    ],
+    "tags": [
+      "Action-conditioned video",
+      "Simulation reward learning",
+      "Counterfactual rollouts"
+    ],
+    "datasets": [
+      "OpenDV",
+      "NAVSIM",
+      "CARLA (Bench2Drive routes)",
+      "nuScenes",
+      "Waymo Open Dataset"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2506.09981v2",
+      "note": "§2、评测与附录用 OpenDV 学视频预测，用 NAVSIM 和 CARLA 带动作轨迹联合训练，Bench2Drive 路线供奖励学习，nuScenes 与 Waymo 评估视频质量和动作控制。"
+    },
+    "updated": "2026-04-28",
+    "year": 2025,
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-29",
+    "citationURL": null,
+    "openSource": true,
+    "codeStatus": "released",
+    "codeNote": "Implementation files visible in the author-linked repository. No code was run.",
+    "codeCheckedAt": "2026-12-29",
+    "githubRepo": "https://github.com/OpenDriveLab/ReSim",
+    "githubRepoRole": "implementation",
+    "summary": "让世界模型同时学习画面变化和驾驶奖励，测试动作改变后模型能否给出相应的未来场景。",
+    "project": "https://opendrivelab.com/ReSim",
+    "code": "https://github.com/OpenDriveLab/ReSim"
+  },
+  {
+    "id": "2506-09042",
+    "track": "world-model",
+    "name": "Cosmos-Drive-Dreams",
+    "title": "Cosmos-Drive-Dreams: Scalable Synthetic Driving Data Generation with World Foundation Models",
+    "published": "2025-06",
+    "submitted": "2025-06-10",
+    "venue": "arXiv 2025",
+    "paper": "https://arxiv.org/abs/2506.09042",
+    "authors": [
+      "Xuanchi Ren",
+      "Yifan Lu",
+      "Tianshi Cao",
+      "Ruiyuan Gao",
+      "Shengyu Huang",
+      "Amirmojtaba Sabour",
+      "Tianchang Shen",
+      "Tobias Pfaff",
+      "Jay Zhangjie Wu",
+      "Runjian Chen",
+      "Seung Wook Kim",
+      "Jun Gao",
+      "Laura Leal-Taixe",
+      "Mike Chen",
+      "Sanja Fidler",
+      "Huan Ling"
+    ],
+    "tags": [
+      "Synthetic driving data",
+      "Map and LiDAR conditioning",
+      "Long-tail augmentation"
+    ],
+    "datasets": [
+      "NVIDIA Real Driving Scene (RDS)",
+      "RDS-HQ",
+      "RDS-Bench (Policy, VRU/left)",
+      "Waymo Open Dataset (OpenLane split)",
+      "Cosmos-Drive-Dreams synthetic videos"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2506.09042v3",
+      "note": "§2–4 从 NVIDIA 行车视频进行后训练，在 RDS-HQ 与 Waymo 生成变体，用 RDS-Bench 等独立测试集，评估增强样本对车道、目标检测和策略学习的影响。"
+    },
+    "updated": "2025-06-18",
+    "additionalContributors": [
+      "Yuchong Ye",
+      "Zhuohao (Chris) Zhang",
+      "Lyne Tchapmi",
+      "Mohammad Harrim",
+      "Pooya Jannaty",
+      "John Shao",
+      "Yu Chen",
+      "Summer Xiao",
+      "Aditya Mahajan",
+      "Matt Cragun"
+    ],
+    "year": 2025,
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-29",
+    "citationURL": null,
+    "openSource": true,
+    "codeStatus": "released",
+    "codeNote": "Implementation files visible in the author-linked repository. No code was run.",
+    "codeCheckedAt": "2026-12-29",
+    "githubRepo": "https://github.com/nv-tlabs/Cosmos-Drive-Dreams",
+    "githubRepoRole": "implementation",
+    "summary": "用地图和激光雷达约束视频生成，再筛除几何不一致的样本，考察合成数据对长尾场景的帮助。",
+    "project": "https://research.nvidia.com/labs/toronto-ai/cosmos_drive_dreams/",
+    "code": "https://github.com/nv-tlabs/Cosmos-Drive-Dreams"
+  },
+  {
+    "id": "2506-07826",
+    "track": "world-model",
+    "name": "R3D2",
+    "title": "R3D2: Realistic 3D Asset Insertion via Diffusion for Autonomous Driving Simulation",
+    "published": "2025-06",
+    "submitted": "2025-06-09",
+    "venue": "CVPR WAD 2026",
+    "paper": "https://arxiv.org/abs/2506.07826",
+    "authors": [
+      "William Ljungbergh",
+      "Bernardo Taveira",
+      "Wenzhao Zheng",
+      "Adam Tonderski",
+      "Chensheng Peng",
+      "Fredrik Kahl",
+      "Christoffer Petersson",
+      "Michael Felsberg",
+      "Kurt Keutzer",
+      "Masayoshi Tomizuka",
+      "Wei Zhan"
+    ],
+    "tags": [
+      "3D asset insertion",
+      "Diffusion rendering",
+      "Driving simulation"
+    ],
+    "datasets": [
+      "R3D3",
+      "Waymo Open Dataset",
+      "Waymo Open Dataset Object Assets",
+      "PandaSet",
+      "TRELLIS assets"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2506.07826v2",
+      "note": "§3.1 以 Waymo 及其对象资产构建 R3D3 配对训练数据，实验另用 PandaSet 和 TRELLIS 资产评估跨域插入。"
+    },
+    "updated": "2026-04-19",
+    "year": 2025,
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-29",
+    "citationURL": null,
+    "openSource": true,
+    "codeStatus": "released",
+    "codeNote": "Implementation files visible in the author-linked repository. No code was run.",
+    "codeCheckedAt": "2026-12-29",
+    "githubRepo": "https://github.com/zenseact/R3D2",
+    "githubRepoRole": "implementation",
+    "summary": "通过扩散模型给插入的三维物体补充光照与遮挡效果，测试跨场景、跨数据集的视觉一致性。",
+    "project": "https://research.zenseact.com/publications/R3D2/",
+    "code": "https://github.com/zenseact/R3D2"
+  },
+  {
     "id": "2506-24113",
     "name": "EponaV1",
     "title": "Epona: Autoregressive Diffusion World Model for Autonomous Driving",
@@ -14904,6 +15655,56 @@
     "codeCheckedAt": "2026-10-09"
   },
   {
+    "id": "2405-20323",
+    "track": "world-model",
+    "name": "S3Gaussian",
+    "title": "S³Gaussian: Self-Supervised Street Gaussians for Autonomous Driving",
+    "published": "2024-05",
+    "submitted": "2024-05-30",
+    "venue": "arXiv 2024",
+    "paper": "https://arxiv.org/abs/2405.20323",
+    "authors": [
+      "Nan Huang",
+      "Xiaobao Wei",
+      "Wenzhao Zheng",
+      "Pengju An",
+      "Ming Lu",
+      "Wei Zhan",
+      "Masayoshi Tomizuka",
+      "Kurt Keutzer",
+      "Shanghang Zhang"
+    ],
+    "tags": [
+      "Dynamic street reconstruction",
+      "Self-supervised decomposition",
+      "3D Gaussian splatting"
+    ],
+    "datasets": [
+      "Waymo Open Dataset (NOTR Dynamic32 and Static32)"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2405.20323v1",
+      "note": "§4.1 使用 Waymo-NOTR 的 Dynamic32 和 Static32 共 64 个场景，分别评测重建和新视角合成。"
+    },
+    "year": 2024,
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-29",
+    "citationURL": null,
+    "openSource": true,
+    "codeStatus": "released",
+    "codeNote": "Implementation files visible in the author-linked repository. No code was run.",
+    "codeCheckedAt": "2026-12-29",
+    "githubRepo": "https://github.com/nnanhuang/S3Gaussian",
+    "githubRepoRole": "implementation",
+    "summary": "S3Gaussian separates moving objects from the static scene without requiring object-level motion annotations. It evaluates reconstruction and novel views on the dynamic and static Waymo-NOTR subsets.",
+    "code": "https://github.com/nnanhuang/S3Gaussian"
+  },
+  {
     "id": "2405-17398",
     "name": "Vista",
     "title": "Vista: A Generalizable Driving World Model with High Fidelity and Versatile Controllability",
@@ -15302,6 +16103,53 @@
     "githubRepoRole": "implementation",
     "githubStarsCheckedAt": "2026-10-09",
     "codeCheckedAt": "2026-10-09"
+  },
+  {
+    "id": "2612-34776",
+    "track": "rsi",
+    "name": "AutoRSI",
+    "title": "AutoRSI: Recursive Self-Improvement for End-to-End Autonomous Driving",
+    "published": "2026-12",
+    "submitted": "2026-12-21",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.34776",
+    "tags": [
+      "End-to-end planning",
+      "Future motion retrieval",
+      "Recursive score correction"
+    ],
+    "datasets": [
+      "NAVSIM v1",
+      "NAVSIM v2",
+      "NAVTEST"
+    ],
+    "authors": [
+      "Jiwei Yang",
+      "Zhengxian Chen",
+      "Pengyi Xiao",
+      "Chaosheng Huang",
+      "Jun Li"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.34776v1",
+      "note": "方法及实验用 85109 个训练场景构建候选经验并递归校正，在 NAVTEST 测试 v1 规划得分，另用 v2 计分设置验证。"
+    },
+    "year": 2026,
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-29",
+    "citationURL": null,
+    "openSource": false,
+    "codeStatus": "pending",
+    "codeNote": "The authors announce a future release. Only documentation or project assets were visible.",
+    "codeCheckedAt": "2026-12-29",
+    "githubRepo": "https://github.com/NoctYang/AutoRSI",
+    "githubRepoRole": "pending-implementation",
+    "summary": "从已有行车日志检索候选动作，循环修正规划打分，研究不新增采集数据时能否持续改进。"
   },
   {
     "id": "2612-22613",
@@ -16179,6 +17027,198 @@
     "githubRepoRole": "implementation",
     "githubStarsCheckedAt": "2026-10-09",
     "codeCheckedAt": "2026-10-09"
+  },
+  {
+    "id": "2612-41626",
+    "track": "perception-other",
+    "name": "SHARC-Drive",
+    "title": "SHARC-Drive: Hardware-Aware Simulation for Real-Time Autonomous Driving",
+    "published": "2026-12",
+    "submitted": "2026-12-25",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.41626",
+    "authors": [
+      "Yasin Sonmez",
+      "Shengmin Liu",
+      "Tyler Brady",
+      "Yash Mathur",
+      "Malavikha Sudarshan",
+      "Murat Arcak"
+    ],
+    "tags": [
+      "Hardware-aware control",
+      "Deadline misses",
+      "Closed-loop co-simulation"
+    ],
+    "datasets": [
+      "CARLA Town10HD",
+      "SHARC",
+      "Scarab",
+      "libmpc++ nonlinear MPC"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.41626v1",
+      "note": "实验在 Town10HD 右转、前车刹停和行人横穿三类场景中运行非线性 MPC，Scarab 从指令轨迹估算控制延迟并反馈至 CARLA。"
+    },
+    "year": 2026,
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-29",
+    "citationURL": null,
+    "openSource": true,
+    "codeStatus": "released",
+    "codeNote": "The paper links the sharc-drive-v1 branch with the CARLA integration, examples and evaluation scripts. No code was run.",
+    "codeCheckedAt": "2026-12-29",
+    "githubRepo": "https://github.com/pwintz/sharc",
+    "githubRepoRole": "implementation",
+    "summary": "SHARC-Drive feeds simulated processor timing into the CARLA control loop. It measures missed deadlines and their effects on a nonlinear controller during turns, sudden stops and pedestrian crossings.",
+    "code": "https://github.com/pwintz/sharc/tree/sharc-drive-v1"
+  },
+  {
+    "id": "2612-29142",
+    "track": "perception-other",
+    "name": "EMCoP",
+    "title": "EMCoP: Efficient Multi-Task Cooperative Perception",
+    "published": "2026-12",
+    "submitted": "2026-12-17",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.29142",
+    "tags": [
+      "Cooperative Perception",
+      "Communication Scheduling",
+      "Multi-Task Learning"
+    ],
+    "datasets": [
+      "V2X-Sim",
+      "CARLA",
+      "Multi-agent LiDAR sequences"
+    ],
+    "authors": [
+      "Advait Gupta",
+      "Hasin Us Sami",
+      "Basak Guler",
+      "Hang Qiu",
+      "Srikanth Krishnamurthy",
+      "Amit Roy-Chowdhury"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.29142v1",
+      "note": "实验用 V2X-Sim 的多车仿真点云评估协同感知，并用固定感知网络检验通信选择。"
+    },
+    "year": 2026,
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-29",
+    "citationURL": null,
+    "openSource": true,
+    "codeStatus": "released",
+    "codeNote": "Implementation files visible in the author-linked repository. No code was run.",
+    "codeCheckedAt": "2026-12-29",
+    "githubRepo": "https://github.com/UCR-Vision-and-Learning-Group/EMCoP",
+    "githubRepoRole": "implementation",
+    "summary": "EMCoP selects which information connected vehicles should exchange for several perception tasks. The evaluation measures the trade-off between communication cost and perception quality.",
+    "project": "https://ucr-vision-and-learning-group.github.io/EMCoP/",
+    "code": "https://github.com/UCR-Vision-and-Learning-Group/EMCoP"
+  },
+  {
+    "id": "2612-21097",
+    "track": "perception-other",
+    "name": "LiRA-Merge",
+    "title": "LiRA-Merge: Online Model Merging for Test-Time Modality Rebalancing in LiDAR-RADAR 3D Detection",
+    "published": "2026-12",
+    "submitted": "2026-12-13",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.21097",
+    "tags": [
+      "LiDAR–Radar 3D Detection",
+      "Online Model Merging",
+      "Test-Time Adaptation"
+    ],
+    "datasets": [
+      "K-Radar",
+      "View of Delft",
+      "nuScenes",
+      "Simulated modality masks"
+    ],
+    "authors": [
+      "Wooseong Jeong",
+      "Yujeong Chae",
+      "Kuk-Jin Yoon"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.21097v1",
+      "note": "§4.1 用源域时间窗及缺失掩码训练路由模块，在 K-Radar 检查天气变化，三套数据均测试传感器模态缺失，不使用目标标签更新。"
+    },
+    "year": 2026,
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-29",
+    "citationURL": null,
+    "openSource": false,
+    "codeStatus": "pending",
+    "codeNote": "The authors announce a future release. Only documentation or project assets were visible.",
+    "codeCheckedAt": "2026-12-29",
+    "githubRepo": "https://github.com/wooseong97/LiRA-Merge",
+    "githubRepoRole": "pending-implementation",
+    "summary": "在测试阶段根据传感器可靠性合并不同模型，降低天气变化或模态缺失对三维检测的影响。"
+  },
+  {
+    "id": "2612-19481",
+    "track": "perception-other",
+    "name": "Synthetic Inertial Driving Data",
+    "title": "Evaluating the Realism, Utility, Diversity and Coherence of Synthetic Inertial Driving Data from CARLA and SUMO",
+    "published": "2026-12",
+    "submitted": "2026-12-11",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.19481",
+    "tags": [
+      "Driving Behavior Recognition",
+      "Simulation Fidelity",
+      "Synthetic Data Utility"
+    ],
+    "datasets": [
+      "CARLA",
+      "SUMO",
+      "UAH-DriveSet"
+    ],
+    "authors": [
+      "Renan Florencio",
+      "Silvio Roberto Fernandes de Araujo",
+      "Paula Dornhofer Paro Costa"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.19481v1",
+      "note": "实验用两种交通模拟器生成惯性驾驶数据，以 UAH-DriveSet 为实测参照，比较统计真实性和加入合成样本后的识别效果。"
+    },
+    "year": 2026,
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-29",
+    "citationURL": null,
+    "openSource": true,
+    "codeStatus": "released",
+    "codeNote": "Implementation files visible in the author-linked repository. No code was run.",
+    "codeCheckedAt": "2026-12-29",
+    "githubRepo": "https://github.com/H-IAAC/simulated_driving_behavior",
+    "githubRepoRole": "implementation",
+    "summary": "The study compares simulated inertial signals from SUMO and CARLA with driving recordings from UAH-DriveSet. It examines realism and diversity alongside the effect of synthetic data on driver behavior recognition.",
+    "code": "https://github.com/H-IAAC/simulated_driving_behavior"
   },
   {
     "id": "2612-41272",
@@ -22043,6 +23083,65 @@
     }
   },
   {
+    "id": "2607-07103",
+    "track": "perception-other",
+    "name": "K-Risk",
+    "title": "A knowledge-augmented dataset of high-risk driving scenarios with LLM annotations for autonomous driving",
+    "published": "2026-07",
+    "submitted": "2026-07-08",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2607.07103",
+    "authors": [
+      "Heye Huang",
+      "Jingguang Li",
+      "Zhiyuan Zhou",
+      "Paul Liang",
+      "Mingyu Wu",
+      "Kitae Jang",
+      "Jianqiang Wang"
+    ],
+    "tags": [
+      "High-risk scenario mining",
+      "Driver risk fields",
+      "LLM event annotation"
+    ],
+    "datasets": [
+      "K-Risk",
+      "highD",
+      "inD",
+      "rounD",
+      "CitySim ExpresswayA and FreewayB",
+      "NGSIM I-80",
+      "Argoverse 2 Motion Forecasting",
+      "Waymo Open Motion Dataset",
+      "Waymo Open Perception",
+      "MicroSimACC",
+      "OpenACC (Casale, Vicolungo, AstaZero, ZalaZONE)",
+      "Ultra-AV (CATS ACC, Platoon and UWM, Central Ohio single- and two-vehicle data, Vanderbilt ACC)"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2607.07103v1",
+      "note": "方法与数据可用性部分列出 6 个人驾来源与 14 个自动驾驶或辅助驾驶来源，提取高风险事件并对部分样本验证决策建议。以论文版本为准，仓库事件数与初稿有别。"
+    },
+    "year": 2026,
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-29",
+    "citationURL": null,
+    "openSource": true,
+    "codeStatus": "released",
+    "codeNote": "Implementation files visible in the author-linked repository. No code was run.",
+    "codeCheckedAt": "2026-12-29",
+    "githubRepo": "https://github.com/benmagnifico/K-Risk",
+    "githubRepoRole": "implementation",
+    "summary": "K-Risk mines high-risk events from twenty sources of human and automated driving trajectories. Language annotations describe each scene, and selected events include risk explanations and driving recommendations.",
+    "code": "https://github.com/benmagnifico/K-Risk"
+  },
+  {
     "id": "2607-28045",
     "name": "RaDiVe",
     "track": "perception-other",
@@ -23029,6 +24128,62 @@
     }
   },
   {
+    "id": "2602-05573",
+    "track": "perception-other",
+    "name": "ViGT",
+    "title": "Visual Implicit Geometry Transformer for Autonomous Driving",
+    "published": "2026-02",
+    "submitted": "2026-02-05",
+    "venue": "IJCAI 2026",
+    "paper": "https://arxiv.org/abs/2602.05573",
+    "authors": [
+      "Arsenii Shirokov",
+      "Mikhail Kuznetsov",
+      "Danila Stepochkin",
+      "Egor Evdokimov",
+      "Daniil Glazkov",
+      "Nikolay Patakin",
+      "Anton Konushin",
+      "Dmitry Senushkin"
+    ],
+    "tags": [
+      "Continuous occupancy",
+      "Implicit geometry",
+      "Surround-view perception"
+    ],
+    "datasets": [
+      "nuScenes",
+      "ONCE",
+      "Waymo Open Dataset",
+      "Argoverse 2",
+      "nuPlan",
+      "Occ3D-nuScenes"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://www.ijcai.org/proceedings/2026/0179.pdf",
+      "note": "实验按相同比例从五套驾驶数据采样训练，用 Occ3D-nuScenes 等评估三维占据预测。"
+    },
+    "doi": "10.24963/ijcai.2026/179",
+    "proceedings": "https://www.ijcai.org/proceedings/2026/179",
+    "year": 2026,
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-29",
+    "citationURL": null,
+    "openSource": true,
+    "codeStatus": "released",
+    "codeNote": "Implementation files visible in the author-linked repository. No code was run.",
+    "codeCheckedAt": "2026-12-29",
+    "githubRepo": "https://github.com/avision-team/ViGT",
+    "githubRepoRole": "implementation",
+    "summary": "ViGT estimates continuous 3D occupancy from surround-view images. Balanced training across five driving datasets tests whether a shared geometry model can generalize across sensor rigs.",
+    "code": "https://github.com/avision-team/ViGT"
+  },
+  {
     "id": "2601-01386",
     "name": "ParkGaussian",
     "title": "ParkGaussian: Surround-view 3D Gaussian Splatting for Autonomous Parking",
@@ -23155,6 +24310,100 @@
       "source": "https://arxiv.org/pdf/2512.03510v2",
       "note": "方法与实验在两套公开数据和内部车队数据汇集多趟观测，比较引入标准精度地图条件前后的语义建图质量。"
     }
+  },
+  {
+    "id": "2511-06804",
+    "track": "perception-other",
+    "name": "AgentSUMO",
+    "title": "AgentSUMO: An Agentic Framework for Interactive Simulation Scenario Generation in SUMO via Large Language Models",
+    "published": "2025-11",
+    "submitted": "2025-11-10",
+    "venue": "arXiv 2025",
+    "paper": "https://arxiv.org/abs/2511.06804",
+    "tags": [
+      "Agentic Simulation",
+      "Scenario Generation",
+      "Signal Control"
+    ],
+    "datasets": [
+      "SUMO",
+      "Seoul and Manhattan road networks",
+      "NYC TLC yellow taxi trips"
+    ],
+    "authors": [
+      "Minwoo Jeong",
+      "Jeeyun Chang",
+      "Yoonjin Yoon"
+    ],
+    "updated": "2026-12-24",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2511.06804v2",
+      "note": "实验及案例在首尔、曼哈顿路网验证场景生成，纽约活动散场案例以 TLC 的 32480 次出租车行程构建出行需求。"
+    },
+    "year": 2025,
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-29",
+    "citationURL": null,
+    "openSource": true,
+    "codeStatus": "released",
+    "codeNote": "Implementation files visible in the author-linked repository. No code was run.",
+    "codeCheckedAt": "2026-12-29",
+    "githubRepo": "https://github.com/urban-ai-institute/kra35-prismx-agentsumo",
+    "githubRepoRole": "implementation",
+    "summary": "AgentSUMO turns natural-language requests into executable SUMO simulations, from road network configuration to result analysis. Case studies include trips following a large event in Manhattan.",
+    "code": "https://github.com/urban-ai-institute/kra35-prismx-agentsumo"
+  },
+  {
+    "id": "2510-14677",
+    "track": "perception-other",
+    "name": "Interactive Closed Loop",
+    "title": "When Planners Meet Reality: How Learned, Reactive Traffic Agents Shift nuPlan Benchmarks",
+    "published": "2025-10",
+    "submitted": "2025-10-16",
+    "venue": "arXiv 2025",
+    "paper": "https://arxiv.org/abs/2510.14677",
+    "authors": [
+      "Steffen Hagedorn",
+      "Luka Donkov",
+      "Aron Distelzweig",
+      "Alexandru P. Condurache"
+    ],
+    "tags": [
+      "Reactive traffic simulation",
+      "Planner ranking",
+      "SMART behavior modeling"
+    ],
+    "datasets": [
+      "nuPlan (train150k, Val14, Test14-hard)",
+      "interPlan",
+      "Waymo Open Motion Dataset"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2510.14677v1",
+      "note": "实验用 nuPlan 和 WOMD 对比训练交通智能体，在 Val14、Test14-hard 与 interPlan 变道场景比较自车规划器。"
+    },
+    "year": 2025,
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-29",
+    "citationURL": null,
+    "openSource": true,
+    "codeStatus": "released",
+    "codeNote": "Implementation files visible in the author-linked repository. No code was run.",
+    "codeCheckedAt": "2026-12-29",
+    "githubRepo": "https://github.com/boschresearch/interactive-closed-loop",
+    "githubRepoRole": "implementation",
+    "summary": "把固定规则交通参与者换成会回应自车动作的学习模型，检验规划器排名是否随对手变化。",
+    "code": "https://github.com/boschresearch/interactive-closed-loop"
   },
   {
     "id": "2510-13565",
@@ -23736,6 +24985,53 @@
     "citationURL": null
   },
   {
+    "id": "2505-20981",
+    "track": "perception-other",
+    "name": "RefAV",
+    "title": "RefAV: Towards Planning-Centric Scenario Mining",
+    "published": "2025-05",
+    "submitted": "2025-05-27",
+    "venue": "CVPR 2026",
+    "paper": "https://arxiv.org/abs/2505.20981",
+    "authors": [
+      "Cainan Davidson",
+      "Deva Ramanan",
+      "Neehar Peri"
+    ],
+    "tags": [
+      "Scenario mining",
+      "Referring multi-object tracking",
+      "Language-guided retrieval"
+    ],
+    "datasets": [
+      "Argoverse 2 Sensor",
+      "RefAV",
+      "AV2 forecasting challenge tracks"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2505.20981v3",
+      "note": "数据集与实验章节在 AV2 Sensor 的 1,000 段日志上建立 RefAV 标注，并复用 AV2 预测挑战的跟踪结果测试语言检索与时空定位。"
+    },
+    "updated": "2025-12-27",
+    "year": 2025,
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-29",
+    "citationURL": null,
+    "openSource": true,
+    "codeStatus": "released",
+    "codeNote": "Implementation files visible in the author-linked repository. No code was run.",
+    "codeCheckedAt": "2026-12-29",
+    "githubRepo": "https://github.com/CainanD/RefAV",
+    "githubRepoRole": "implementation",
+    "summary": "把自然语言描述定位到行车日志里的对象、时间和位置，评测检索结果能否支持规划测试。",
+    "code": "https://github.com/CainanD/RefAV"
+  },
+  {
     "id": "2505-14881",
     "name": "TrafficComposer",
     "track": "perception-other",
@@ -24140,6 +25436,58 @@
       "source": "https://arxiv.org/pdf/2205.00376v2",
       "note": "数据集与实验部分使用自建 ROD 的一万张训练图像和四千张验证图像，检验稀有目标增强效果。"
     }
+  },
+  {
+    "id": "2106-11810",
+    "track": "perception-other",
+    "name": "nuPlan",
+    "title": "NuPlan: A closed-loop ML-based planning benchmark for autonomous vehicles",
+    "published": "2021-06",
+    "submitted": "2021-06-22",
+    "venue": "arXiv 2021",
+    "paper": "https://arxiv.org/abs/2106.11810",
+    "authors": [
+      "Holger Caesar",
+      "Juraj Kabzan",
+      "Kok Seang Tan",
+      "Whye Kit Fong",
+      "Eric Wolff",
+      "Alex Lang",
+      "Luke Fletcher",
+      "Oscar Beijbom",
+      "Sammy Omari"
+    ],
+    "tags": [
+      "Planning benchmark",
+      "Reactive simulation",
+      "Scenario-based metrics"
+    ],
+    "datasets": [
+      "nuPlan driving logs and maps",
+      "nuPlan closed-loop simulator"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2106.11810v4",
+      "note": "§3–5 介绍波士顿、匹兹堡、拉斯维加斯与新加坡的行车日志、地图和闭环评测设计。数据规模为文中发布计划，未当作已完成实验量。"
+    },
+    "updated": "2022-02-04",
+    "year": 2021,
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-29",
+    "citationURL": null,
+    "openSource": true,
+    "codeStatus": "released",
+    "codeNote": "Implementation files visible in the author-linked repository. No code was run.",
+    "codeCheckedAt": "2026-12-29",
+    "githubRepo": "https://github.com/motional/nuplan-devkit",
+    "githubRepoRole": "implementation",
+    "summary": "The nuPlan proposal describes a planning benchmark with real-world logs and maps from four cities. It outlines how reactive road users and scenario-specific metrics can reveal errors that open-loop evaluation misses.",
+    "code": "https://github.com/motional/nuplan-devkit"
   },
   {
     "id": "2106-11037",

@@ -12692,6 +12692,607 @@
       "implementationFiles": [
         "models/HybridSpeedRegressor_m.py"
       ]
+    },
+    "2612-41626": {
+      "checkedAt": "2026-12-29",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/pwintz/sharc",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "The paper links the sharc-drive-v1 branch with the CARLA integration, examples and evaluation scripts. No code was run.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.41626",
+        "https://arxiv.org/pdf/2612.41626v1",
+        "https://github.com/pwintz/sharc/tree/sharc-drive-v1",
+        "https://github.com/pwintz/sharc"
+      ],
+      "rootFiles": [
+        "docs",
+        "examples",
+        "libmpc",
+        "repeatability_evaluation",
+        "resources",
+        "Dockerfile",
+        "Dockerfile.carla-sharc",
+        "README.carla-sharc.md",
+        "README.md",
+        "docker-build-mpc-examples-image.sh"
+      ]
+    },
+    "2605-28544": {
+      "checkedAt": "2026-12-29",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/chenshi3/DriveWAM",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Implementation files visible in the author-linked repository. No code was run.",
+      "evidence": [
+        "https://arxiv.org/abs/2605.28544",
+        "https://arxiv.org/pdf/2605.28544v1",
+        "https://chenshi3.github.io/drivewam.github.io/",
+        "https://github.com/chenshi3/DriveWAM"
+      ],
+      "rootFiles": [
+        "assets",
+        "navsim",
+        "scripts",
+        "src",
+        "LICENSE.txt",
+        "README.md",
+        "environment.yml"
+      ]
+    },
+    "2603-15185": {
+      "checkedAt": "2026-12-29",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/dmholtz/bevad",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Implementation files visible in the author-linked repository. No code was run.",
+      "evidence": [
+        "https://arxiv.org/abs/2603.15185",
+        "https://arxiv.org/pdf/2603.15185v1",
+        "https://dmholtz.github.io/bevad/",
+        "https://github.com/dmholtz/bevad"
+      ],
+      "rootFiles": [
+        "bevad-sim",
+        "bevad",
+        "checkpoints",
+        "external",
+        "recordings",
+        "LICENSE",
+        "README.md",
+        "inference.py",
+        "pyproject.toml",
+        "ruff.toml"
+      ]
+    },
+    "2510-14677": {
+      "checkedAt": "2026-12-29",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/boschresearch/interactive-closed-loop",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Implementation files visible in the author-linked repository. No code was run.",
+      "evidence": [
+        "https://arxiv.org/abs/2510.14677",
+        "https://arxiv.org/pdf/2510.14677v1",
+        "https://github.com/shgd95/InteractiveClosedLoop",
+        "https://github.com/boschresearch/interactive-closed-loop"
+      ],
+      "rootFiles": [
+        "checkpoint",
+        "metrics",
+        "nuboard",
+        "scenario_builder",
+        "script",
+        "simulation",
+        "training",
+        "utils",
+        "3rd-party-licenses.txt",
+        "BUILD"
+      ]
+    },
+    "2509-23589": {
+      "checkedAt": "2026-12-29",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/ShuLiu-ETHZ/BridgeDrive",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Implementation files visible in the author-linked repository. No code was run.",
+      "evidence": [
+        "https://arxiv.org/abs/2509.23589",
+        "https://arxiv.org/pdf/2509.23589v4",
+        "https://github.com/ShuLiu-ETHZ/BridgeDrive"
+      ],
+      "rootFiles": [
+        "BridgeDrive_adaptation_DiffusionDrive",
+        "BridgeDrive_adaptation_LEAD",
+        "assets",
+        "README.md"
+      ]
+    },
+    "2508-18397": {
+      "checkedAt": "2026-12-29",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/AntonioAlgaida/LongTailOfflineRL",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Implementation files visible in the author-linked repository. No code was run.",
+      "evidence": [
+        "https://arxiv.org/abs/2508.18397",
+        "https://arxiv.org/pdf/2508.18397v2",
+        "https://antonioalgaida.github.io/",
+        "https://github.com/AntonioAlgaida/LongTailOfflineRL"
+      ],
+      "rootFiles": [
+        "configs",
+        "media",
+        "notebooks",
+        "src",
+        "tests",
+        "LICENSE",
+        "README.md",
+        "environment_cql_trainer.yml",
+        "environment_parser.yml"
+      ]
+    },
+    "2506-09981": {
+      "checkedAt": "2026-12-29",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/OpenDriveLab/ReSim",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Implementation files visible in the author-linked repository. No code was run.",
+      "evidence": [
+        "https://arxiv.org/abs/2506.09981",
+        "https://arxiv.org/pdf/2506.09981v2",
+        "https://opendrivelab.com/ReSim",
+        "https://github.com/OpenDriveLab/ReSim"
+      ],
+      "rootFiles": [
+        "SwissArmyTransformer",
+        "assets",
+        "resources",
+        "sat",
+        "tools",
+        "LICENSE",
+        "MODEL_LICENSE",
+        "README.md",
+        "pyproject.toml",
+        "requirements.txt"
+      ]
+    },
+    "2506-09042": {
+      "checkedAt": "2026-12-29",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/nv-tlabs/Cosmos-Drive-Dreams",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Implementation files visible in the author-linked repository. No code was run.",
+      "evidence": [
+        "https://arxiv.org/abs/2506.09042",
+        "https://arxiv.org/pdf/2506.09042v3",
+        "https://research.nvidia.com/labs/toronto-ai/cosmos_drive_dreams/",
+        "https://github.com/nv-tlabs/Cosmos-Drive-Dreams"
+      ],
+      "rootFiles": [
+        "assets",
+        "cosmos-drive-dreams-toolkits",
+        "cosmos-transfer-lidargen",
+        "cosmos-transfer1",
+        "scripts",
+        "CONTRIBUTING.md",
+        "INSTALL.md",
+        "LICENSE.txt",
+        "README.md",
+        "environment.yaml"
+      ]
+    },
+    "2506-07826": {
+      "checkedAt": "2026-12-29",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/zenseact/R3D2",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Implementation files visible in the author-linked repository. No code was run.",
+      "evidence": [
+        "https://arxiv.org/abs/2506.07826",
+        "https://arxiv.org/pdf/2506.07826v2",
+        "https://research.zenseact.com/publications/R3D2/",
+        "https://github.com/zenseact/R3D2"
+      ],
+      "rootFiles": [
+        "assets",
+        "r3d2",
+        "LICENSE",
+        "README.md",
+        "pyproject.toml",
+        "uv.lock"
+      ]
+    },
+    "2505-20981": {
+      "checkedAt": "2026-12-29",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/CainanD/RefAV",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Implementation files visible in the author-linked repository. No code was run.",
+      "evidence": [
+        "https://arxiv.org/abs/2505.20981",
+        "https://arxiv.org/pdf/2505.20981v3",
+        "https://github.com/CainanD/RefAV"
+      ],
+      "rootFiles": [
+        "baselines",
+        "figures",
+        "refAV",
+        "run",
+        "LICENSE",
+        "README.md",
+        "requirements.txt"
+      ]
+    },
+    "2501-15564": {
+      "checkedAt": "2026-12-29",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/ZhengYinan-AIR/Diffusion-Planner",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Implementation files visible in the author-linked repository. No code was run.",
+      "evidence": [
+        "https://arxiv.org/abs/2501.15564",
+        "https://arxiv.org/pdf/2501.15564v2",
+        "https://zhengyinan-air.github.io/Diffusion-Planner/",
+        "https://github.com/ZhengYinan-AIR/Diffusion-Planner"
+      ],
+      "rootFiles": [
+        "assets",
+        "diffusion_planner",
+        "README.md",
+        "data_process.py",
+        "data_process.sh",
+        "normalization.json",
+        "nuplan_train.json",
+        "requirements_torch.txt",
+        "run_nuboard.ipynb",
+        "setup.py"
+      ]
+    },
+    "2405-20323": {
+      "checkedAt": "2026-12-29",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/nnanhuang/S3Gaussian",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Implementation files visible in the author-linked repository. No code was run.",
+      "evidence": [
+        "https://arxiv.org/abs/2405.20323",
+        "https://arxiv.org/pdf/2405.20323v1",
+        "https://github.com/nnanhuang/S3Gaussian"
+      ],
+      "rootFiles": [
+        "arguments",
+        "assets",
+        "data",
+        "docs",
+        "gaussian_renderer",
+        "lpipsPyTorch",
+        "scene",
+        "scripts",
+        "submodules",
+        "utils"
+      ]
+    },
+    "2106-11810": {
+      "checkedAt": "2026-12-29",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/motional/nuplan-devkit",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Implementation files visible in the author-linked repository. No code was run.",
+      "evidence": [
+        "https://arxiv.org/abs/2106.11810",
+        "https://arxiv.org/pdf/2106.11810v4",
+        "https://github.com/motional/nuplan-devkit"
+      ],
+      "rootFiles": [
+        "docs",
+        "nuplan",
+        "tox",
+        "tutorials",
+        "BUILD",
+        "Dockerfile",
+        "Dockerfile.result_processor",
+        "Dockerfile.submission",
+        "LICENSE.txt",
+        "WORKSPACE"
+      ]
+    },
+    "2612-40796": {
+      "checkedAt": "2026-12-29",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": "https://github.com/ZYT-AIM/ORIGIN-0",
+      "repositoryRole": "project-page",
+      "stars": null,
+      "note": "Official report and project website files. No model implementation verified.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.40796",
+        "https://arxiv.org/pdf/2612.40796v2",
+        "https://zyt-aim.github.io/ORIGIN-0/",
+        "https://github.com/ZYT-AIM/ORIGIN-0"
+      ],
+      "rootFiles": [
+        "website",
+        "LICENSE",
+        "README.md"
+      ]
+    },
+    "2612-34776": {
+      "checkedAt": "2026-12-29",
+      "codeStatus": "pending",
+      "codeScope": null,
+      "repository": "https://github.com/NoctYang/AutoRSI",
+      "repositoryRole": "pending-implementation",
+      "stars": null,
+      "note": "The authors announce a future release. Only documentation or project assets were visible.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.34776",
+        "https://arxiv.org/pdf/2612.34776v1",
+        "https://github.com/NoctYang/AutoRSI"
+      ],
+      "rootFiles": [
+        "assets",
+        "README.md"
+      ]
+    },
+    "2612-29142": {
+      "checkedAt": "2026-12-29",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/UCR-Vision-and-Learning-Group/EMCoP",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Implementation files visible in the author-linked repository. No code was run.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.29142",
+        "https://arxiv.org/pdf/2612.29142v1",
+        "https://ucr-vision-and-learning-group.github.io/EMCoP/",
+        "https://github.com/UCR-Vision-and-Learning-Group/EMCoP"
+      ],
+      "rootFiles": [
+        "checkpoints",
+        "configs",
+        "docs",
+        "emcop",
+        "scripts",
+        "tests",
+        "LICENSE",
+        "README.md",
+        "requirements.txt"
+      ]
+    },
+    "2612-21097": {
+      "checkedAt": "2026-12-29",
+      "codeStatus": "pending",
+      "codeScope": null,
+      "repository": "https://github.com/wooseong97/LiRA-Merge",
+      "repositoryRole": "pending-implementation",
+      "stars": null,
+      "note": "The authors announce a future release. Only documentation or project assets were visible.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.21097",
+        "https://arxiv.org/pdf/2612.21097v1",
+        "https://github.com/wooseong97/LiRA-Merge"
+      ],
+      "rootFiles": [
+        "docs",
+        "README.md"
+      ]
+    },
+    "2612-19481": {
+      "checkedAt": "2026-12-29",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/H-IAAC/simulated_driving_behavior",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Implementation files visible in the author-linked repository. No code was run.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.19481",
+        "https://arxiv.org/pdf/2612.19481v1",
+        "https://github.com/H-IAAC/simulated_driving_behavior"
+      ],
+      "rootFiles": [
+        "configs",
+        "data",
+        "notebooks",
+        "results",
+        "src",
+        "CITATION.cff",
+        "LICENSE",
+        "README.md"
+      ]
+    },
+    "2608-16354": {
+      "checkedAt": "2026-12-29",
+      "codeStatus": "pending",
+      "codeScope": null,
+      "repository": "https://github.com/Florian-yang/DriveCache",
+      "repositoryRole": "pending-implementation",
+      "stars": null,
+      "note": "The authors announce a future release. Only documentation or project assets were visible.",
+      "evidence": [
+        "https://arxiv.org/abs/2608.16354",
+        "https://arxiv.org/pdf/2608.16354v2",
+        "https://github.com/Florian-yang/DriveCache"
+      ],
+      "rootFiles": [
+        "README.md",
+        "method.png",
+        "motivation.png"
+      ]
+    },
+    "2511-06804": {
+      "checkedAt": "2026-12-29",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/urban-ai-institute/kra35-prismx-agentsumo",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Implementation files visible in the author-linked repository. No code was run.",
+      "evidence": [
+        "https://arxiv.org/abs/2511.06804",
+        "https://arxiv.org/pdf/2511.06804v2",
+        "https://github.com/urban-ai-institute/kra35-prismx-agentsumo"
+      ],
+      "rootFiles": [
+        "agentsumo",
+        "agentsumo_mcp",
+        "assets",
+        "docs",
+        "output",
+        "tests",
+        "web",
+        "CHANGELOG.md",
+        "CITATION.cff",
+        "LICENSE"
+      ]
+    },
+    "2403-02877": {
+      "checkedAt": "2026-12-29",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": "https://github.com/Thinklab-SJTU/ActiveAD",
+      "repositoryRole": "documentation",
+      "stars": null,
+      "note": "The public repository contains a README. Implementation not verified.",
+      "evidence": [
+        "https://arxiv.org/abs/2403.02877",
+        "https://openaccess.thecvf.com/content/CVPR2026/papers/Lu_ActiveAD_Planning-Oriented_Active_Learning_for_End-to-End_Autonomous_Driving_CVPR_2026_paper.pdf",
+        "https://github.com/Thinklab-SJTU/ActiveAD"
+      ],
+      "rootFiles": [
+        "README.md"
+      ]
+    },
+    "borhan-reliable-policy-transfer-2026": {
+      "checkedAt": "2026-12-29",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/szu-ai/safe-driving-drl",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Implementation files visible in the author-linked repository. No code was run.",
+      "evidence": [
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Borhan_Reliable_Policy_Transfer_for_Safety-Aware_End-to-End_Driving_with_Deep_Reinforcement_CVPR_2026_paper.html",
+        "https://openaccess.thecvf.com/content/CVPR2026/papers/Borhan_Reliable_Policy_Transfer_for_Safety-Aware_End-to-End_Driving_with_Deep_Reinforcement_CVPR_2026_paper.pdf",
+        "https://github.com/szu-ai/safe-driving-drl"
+      ],
+      "rootFiles": [
+        "checkpoints",
+        "diagrams",
+        "docs",
+        "graphs",
+        "logs",
+        "results",
+        "screenshot",
+        "scripts",
+        "video",
+        "README.md"
+      ]
+    },
+    "2602-05617": {
+      "checkedAt": "2026-12-29",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/avision-team/XSIM",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Implementation files visible in the author-linked repository. No code was run.",
+      "evidence": [
+        "https://arxiv.org/abs/2602.05617",
+        "https://www.ijcai.org/proceedings/2026/0168.pdf",
+        "https://github.com/avision-team/XSIM",
+        "https://www.ijcai.org/proceedings/2026/168",
+        "https://github.com/whesense/XSIM"
+      ],
+      "rootFiles": [
+        "configs",
+        "third_party",
+        "tools",
+        "LICENSE",
+        "README.md",
+        "THIRD_PARTY_LICENSES.md",
+        "requirements.txt",
+        "setup.py"
+      ]
+    },
+    "2602-05573": {
+      "checkedAt": "2026-12-29",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/avision-team/ViGT",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Implementation files visible in the author-linked repository. No code was run.",
+      "evidence": [
+        "https://arxiv.org/abs/2602.05573",
+        "https://www.ijcai.org/proceedings/2026/0179.pdf",
+        "https://github.com/avision-team/ViGT",
+        "https://www.ijcai.org/proceedings/2026/179",
+        "https://github.com/whesense/ViGT"
+      ],
+      "rootFiles": [
+        "data",
+        "examples",
+        "vigt",
+        "LICENSE",
+        "README.md",
+        "pyproject.toml",
+        "requirements.txt"
+      ]
+    },
+    "2607-07103": {
+      "checkedAt": "2026-12-29",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/benmagnifico/K-Risk",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Implementation files visible in the author-linked repository. No code was run.",
+      "evidence": [
+        "https://arxiv.org/abs/2607.07103",
+        "https://arxiv.org/pdf/2607.07103v1",
+        "https://github.com/benmagnifico/K-Risk"
+      ],
+      "rootFiles": [
+        "docs",
+        "validation",
+        "LICENSE",
+        "README.md",
+        "compute_statistics.py",
+        "generate_AV.py",
+        "generate_expresswayA.py",
+        "generate_freewayB.py",
+        "generate_highd.py",
+        "generate_ind.py"
+      ]
     }
   },
   "lastIncrementalUpdate": {
@@ -12939,6 +13540,41 @@
       ],
       "scope": "Primary-source daily paper and official company-report audit; inspect implementation files and distinguish partial or documentation-only repositories.",
       "discoveryAudit": "data/media-discovery-audit.json"
+    },
+    {
+      "checkedAt": "2026-12-29",
+      "added": [
+        "2612-41626",
+        "2605-28544",
+        "2603-15185",
+        "2510-14677",
+        "2509-23589",
+        "2508-18397",
+        "2506-09981",
+        "2506-09042",
+        "2506-07826",
+        "2505-20981",
+        "2501-15564",
+        "2405-20323",
+        "2106-11810",
+        "borhan-reliable-policy-transfer-2026",
+        "2602-05617",
+        "2602-05573",
+        "2607-07103"
+      ],
+      "promoted": [
+        "2612-40796",
+        "2612-34776",
+        "2612-29142",
+        "2612-21097",
+        "2612-19481",
+        "2608-16354",
+        "2511-06804",
+        "2403-02877"
+      ],
+      "updated": [],
+      "scope": "New primary sources and archive transfers. Repository status assessed separately from implementation availability.",
+      "discoveryAudit": "data/daily-discovery-audit-2026-12-29.json"
     }
   ],
   "catalogPolicy": {

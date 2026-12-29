@@ -6765,6 +6765,206 @@
       "checkedAt": "2026-12-10",
       "status": "unavailable",
       "note": "Not queried this pass; count unknown."
+    },
+    "2612-41626": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-29",
+      "status": "unavailable",
+      "note": "No verified citation count in this pass."
+    },
+    "2605-28544": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-29",
+      "status": "unavailable",
+      "note": "No verified citation count in this pass."
+    },
+    "2603-15185": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-29",
+      "status": "unavailable",
+      "note": "No verified citation count in this pass."
+    },
+    "2510-14677": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-29",
+      "status": "unavailable",
+      "note": "No verified citation count in this pass."
+    },
+    "2509-23589": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-29",
+      "status": "unavailable",
+      "note": "No verified citation count in this pass."
+    },
+    "2508-18397": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-29",
+      "status": "unavailable",
+      "note": "No verified citation count in this pass."
+    },
+    "2506-09981": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-29",
+      "status": "unavailable",
+      "note": "No verified citation count in this pass."
+    },
+    "2506-09042": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-29",
+      "status": "unavailable",
+      "note": "No verified citation count in this pass."
+    },
+    "2506-07826": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-29",
+      "status": "unavailable",
+      "note": "No verified citation count in this pass."
+    },
+    "2505-20981": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-29",
+      "status": "unavailable",
+      "note": "No verified citation count in this pass."
+    },
+    "2501-15564": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-29",
+      "status": "unavailable",
+      "note": "No verified citation count in this pass."
+    },
+    "2405-20323": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-29",
+      "status": "unavailable",
+      "note": "No verified citation count in this pass."
+    },
+    "2106-11810": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-29",
+      "status": "unavailable",
+      "note": "No verified citation count in this pass."
+    },
+    "2612-40796": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-29",
+      "status": "unavailable",
+      "note": "No verified citation count in this pass."
+    },
+    "2612-34776": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-29",
+      "status": "unavailable",
+      "note": "No verified citation count in this pass."
+    },
+    "2612-29142": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-29",
+      "status": "unavailable",
+      "note": "No verified citation count in this pass."
+    },
+    "2612-21097": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-29",
+      "status": "unavailable",
+      "note": "No verified citation count in this pass."
+    },
+    "2612-19481": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-29",
+      "status": "unavailable",
+      "note": "No verified citation count in this pass."
+    },
+    "2608-16354": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-29",
+      "status": "unavailable",
+      "note": "No verified citation count in this pass."
+    },
+    "2511-06804": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-29",
+      "status": "unavailable",
+      "note": "No verified citation count in this pass."
+    },
+    "2403-02877": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-29",
+      "status": "unavailable",
+      "note": "No verified citation count in this pass."
+    },
+    "borhan-reliable-policy-transfer-2026": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-29",
+      "status": "unavailable",
+      "note": "No verified citation count in this pass."
+    },
+    "2602-05617": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-29",
+      "status": "unavailable",
+      "note": "No verified citation count in this pass."
+    },
+    "2602-05573": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-29",
+      "status": "unavailable",
+      "note": "No verified citation count in this pass."
+    },
+    "2607-07103": {
+      "count": null,
+      "source": "OpenAlex",
+      "url": null,
+      "checkedAt": "2026-12-29",
+      "status": "unavailable",
+      "note": "No verified citation count in this pass."
     }
   },
   "failures": []
