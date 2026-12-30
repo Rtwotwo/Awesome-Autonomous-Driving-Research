@@ -1,5 +1,374 @@
 [
   {
+    "id": "2612-45081",
+    "track": "e2e",
+    "name": "ST-JEPA",
+    "title": "ST-JEPA: JEPA-Enhanced Temporal Scene-Trajectory Representation Learning for End-to-End Autonomous Driving",
+    "published": "2026-12",
+    "submitted": "2026-12-28",
+    "venue": "ICLR 2027",
+    "paper": "https://arxiv.org/abs/2612.45081",
+    "authors": [
+      "Cheng Chi",
+      "Yun Wang",
+      "Kaixin Xiong",
+      "Jiayi Guan",
+      "Zhenxin Zhu",
+      "Guang Chen",
+      "Hangjun Ye",
+      "Xin Yang",
+      "Bing Wang"
+    ],
+    "tags": [
+      "Temporal scene–trajectory interaction",
+      "Joint-embedding predictive learning"
+    ],
+    "datasets": [
+      "NAVSIM v1",
+      "NAVSIM v2",
+      "OpenScene",
+      "HUGSIM"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.45081v1",
+      "note": "§4.1 用 navtrain 和 trainval 比较训练规模，在标准测试集评估规划，在 HUGSIM 做零样本闭环测试。"
+    }
+  },
+  {
+    "id": "2612-44827",
+    "track": "e2e",
+    "name": "RePairDrive",
+    "title": "RePairDrive: Contrastive Supervision from Generator Failures for Safer Trajectory Proposals in End-to-End Driving",
+    "published": "2026-12",
+    "submitted": "2026-12-28",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.44827",
+    "authors": [
+      "Mingyu Kim",
+      "Joonhee Lim",
+      "Dogun Kim",
+      "Junseong Kwak",
+      "Yongjae Lee",
+      "Seonmyeong Lee",
+      "Dongsuk Kum"
+    ],
+    "tags": [
+      "Trajectory proposal generation",
+      "Contrastive failure mining"
+    ],
+    "datasets": [
+      "NAVSIM",
+      "HUGSIM",
+      "AlpaSim",
+      "NVIDIA Physical AI AV NuRec"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.44827v1",
+      "note": "实验部分从 NAVSIM 轨迹构建偏好对，闭环迁移评估覆盖 HUGSIM 的 345 个场景和 AlpaSim 中的 441 个 NuRec 验证场景。"
+    }
+  },
+  {
+    "id": "2612-44652",
+    "track": "e2e",
+    "name": "GeoAct",
+    "title": "GeoAct: Queryable Geometric Representations for Autonomous Driving",
+    "published": "2026-12",
+    "submitted": "2026-12-28",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.44652",
+    "authors": [
+      "Hai Yang",
+      "Anqing Jiang",
+      "Wenliang Su",
+      "Yang Chen",
+      "Huiting Wang",
+      "Shuo Wang",
+      "Yuwen Heng",
+      "Nan Li",
+      "Hao Sun"
+    ],
+    "tags": [
+      "Queryable geometry",
+      "Frozen-encoder planning transfer"
+    ],
+    "datasets": [
+      "NAVSIM",
+      "OpenScene",
+      "Projected LiDAR depth",
+      "MoGe-2 depth targets"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.44652v1",
+      "note": "方法与实验用激光测距校准稠密深度伪标签，测试几何与运动预测，并冻结编码器评估规划迁移。"
+    }
+  },
+  {
+    "id": "2612-43249",
+    "track": "e2e",
+    "name": "DAP-R2",
+    "title": "DAP-R2: Autoregressive Driving Policies via Reinforcement Learning and Test-Time Reflection",
+    "published": "2026-12",
+    "submitted": "2026-12-27",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.43249",
+    "authors": [
+      "Bin Zhang",
+      "Ruixun Liu",
+      "Bowen Ye",
+      "Hang Zhao"
+    ],
+    "tags": [
+      "Autoregressive driving policy",
+      "Reinforcement learning",
+      "Test-time reflection"
+    ],
+    "datasets": [
+      "NAVSIM",
+      "HUGSIM (nuScenes split)"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.43249v1",
+      "note": "实验对照 navtest 和 navhard 规划效果，表 VI 用 HUGSIM 的 nuScenes 场景检验四档难度的零样本闭环泛化。"
+    }
+  },
+  {
+    "id": "2612-43213",
+    "track": "e2e",
+    "name": "ReSightDrive",
+    "title": "ReSightDrive:Learning from Privileged Futures and Sample Disagreement in World-Action Models",
+    "published": "2026-12",
+    "submitted": "2026-12-24",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.43213",
+    "authors": [
+      "Yuhao Su",
+      "Boyang Jia",
+      "Wanjun Du",
+      "Jiawei Pan",
+      "Yang Li",
+      "Shunli Zhang"
+    ],
+    "tags": [
+      "World–action modeling",
+      "Privileged future supervision",
+      "Sample disagreement"
+    ],
+    "datasets": [
+      "NAVSIM",
+      "SimScale",
+      "PhysicalAI-AV",
+      "WOD-E2E"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.43213v1",
+      "note": "实验以 navtrain 训练、navtest 与 navhard 评测，对比加入 SimScale 数据的效果，在另两套驾驶基准分别训练与评估。"
+    }
+  },
+  {
+    "id": "2612-42925",
+    "track": "e2e",
+    "name": "Agentic Controller Training",
+    "title": "Agentic Iterative Training of Driving Controllers on Imperfect Behaviors",
+    "published": "2026-12",
+    "submitted": "2026-12-26",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.42925",
+    "authors": [
+      "Yuang Geng",
+      "Jianan Gu",
+      "Zhongzheng Ren Zhang",
+      "Kang Gao",
+      "Kang Yang",
+      "Ivan Ruchkin"
+    ],
+    "tags": [
+      "Autonomous racing",
+      "Agent-guided iterative controller training"
+    ],
+    "datasets": [
+      "DonkeyCar",
+      "Self-collected imperfect driving demonstrations"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.42925v1",
+      "note": "实验在实体小车赛道迭代筛选训练示范，以横向偏差衡量控制器的跟踪能力。"
+    }
+  },
+  {
+    "id": "2612-42905",
+    "track": "e2e",
+    "name": "Vision–Action Cleaning",
+    "title": "Unsupervised Vision-Action Misbehavior Detection for Iterative Cleaning of Training Data in Autonomous Driving",
+    "published": "2026-12",
+    "submitted": "2026-12-26",
+    "venue": "IROS 2026",
+    "paper": "https://arxiv.org/abs/2612.42905",
+    "authors": [
+      "Yuang Geng",
+      "Zhongzheng Ren Zhang",
+      "Jianan Gu",
+      "Boyang Zhang",
+      "Kang Yang",
+      "Ivan Ruchkin"
+    ],
+    "tags": [
+      "Training data cleaning",
+      "Unsupervised vision–action inconsistency detection"
+    ],
+    "datasets": [
+      "DonkeyCar",
+      "Self-collected racing demonstrations"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.42905v1",
+      "note": "实验用实体赛车的图像与动作记录检查单次误行为检测，再迭代过滤并重训控制器。"
+    },
+    "doi": "10.1109/IROS61738.2026.11777147"
+  },
+  {
+    "id": "2612-42869",
+    "track": "e2e",
+    "name": "DriveMem",
+    "title": "DriveMem: Graph Memory for Experience-Guided Trajectory Selection in Autonomous Driving",
+    "published": "2026-12",
+    "submitted": "2026-12-26",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.42869",
+    "authors": [
+      "Haipeng Liu",
+      "Ben Lu",
+      "Huimin Wang",
+      "Yiming Shu",
+      "Pei Liu",
+      "Bihao Cui",
+      "Teng Zhang",
+      "Kun Zhan",
+      "Jun Ma"
+    ],
+    "tags": [
+      "Experience retrieval",
+      "Graph memory",
+      "Trajectory reranking"
+    ],
+    "datasets": [
+      "NAVSIM (OpenScene/nuPlan)",
+      "WOD-E2E"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.42869v1",
+      "note": "§4.1 使用驾驶经验建图，在 NAVSIM 评测规划，在 Waymo 长尾场景上评测位移误差和偏好评分。"
+    }
+  },
+  {
+    "id": "2612-42813",
+    "track": "e2e",
+    "name": "Scenario-Driven Post-Training",
+    "title": "Scenario-Driven Post-Training of End-to-End Autonomous Driving Models via Dual-Source Trajectory Distillation",
+    "published": "2026-12",
+    "submitted": "2026-12-26",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.42813",
+    "authors": [
+      "Wei Liu",
+      "Fengxiang Guo",
+      "Yonggang Liu",
+      "Fuxing Wei",
+      "Zheng Chen",
+      "Bowen Chen"
+    ],
+    "tags": [
+      "UniAD post-training",
+      "Intervention mining",
+      "Dual-source trajectory supervision"
+    ],
+    "datasets": [
+      "CARLA ScenarioRunner",
+      "ADISS-20",
+      "Bench2Drive v0.0.4",
+      "Teacher interventions",
+      "Autonomous reference drives"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.42813v1",
+      "note": "§3 在仿真中收集教师纠偏和自主驾驶参考轨迹，按场景划分套件测试后训练的闭环效果。"
+    }
+  },
+  {
+    "id": "2612-41799",
+    "track": "e2e",
+    "name": "FieldDrive",
+    "title": "FieldDrive: Field-Guided One-Step Trajectory Generation and Reward Optimization for Autonomous Driving",
+    "published": "2026-12",
+    "submitted": "2026-12-25",
+    "venue": "ICLR 2027",
+    "paper": "https://arxiv.org/abs/2612.41799",
+    "authors": [
+      "Yiming Hu",
+      "Xueyi Liu",
+      "Junli Wang",
+      "Yiqing Zhang",
+      "Zichong Gu",
+      "Wei Du",
+      "Xun Yang",
+      "Dong Pan",
+      "Ningyu Che",
+      "Jie Ling",
+      "Qiankun Yu",
+      "Qichao Zhang"
+    ],
+    "tags": [
+      "One-step trajectory generation",
+      "Field guidance",
+      "Reward optimization"
+    ],
+    "datasets": [
+      "NAVSIM v1",
+      "NAVSIM v2",
+      "OpenScene (nuPlan)"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.41799v1",
+      "note": "§5.1 从训练专家轨迹聚类得到轨迹词表，在 navtrain 训练、navtest 评估规划和奖励优化。"
+    }
+  },
+  {
+    "id": "2612-41560",
+    "track": "e2e",
+    "name": "Zonotope Trees",
+    "title": "Zonotope Trees: Robust Motion Planning via Backward Reachability",
+    "published": "2026-12",
+    "submitted": "2026-12-24",
+    "venue": "Working manuscript 2026",
+    "paper": "https://arxiv.org/abs/2612.41560",
+    "authors": [
+      "Mohamed Serry",
+      "Jun Liu"
+    ],
+    "tags": [
+      "Robust motion planning",
+      "Backward reachability"
+    ],
+    "datasets": [
+      "Simulated kinematic bicycle",
+      "Planar and 3D quadrotor models"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.41560v1",
+      "note": "数值实验用四维运动学自行车和两类飞行器模型验证可达性与鲁棒规划，驾驶关联限于自行车模型。作者标为工作稿。"
+    }
+  },
+  {
     "id": "2612-40291",
     "track": "e2e",
     "name": "SpecDrive",
@@ -166,13 +535,24 @@
       "Synthetic Gaussian simulations"
     ],
     "authors": [
-      "Zhiguo Zhao"
+      "Zhiguo Zhao",
+      "Sanshan Gao",
+      "Xiaoxi Hu",
+      "Can Xu",
+      "Senyun Kuang",
+      "Wu Peng",
+      "Zhengxian Chen",
+      "Yue Cui",
+      "Hongming Li",
+      "Shulin Wu",
+      "Jun Li"
     ],
     "datasetVerification": {
       "status": "verified",
-      "source": "https://arxiv.org/pdf/2612.34088v1",
+      "source": "https://arxiv.org/pdf/2612.34088v2",
       "note": "正文及附录按日志划分 nuPlan 训练、开发与评测样本，用高斯模拟检查估计性质，在 NAVTEST 回放及跟车响应条件下闭环验证。"
-    }
+    },
+    "updated": "2026-12-28"
   },
   {
     "id": "2612-32028",
@@ -1443,12 +1823,15 @@
     "venue": "arXiv 2026",
     "paper": "https://arxiv.org/abs/2611.30389",
     "tags": [
-      "Mixture of Experts",
-      "Adaptive Computation"
+      "Agentic expert routing",
+      "Planning compute scheduling"
     ],
     "datasets": [
       "Bench2Drive v0.0.3",
-      "Bench2Drive v0.0.4"
+      "Bench2Drive v0.0.4",
+      "CARLA 0.9.15",
+      "Development route rollouts",
+      "PDM-Lite reference plans"
     ],
     "authors": [
       "Qihang Huang",
@@ -1461,11 +1844,11 @@
       "Chen Lv"
     ],
     "datasetVerification": {
-      "status": "unconfirmed",
-      "note": "Original dataset evidence is incomplete. Recheck the experiment settings and data sources.",
-      "source": "https://arxiv.org/abs/2611.30389"
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2611.30389v2",
+      "note": "§5.1 及补充材料用专家参考与开发路线拟合路由和计算调度，在两版各 220 条测试路线评测闭环驾驶。"
     },
-    "review": "abstract"
+    "updated": "2026-12-28"
   },
   {
     "id": "2611-27330",
@@ -2109,27 +2492,33 @@
     "venue": "arXiv 2026",
     "paper": "https://arxiv.org/abs/2609.21486",
     "tags": [
-      "Occupancy Representation",
-      "Token Representation",
-      "Risk-Aware Planning"
+      "Register-based planning",
+      "Risk-aware occupancy prediction"
     ],
     "datasets": [
-      "NAVSIM"
+      "NAVSIM v1 navtest",
+      "NAVSIM v2 navhard-two-stage",
+      "RiskOcc targets"
     ],
     "authors": [
       "Jiaxing Chen",
       "Hengduo Zou",
       "YuKai Qin",
       "Yiren Zhao",
+      "Shangyu Fu",
+      "Guantian Zheng",
+      "Fan Zhu",
       "Lidong Yu",
       "Bolin Gao"
     ],
     "submitted": "2026-09-18",
     "datasetVerification": {
-      "status": "unconfirmed",
-      "note": "Original dataset evidence is incomplete. Recheck the experiment settings and data sources.",
-      "source": "https://arxiv.org/abs/2609.21486"
-    }
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2609.21486v2",
+      "note": "§4.1 以风险占用监督辅助轨迹选择，在 v1 每场景比较 64 条候选，v2 两阶段测试改用预测风险占用。"
+    },
+    "updated": "2026-12-25",
+    "name": "RRDrive"
   },
   {
     "id": "2609-21470",
@@ -3333,6 +3722,72 @@
     }
   },
   {
+    "id": "2612-42345",
+    "track": "vla",
+    "name": "RPDrive",
+    "title": "RPDrive: Rich Multi-Teacher Distillation for Plain Driving VLMs",
+    "published": "2026-12",
+    "submitted": "2026-12-25",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.42345",
+    "authors": [
+      "Jesper Ericsson",
+      "Thomas Gustafsson",
+      "Mohammad Nazari",
+      "Truls Nyberg",
+      "Olov Andersson"
+    ],
+    "tags": [
+      "Driving VQA",
+      "Multi-teacher feature distillation"
+    ],
+    "datasets": [
+      "nuScenes",
+      "nuScenes-QA",
+      "NuInstruct",
+      "OmniDrive",
+      "DriveLM",
+      "FineVision",
+      "Depth Anything V3, DINOv3 and V-DPM features"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.42345v1",
+      "note": "实验将驾驶问答与通用问答分别采样，使用三类教师特征作辅助监督，再微调并评测场景问答与驾驶任务。"
+    }
+  },
+  {
+    "id": "2612-43208",
+    "track": "vla",
+    "name": "DriveTime-R1",
+    "title": "DriveTime-R1: Enhancing VLMs for Temporal Grounding in Autonomous Driving Scenarios via Reinforcement Learning with Verifiable Rewards",
+    "published": "2026-12",
+    "submitted": "2026-12-24",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.43208",
+    "authors": [
+      "Shahin Atakishiyev",
+      "Housam Babiker",
+      "Mi-Young Kim",
+      "Randy Goebel"
+    ],
+    "tags": [
+      "Driving video temporal grounding",
+      "Reinforcement fine-tuning"
+    ],
+    "datasets": [
+      "BDD-X",
+      "BDD-TG",
+      "LingoQA",
+      "SUTD-TrafficQA"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.43208v1",
+      "note": "实验从 BDD-X 构造事件时段监督，以 BDD-TG 评估定位，图 5 报告在另两套驾驶视频问答数据上的泛化。"
+    }
+  },
+  {
     "id": "2612-41273",
     "track": "vla",
     "name": "TestDrive",
@@ -4115,11 +4570,13 @@
     "venue": "arXiv 2026",
     "paper": "https://arxiv.org/abs/2612.03080",
     "tags": [
-      "Safety-Aware Routing",
-      "Mixture-of-Experts",
-      "Real-Time vision-language-action model"
+      "Safety-critical VLA routing",
+      "Deterministic expert selection"
     ],
-    "datasets": [],
+    "datasets": [
+      "SHOT (nuScenes keyframes)",
+      "Vehicle stopping simulation"
+    ],
     "authors": [
       "Zikun Guo",
       "Chongchong Song",
@@ -4128,11 +4585,11 @@
       "Rongjin Zou"
     ],
     "datasetVerification": {
-      "status": "unconfirmed",
-      "note": "Original dataset evidence is incomplete. Recheck the experiment settings and data sources.",
-      "source": "https://arxiv.org/abs/2612.03080"
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.03080v2",
+      "note": "§5.1 按场景切分 15,106 帧突发危险样本，用训练集拟合、验证集校准、测试集评估，另以制动运动学模拟安全后果。"
     },
-    "review": "abstract"
+    "updated": "2026-12-26"
   },
   {
     "id": "2612-06007",
@@ -4257,6 +4714,43 @@
       "source": "https://arxiv.org/abs/2612.01352"
     },
     "review": "abstract"
+  },
+  {
+    "id": "2611-06160",
+    "track": "vla",
+    "name": "DSRS-Net",
+    "title": "DSRS: Teaching MLLMs to Perceive, Reason, and Segment in Complex Driving Scenes",
+    "published": "2026-11",
+    "submitted": "2026-11-04",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2611.06160",
+    "authors": [
+      "Sicen Guo",
+      "Zhengfei Song",
+      "Kuan-Hsun Chen",
+      "Xu Huang",
+      "Ping Zhong",
+      "Wei Ye",
+      "Shaoyi Du",
+      "Rui Fan"
+    ],
+    "tags": [
+      "Driving reasoning segmentation",
+      "Depth-guided multimodal fusion"
+    ],
+    "datasets": [
+      "DSRS",
+      "ReasonSeg",
+      "RefCOCO",
+      "RefCOCO+",
+      "RefCOCOg"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2611.06160v2",
+      "note": "实验在自建驾驶问题与掩码集上比较推理分割，另检验通用指代表达分割的迁移能力。"
+    },
+    "updated": "2026-12-25"
   },
   {
     "id": "2611-28079",
@@ -4567,34 +5061,6 @@
       "status": "unconfirmed",
       "note": "Original dataset evidence is incomplete. Recheck the experiment settings and data sources.",
       "source": "https://arxiv.org/abs/2611.27638"
-    },
-    "review": "abstract"
-  },
-  {
-    "id": "2611-24376",
-    "track": "vla",
-    "name": "Counterfactual Reasoning Revisited",
-    "title": "Teaching VLMs What to Say, Not How to Reason: Rethinking Counterfactual Reasoning in Autonomous Driving",
-    "published": "2026-11",
-    "submitted": "2026-11-18",
-    "venue": "arXiv 2026",
-    "paper": "https://arxiv.org/abs/2611.24376",
-    "tags": [
-      "Counterfactual Reasoning",
-      "Causal Grounding"
-    ],
-    "datasets": [
-      "Nexar Dashcam Collision Prediction",
-      "COOOL"
-    ],
-    "authors": [
-      "Hayeon Oh",
-      "Donghwan Lee"
-    ],
-    "datasetVerification": {
-      "status": "unconfirmed",
-      "note": "Original dataset evidence is incomplete. Recheck the experiment settings and data sources.",
-      "source": "https://arxiv.org/abs/2611.24376"
     },
     "review": "abstract"
   },
@@ -5549,6 +6015,35 @@
       "note": "Original dataset evidence is incomplete. Recheck the experiment settings and data sources.",
       "source": "https://arxiv.org/abs/2606.08525"
     }
+  },
+  {
+    "id": "2605-24531",
+    "track": "vla",
+    "name": "NudgeVAD",
+    "title": "NudgeVAD: Language-Nudged End-to-End Driving via FiLM Residuals",
+    "published": "2026-05",
+    "submitted": "2026-05-23",
+    "venue": "CVPR 2026 doScenes Challenge report",
+    "paper": "https://arxiv.org/abs/2605.24531",
+    "authors": [
+      "Chieh-Chi Yang",
+      "Yu-Hsiang Chen",
+      "Yi-Ting Chen"
+    ],
+    "tags": [
+      "Language-conditioned planning",
+      "FiLM residual control"
+    ],
+    "datasets": [
+      "doScenes",
+      "nuScenes"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2605.24531v2",
+      "note": "赛题技术说明的实验设置使用 nuScenes 衍生的 doScenes 指令任务，评测六秒开环轨迹，指令推断仅用历史运动。"
+    },
+    "updated": "2026-12-27"
   },
   {
     "id": "2605-21061",
@@ -6778,6 +7273,72 @@
     }
   },
   {
+    "id": "2612-42853",
+    "track": "world-model",
+    "name": "AnchorGen",
+    "title": "AnchorGen: Consistent 3D Vehicle Asset Generation from Sparse Roadside Observations",
+    "published": "2026-12",
+    "submitted": "2026-12-26",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.42853",
+    "authors": [
+      "Yunong Mao",
+      "Yichen Zhang",
+      "Ruixue Zong",
+      "Miaoxin Shen",
+      "Lei He"
+    ],
+    "tags": [
+      "Vehicle asset generation",
+      "Sparse roadside views",
+      "3D anchor conditioning"
+    ],
+    "datasets": [
+      "Roadside",
+      "Vehicle foreground masks"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.42853v1",
+      "note": "§IV-A 从固定路口相机采集的多视角图像裁出超过 500 辆车及前景掩码，用于比较稀疏观测下的三维重建。"
+    }
+  },
+  {
+    "id": "2612-41988",
+    "track": "world-model",
+    "name": "CoMO4D",
+    "title": "CoMO4D: Temporally Consistent Multi-Object 4D Generation from a Single Monocular Video",
+    "published": "2026-12",
+    "submitted": "2026-12-25",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.41988",
+    "authors": [
+      "Zhenyong Wei",
+      "Wangzheng Cheng",
+      "Hao Yang",
+      "Ziyi Zhu",
+      "Weizhong Zhang",
+      "Zhongming Jin",
+      "Xian-Sheng Hua"
+    ],
+    "tags": [
+      "Monocular 4D reconstruction",
+      "Multi-object temporal consistency"
+    ],
+    "datasets": [
+      "CoScene4D (CARLA)",
+      "nuScenes",
+      "V2X-Sep",
+      "Waymo",
+      "PandaSet"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.41988v1",
+      "note": "训练使用前两套数据，后三套作为独立测试域，分别评价姿态和前景外观的跨域一致性。"
+    }
+  },
+  {
     "id": "2612-41130",
     "track": "world-model",
     "name": "FORA",
@@ -7081,9 +7642,8 @@
     "venue": "arXiv 2026",
     "paper": "https://arxiv.org/abs/2612.32502",
     "tags": [
-      "3D world generation",
-      "Joint camera and LiDAR simulation",
-      "Gaussian rendering"
+      "Multimodal 3D world generation",
+      "Joint camera and LiDAR simulation"
     ],
     "datasets": [
       "Waymo Open Dataset",
@@ -7098,9 +7658,10 @@
     ],
     "datasetVerification": {
       "status": "verified",
-      "source": "https://arxiv.org/pdf/2612.32502v1",
+      "source": "https://arxiv.org/pdf/2612.32502v2",
       "note": "实验章节用 Waymo 与 Argoverse 2 做室外场景生成和传感器评估，在 ScanNet++、3D-FRONT 上比较室内生成。"
-    }
+    },
+    "updated": "2026-12-25"
   },
   {
     "id": "2612-30103",
@@ -9262,6 +9823,39 @@
     }
   },
   {
+    "id": "2608-01049",
+    "track": "world-model",
+    "name": "DENSEWORLD-115k",
+    "title": "Can a World Model of Traffic Scenes Predict Crowded South Asian Streets?",
+    "published": "2026-08",
+    "submitted": "2026-08-02",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2608.01049",
+    "authors": [
+      "Gaytri Jena",
+      "Kapil Wanaskar",
+      "Aman Chadha",
+      "Vinija Jain",
+      "Vasu Sharma",
+      "Amitava Das"
+    ],
+    "tags": [
+      "Traffic world modeling",
+      "Dense urban motion prediction"
+    ],
+    "datasets": [
+      "DENSEWORLD-115k",
+      "BDD100K",
+      "nuScenes"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2608.01049v2",
+      "note": "第 2 节用印度 22 城的街景视频建模拥挤交通，与后两套数据的同类场景对照密度分布。"
+    },
+    "updated": "2026-12-25"
+  },
+  {
     "id": "2608-22187",
     "track": "world-model",
     "name": "BehaviorWorldGen",
@@ -9381,11 +9975,12 @@
     "venue": "arXiv 2026",
     "paper": "https://arxiv.org/abs/2608.10107",
     "tags": [
-      "World-Action Modeling",
-      "4D Scene Representation"
+      "4D world–action modeling",
+      "Geometric consistency supervision"
     ],
     "datasets": [
-      "NAVSIM"
+      "NAVSIM v1/v2",
+      "Video-derived depth and geometry features"
     ],
     "authors": [
       "Jiacheng Fu",
@@ -9402,10 +9997,11 @@
     ],
     "submitted": "2026-08-10",
     "datasetVerification": {
-      "status": "unconfirmed",
-      "note": "Original dataset evidence is incomplete. Recheck the experiment settings and data sources.",
-      "source": "https://arxiv.org/abs/2608.10107"
-    }
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2608.10107v2",
+      "note": "实验分两阶段在 navtrain 训练，利用真实视频提取辅助深度和几何特征，在 navtest、navhard 评估规划。"
+    },
+    "updated": "2026-12-27"
   },
   {
     "id": "2607-13410",
@@ -9508,6 +10104,39 @@
       "note": "Original dataset evidence is incomplete. Recheck the experiment settings and data sources.",
       "source": "https://arxiv.org/abs/2607.20988"
     }
+  },
+  {
+    "id": "2606-26007",
+    "track": "world-model",
+    "name": "Support-Aware Street Gaussians",
+    "title": "From Sparse and Imperfect 2D Anchors to Consistent 3D Gaussian Street Scenes: Support-Aware Appearance Distillation",
+    "published": "2026-06",
+    "submitted": "2026-06-24",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2606.26007",
+    "authors": [
+      "Long Cao",
+      "Zhongquan Wang",
+      "Jie Li",
+      "Yuhan Chen",
+      "Kefei Qian",
+      "Xiangfei Huang",
+      "Guofa Li"
+    ],
+    "tags": [
+      "3D Gaussian street reconstruction",
+      "Sparse teacher anchors"
+    ],
+    "datasets": [
+      "Waymo Open Dataset",
+      "Rendered lighting variants"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2606.26007v2",
+      "note": "实验用四处静态街景测试三种光照及稀疏教师锚点，在固定相机视角对照教师失效情形。"
+    },
+    "updated": "2026-12-25"
   },
   {
     "id": "2606-31875",
@@ -10245,6 +10874,36 @@
     }
   },
   {
+    "id": "2310-18847",
+    "track": "world-model",
+    "name": "BEV World Model",
+    "title": "Bird's Eye View Based Pretrained World model for Visual Navigation",
+    "published": "2023-10",
+    "submitted": "2023-10-28",
+    "venue": "ISRR 2024",
+    "paper": "https://arxiv.org/abs/2310.18847",
+    "authors": [
+      "Kiran Lekkala",
+      "Chen Liu",
+      "Laurent Itti"
+    ],
+    "tags": [
+      "Bird’s-eye view world model",
+      "Visual navigation transfer"
+    ],
+    "datasets": [
+      "CARLA",
+      "Self-collected street-view sequences",
+      "Differential-drive robot"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2310.18847v3",
+      "note": "实验以仿真驾驶数据训练感知与记忆模块，用仿真和真实街景验证，并在差速机器人测试导航迁移。"
+    },
+    "updated": "2026-12-25"
+  },
+  {
     "id": "2612-16385",
     "track": "rsi",
     "name": "DriveSurgeon",
@@ -10493,14 +11152,17 @@
     "venue": "arXiv 2026",
     "paper": "https://arxiv.org/abs/2611.30438",
     "tags": [
-      "System Evolution",
-      "Runtime Orchestration"
+      "Runtime planner orchestration",
+      "Closed-loop system evolution"
     ],
     "datasets": [
       "Bench2Drive v0.0.3",
       "Bench2Drive v0.0.4",
       "Fail2Drive",
-      "Longest6"
+      "Longest6",
+      "CARLA",
+      "PDM-Lite expert contexts",
+      "Teacher-reviewed relation labels"
     ],
     "authors": [
       "Qihang Huang",
@@ -10514,11 +11176,11 @@
       "Chen Lv"
     ],
     "datasetVerification": {
-      "status": "unconfirmed",
-      "note": "Original dataset evidence is incomplete. Recheck the experiment settings and data sources.",
-      "source": "https://arxiv.org/abs/2611.30438"
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2611.30438v2",
+      "note": "§4.1 和附录 E 先用专家场景与关系标注训练 VLM，再按任务划分仿真路线，以两版 Bench2Drive 和 Fail2Drive 检验系统演化，保留 Longest6 的 36 条路线用于冻结后的评测。"
     },
-    "review": "abstract"
+    "updated": "2026-12-28"
   },
   {
     "id": "2611-25604",
@@ -11101,6 +11763,390 @@
       "status": "unconfirmed",
       "note": "Original dataset evidence is incomplete. Recheck the experiment settings and data sources.",
       "source": "https://doi.org/10.1016/j.trc.2022.103656"
+    }
+  },
+  {
+    "id": "2612-44702",
+    "track": "perception-other",
+    "name": "GOOD-LO",
+    "title": "GOOD-LO: Geometry-Guided On-Demand Doppler Fusion for Robust FMCW LiDAR Odometry",
+    "published": "2026-12",
+    "submitted": "2026-12-28",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.44702",
+    "authors": [
+      "Xiaofeng Gao",
+      "Jibo Wang",
+      "Yuxuan Zhang",
+      "Yiliang Zhou",
+      "Zheng Fang"
+    ],
+    "tags": [
+      "FMCW LiDAR odometry",
+      "Geometry-gated Doppler fusion"
+    ],
+    "datasets": [
+      "Boreas-RT",
+      "Picking Up Speed",
+      "Self-collected FMCW LiDAR sequences"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.44702v1",
+      "note": "§IV-A 用公开序列与自采道路及隧道数据评测速度估计、动态干扰和退化几何下的里程计误差。"
+    }
+  },
+  {
+    "id": "2612-44508",
+    "track": "perception-other",
+    "name": "Gravity-Anchored Tilt Correction",
+    "title": "Gravity-Anchored Tilt Correction: A Plug-in Layer that Suppresses Height Drift in LiDAR-Inertial Odometry",
+    "published": "2026-12",
+    "submitted": "2026-12-28",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.44508",
+    "authors": [
+      "Lingtong Zhong",
+      "Binbin Li",
+      "Guoqing Chen"
+    ],
+    "tags": [
+      "LiDAR–inertial odometry",
+      "Gravity-based height drift correction"
+    ],
+    "datasets": [
+      "Odyssey",
+      "Boreas-RT",
+      "MulRan",
+      "NTU4DRadLM"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.44508v1",
+      "note": "表 III 按路线列出激光和惯性序列，用于标定倾角校正参数与评估累计高度漂移。"
+    }
+  },
+  {
+    "id": "2612-44468",
+    "track": "perception-other",
+    "name": "AutoLabel",
+    "title": "Label-Efficient Semantic Annotation of Driving Behavior",
+    "published": "2026-12",
+    "submitted": "2026-12-28",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.44468",
+    "authors": [
+      "Osho Osho",
+      "Suchetana Chakraborty"
+    ],
+    "tags": [
+      "Driving behavior annotation",
+      "Unsupervised clustering",
+      "Semantic label assignment"
+    ],
+    "datasets": [
+      "NGSIM",
+      "UAH",
+      "In-house driving trips"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.44468v1",
+      "note": "实验协议按车辆或行程切分三个来源，用未标注信号聚类，人工逐实例标注用于评价行为分类。"
+    }
+  },
+  {
+    "id": "2612-44390",
+    "track": "perception-other",
+    "name": "CRISP-SLAM",
+    "title": "CRISP-SLAM: Calibration-Free Rotation-Consistent Feed-Forward-Guided Monocular SLAM for Kilometer-Scale Driving",
+    "published": "2026-12",
+    "submitted": "2026-12-28",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.44390",
+    "authors": [
+      "Guoqing Chen",
+      "Lingtong Zhong",
+      "Long Zhuang",
+      "Binbin Li"
+    ],
+    "tags": [
+      "Monocular driving SLAM",
+      "Rotation consistency",
+      "Metric scale estimation"
+    ],
+    "datasets": [
+      "nuScenes",
+      "KITTI",
+      "KITTI-360"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.44390v1",
+      "note": "方法用 nuScenes 的 180 个场景构造多视场尺度训练样本，实验在两套 KITTI 路线测轨迹误差。"
+    }
+  },
+  {
+    "id": "2612-43317",
+    "track": "perception-other",
+    "name": "Scene-SSM",
+    "title": "Scene-SSM: A World-Anchored State Space Memory for Streaming LiDAR Semantic Segmentation",
+    "published": "2026-12",
+    "submitted": "2026-12-27",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.43317",
+    "authors": [
+      "Sheng-Wei Chan",
+      "Hsin-Jui Pan",
+      "Chun-Po Shen",
+      "Chia-Min Lin",
+      "Yung-Che Wang",
+      "Jen-Shiun Chiang"
+    ],
+    "tags": [
+      "Streaming LiDAR segmentation",
+      "World-anchored state space memory"
+    ],
+    "datasets": [
+      "SemanticKITTI"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.43317v1",
+      "note": "§4.1 使用序列 00–07 和 09–10 训练，在留出的序列验证逐帧语义分割及记忆效果。"
+    }
+  },
+  {
+    "id": "2612-42503",
+    "track": "perception-other",
+    "name": "DPM",
+    "title": "Dynamic Perception Model (DPM): A Hybrid Physics and Deep Learning Approach for Interpretable Car-Following Modeling",
+    "published": "2026-12",
+    "submitted": "2026-12-26",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.42503",
+    "authors": [
+      "Yan Chen",
+      "Yunmei Liu"
+    ],
+    "tags": [
+      "Car-following simulation",
+      "Physics-informed perception modeling"
+    ],
+    "datasets": [
+      "NGSIM I-80",
+      "NGSIM US-101"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.42503v1",
+      "note": "实验的数据说明使用两处高速公路的跟车轨迹训练与检验混合感知模型，服务于自动驾驶交通仿真。"
+    }
+  },
+  {
+    "id": "2612-42403",
+    "track": "perception-other",
+    "name": "RaTrack2",
+    "title": "RaTrack2: Revisiting Moving Object Detection and Tracking with 4D Radar Point Cloud",
+    "published": "2026-12",
+    "submitted": "2026-12-25",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.42403",
+    "authors": [
+      "Aldrich Zhijun Pan",
+      "Hantao Zhong"
+    ],
+    "tags": [
+      "4D radar tracking",
+      "Moving object detection"
+    ],
+    "datasets": [
+      "View of Delft"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.42403v2",
+      "note": "实验设置用 VoD 点云训练，在验证集评测检测与跟踪，测试标签不公开。文内关联仓库目前仅能核对到前作。"
+    },
+    "updated": "2026-12-29"
+  },
+  {
+    "id": "2612-42100",
+    "track": "perception-other",
+    "name": "DuoLoc",
+    "title": "DuoLoc: Fusing Multi-Planar Bird's-Eye and Range Views for Real-Time LiDAR Localization",
+    "published": "2026-12",
+    "submitted": "2026-12-25",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.42100",
+    "authors": [
+      "Ayaan Choudhury",
+      "Avinash Sharma"
+    ],
+    "tags": [
+      "LiDAR localization",
+      "Multi-planar BEV and range view fusion"
+    ],
+    "datasets": [
+      "QEOxford",
+      "NCLT"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.42100v1",
+      "note": "实验按采集时段分开训练和定位评测，检查同地点点云配准后与参考位姿的偏差。"
+    }
+  },
+  {
+    "id": "2612-42075",
+    "track": "perception-other",
+    "name": "UrbanMOT",
+    "title": "UrbanMOT: A Multi-Object Tracking Benchmark in Severely Occluded Multi-Class Environments",
+    "published": "2026-12",
+    "submitted": "2026-12-25",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.42075",
+    "authors": [
+      "Aulia Rahman",
+      "Daisuke Fukuda"
+    ],
+    "tags": [
+      "Roadside multi-object tracking",
+      "Occlusion handling",
+      "Cross-site evaluation"
+    ],
+    "datasets": [
+      "UrbanMOT",
+      "COCO"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.42075v1",
+      "note": "数据集章节按 32 个机位划分交通视频，COCO 权重初始化检测器，表 3 及跟踪实验比较跨地点检测与身份保持。"
+    }
+  },
+  {
+    "id": "2612-42001",
+    "track": "perception-other",
+    "name": "V2X-NeSy",
+    "title": "V2X-NeSy: Learning What Not to Transmit in Cooperative 3D Perception",
+    "published": "2026-12",
+    "submitted": "2026-12-25",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.42001",
+    "authors": [
+      "Hu Xu",
+      "Jianfeng Xu"
+    ],
+    "tags": [
+      "Cooperative 3D detection",
+      "Neuro-symbolic message selection"
+    ],
+    "datasets": [
+      "V2XSet",
+      "DAIR-V2X-C"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.42001v1",
+      "note": "§4.1 用仿真和实采协同感知数据比较三维检测精度和实际通信比特开销。"
+    }
+  },
+  {
+    "id": "2612-41852",
+    "track": "perception-other",
+    "name": "DIVE-Mapping",
+    "title": "DIVE-Mapping: Metric-Divergence-Guided Large-Scale Multi-Session LiDAR Mapping",
+    "published": "2026-12",
+    "submitted": "2026-12-25",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.41852",
+    "authors": [
+      "Xiaoyi Zhong",
+      "Lijie Wang",
+      "Xieyuanli Chen",
+      "Yuxin Fan",
+      "Shuhang Ji",
+      "Kenghou Hoi",
+      "Qianhao Wang",
+      "Jialiang Hou",
+      "Fei Gao"
+    ],
+    "tags": [
+      "Multi-session LiDAR mapping",
+      "Metric divergence",
+      "Pose graph optimization"
+    ],
+    "datasets": [
+      "MCD",
+      "Oxford Spires",
+      "S3E",
+      "MARS-LVIG",
+      "GEODE",
+      "Self-collected LiDAR recordings"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.41852v1",
+      "note": "实验及表 I 从五个公开来源和自采数据选择多会话序列，对照轨迹误差、建图、重定位与计算成本。"
+    }
+  },
+  {
+    "id": "2612-41645",
+    "track": "perception-other",
+    "name": "HippoMapping",
+    "title": "HippoMapping: A Hippocampal-Inspired Cognitive Mapping",
+    "published": "2026-12",
+    "submitted": "2026-12-25",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.41645",
+    "authors": [
+      "Duc Pham",
+      "Anh Nguyen",
+      "Tuan Dang"
+    ],
+    "tags": [
+      "Visual topological mapping",
+      "Hippocampal memory"
+    ],
+    "datasets": [
+      "AI2-THOR",
+      "KITTI Odometry"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.41645v1",
+      "note": "实验以十个室内场景采集 RGB 轨迹，再用 KITTI 室外驾驶序列检验拓扑地图与定位。"
+    }
+  },
+  {
+    "id": "2612-44374",
+    "track": "perception-other",
+    "name": "T-HATS",
+    "title": "Temporal Hazard-Aware Traffic Scene Graph Generation for Ego-Centric Hazard Reasoning",
+    "published": "2026-12",
+    "submitted": "2026-12-28",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.44374",
+    "authors": [
+      "Yaoqi Huang",
+      "Julie Stephany Berrio Perez",
+      "Mao Shan",
+      "Stewart Worrall"
+    ],
+    "tags": [
+      "Temporal traffic scene graphs",
+      "Ego-centric hazard reasoning"
+    ],
+    "datasets": [
+      "Cityscapes",
+      "Honda-571",
+      "Syn-1043"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.44374v1",
+      "note": "数据与实验在 Cityscapes 子集添加实体关系和严重度标注，用实拍和合成片段检验二分类风险迁移。"
     }
   },
   {
@@ -16510,13 +17556,17 @@
     "title": "SwiftCrafter: Convergence-Aware Token Routing for Efficient LiDAR-Guided Driving Scene Reconstruction",
     "published": "2026-12",
     "submitted": "2026-12-04",
-    "venue": "arXiv 2026",
+    "venue": "AAAI 2027",
     "paper": "https://arxiv.org/abs/2612.07278",
     "tags": [
-      "LiDAR-guided reconstruction",
-      "Adaptive token routing"
+      "LiDAR-guided novel view synthesis",
+      "Convergence-aware token routing"
     ],
-    "datasets": [],
+    "datasets": [
+      "Waymo Open Dataset",
+      "nuScenes",
+      "PandaSet"
+    ],
     "authors": [
       "Zheng Fang",
       "Hongyang He",
@@ -16527,11 +17577,11 @@
       "Ruohan Zhang"
     ],
     "datasetVerification": {
-      "status": "unconfirmed",
-      "note": "Original dataset evidence is incomplete. Recheck the experiment settings and data sources.",
-      "source": "https://arxiv.org/abs/2612.07278"
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.07278v2",
+      "note": "附录 B 用前两套数据共 100 段序列训练，从 Waymo、nuScenes、PandaSet 分别选取 15、10、5 段测试新视角合成。"
     },
-    "review": "abstract"
+    "updated": "2026-12-26"
   },
   {
     "id": "2612-07348",
@@ -20191,6 +21241,38 @@
     }
   },
   {
+    "id": "2609-27677",
+    "track": "perception-other",
+    "name": "RoadOcc",
+    "title": "RoadOcc Learns When to Persist, Transport, or Refresh Memory for Roadside Occupancy Prediction",
+    "published": "2026-09",
+    "submitted": "2026-09-23",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2609.27677",
+    "authors": [
+      "Xiaokai Bai",
+      "Lei Yang",
+      "Songkai Wang",
+      "Lianqing Zheng",
+      "Si-Yuan Cao",
+      "Hui-liang Shen"
+    ],
+    "tags": [
+      "Roadside occupancy prediction",
+      "Velocity-guided sparse memory"
+    ],
+    "datasets": [
+      "InfraOcc",
+      "Occ3D-nuScenes"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2609.27677v3",
+      "note": "正文和补充材料在路侧数据评估动态体素随时间的记忆更新，表 A2 用车载占用标注检查自车运动对齐后的迁移。"
+    },
+    "updated": "2026-12-28"
+  },
+  {
     "id": "2612-30617",
     "track": "perception-other",
     "name": "V2X Message Freshness",
@@ -20376,9 +21458,8 @@
     "venue": "arXiv 2026",
     "paper": "https://arxiv.org/abs/2608.13102",
     "tags": [
-      "4D Radar Depth Completion",
-      "Temporal Alignment",
-      "Radar–Camera Fusion"
+      "4D radar depth completion",
+      "Rectify-before-fuse alignment"
     ],
     "datasets": [
       "ZJU-4DRadarCam",
@@ -20393,11 +21474,11 @@
       "Yuyang Zhang",
       "Jingchuan Wang"
     ],
-    "updated": "2026-12-11",
+    "updated": "2026-12-25",
     "datasetVerification": {
       "status": "verified",
-      "source": "https://arxiv.org/pdf/2608.13102v2",
-      "note": "实验与补充材料表 S3 用公开数据训练和评测，自建异构传感器数据评估跨平台迁移。激光点云提供深度参考，推理使用雷达和彩色图像。"
+      "source": "https://arxiv.org/pdf/2608.13102v3",
+      "note": "实验和补充表 S3 对照公开数据上的训练与评测，在自采数据测试跨传感器迁移，以激光投影为深度参考。"
     }
   },
   {
@@ -20461,6 +21542,38 @@
       "source": "https://arxiv.org/pdf/2608.02806v2",
       "note": "第 4.1 节对测试场的 28 段路侧视频抽帧，并比较两种分辨率下的目标检测可靠性。"
     }
+  },
+  {
+    "id": "2607-12293",
+    "track": "perception-other",
+    "name": "ADAPT",
+    "title": "Adaptive Cross-Modal Fusion with Sparse Attention for Pedestrian Crossing Intention Prediction",
+    "published": "2026-07",
+    "submitted": "2026-07-14",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2607.12293",
+    "authors": [
+      "Md Mahfuzur Rahman",
+      "A F M Abdun Noor",
+      "Md Imam Ahasan",
+      "Md Mustafizur Rahman"
+    ],
+    "tags": [
+      "Pedestrian crossing intention",
+      "Sparse cross-modal attention"
+    ],
+    "datasets": [
+      "JAAD",
+      "PIE",
+      "ImageNet-1K",
+      "Derived depth and segmentation maps"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2607.12293v2",
+      "note": "§III 在 JAAD 和 PIE 分别训练、评估行人过街意图，视觉骨干使用 ImageNet 权重，输入含深度和语义图。"
+    },
+    "updated": "2026-12-25"
   },
   {
     "id": "2607-22123",
@@ -20591,6 +21704,39 @@
       "source": "https://arxiv.org/pdf/2607.08137v2",
       "note": "实验在 HighwayDT 联合仿真环境生成异质高速路驾驶轨迹，训练并验证车辆控制策略的稳健性。"
     }
+  },
+  {
+    "id": "2606-12826",
+    "track": "perception-other",
+    "name": "DIMOS",
+    "title": "DIMOS: Disentangling Instance-level Moving Object Segmentation",
+    "published": "2026-06",
+    "submitted": "2026-06-11",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2606.12826",
+    "authors": [
+      "Hongxiang Huang",
+      "Hongwei Ren",
+      "Xiaopeng Lin",
+      "Yulong Huang",
+      "Zeke Xie",
+      "Bojun Cheng"
+    ],
+    "tags": [
+      "Instance-level moving object segmentation",
+      "Event–image disentanglement"
+    ],
+    "datasets": [
+      "SEVD-Fixed (CARLA)",
+      "MouseSIS",
+      "EVIMO"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2606.12826v3",
+      "note": "§4.1 用 CARLA 路口和环岛的固定视角多模态流测试运动实例分割，另用两套事件视觉数据比较跨场景表现。"
+    },
+    "updated": "2026-12-28"
   },
   {
     "id": "2608-14593",
@@ -21800,6 +22946,37 @@
       "note": "Original dataset evidence is incomplete. Recheck the experiment settings and data sources.",
       "source": "https://arxiv.org/abs/2508.19905"
     }
+  },
+  {
+    "id": "2507-02250",
+    "track": "perception-other",
+    "name": "FMOcc",
+    "title": "FMOcc: TPV-Driven Flow Matching for 3D Occupancy Prediction with Selective State Space Model",
+    "published": "2025-07",
+    "submitted": "2025-07-03",
+    "venue": "IEEE Transactions on Circuits and Systems for Video Technology",
+    "paper": "https://arxiv.org/abs/2507.02250",
+    "authors": [
+      "Jiangxia Chen",
+      "Tongyuan Huang",
+      "Ke Song"
+    ],
+    "tags": [
+      "3D occupancy prediction",
+      "Tri-perspective flow matching",
+      "Selective state spaces"
+    ],
+    "datasets": [
+      "Occ3D-nuScenes",
+      "OpenOcc"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2507.02250v2",
+      "note": "实验在两套占用标注上评估三维语义占用，对比常规和低照度场景。"
+    },
+    "updated": "2026-12-26",
+    "doi": "10.1109/TCSVT.2026.3767678"
   },
   {
     "id": "2507-18522",

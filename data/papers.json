@@ -1,5 +1,201 @@
 [
   {
+    "id": "2612-45006",
+    "track": "e2e",
+    "name": "JEWAM",
+    "title": "Learning to Drive from the Future, Planning Trajectories in One Forward Pass",
+    "published": "2026-12",
+    "submitted": "2026-12-28",
+    "venue": "ICLR 2027",
+    "paper": "https://arxiv.org/abs/2612.45006",
+    "authors": [
+      "Chengrui Dong",
+      "Qi Xu",
+      "Peidong Liu"
+    ],
+    "tags": [
+      "Single-pass planning",
+      "Joint-embedding world–action prediction"
+    ],
+    "datasets": [
+      "NAVSIM v1",
+      "NAVSIM v2",
+      "OpenScene (nuPlan)"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.45006v1",
+      "note": "§4.1 从 navtrain 的未来观测学习表征，用 navtest 与 navhard 评估单次前向轨迹规划。"
+    },
+    "year": 2026,
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-30",
+    "citationURL": null,
+    "openSource": true,
+    "codeStatus": "released",
+    "codeNote": "Implementation files visible in the author-linked repository. No code was run.",
+    "codeCheckedAt": "2026-12-30",
+    "githubRepo": "https://github.com/WU-CVGL/JEWAM",
+    "githubRepoRole": "implementation",
+    "summary": "训练时让驾驶策略学习未来观测与动作的关系，部署时仅用当前信息一次生成轨迹，减少反复推演的计算开销。",
+    "project": "https://forgetable233.github.io/JEWAM/",
+    "code": "https://github.com/WU-CVGL/JEWAM"
+  },
+  {
+    "id": "2612-43201",
+    "track": "e2e",
+    "name": "MoEAD",
+    "title": "MoEAD: Efficient Heterogeneous Behavior Mixture-of-Experts for Real-Time End-to-End Diffusion Driving",
+    "published": "2026-12",
+    "submitted": "2026-12-23",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.43201",
+    "authors": [
+      "Runxi Zhang",
+      "Hengke Chen",
+      "Wenlong Liao",
+      "Hui Xue",
+      "Wenhao Li",
+      "Bo Jin"
+    ],
+    "tags": [
+      "Diffusion planning",
+      "Behavior mixture of experts",
+      "Offline anchor supervision"
+    ],
+    "datasets": [
+      "NAVSIM v1.1",
+      "DiffusionDrive rollouts"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.43201v2",
+      "note": "§4.1 用 navtrain 的 85,109 个场景预生成候选与仿真评分，在 navtest 评估规划质量和推理成本。"
+    },
+    "updated": "2026-12-29",
+    "year": 2026,
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-30",
+    "citationURL": null,
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "The public repository contains a README. Implementation not verified.",
+    "codeCheckedAt": "2026-12-30",
+    "githubRepo": "https://github.com/COOWAI/MoEAD",
+    "githubRepoRole": "documentation",
+    "summary": "将不同行为的轨迹细化任务分给不同专家，用预先计算的候选轨迹监督扩散规划，比较推理耗时和驾驶质量。"
+  },
+  {
+    "id": "2612-42854",
+    "track": "e2e",
+    "name": "Long-Tail Behavior Planning",
+    "title": "Interpretable Behavior Planning for Long-Tail Urban Driving",
+    "published": "2026-12",
+    "submitted": "2026-12-26",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.42854",
+    "authors": [
+      "Binwen Liu",
+      "Tianyu He"
+    ],
+    "tags": [
+      "Interpretable behavior planning",
+      "Long-tail maneuver recovery"
+    ],
+    "datasets": [
+      "IVFC 2026 (CARLA)",
+      "Single-event and continuous driving routes"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.42854v1",
+      "note": "第 3 节与实验用车辆传感器输入执行单事件和连续路线任务，检查绕障和恢复正常驾驶的行为。"
+    },
+    "year": 2026,
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-30",
+    "citationURL": null,
+    "openSource": true,
+    "codeStatus": "released",
+    "codeNote": "Implementation files visible in the author-linked repository. No code was run.",
+    "codeCheckedAt": "2026-12-30",
+    "githubRepo": "https://github.com/Binwen6/ivfc-2026-iair",
+    "githubRepoRole": "implementation",
+    "summary": "将绕障、跟车和恢复正常行驶的决策条件写成可检查的规则，在单事件与连续驾驶路线中检验长尾场景处理。",
+    "code": "https://github.com/Binwen6/ivfc-2026-iair"
+  },
+  {
+    "id": "2612-41881",
+    "track": "e2e",
+    "name": "Verifiable Experience",
+    "title": "Scaling Physical Intelligence through Verifiable Experience",
+    "published": "2026-12",
+    "submitted": "2026-12-25",
+    "venue": "Technical Report 2026",
+    "paper": "https://arxiv.org/abs/2612.41881",
+    "authors": [
+      "Wei Chen",
+      "Ruihao Xiao",
+      "Rufeng Xiao",
+      "Zihan Yang",
+      "Aoxiang Gong",
+      "Boran Zhang",
+      "Jae Kyu Choi",
+      "Jiayu Wu",
+      "Jieqi Chen",
+      "Xinhai Sun"
+    ],
+    "tags": [
+      "Recursive self-improvement",
+      "Simulation-based policy verification",
+      "On-device driving"
+    ],
+    "datasets": [
+      "NAVSIM v1",
+      "NAVSIM v2",
+      "LIBERO",
+      "LIBERO-Plus",
+      "LIBERO-PRO 1.0/2.0",
+      "NVIDIA RoboLab-120",
+      "RoboDojo",
+      "RoboTwin 2.0",
+      "AgileX PiPER-X"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.41881v1",
+      "note": "正文与附录 A–C 在仿真中迭代验证策略。驾驶实验以 NAVSIM 两版评估 PDMS 与 EPDMS，其余基准及实机检验操作任务，成绩分别解释。"
+    },
+    "year": 2026,
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-30",
+    "citationURL": null,
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "Technical report with an official project page. No corresponding public GitHub repository verified.",
+    "codeCheckedAt": "2026-12-30",
+    "project": "https://synthoid.cn/verifiable-experience-rsi/",
+    "summary": "在仿真里反复生成和验证策略，把筛选后的控制逻辑放到本地运行。报告分别给出两版驾驶规划基准与机器人操作实验。",
+    "githubRepo": null,
+    "githubRepoRole": null
+  },
+  {
     "id": "2612-40796",
     "track": "e2e",
     "name": "ORIGIN-0",
@@ -1751,6 +1947,102 @@
     "githubRepo": "https://github.com/WZiang/navsim-score-basis-audit",
     "githubRepoRole": "implementation",
     "githubStarsCheckedAt": "2026-10-09"
+  },
+  {
+    "id": "2606-08880",
+    "track": "e2e",
+    "name": "D3PC",
+    "title": "Direct Data-driven Predictive Control: A Computationally Efficient Alternative to DeePC for Eco-driving in Mixed Traffic Flows",
+    "published": "2026-06",
+    "submitted": "2026-06-07",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2606.08880",
+    "authors": [
+      "Dongjun Li",
+      "Haoxuan Dong",
+      "Liangcai Xu",
+      "Ziyou Song"
+    ],
+    "tags": [
+      "Mixed-traffic eco-driving",
+      "Direct data-driven predictive control"
+    ],
+    "datasets": [
+      "NGSIM",
+      "Simulated mixed traffic"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2606.08880v2",
+      "note": "方法与仿真章节用 NGSIM 跟车记录标定人驾车模型，再在混合车队中比较控制计算量和能耗。"
+    },
+    "updated": "2026-12-27",
+    "year": 2026,
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-30",
+    "citationURL": null,
+    "openSource": true,
+    "codeStatus": "released",
+    "codeNote": "Implementation files visible in the author-linked repository. No code was run.",
+    "codeCheckedAt": "2026-12-30",
+    "githubRepo": "https://github.com/Dongjun-Li/D3PC-Efficient-DeePC-for-mixed-traffic-flow",
+    "githubRepoRole": "implementation",
+    "summary": "从输入输出数据直接求解车队预测控制，用真实跟车记录标定人驾车模型，检验自动驾驶车辆的节能效果和计算成本。",
+    "code": "https://github.com/Dongjun-Li/D3PC-Efficient-DeePC-for-mixed-traffic-flow"
+  },
+  {
+    "id": "2606-06219",
+    "track": "e2e",
+    "name": "PACE",
+    "title": "PACE: Self-Evolving End-to-End Trajectory Planning via Certified Positive Exploration and Stable Distribution Learning",
+    "published": "2026-06",
+    "submitted": "2026-06-04",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2606.06219",
+    "authors": [
+      "Yining Xing",
+      "Zehong Ke",
+      "Zhiyuan Liu",
+      "Yiqian Tu",
+      "Wenhao Yu",
+      "Jianqiang Wang"
+    ],
+    "tags": [
+      "One-step latent planning",
+      "Certified positive exploration",
+      "Distribution learning"
+    ],
+    "datasets": [
+      "NAVSIM v1",
+      "NAVSIM v2",
+      "Simulator-scored candidate trajectories"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2606.06219v3",
+      "note": "§IV、表 I–II 用训练日志构造评分与正样本池，在 NavTest 对照 PDMS 和修正后的 EPDMS。本文由 Vault 在同一编号下修订。"
+    },
+    "updated": "2026-12-28",
+    "year": 2026,
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-30",
+    "citationURL": null,
+    "openSource": true,
+    "codeStatus": "released",
+    "codeNote": "Implementation files visible in the author-linked repository. No code was run.",
+    "codeCheckedAt": "2026-12-30",
+    "githubRepo": "https://github.com/YEENING111/PACE",
+    "githubRepoRole": "implementation",
+    "summary": "通过仿真评分筛选能改进驾驶表现的候选轨迹，再用这些样本更新一步生成的规划器，比较两版评测协议下的结果。",
+    "code": "https://github.com/YEENING111/PACE"
   },
   {
     "id": "borhan-reliable-policy-transfer-2026",
@@ -4226,6 +4518,60 @@
     "codeCheckedAt": "2026-10-09"
   },
   {
+    "id": "2007-09569",
+    "track": "e2e",
+    "name": "Prioritized Replay",
+    "title": "Understanding and Mitigating the Limitations of Prioritized Experience Replay",
+    "published": "2020-07",
+    "submitted": "2020-07-19",
+    "venue": "UAI 2022",
+    "paper": "https://arxiv.org/abs/2007.09569",
+    "authors": [
+      "Yangchen Pan",
+      "Jincheng Mei",
+      "Amir-massoud Farahmand",
+      "Martha White",
+      "Hengshuai Yao",
+      "Mohsen Rohani",
+      "Jun Luo"
+    ],
+    "tags": [
+      "Driving policy learning",
+      "Prioritized experience replay"
+    ],
+    "datasets": [
+      "Highway-env Roundabout-v0",
+      "MountainCar",
+      "Acrobot",
+      "GridWorld",
+      "MazeGridWorld",
+      "CartPole",
+      "MuJoCo Hopper and Walker2d"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2007.09569v4",
+      "note": "附录 A.7.4 用环岛仿真研究经验回放对驾驶决策的影响，正文另以通用控制任务比较采样偏差。"
+    },
+    "updated": "2026-12-28",
+    "year": 2020,
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-30",
+    "citationURL": null,
+    "openSource": true,
+    "codeStatus": "released",
+    "codeNote": "Implementation files visible in the author-linked repository. No code was run.",
+    "codeCheckedAt": "2026-12-30",
+    "githubRepo": "https://github.com/yannickycpan/reproduceRL",
+    "githubRepoRole": "implementation",
+    "summary": "分析经验回放只偏向高误差样本时产生的偏差，并在环岛仿真中检验采样规则对车辆决策的影响。",
+    "code": "https://github.com/yannickycpan/reproduceRL"
+  },
+  {
     "id": "cvpr2020-data-aggregation",
     "name": "Data Aggregation",
     "title": "Exploring Data Aggregation in Policy Learning for Vision-Based Urban Autonomous Driving",
@@ -4711,6 +5057,53 @@
     "citationCheckedAt": "2026-12-05",
     "citationURL": null,
     "code": "https://github.com/mashiroln/coarse2refine"
+  },
+  {
+    "id": "2611-24376",
+    "track": "vla",
+    "name": "Rethink-CF",
+    "title": "Teaching VLMs What to Say, Not How to Reason: Rethinking Counterfactual Reasoning in Autonomous Driving",
+    "published": "2026-11",
+    "submitted": "2026-11-18",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2611.24376",
+    "authors": [
+      "Hayeon Oh",
+      "Donghwan Lee"
+    ],
+    "tags": [
+      "Counterfactual driving VLMs",
+      "Causal grounding",
+      "Reinforcement fine-tuning"
+    ],
+    "datasets": [
+      "Car Crash Dataset (CCD)",
+      "Nexar Dashcam Collision Prediction",
+      "COOOL",
+      "Counterfactual accident video testbed"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2611.24376v1",
+      "note": "正文按文献 [15–17] 整合事故视频，[15] 的作者数据页标为 CCD。实验把事故视频补充为因果因素、时间上下文和动作标注，比较监督微调和强化微调的因果定位能力。",
+      "additionalSource": "https://github.com/Cogito2012/CarCrashDataset"
+    },
+    "year": 2026,
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-30",
+    "citationURL": null,
+    "openSource": false,
+    "codeStatus": "pending",
+    "codeNote": "The repository lists a release plan. Only documentation and project assets were visible.",
+    "codeCheckedAt": "2026-12-30",
+    "githubRepo": "https://github.com/OPhD-hahao/Rethink-CF",
+    "githubRepoRole": "pending-implementation",
+    "summary": "用事故视频改变或移除关键条件，检查视觉语言模型的答案变化能否对应到具体时间和原因，并比较两种微调方式。",
+    "project": "https://ophd-hahao.github.io/projects/Rethink-CF/"
   },
   {
     "id": "2611-38619",
@@ -6354,6 +6747,58 @@
     "githubRepoRole": "implementation",
     "githubStarsCheckedAt": "2026-10-09",
     "codeCheckedAt": "2026-10-09"
+  },
+  {
+    "id": "2606-29879",
+    "track": "vla",
+    "name": "LWDrive",
+    "title": "LWDrive: Layer-Wise World-Model-Guided Vision-Language Model Planning for Autonomous Driving",
+    "published": "2026-06",
+    "submitted": "2026-06-29",
+    "venue": "AAAI 2027",
+    "paper": "https://arxiv.org/abs/2606.29879",
+    "authors": [
+      "Chen Yang",
+      "Yuhao Wei",
+      "Ze Xu",
+      "Ziheng Zou",
+      "Shuang Liang",
+      "Delin Ouyang",
+      "Lingfeng Qi",
+      "Jie Li",
+      "Guofa Li"
+    ],
+    "tags": [
+      "VLM trajectory planning",
+      "Layer-wise world model guidance"
+    ],
+    "datasets": [
+      "NAVSIM v1",
+      "NAVSIM v2",
+      "nuScenes"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2606.29879v3",
+      "note": "§4.1 在两版 NAVSIM 评估轨迹规划，在 nuScenes 标准训练和验证划分比较开环表现。"
+    },
+    "updated": "2026-12-28",
+    "year": 2026,
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-30",
+    "citationURL": null,
+    "openSource": true,
+    "codeStatus": "released",
+    "codeNote": "Implementation files visible in the author-linked repository. No code was run.",
+    "codeCheckedAt": "2026-12-30",
+    "githubRepo": "https://github.com/yachyc/LWDrive",
+    "githubRepoRole": "implementation",
+    "summary": "用世界模型逐层引导视觉语言模型学习场景变化，比较这一监督对仿真规划和真实行车日志中轨迹预测的影响。",
+    "code": "https://github.com/yachyc/LWDrive"
   },
   {
     "id": "2606-31160",
@@ -8783,6 +9228,98 @@
     "codeCheckedAt": "2026-10-09"
   },
   {
+    "id": "2612-44723",
+    "track": "world-model",
+    "name": "WanDrive",
+    "title": "WanDrive: Factorized Conditioning for Multi-View Driving Video Generation",
+    "published": "2026-12",
+    "submitted": "2026-12-28",
+    "venue": "AAAI 2027",
+    "paper": "https://arxiv.org/abs/2612.44723",
+    "authors": [
+      "Zihang Li",
+      "Qian Ye",
+      "Zhen Wang",
+      "Rongshen Hu",
+      "Xiaoqiang Li"
+    ],
+    "tags": [
+      "Multi-view driving video generation",
+      "Factorized conditioning"
+    ],
+    "datasets": [
+      "nuScenes"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.44723v1",
+      "note": "实验使用同步多相机序列训练与测试生成模型，比较有无初始帧条件的多视角视频质量。"
+    },
+    "year": 2026,
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-30",
+    "citationURL": null,
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "Paper-specific project page and assets. No model implementation verified.",
+    "codeCheckedAt": "2026-12-30",
+    "githubRepo": "https://github.com/tealcloud/WanDrive",
+    "githubRepoRole": "project-page",
+    "summary": "将控制信号分别注入多视角视频生成过程，比较有无初始帧时，合成场景能否保持不同相机之间的一致性。",
+    "project": "https://tealcloud.github.io/WanDrive/"
+  },
+  {
+    "id": "2612-41578",
+    "track": "world-model",
+    "name": "DrivENVS",
+    "title": "DrivENVS: Generative Novel View Synthesis from Monocular Driving Videos",
+    "published": "2026-12",
+    "submitted": "2026-12-24",
+    "venue": "ICLR 2027",
+    "paper": "https://arxiv.org/abs/2612.41578",
+    "authors": [
+      "Phuc D.A. Nguyen",
+      "Samin Khan",
+      "Ming C. Lin",
+      "Sudipta N. Sinha"
+    ],
+    "tags": [
+      "Monocular driving video",
+      "Generative novel view synthesis",
+      "Double reprojection"
+    ],
+    "datasets": [
+      "nuScenes",
+      "Waymo",
+      "Argoverse 2"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.41578v1",
+      "note": "实验在三套多相机行驶数据各以 850 个场景训练、150 个测试，利用重投影构造增强监督，评测新视点和侧视视频合成。"
+    },
+    "year": 2026,
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-30",
+    "citationURL": null,
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "Paper-specific project page and assets. No model implementation verified.",
+    "codeCheckedAt": "2026-12-30",
+    "githubRepo": "https://github.com/4dnvs-drive/4dnvs-drive.github.io",
+    "githubRepoRole": "project-page",
+    "summary": "从单目行车视频重建动态场景，通过二次投影构造监督，研究相机移出原行驶路径后能否持续生成一致的侧向视角。",
+    "project": "https://4dnvs-drive.github.io/"
+  },
+  {
     "id": "2612-36641",
     "name": "DriveReGen",
     "track": "world-model",
@@ -9202,7 +9739,7 @@
     "openSource": false,
     "codeStatus": "pending",
     "codeNote": "Author repository lists benchmarks. Simulator implementation not confirmed.",
-    "codeCheckedAt": "2026-12-25",
+    "codeCheckedAt": "2026-12-30",
     "githubRepo": "https://github.com/Open-X-Humanoid/Pelican-Sim2.0",
     "githubRepoRole": "pending-implementation",
     "title": "Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction",
@@ -9227,9 +9764,9 @@
     ],
     "submitted": "2026-12-17",
     "tags": [
-      "Action-Conditioned World Modeling",
-      "Keyframe Memory",
-      "Multitask Training"
+      "Action-conditioned video prediction",
+      "Keyframe memory",
+      "Driving trajectory supervision"
     ],
     "datasets": [
       "Panda-70M",
@@ -9253,11 +9790,11 @@
     "summary": "统一学习路径和操作动作对视频演化的影响，以关键帧记忆维持长时交互。与驾驶的联系在于行驶轨迹监督，具身测试结果不能直接解读为闭环驾驶成绩。",
     "datasetVerification": {
       "status": "verified",
-      "source": "https://arxiv.org/pdf/2612.28983v2",
+      "source": "https://arxiv.org/pdf/2612.28983v3",
       "note": "图 1、§3–4 用 Panda-70M 视频预训练、Waymo 行驶轨迹与室内场景提供路径监督，真实及模拟操作数据提供动作监督。最后四项评测具身交互与多视角一致性。"
     },
     "project": "https://zoushilong1024.github.io/Pelican-Sim2.0/",
-    "updated": "2026-12-23"
+    "updated": "2026-12-26"
   },
   {
     "id": "2612-29367",
@@ -11480,6 +12017,60 @@
     "citationURL": null
   },
   {
+    "id": "2609-24749",
+    "track": "world-model",
+    "name": "D-JEPA",
+    "title": "D-JEPA: A Decision-Aligned Latent World Model",
+    "published": "2026-09",
+    "submitted": "2026-09-21",
+    "venue": "ICLR 2027",
+    "paper": "https://arxiv.org/abs/2609.24749",
+    "authors": [
+      "Shuaijun Liu",
+      "Chengyu Wu",
+      "Qifu Wen",
+      "Feiyang You",
+      "Chenglong Zhang",
+      "Shuyang Hao",
+      "Xi Lin",
+      "Ningxin Su"
+    ],
+    "tags": [
+      "Decision-aligned world models",
+      "Trajectory reranking"
+    ],
+    "datasets": [
+      "Drive-JEPA candidate sets (7 scenes)",
+      "PushT",
+      "PushObj",
+      "RoboTwin",
+      "PiPER robot"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2609.24749v2",
+      "note": "实验及附录在七个驾驶场景分别对同一组 32 条候选轨迹重排，其他控制基准和实机检验表征迁移，驾驶证据限于该小样本比较。"
+    },
+    "updated": "2026-12-26",
+    "year": 2026,
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-30",
+    "citationURL": null,
+    "openSource": true,
+    "codeStatus": "released",
+    "codeNote": "Implementation files visible in the author-linked repository. No code was run.",
+    "codeCheckedAt": "2026-12-30",
+    "githubRepo": "https://github.com/NEBULIS-Lab/D-JEPA",
+    "githubRepoRole": "implementation",
+    "summary": "让世界模型学习区分会改变控制结果的动作。在七个驾驶场景里重排相同的候选轨迹，驾驶结论限于这组样本。",
+    "project": "https://nebulis-lab.com/D-JEPA/",
+    "code": "https://github.com/NEBULIS-Lab/D-JEPA"
+  },
+  {
     "id": "2609-36438",
     "name": "World4Scorer",
     "title": "World4Scorer: Outcome-Grounded World Modeling for Autonomous Driving",
@@ -11831,12 +12422,11 @@
     "title": "DriveCache: Action-Aware Cache for Efficient Driving World Model Inference",
     "published": "2026-08",
     "submitted": "2026-08-17",
-    "venue": "arXiv 2026",
+    "venue": "AAAI 2027",
     "paper": "https://arxiv.org/abs/2608.16354",
     "tags": [
-      "Action-Conditioned Video",
-      "Diffusion Inference",
-      "Adaptive Feature Caching"
+      "Action-aware feature caching",
+      "Diffusion world model acceleration"
     ],
     "datasets": [
       "DrivingGen",
@@ -11853,11 +12443,11 @@
       "Wenke Huang",
       "Mang Ye"
     ],
-    "updated": "2026-12-13",
+    "updated": "2026-12-28",
     "datasetVerification": {
       "status": "verified",
-      "source": "https://arxiv.org/pdf/2608.16354v2",
-      "note": "评测协议在 DrivingGen 的 222 个场景以十个种子测试两种 Wan 配置，在 nuScenes 全部 150 个验证场景测试 Epona，使用完整推理结果对照。"
+      "source": "https://arxiv.org/pdf/2608.16354v3",
+      "note": "实验协议以 DrivingGen 的 222 个场景和十个种子评估 Wan，另在 nuScenes 150 个验证场景评测 Epona，以完整推理输出标定加速效果。"
     },
     "year": 2026,
     "stars": null,
@@ -11870,7 +12460,7 @@
     "openSource": false,
     "codeStatus": "pending",
     "codeNote": "The authors announce a future release. Only documentation or project assets were visible.",
-    "codeCheckedAt": "2026-12-29",
+    "codeCheckedAt": "2026-12-30",
     "githubRepo": "https://github.com/Florian-yang/DriveCache",
     "githubRepoRole": "pending-implementation",
     "summary": "DriveCache uses planned actions to decide when a video world model can reuse intermediate features. The study tests whether faster generation preserves the response to steering and other changes in ego motion."
@@ -12436,27 +13026,27 @@
   {
     "id": "2606-15869",
     "name": "Metis",
-    "title": "Metis: A Generalizable and Efficient World-Action Model for Autonomous Driving and Urban Navigation",
+    "title": "Metis: A Generalizable and Efficient 4D World-Action Model for Autonomous Driving and Urban Navigation",
     "track": "world-model",
     "year": 2026,
     "published": "2026-06",
-    "venue": "2026",
+    "venue": "ICLR 2027",
     "tags": [
-      "World-Action Modeling",
-      "Efficient Inference",
-      "Decoupled Video and Action"
+      "4D world–action modeling",
+      "Decoupled video and action experts"
     ],
     "datasets": [
-      "NAVSIM v2",
-      "CityWalk"
+      "NAVSIM v1/v2",
+      "HUGSIM (KITTI-360, Waymo, nuScenes, PandaSet)",
+      "Bench2Drive (CARLA)",
+      "CityWalker"
     ],
     "paper": "https://arxiv.org/abs/2606.15869",
     "openSource": false,
     "stars": 18,
     "zoteroKey": "li_metis_2026",
-    "code": "https://github.com/LogosIntelligenceLab/Metis",
     "codeStatus": "pending",
-    "summary": "Metis separates video generation and action prediction into transformer experts that train jointly but let the planner skip video generation at inference.",
+    "summary": "将视频生成和动作预测拆成两组专家，训练时共享信息，规划时省去生成视频的开销，并在驾驶和城市导航上测试迁移。",
     "citationCount": 0,
     "citationSource": "OpenAlex",
     "citationStatus": "available",
@@ -12466,7 +13056,26 @@
     "githubRepo": "https://github.com/LogosIntelligenceLab/Metis",
     "githubRepoRole": "pending-implementation",
     "githubStarsCheckedAt": "2026-10-09",
-    "codeCheckedAt": "2026-10-09"
+    "codeCheckedAt": "2026-12-30",
+    "authors": [
+      "Jingyu Li",
+      "Zhe Liu",
+      "Dongnan Hu",
+      "Zipei Ma",
+      "Wenxiao Wu",
+      "BaiLin Li",
+      "Kun Zhan",
+      "Jiankang Deng",
+      "Xiatian Zhu",
+      "Li Zhang"
+    ],
+    "submitted": "2026-06-14",
+    "updated": "2026-12-28",
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2606.15869v2",
+      "note": "§4.1 和附录 A.1 以 navtrain 训练、navtest 和 navhard 评测，以重建道路与 CARLA 做闭环测试，CityWalker 单独评估城市导航迁移。"
+    }
   },
   {
     "id": "2606-03159",
@@ -13559,9 +14168,8 @@
     "published": "2026-03",
     "venue": "ECCV 2026",
     "tags": [
-      "Interleaved Planning and Prediction",
-      "Depth-Aware Attention",
-      "Driving VLA"
+      "Interleaved video and trajectory prediction",
+      "Depth-aware attention"
     ],
     "datasets": [
       "NAVSIM",
@@ -13583,7 +14191,7 @@
     "githubRepo": "https://github.com/LogosIntelligenceLab/UniWorldVLA",
     "githubRepoRole": "implementation",
     "githubStarsCheckedAt": "2026-10-09",
-    "codeCheckedAt": "2026-10-09",
+    "codeCheckedAt": "2026-12-30",
     "submitted": "2026-03-28",
     "authors": [
       "Qiqi Liu",
@@ -13595,11 +14203,11 @@
       "Xiatian Zhu",
       "Li Zhang"
     ],
-    "updated": "2026-12-13",
+    "updated": "2026-12-27",
     "datasetVerification": {
       "status": "verified",
-      "source": "https://arxiv.org/pdf/2603.27287v2",
-      "note": "v2 实验部分按 NAVSIM 标准划分训练和测试，输入历史前视图像，利用单目深度特征辅助几何建模，联合预测未来帧与四秒轨迹。"
+      "source": "https://arxiv.org/pdf/2603.27287v3",
+      "note": "§4.1 按标准划分用历史前视图训练和测试，在深度辅助下交替预测未来画面与四秒规划轨迹。"
     }
   },
   {
@@ -15621,6 +16229,54 @@
     }
   },
   {
+    "id": "2407-16988",
+    "track": "world-model",
+    "name": "DreamCar",
+    "title": "DreamCar: Leveraging Car-specific Prior for in-the-wild 3D Car Reconstruction",
+    "published": "2024-07",
+    "submitted": "2024-07-24",
+    "venue": "IEEE Robotics and Automation Letters",
+    "paper": "https://arxiv.org/abs/2407.16988",
+    "authors": [
+      "Xiaobiao Du",
+      "Haiyang Sun",
+      "Ming Lu",
+      "Tianqing Zhu",
+      "Xin Yu"
+    ],
+    "tags": [
+      "Sparse-view vehicle reconstruction",
+      "Vehicle-specific generative prior"
+    ],
+    "datasets": [
+      "Car360",
+      "nuScenes"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2407.16988v3",
+      "note": "数据和实验章节用 5,600 辆合成汽车学习车辆先验，用 nuScenes 标注和相机位姿重建真实车辆。"
+    },
+    "updated": "2026-12-25",
+    "year": 2024,
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-30",
+    "citationURL": null,
+    "openSource": true,
+    "codeStatus": "released",
+    "codeNote": "Implementation files visible in the author-linked repository. No code was run.",
+    "codeCheckedAt": "2026-12-30",
+    "githubRepo": "https://github.com/xiaobiaodu/DreamCar",
+    "githubRepoRole": "implementation",
+    "summary": "先用合成汽车学习不同视角下的车身形状，再从道路视频里的少量观测补全车辆几何，减轻未观测区域的重建误差。",
+    "project": "https://xiaobiaodu.github.io/dreamcar-project/",
+    "code": "https://github.com/xiaobiaodu/DreamCar"
+  },
+  {
     "id": "2406-08481",
     "name": "LAW",
     "title": "Enhancing End-to-End Autonomous Driving with Latent World Model",
@@ -17027,6 +17683,189 @@
     "githubRepoRole": "implementation",
     "githubStarsCheckedAt": "2026-10-09",
     "codeCheckedAt": "2026-10-09"
+  },
+  {
+    "id": "2612-45033",
+    "track": "perception-other",
+    "name": "VeroDepth",
+    "title": "VeroDepth: From Feature Fusion to Multi-Scale Belief Verification for Radar-Camera Depth Estimation",
+    "published": "2026-12",
+    "submitted": "2026-12-28",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.45033",
+    "authors": [
+      "Yanzhang Ren",
+      "Tomoaki Ohtsuki"
+    ],
+    "tags": [
+      "Radar–camera depth estimation",
+      "Multi-scale belief verification"
+    ],
+    "datasets": [
+      "nuScenes",
+      "ZJU-4DRadarCam",
+      "View of Delft",
+      "Projected LiDAR depth"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.45033v1",
+      "note": "实验及附录 B 对照三套雷达与相机数据，以投影激光深度监督并评估不同距离的误差。"
+    },
+    "year": 2026,
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-30",
+    "citationURL": null,
+    "openSource": true,
+    "codeStatus": "released",
+    "codeNote": "Implementation files visible in the author-linked repository. No code was run.",
+    "codeCheckedAt": "2026-12-30",
+    "githubRepo": "https://github.com/YanzhangRen/VeroDepth",
+    "githubRepoRole": "implementation",
+    "summary": "先估计每个像素可能的深度，再用多个尺度的雷达回波核对这些假设，降低遮挡和远距离测距带来的误差。",
+    "code": "https://github.com/YanzhangRen/VeroDepth"
+  },
+  {
+    "id": "2612-42667",
+    "track": "perception-other",
+    "name": "Monocular Driver Warnings",
+    "title": "Monocular Driver Warnings on Embedded Hardware",
+    "published": "2026-12",
+    "submitted": "2026-12-26",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.42667",
+    "authors": [
+      "Deepak Ghimire"
+    ],
+    "tags": [
+      "Embedded driver assistance",
+      "Monocular lane and collision warnings"
+    ],
+    "datasets": [
+      "April 2018 highway drive",
+      "Udacity CarND-LaneLines-P1"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.42667v1",
+      "note": "实验以 1,805 帧公路行车视频为主，另逐段重置跟踪状态，在 solidWhiteRight、solidYellowLeft 和 challenge 三段视频上测预警与解码、缩放在内的端侧处理速度。"
+    },
+    "year": 2026,
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-30",
+    "citationURL": null,
+    "openSource": true,
+    "codeStatus": "released",
+    "codeNote": "Implementation files visible in the author-linked repository. No code was run.",
+    "codeCheckedAt": "2026-12-30",
+    "githubRepo": "https://github.com/ghimiredhikura/monocular-driver-warnings",
+    "githubRepoRole": "implementation",
+    "summary": "把单目视频的车道与前方障碍信息转成驾驶预警，在嵌入式设备上测量包含解码和缩放的整条处理流程。",
+    "code": "https://github.com/ghimiredhikura/monocular-driver-warnings"
+  },
+  {
+    "id": "2612-41717",
+    "track": "perception-other",
+    "name": "TMF",
+    "title": "Reliability-Aware Temporal Multimodal Fusion of LiDAR and 4D Radar for Adverse-Weather 3D Object Detection",
+    "published": "2026-12",
+    "submitted": "2026-12-25",
+    "venue": "ICLR 2027",
+    "paper": "https://arxiv.org/abs/2612.41717",
+    "authors": [
+      "Weikang Gu",
+      "Hongwei Lin",
+      "Xiaolu Chen",
+      "Xun Huang",
+      "Zhihong Liu",
+      "Chenglu Wen",
+      "Cheng Wang"
+    ],
+    "tags": [
+      "Adverse-weather 3D detection",
+      "Reliability-aware temporal LiDAR–radar fusion"
+    ],
+    "datasets": [
+      "K-Radar"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.41717v1",
+      "note": "§4.1 用同步激光雷达与四维雷达序列训练并评测三维检测，按天气比较时序融合的可靠性。"
+    },
+    "year": 2026,
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-30",
+    "citationURL": null,
+    "openSource": true,
+    "codeStatus": "released",
+    "codeNote": "Implementation files visible in the author-linked repository. No code was run.",
+    "codeCheckedAt": "2026-12-30",
+    "githubRepo": "https://github.com/Odyssey1217/TMF",
+    "githubRepoRole": "implementation",
+    "summary": "按天气与传感器观测的可靠程度融合多帧激光雷达和四维雷达，在恶劣天气中比较车辆等目标的三维检测效果。",
+    "code": "https://github.com/Odyssey1217/TMF"
+  },
+  {
+    "id": "2612-43654",
+    "track": "perception-other",
+    "name": "GOLD",
+    "title": "GOLD: Gravity-Free, Orientation-Invariant LiDAR Place Recognition with Utonia-Distilled Features",
+    "published": "2026-12",
+    "submitted": "2026-12-27",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.43654",
+    "authors": [
+      "Simone Ferrari",
+      "Emanuele Giacomini",
+      "Luca Di Giammarino",
+      "Giorgio Grisetti"
+    ],
+    "tags": [
+      "LiDAR place recognition",
+      "Rotation-invariant feature distillation"
+    ],
+    "datasets": [
+      "KITTI",
+      "Newer College",
+      "Oxford forests",
+      "HeLiPR",
+      "NTU VIRAL",
+      "YUTO MMS"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.43654v1",
+      "note": "§IV 及表 I 用 KITTI 训练并检验位置识别和旋转鲁棒性，其他五套数据测试不同安装方向和采集平台的零样本迁移。"
+    },
+    "year": 2026,
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-30",
+    "citationURL": null,
+    "openSource": true,
+    "codeStatus": "released",
+    "codeNote": "Implementation files visible in the author-linked repository. No code was run.",
+    "codeCheckedAt": "2026-12-30",
+    "githubRepo": "https://github.com/rvp-group/gold",
+    "githubRepoRole": "implementation",
+    "summary": "从预训练点云模型蒸馏对朝向不敏感的特征，研究激光雷达安装角变化时能否凭一次扫描识别同一地点。",
+    "code": "https://github.com/rvp-group/gold"
   },
   {
     "id": "2612-41626",
@@ -19878,10 +20717,10 @@
     "openSource": true,
     "codeStatus": "released",
     "codeNote": "Paper-linked revision c18f68a contains ultralytics/trackers/ultralytics_tracker.py. Not executed.",
-    "codeCheckedAt": "2026-12-20",
+    "codeCheckedAt": "2026-12-30",
     "githubRepo": "https://github.com/ultralytics/ultralytics",
     "githubRepoRole": "implementation",
-    "updated": "2026-12-17",
+    "updated": "2026-12-27",
     "title": "Ultralytics Tracker: Online Multi-Object Tracking with Detector-Native Appearance and Motion Uncertainty",
     "authors": [
       "Glenn Jocher",
@@ -19917,7 +20756,7 @@
     "summary": "复用检测器外观特征，结合运动不确定性维持目标身份，分别检查车载视频里的车辆和行人跟踪。",
     "datasetVerification": {
       "status": "verified",
-      "source": "https://arxiv.org/pdf/2612.14102v2",
+      "source": "https://arxiv.org/pdf/2612.14102v3",
       "note": "第 4 节和附录 S1.4–S1.12 用前七个数据集开发评测，COCO 初始化检测器，部分序列及 SportsMOT 和 Gorilla-MOT 用于适配。另检查 BDD 全验证集、WILDTRACK、交通和运动视频的泛化。"
     }
   },
@@ -22673,6 +23512,49 @@
     }
   },
   {
+    "id": "2609-07516",
+    "track": "perception-other",
+    "name": "P²Calib",
+    "title": "P²Calib: Utilizing Pattern Priors for LiDAR-Camera Extrinsic Calibration",
+    "published": "2026-09",
+    "submitted": "2026-09-07",
+    "venue": "IEEE Transactions on Industrial Informatics",
+    "paper": "https://arxiv.org/abs/2609.07516",
+    "authors": [
+      "Xiangcheng Hu"
+    ],
+    "tags": [
+      "LiDAR–camera extrinsic calibration",
+      "Pattern priors"
+    ],
+    "datasets": [
+      "SF and AC simulations",
+      "FS-B and FS-C captures"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2609.07516v3",
+      "note": "表 I 和第 VII 节用两组合成标定场景测试外参误差，另以面阵激光雷达实采场景检查留出点的重投影误差。"
+    },
+    "updated": "2026-12-27",
+    "year": 2026,
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-30",
+    "citationURL": null,
+    "openSource": true,
+    "codeStatus": "released",
+    "codeNote": "Implementation files visible in the author-linked repository. No code was run.",
+    "codeCheckedAt": "2026-12-30",
+    "githubRepo": "https://github.com/JokerJohn/P2Calib",
+    "githubRepoRole": "implementation",
+    "summary": "利用标定板图案的结构约束估计相机和激光雷达的相对位置，在仿真与实采数据中检验外参和重投影误差。",
+    "code": "https://github.com/JokerJohn/P2Calib"
+  },
+  {
     "id": "2609-29456",
     "name": "Dense Coverage, Sparse Refinement",
     "title": "Dense Coverage, Sparse Refinement: Byte-Constrained Cooperative Perception",
@@ -22886,6 +23768,53 @@
       "source": "https://arxiv.org/pdf/2609.01899v3",
       "note": "§4 与附录从七个来源建立 228 段多机位序列。驾驶部分用 Waymo 激光雷达与三个相机视角建立 50 段轨迹，其余来源用于跨域比较。"
     }
+  },
+  {
+    "id": "2608-19522",
+    "track": "perception-other",
+    "name": "LF-GICP",
+    "title": "LF-GICP: Parameter-Free Degeneracy-Aware LiDAR Odometry via a Voxel-Normal Localizability Field",
+    "published": "2026-08",
+    "submitted": "2026-08-20",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2608.19522",
+    "authors": [
+      "Eunsoo Im",
+      "Seongwan Jeong"
+    ],
+    "tags": [
+      "Degeneracy-aware LiDAR odometry",
+      "Voxel-normal localizability"
+    ],
+    "datasets": [
+      "KITTI Odometry",
+      "GEODE",
+      "MulRan",
+      "HeLiPR",
+      "SubT-MRS"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2608.19522v3",
+      "note": "实验设置按序列列出公路、隧道和跨平台里程计评测，图 3 另用 SubT-MRS 地下序列诊断退化。"
+    },
+    "updated": "2026-12-25",
+    "year": 2026,
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-30",
+    "citationURL": null,
+    "openSource": true,
+    "codeStatus": "released",
+    "codeNote": "Implementation files visible in the author-linked repository. No code was run.",
+    "codeCheckedAt": "2026-12-30",
+    "githubRepo": "https://github.com/ies0411/LF_GICP",
+    "githubRepoRole": "implementation",
+    "summary": "根据体素法向分布判断哪些运动方向缺少几何约束，在隧道等重复结构中检验点云配准和里程计的稳定性。",
+    "code": "https://github.com/ies0411/LF_GICP"
   },
   {
     "id": "2608-19536",
@@ -23349,6 +24278,54 @@
       "source": "https://arxiv.org/pdf/2607.04331v1",
       "note": "场景构建与实验以 nuPlan 真实路段为底图，引入受语言指令驱动的交互参与者，生成长尾场景测试闭环规划。"
     }
+  },
+  {
+    "id": "2605-07978",
+    "track": "perception-other",
+    "name": "Cross3R",
+    "title": "Seeing Across Skies and Streets: Feedforward 3D Reconstruction from Satellite, Drone, and Ground Images",
+    "published": "2026-05",
+    "submitted": "2026-05-08",
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/abs/2605.07978",
+    "authors": [
+      "Qiwei Wang",
+      "Zhongyao Tuo",
+      "Xianghui Ze",
+      "Yujiao Shi"
+    ],
+    "tags": [
+      "Cross-view vehicle localization",
+      "Joint 3D reconstruction"
+    ],
+    "datasets": [
+      "CrossGeo",
+      "AnyVisLoc (Google Maps and Baidu Maps)",
+      "KITTI Test 2"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2605.07978v2",
+      "note": "§4 用卫星、无人机与地面三视图微调并评测几何重建，在 AnyVisLoc 检验分布外表现，并在未参与训练的 KITTI 上测试跨视角相机定位。"
+    },
+    "updated": "2026-12-25",
+    "year": 2026,
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-30",
+    "citationURL": null,
+    "openSource": true,
+    "codeStatus": "released",
+    "codeNote": "Implementation files visible in the author-linked repository. No code was run.",
+    "codeCheckedAt": "2026-12-30",
+    "githubRepo": "https://github.com/wangqww/Cross3R",
+    "githubRepoRole": "implementation",
+    "summary": "联合重建卫星、无人机和地面影像中的空间结构，在未参与训练的车载图像上检验相机相对卫星地图的定位能力。",
+    "project": "https://wangqww.github.io/Cross3R-page/",
+    "code": "https://github.com/wangqww/Cross3R"
   },
   {
     "id": "2606-00307",

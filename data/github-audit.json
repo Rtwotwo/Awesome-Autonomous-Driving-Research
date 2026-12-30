@@ -3633,7 +3633,7 @@
       ]
     },
     "2606-15869": {
-      "checkedAt": "2026-10-09",
+      "checkedAt": "2026-12-30",
       "codeStatus": "pending",
       "codeScope": null,
       "repository": "https://github.com/LogosIntelligenceLab/Metis",
@@ -3643,7 +3643,8 @@
       "evidence": [
         "https://arxiv.org/abs/2606.15869",
         "https://github.com/LogosRoboticsGroup/Metis",
-        "https://github.com/LogosIntelligenceLab/Metis"
+        "https://github.com/LogosIntelligenceLab/Metis",
+        "https://arxiv.org/pdf/2606.15869v2"
       ],
       "readmeMatch": "paper-title",
       "rootFiles": [
@@ -4042,7 +4043,7 @@
       "searches": []
     },
     "2603-27287": {
-      "checkedAt": "2026-10-09",
+      "checkedAt": "2026-12-30",
       "codeStatus": "released",
       "codeScope": null,
       "repository": "https://github.com/LogosIntelligenceLab/UniWorldVLA",
@@ -4052,7 +4053,8 @@
       "evidence": [
         "https://arxiv.org/abs/2603.27287",
         "https://github.com/LogosRoboticsGroup/UniWorldVLA",
-        "https://github.com/LogosIntelligenceLab/UniWorldVLA"
+        "https://github.com/LogosIntelligenceLab/UniWorldVLA",
+        "https://arxiv.org/pdf/2603.27287v3"
       ],
       "readmeMatch": "paper-title",
       "rootFiles": [
@@ -10918,7 +10920,7 @@
       ]
     },
     "2612-28983": {
-      "checkedAt": "2026-12-25",
+      "checkedAt": "2026-12-30",
       "codeStatus": "pending",
       "codeScope": null,
       "repository": "https://github.com/Open-X-Humanoid/Pelican-Sim2.0",
@@ -10929,7 +10931,8 @@
         "https://arxiv.org/abs/2612.28983",
         "https://arxiv.org/pdf/2612.28983v2",
         "https://zoushilong1024.github.io/Pelican-Sim2.0/",
-        "https://github.com/Open-X-Humanoid/Pelican-Sim2.0"
+        "https://github.com/Open-X-Humanoid/Pelican-Sim2.0",
+        "https://arxiv.org/pdf/2612.28983v3"
       ]
     },
     "2612-29367": {
@@ -11040,7 +11043,7 @@
       ]
     },
     "2612-14102": {
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-12-30",
       "codeStatus": "released",
       "codeScope": null,
       "repository": "https://github.com/ultralytics/ultralytics",
@@ -11052,7 +11055,8 @@
         "https://arxiv.org/pdf/2612.14102v2",
         "https://www.ultralytics.com/tracker",
         "https://github.com/ultralytics/ultralytics",
-        "https://github.com/ultralytics/ultralytics/tree/c18f68abd0137022f5ba6f023747312b4c8913cd/ultralytics/trackers"
+        "https://github.com/ultralytics/ultralytics/tree/c18f68abd0137022f5ba6f023747312b4c8913cd/ultralytics/trackers",
+        "https://arxiv.org/pdf/2612.14102v3"
       ]
     },
     "2503-20523": {
@@ -13130,7 +13134,7 @@
       ]
     },
     "2608-16354": {
-      "checkedAt": "2026-12-29",
+      "checkedAt": "2026-12-30",
       "codeStatus": "pending",
       "codeScope": null,
       "repository": "https://github.com/Florian-yang/DriveCache",
@@ -13140,7 +13144,8 @@
       "evidence": [
         "https://arxiv.org/abs/2608.16354",
         "https://arxiv.org/pdf/2608.16354v2",
-        "https://github.com/Florian-yang/DriveCache"
+        "https://github.com/Florian-yang/DriveCache",
+        "https://arxiv.org/pdf/2608.16354v3"
       ],
       "rootFiles": [
         "README.md",
@@ -13292,6 +13297,489 @@
         "generate_freewayB.py",
         "generate_highd.py",
         "generate_ind.py"
+      ]
+    },
+    "2612-45033": {
+      "checkedAt": "2026-12-30",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/YanzhangRen/VeroDepth",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Implementation files visible in the author-linked repository. No code was run.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.45033",
+        "https://arxiv.org/pdf/2612.45033v1",
+        "https://github.com/YanzhangRen/VeroDepth"
+      ],
+      "rootFiles": [
+        "configs",
+        "scripts",
+        "verodepth",
+        "LICENSE",
+        "README.md",
+        "pyproject.toml",
+        "requirements.txt"
+      ]
+    },
+    "2612-45006": {
+      "checkedAt": "2026-12-30",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/WU-CVGL/JEWAM",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Implementation files visible in the author-linked repository. No code was run.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.45006",
+        "https://arxiv.org/pdf/2612.45006v1",
+        "https://forgetable233.github.io/JEWAM/",
+        "https://github.com/WU-CVGL/JEWAM"
+      ],
+      "rootFiles": [
+        "assets",
+        "configs",
+        "jewam",
+        "scripts",
+        "tests",
+        "tools",
+        "LICENSE",
+        "README.md",
+        "THIRD_PARTY_NOTICES.md",
+        "pyproject.toml"
+      ]
+    },
+    "2612-44723": {
+      "checkedAt": "2026-12-30",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": "https://github.com/tealcloud/WanDrive",
+      "repositoryRole": "project-page",
+      "stars": null,
+      "note": "Paper-specific project page and assets. No model implementation verified.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.44723",
+        "https://arxiv.org/pdf/2612.44723v1",
+        "https://tealcloud.github.io/WanDrive/",
+        "https://github.com/tealcloud/WanDrive"
+      ],
+      "rootFiles": [
+        "assets",
+        "README.md",
+        "index.html",
+        "styles.css"
+      ]
+    },
+    "2612-43201": {
+      "checkedAt": "2026-12-30",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": "https://github.com/COOWAI/MoEAD",
+      "repositoryRole": "documentation",
+      "stars": null,
+      "note": "The public repository contains a README. Implementation not verified.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.43201",
+        "https://arxiv.org/pdf/2612.43201v2",
+        "https://github.com/COOWAI/MoEAD"
+      ],
+      "rootFiles": [
+        "README.md"
+      ]
+    },
+    "2612-42854": {
+      "checkedAt": "2026-12-30",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/Binwen6/ivfc-2026-iair",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Implementation files visible in the author-linked repository. No code was run.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.42854",
+        "https://arxiv.org/pdf/2612.42854v1",
+        "https://github.com/Binwen6/ivfc-2026-iair"
+      ],
+      "rootFiles": [
+        "assets",
+        "docs",
+        "examples",
+        "longtail_drive",
+        "scripts",
+        "tests",
+        "CITATION.cff",
+        "LICENSE",
+        "README.md",
+        "THIRD_PARTY.md"
+      ]
+    },
+    "2612-42667": {
+      "checkedAt": "2026-12-30",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/ghimiredhikura/monocular-driver-warnings",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Implementation files visible in the author-linked repository. No code was run.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.42667",
+        "https://arxiv.org/pdf/2612.42667v1",
+        "https://github.com/ghimiredhikura/monocular-driver-warnings"
+      ],
+      "rootFiles": [
+        "docs",
+        "headless",
+        "include",
+        "results",
+        "src",
+        "tests",
+        "tools",
+        "CITATION.cff",
+        "DriverAssist.sln",
+        "DriverAssist.vcxproj"
+      ]
+    },
+    "2612-41881": {
+      "checkedAt": "2026-12-30",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": null,
+      "repositoryRole": null,
+      "stars": null,
+      "note": "Technical report with an official project page. No corresponding public GitHub repository verified.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.41881",
+        "https://arxiv.org/pdf/2612.41881v1",
+        "https://synthoid.cn/verifiable-experience-rsi/"
+      ]
+    },
+    "2612-41717": {
+      "checkedAt": "2026-12-30",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/Odyssey1217/TMF",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Implementation files visible in the author-linked repository. No code was run.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.41717",
+        "https://arxiv.org/pdf/2612.41717v1",
+        "https://github.com/Odyssey1217/TMF"
+      ],
+      "rootFiles": [
+        "K-Radar-main-repo",
+        "assets",
+        "build",
+        "docs",
+        "pcdet.egg-info",
+        "pcdet",
+        "tools",
+        "LICENSE",
+        "README.md",
+        "cloth_nodes.txt"
+      ]
+    },
+    "2612-41578": {
+      "checkedAt": "2026-12-30",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": "https://github.com/4dnvs-drive/4dnvs-drive.github.io",
+      "repositoryRole": "project-page",
+      "stars": null,
+      "note": "Paper-specific project page and assets. No model implementation verified.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.41578",
+        "https://arxiv.org/pdf/2612.41578v1",
+        "https://4dnvs-drive.github.io/",
+        "https://github.com/4dnvs-drive/4dnvs-drive.github.io"
+      ],
+      "rootFiles": [
+        "assets",
+        "nuscenes",
+        "waymo",
+        "index.html",
+        "paper.pdf"
+      ]
+    },
+    "2609-24749": {
+      "checkedAt": "2026-12-30",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/NEBULIS-Lab/D-JEPA",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Implementation files visible in the author-linked repository. No code was run.",
+      "evidence": [
+        "https://arxiv.org/abs/2609.24749",
+        "https://arxiv.org/pdf/2609.24749v2",
+        "https://nebulis-lab.com/D-JEPA/",
+        "https://github.com/NEBULIS-Lab/D-JEPA"
+      ],
+      "rootFiles": [
+        "configs",
+        "docs",
+        "examples",
+        "real_robot",
+        "scripts",
+        "tests",
+        "LICENSE",
+        "README.md",
+        "pyproject.toml",
+        "requirements.txt"
+      ]
+    },
+    "2609-07516": {
+      "checkedAt": "2026-12-30",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/JokerJohn/P2Calib",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Implementation files visible in the author-linked repository. No code was run.",
+      "evidence": [
+        "https://arxiv.org/abs/2609.07516",
+        "https://arxiv.org/pdf/2609.07516v3",
+        "https://github.com/JokerJohn/P2Calib"
+      ],
+      "rootFiles": [
+        "README",
+        "docs",
+        "p2calib",
+        "scripts",
+        "LICENSE",
+        "NOTICE",
+        "README.md",
+        "README.zh.md",
+        "environment.yml",
+        "requirements.txt"
+      ]
+    },
+    "2608-19522": {
+      "checkedAt": "2026-12-30",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/ies0411/LF_GICP",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Implementation files visible in the author-linked repository. No code was run.",
+      "evidence": [
+        "https://arxiv.org/abs/2608.19522",
+        "https://arxiv.org/pdf/2608.19522v3",
+        "https://github.com/ies0411/LF_GICP"
+      ],
+      "rootFiles": [
+        "assets",
+        "config",
+        "examples",
+        "lf_gicp",
+        "tests",
+        "LICENSE",
+        "README.md",
+        "ReadMe.txt",
+        "Summary.txt",
+        "requirements.txt"
+      ]
+    },
+    "2606-29879": {
+      "checkedAt": "2026-12-30",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/yachyc/LWDrive",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Implementation files visible in the author-linked repository. No code was run.",
+      "evidence": [
+        "https://arxiv.org/abs/2606.29879",
+        "https://arxiv.org/pdf/2606.29879v3",
+        "https://github.com/yachyc/LWDrive"
+      ],
+      "rootFiles": [
+        "assets",
+        "checkpoints",
+        "dataset",
+        "docs",
+        "exp",
+        "exp_check",
+        "navsim",
+        "pretrained",
+        "scripts",
+        "LICENSE"
+      ]
+    },
+    "2606-08880": {
+      "checkedAt": "2026-12-30",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/Dongjun-Li/D3PC-Efficient-DeePC-for-mixed-traffic-flow",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Implementation files visible in the author-linked repository. No code was run.",
+      "evidence": [
+        "https://arxiv.org/abs/2606.08880",
+        "https://arxiv.org/pdf/2606.08880v2",
+        "https://github.com/Dongjun-Li/D3PC-Efficient-DeePC-for-mixed-traffic-flow"
+      ],
+      "rootFiles": [
+        "+cartpole",
+        "+traffic",
+        "data",
+        "docs",
+        "tests",
+        "CHANGELOG.md",
+        "CITATION.cff",
+        "README.md",
+        "audit_energy.m",
+        "benchmark_cartpole.m"
+      ]
+    },
+    "2606-06219": {
+      "checkedAt": "2026-12-30",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/YEENING111/PACE",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Implementation files visible in the author-linked repository. No code was run.",
+      "evidence": [
+        "https://arxiv.org/abs/2606.06219",
+        "https://arxiv.org/pdf/2606.06219v3",
+        "https://github.com/YEENING111/PACE"
+      ],
+      "rootFiles": [
+        "assets",
+        "tests",
+        "tools",
+        "CITATION.cff",
+        "DINOv2-LICENSE.txt",
+        "LICENSE",
+        "README.md",
+        "pyproject.toml",
+        "requirements-reference.txt",
+        "requirements-score-py39.txt"
+      ]
+    },
+    "2605-07978": {
+      "checkedAt": "2026-12-30",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/wangqww/Cross3R",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Implementation files visible in the author-linked repository. No code was run.",
+      "evidence": [
+        "https://arxiv.org/abs/2605.07978",
+        "https://arxiv.org/pdf/2605.07978v2",
+        "https://wangqww.github.io/Cross3R-page/",
+        "https://github.com/wangqww/Cross3R"
+      ],
+      "rootFiles": [
+        "cross3r",
+        "examples",
+        "tests",
+        "LICENSE",
+        "MODEL_LICENSE.md",
+        "README.md",
+        "THIRD_PARTY_NOTICES.md",
+        "infer.py",
+        "pyproject.toml",
+        "requirements.txt"
+      ]
+    },
+    "2407-16988": {
+      "checkedAt": "2026-12-30",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/xiaobiaodu/DreamCar",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Implementation files visible in the author-linked repository. No code was run.",
+      "evidence": [
+        "https://arxiv.org/abs/2407.16988",
+        "https://arxiv.org/pdf/2407.16988v3",
+        "https://xiaobiaodu.github.io/dreamcar-project/",
+        "https://github.com/xiaobiaodu/DreamCar"
+      ],
+      "rootFiles": [
+        "assets",
+        "configs",
+        "data",
+        "docker",
+        "docs",
+        "extern",
+        "load",
+        "nuscenes_process",
+        "threestudio",
+        "LICENSE"
+      ]
+    },
+    "2007-09569": {
+      "checkedAt": "2026-12-30",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/yannickycpan/reproduceRL",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Implementation files visible in the author-linked repository. No code was run.",
+      "evidence": [
+        "https://arxiv.org/abs/2007.09569",
+        "https://arxiv.org/pdf/2007.09569v4",
+        "https://github.com/yannickycpan/reproduceRL"
+      ],
+      "rootFiles": [
+        "GridWorldresults",
+        "MountainCar-v0results",
+        "agents",
+        "environments",
+        "jsonfiles",
+        "utils",
+        "LICENSE",
+        "README.md",
+        "main.py"
+      ]
+    },
+    "2611-24376": {
+      "checkedAt": "2026-12-30",
+      "codeStatus": "pending",
+      "codeScope": null,
+      "repository": "https://github.com/OPhD-hahao/Rethink-CF",
+      "repositoryRole": "pending-implementation",
+      "stars": null,
+      "note": "The repository lists a release plan. Only documentation and project assets were visible.",
+      "evidence": [
+        "https://arxiv.org/abs/2611.24376",
+        "https://arxiv.org/pdf/2611.24376v1",
+        "https://ophd-hahao.github.io/projects/Rethink-CF/",
+        "https://github.com/OPhD-hahao/Rethink-CF"
+      ],
+      "rootFiles": [
+        "assets",
+        "README.md"
+      ]
+    },
+    "2612-43654": {
+      "checkedAt": "2026-12-30",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/rvp-group/gold",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Implementation files visible in the author-linked repository. No code was run.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.43654",
+        "https://arxiv.org/pdf/2612.43654v1",
+        "https://github.com/rvp-group/gold"
+      ],
+      "rootFiles": [
+        "docker",
+        "docs",
+        "gold",
+        "reference",
+        "scripts",
+        "tests",
+        "tools",
+        "weights",
+        "LICENSE",
+        "README.md"
       ]
     }
   },
@@ -13575,6 +14063,42 @@
       "updated": [],
       "scope": "New primary sources and archive transfers. Repository status assessed separately from implementation availability.",
       "discoveryAudit": "data/daily-discovery-audit-2026-12-29.json"
+    },
+    {
+      "checkedAt": "2026-12-30",
+      "added": [
+        "2612-45033",
+        "2612-45006",
+        "2612-44723",
+        "2612-43201",
+        "2612-42854",
+        "2612-42667",
+        "2612-41881",
+        "2612-41717",
+        "2612-41578",
+        "2609-24749",
+        "2609-07516",
+        "2608-19522",
+        "2606-29879",
+        "2606-08880",
+        "2606-06219",
+        "2605-07978",
+        "2407-16988",
+        "2007-09569",
+        "2612-43654"
+      ],
+      "promoted": [
+        "2611-24376"
+      ],
+      "updated": [
+        "2603-27287",
+        "2606-15869",
+        "2608-16354",
+        "2612-14102",
+        "2612-28983"
+      ],
+      "scope": "New primary sources and archive transfers. Repository status assessed separately from implementation availability.",
+      "discoveryAudit": "data/daily-discovery-audit-2026-12-30.json"
     }
   ],
   "catalogPolicy": {
