@@ -13781,6 +13781,346 @@
         "LICENSE",
         "README.md"
       ]
+    },
+    "2612-46525": {
+      "checkedAt": "2026-12-31",
+      "codeStatus": "pending",
+      "codeScope": null,
+      "repository": "https://github.com/Ma-Zhuang/OmniNWM",
+      "repositoryRole": "pending-implementation",
+      "stars": null,
+      "note": "The paper links the fast branch. The published v0.1 demo replays recorded drives. Live generation and training are on the roadmap.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.46525",
+        "https://arxiv.org/pdf/2612.46525v2",
+        "https://omninwm-fast.pages.dev/",
+        "https://github.com/Ma-Zhuang/OmniNWM",
+        "https://github.com/Ma-Zhuang/OmniNWM/tree/fast"
+      ],
+      "rootFiles": [
+        "assets",
+        "demo",
+        "tools",
+        ".gitignore",
+        "LICENSE",
+        "README.md"
+      ]
+    },
+    "2612-47115": {
+      "checkedAt": "2026-12-31",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/Batbaina/LCBR-UGV-Coordination",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Implementation files visible in the author-linked repository. No code was run.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.47115",
+        "https://arxiv.org/pdf/2612.47115v1",
+        "https://github.com/Batbaina/LCBR-UGV-Coordination"
+      ],
+      "rootFiles": [
+        "algorithm",
+        "CITATION.cff",
+        "COMPLETE-COMMANDE.txt",
+        "LICENSE",
+        "README.md"
+      ]
+    },
+    "2612-46834": {
+      "checkedAt": "2026-12-31",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/JayceZhou/PickAlign",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Implementation files visible in the author-linked repository. No code was run.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.46834",
+        "https://arxiv.org/pdf/2612.46834v1",
+        "https://github.com/JayceZhou/PickAlign"
+      ],
+      "rootFiles": [
+        "configs",
+        "examples",
+        "experiments",
+        "pickalign",
+        "tests",
+        "GUIDE.zh-CN.md",
+        "README.md"
+      ]
+    },
+    "2612-46195": {
+      "checkedAt": "2026-12-31",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/event-driven-robotics/event-flow-str",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Implementation files visible in the author-linked repository. No code was run.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.46195",
+        "https://arxiv.org/pdf/2612.46195v1",
+        "https://event-driven-robotics.github.io/event-flow-str/",
+        "https://github.com/event-driven-robotics/event-flow-str"
+      ],
+      "rootFiles": [
+        "cpp-realtime",
+        "static",
+        "README.md",
+        "index.html"
+      ]
+    },
+    "2612-46121": {
+      "checkedAt": "2026-12-31",
+      "codeStatus": "pending",
+      "codeScope": null,
+      "repository": "https://github.com/lixiaoyu2000/Simple-AD",
+      "repositoryRole": "pending-implementation",
+      "stars": null,
+      "note": "The repository lists a release plan. Only documentation and project assets were visible.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.46121",
+        "https://arxiv.org/pdf/2612.46121v1",
+        "https://github.com/lixiaoyu2000/Simple-AD"
+      ],
+      "rootFiles": [
+        "docs",
+        "LICENSE",
+        "README.md"
+      ]
+    },
+    "2612-45739": {
+      "checkedAt": "2026-12-31",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/TheClassicTechno/VisionGuard-AI-for-Safer-Driving",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Evaluation scripts, recorded predictions and tests for the paper are available. No experiments were run.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.45739",
+        "https://arxiv.org/pdf/2612.45739v1",
+        "https://github.com/TheClassicTechno/VisionGuard-AI-for-Safer-Driving"
+      ],
+      "rootFiles": [
+        "data",
+        "paper",
+        "research",
+        "tests",
+        "README.md",
+        "combine.py",
+        "experiments.py"
+      ]
+    },
+    "2612-45651": {
+      "checkedAt": "2026-12-31",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/UFSCar-LaSID/bg_gt_filter",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Implementation files visible in the author-linked repository. No code was run.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.45651",
+        "https://arxiv.org/pdf/2612.45651v1",
+        "https://github.com/UFSCar-LaSID/bg_gt_filter"
+      ],
+      "rootFiles": [
+        "bg_gt_filter",
+        "figs",
+        "Dockerfile",
+        "README.md",
+        "README_results.md",
+        "requirements.txt"
+      ]
+    },
+    "2611-08128": {
+      "checkedAt": "2026-12-31",
+      "codeStatus": "pending",
+      "codeScope": null,
+      "repository": "https://github.com/realkris10240/FreeOcc",
+      "repositoryRole": "pending-implementation",
+      "stars": null,
+      "note": "The repository lists a release plan. Only documentation and project assets were visible.",
+      "evidence": [
+        "https://arxiv.org/abs/2611.08128",
+        "https://arxiv.org/pdf/2611.08128v3",
+        "https://github.com/realkris10240/FreeOcc"
+      ],
+      "rootFiles": [
+        "assets",
+        "README.md"
+      ]
+    },
+    "2610-26816": {
+      "checkedAt": "2026-12-31",
+      "codeStatus": "pending",
+      "codeScope": null,
+      "repository": "https://github.com/robot-learning-freiburg/StreamRPS",
+      "repositoryRole": "pending-implementation",
+      "stars": null,
+      "note": "The university project page links this repository and the same paper. Its README says Coming soon.",
+      "evidence": [
+        "https://arxiv.org/abs/2610.26816",
+        "https://arxiv.org/pdf/2610.26816v2",
+        "https://streamrps.cs.uni-freiburg.de/",
+        "https://github.com/robot-learning-freiburg/StreamRPS",
+        "https://rl.uni-freiburg.de/publications"
+      ],
+      "rootFiles": [
+        "readme.md"
+      ]
+    },
+    "2603-06166": {
+      "checkedAt": "2026-12-31",
+      "codeStatus": "released",
+      "codeScope": "partial",
+      "repository": "https://github.com/andrewcaunes/FreeOcc",
+      "repositoryRole": "partial-release",
+      "stars": null,
+      "note": "Benchmark preparation and evaluation utilities for Occ3D-nuScenes are available. Full inference pipeline not verified.",
+      "evidence": [
+        "https://arxiv.org/abs/2603.06166",
+        "https://arxiv.org/pdf/2603.06166v1",
+        "https://github.com/andrewcaunes/FreeOcc"
+      ],
+      "rootFiles": [
+        "FreeOcc",
+        "imgs",
+        "README.md"
+      ]
+    },
+    "2602-12540": {
+      "checkedAt": "2026-12-31",
+      "codeStatus": "released",
+      "codeScope": "partial",
+      "repository": "https://github.com/HaoranZhuExplorer/AD-LiST-JEPA-Preview",
+      "repositoryRole": "partial-release",
+      "stars": null,
+      "note": "The authors label this a preview release. Pretraining and occupancy forecasting code is present. No experiments were run.",
+      "evidence": [
+        "https://arxiv.org/abs/2602.12540",
+        "https://arxiv.org/pdf/2602.12540v1",
+        "https://github.com/HaoranZhuExplorer/AD-LiST-JEPA-Preview"
+      ],
+      "rootFiles": [
+        "data",
+        "docker",
+        "docs",
+        "occ4cast_reproduced",
+        "pcdet",
+        "tools",
+        "LICENSE",
+        "README.md",
+        "requirements.txt",
+        "setup.py"
+      ]
+    },
+    "2612-41852": {
+      "checkedAt": "2026-12-31",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": "https://github.com/zxyzhong/DIVE-Mapping",
+      "repositoryRole": "documentation",
+      "stars": null,
+      "note": "The README identifies the authors and arXiv ID. No implementation was visible.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.41852",
+        "https://arxiv.org/pdf/2612.41852v1",
+        "https://github.com/zxyzhong/DIVE-Mapping"
+      ],
+      "rootFiles": [
+        "README.md"
+      ]
+    },
+    "2612-14725": {
+      "checkedAt": "2026-12-31",
+      "codeStatus": "pending",
+      "codeScope": null,
+      "repository": "https://github.com/buaa-linx/CoVL-Bench",
+      "repositoryRole": "pending-implementation",
+      "stars": null,
+      "note": "The repository lists a release plan. Only documentation and project assets were visible.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.14725",
+        "https://arxiv.org/pdf/2612.14725v1",
+        "https://github.com/buaa-linx/CoVL-Bench"
+      ],
+      "rootFiles": [
+        "README.md"
+      ]
+    },
+    "2612-12541": {
+      "checkedAt": "2026-12-31",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": "https://github.com/JiamingLiu-Jeremy/DriveMoT",
+      "repositoryRole": "project-page",
+      "stars": null,
+      "note": "The repository hosts the paper website with its author list, method and results. No model implementation verified.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.12541",
+        "https://arxiv.org/pdf/2612.12541v1",
+        "https://jiamingliu-jeremy.github.io/DriveMoT/",
+        "https://github.com/JiamingLiu-Jeremy/DriveMoT",
+        "https://github.com/JiamingLiu-Jeremy/DriveMoT/blob/main/index.html"
+      ],
+      "rootFiles": [
+        "static",
+        "index.html"
+      ]
+    },
+    "2612-16385": {
+      "checkedAt": "2026-12-31",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/lzrbit/DriveSurgeon",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "The paper links the repository with policy edits, replay and evaluation tools. No experiments were run.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.16385",
+        "https://arxiv.org/pdf/2612.16385v1",
+        "https://github.com/lzrbit/DriveSurgeon",
+        "https://lzrbit.github.io/DriveSurgeon/"
+      ],
+      "rootFiles": [
+        "analysis",
+        "carla",
+        "config",
+        "docs",
+        "harness",
+        "metadrive",
+        "requirements",
+        "tests",
+        "wspad",
+        "CITATION.cff"
+      ]
+    },
+    "2612-16897": {
+      "checkedAt": "2026-12-31",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/giltchcity/WarpVox",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Implementation files visible in the author-linked repository. No code was run.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.16897",
+        "https://arxiv.org/pdf/2612.16897v1",
+        "https://github.com/giltchcity/WarpVox"
+      ],
+      "rootFiles": [
+        "docs",
+        "evaluation",
+        "examples",
+        "integrations",
+        "scripts",
+        "src",
+        "LICENSE",
+        "README.md"
+      ]
     }
   },
   "lastIncrementalUpdate": {
@@ -14099,6 +14439,32 @@
       ],
       "scope": "New primary sources and archive transfers. Repository status assessed separately from implementation availability.",
       "discoveryAudit": "data/daily-discovery-audit-2026-12-30.json"
+    },
+    {
+      "checkedAt": "2026-12-31",
+      "added": [
+        "2612-46525",
+        "2612-47115",
+        "2612-46834",
+        "2612-46195",
+        "2612-46121",
+        "2612-45739",
+        "2612-45651",
+        "2611-08128",
+        "2610-26816",
+        "2603-06166",
+        "2602-12540"
+      ],
+      "promoted": [
+        "2612-41852",
+        "2612-14725",
+        "2612-12541",
+        "2612-16385",
+        "2612-16897"
+      ],
+      "updated": [],
+      "scope": "New primary sources and archive transfers. Repository status assessed separately from implementation availability.",
+      "discoveryAudit": "data/daily-discovery-audit-2026-12-31.json"
     }
   ],
   "catalogPolicy": {

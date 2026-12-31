@@ -1,5 +1,101 @@
 [
   {
+    "id": "2612-47115",
+    "track": "e2e",
+    "name": "LCBR",
+    "title": "Local Conflict-Based Trajectory Repair for Coordinating Fleets of Car-Like Unmanned Ground Vehicles",
+    "published": "2026-12",
+    "submitted": "2026-12-29",
+    "venue": "IEEE VTC Spring 2027",
+    "paper": "https://arxiv.org/abs/2612.47115",
+    "authors": [
+      "Batbaina Guikoura",
+      "Daniel Bonilla Licea",
+      "Giuseppe Silano"
+    ],
+    "tags": [
+      "Multi-vehicle path planning",
+      "Local conflict repair"
+    ],
+    "datasets": [
+      "CL-CBS benchmark",
+      "Custom agricultural scenario",
+      "ROS 2 and Gazebo"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.47115v1",
+      "note": "实验从 CL-CBS 选取 550 个实例，按可行性筛选后比较局部与全程重规划。在农业场景展示路径分配，并在 Gazebo 做执行可行性检查。"
+    },
+    "year": 2026,
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-31",
+    "citationURL": null,
+    "openSource": true,
+    "codeStatus": "released",
+    "codeNote": "Implementation files visible in the author-linked repository. No code was run.",
+    "codeCheckedAt": "2026-12-31",
+    "githubRepo": "https://github.com/Batbaina/LCBR-UGV-Coordination",
+    "githubRepoRole": "implementation",
+    "summary": "当多辆车的计划发生冲突时，只重算发生冲突的时间段，并复核修复后的整条路径，减少全程重复规划的开销。",
+    "code": "https://github.com/Batbaina/LCBR-UGV-Coordination"
+  },
+  {
+    "id": "2612-46121",
+    "track": "e2e",
+    "name": "SimpleAD",
+    "title": "SimpleAD: Exploring Temporal Modeling in Scene-Centric End-to-End Autonomous Driving",
+    "published": "2026-12",
+    "submitted": "2026-12-29",
+    "venue": "AAAI 2027",
+    "paper": "https://arxiv.org/abs/2612.46121",
+    "authors": [
+      "Xiaoyu Li",
+      "Jiajia Fu",
+      "Xian Wu",
+      "Jianyun Xu",
+      "Chunyong Hu",
+      "Ruihang Li",
+      "Zhiqiang Jiang",
+      "Sheng Yang",
+      "Lijun Zhao",
+      "Lining Sun"
+    ],
+    "tags": [
+      "Scene-centric planning",
+      "Temporal feature reuse",
+      "Latent scene prediction"
+    ],
+    "datasets": [
+      "NAVSIM v1/v2 (nuPlan)",
+      "HUGSIM"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.46121v1",
+      "note": "实验用 navtrain 训练，在 navtest、navhard 分别比较规划与时间一致性。HUGSIM 用于无额外微调的闭环迁移。"
+    },
+    "year": 2026,
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-31",
+    "citationURL": null,
+    "openSource": false,
+    "codeStatus": "pending",
+    "codeNote": "The repository lists a release plan. Only documentation and project assets were visible.",
+    "codeCheckedAt": "2026-12-31",
+    "githubRepo": "https://github.com/lixiaoyu2000/Simple-AD",
+    "githubRepoRole": "pending-implementation",
+    "summary": "让规划器复用历史场景特征并学习预测后续表征，在仿真中比较前后帧轨迹的一致性及连续驾驶时的误差积累。"
+  },
+  {
     "id": "2612-45006",
     "track": "e2e",
     "name": "JEWAM",
@@ -4640,6 +4736,100 @@
     "codeCheckedAt": "2026-10-09"
   },
   {
+    "id": "2612-45739",
+    "track": "vla",
+    "name": "VisionGuard",
+    "title": "VisionGuard: Can Model Agreement Identify Reliable Driving-Video Answers?",
+    "published": "2026-12",
+    "submitted": "2026-12-29",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.45739",
+    "authors": [
+      "Juli Huang",
+      "Jay Yeung",
+      "Timothy F. Gao",
+      "Tejiri Aror"
+    ],
+    "tags": [
+      "Driving video question answering",
+      "Selective prediction",
+      "Answer consistency"
+    ],
+    "datasets": [
+      "ODV-Bench",
+      "VisionGuard pilot predictions"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.45739v1",
+      "note": "正文与附录 B 在 100 段驾驶视频上测试重排选项和跨模型一致性。早期预测记录单独回放，未与有答案的基准样本混算。"
+    },
+    "year": 2026,
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-31",
+    "citationURL": null,
+    "openSource": true,
+    "codeStatus": "released",
+    "codeNote": "Evaluation scripts, recorded predictions and tests for the paper are available. No experiments were run.",
+    "codeCheckedAt": "2026-12-31",
+    "githubRepo": "https://github.com/TheClassicTechno/VisionGuard-AI-for-Safer-Driving",
+    "githubRepoRole": "implementation",
+    "summary": "对同一段行车视频改变选项顺序并交叉比较多个模型的答案，检查预测一致性能否帮助识别值得采信的回答。",
+    "code": "https://github.com/TheClassicTechno/VisionGuard-AI-for-Safer-Driving"
+  },
+  {
+    "id": "2612-14725",
+    "track": "vla",
+    "name": "CoVL-Bench",
+    "title": "See Together, Understand Better, Drive Smarter: A Vision-Language Reasoning and Planning Benchmark for Cooperative Autonomous Driving",
+    "published": "2026-12",
+    "submitted": "2026-12-09",
+    "venue": "AAAI 2027",
+    "paper": "https://arxiv.org/abs/2612.14725",
+    "tags": [
+      "Cooperative VLM planning",
+      "Vehicle–infrastructure reasoning"
+    ],
+    "datasets": [
+      "V2X-Seq",
+      "CoVL-QA",
+      "CoVL-Bench"
+    ],
+    "authors": [
+      "Ying Yuan",
+      "Wenze Zhang",
+      "Chunmian Lin",
+      "Lei Yang",
+      "Chuang Zhang",
+      "Kan Guo",
+      "Zhanwen Liu"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.14725v1",
+      "note": "数据构建和实验以 V2X-Seq 车端与路侧记录生成问答，结合轨迹监督构建基准，用于训练及测试协同推理和规划。"
+    },
+    "year": 2026,
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-31",
+    "citationURL": null,
+    "openSource": false,
+    "codeStatus": "pending",
+    "codeNote": "The repository lists a release plan. Only documentation and project assets were visible.",
+    "codeCheckedAt": "2026-12-31",
+    "githubRepo": "https://github.com/buaa-linx/CoVL-Bench",
+    "githubRepoRole": "pending-implementation",
+    "summary": "把车端与路侧的观察配对，生成协同驾驶问答并加入轨迹监督，检验额外视角能否改善遮挡下的推理和规划。"
+  },
+  {
     "id": "2612-38559",
     "name": "ReTranDrive",
     "track": "vla",
@@ -9228,6 +9418,115 @@
     "codeCheckedAt": "2026-10-09"
   },
   {
+    "id": "2612-46525",
+    "track": "world-model",
+    "name": "OmniNWM-fast",
+    "title": "OmniNWM-fast: Real-Time Interactive 4D World Modeling for Autonomous Driving",
+    "published": "2026-12",
+    "submitted": "2026-12-29",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.46525",
+    "authors": [
+      "Bohan Li",
+      "Hongsi Liu",
+      "Shu Han",
+      "Baorui Peng",
+      "Hu Zhu",
+      "Yanqi Bao",
+      "Chao Ma",
+      "Xin Jin",
+      "Hao Zhao",
+      "Xiaokang Yang",
+      "Wenjun Zeng"
+    ],
+    "tags": [
+      "Action-conditioned video generation",
+      "Causal distillation",
+      "Online 4D reconstruction"
+    ],
+    "datasets": [
+      "nuScenes",
+      "SurroundOcc",
+      "nuPlan",
+      "Depth Anything V2 and SegFormer-B0 outputs"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.46525v2",
+      "note": "实验设置以 nuScenes 700 个场景训练、150 个验证，SurroundOcc 提供占用监督。用统一深度与语义模型对照生成质量，再用 nuPlan 验证集定性检查跨相机迁移。"
+    },
+    "updated": "2026-12-30",
+    "year": 2026,
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-31",
+    "citationURL": null,
+    "openSource": false,
+    "codeStatus": "pending",
+    "codeNote": "The paper links the fast branch. The published v0.1 demo replays recorded drives. Live generation and training are on the roadmap.",
+    "codeCheckedAt": "2026-12-31",
+    "githubRepo": "https://github.com/Ma-Zhuang/OmniNWM",
+    "githubRepoRole": "pending-implementation",
+    "summary": "把动作控制的视频生成、在线四维重建、占用和激光点云预测放入同一流程。当前公开分支提供录制场景的交互回放。",
+    "project": "https://omninwm-fast.pages.dev/"
+  },
+  {
+    "id": "2612-12541",
+    "track": "world-model",
+    "name": "DriveMoT",
+    "title": "DriveMoT: A Mixture of Transformers with Plug-in Visual Experts for Driving World Action Modeling",
+    "published": "2026-12",
+    "submitted": "2026-12-08",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.12541",
+    "tags": [
+      "World–action modeling",
+      "Plug-in visual experts"
+    ],
+    "datasets": [
+      "NAVSIM v1",
+      "NAVSIM v2",
+      "PhysicalAI-AV",
+      "nuScenes",
+      "HUGSIM",
+      "KITTI-360"
+    ],
+    "authors": [
+      "Jiaming Liu",
+      "Xin Ye",
+      "Philip Jacobson",
+      "Sungheon Park",
+      "Liam Merino",
+      "Zhen Li",
+      "Yimeng Zhang",
+      "Burhan Yaman"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.12541v1",
+      "note": "§4.1 与附录 B–C 使用 navtrain 训练，navtest 和 navhard 评测。PhysicalAI-AV 扩充视觉适应数据，nuScenes 与含 KITTI-360 场景的 HUGSIM 检验零样本迁移。"
+    },
+    "year": 2026,
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-31",
+    "citationURL": null,
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "The repository hosts the paper website with its author list, method and results. No model implementation verified.",
+    "codeCheckedAt": "2026-12-31",
+    "githubRepo": "https://github.com/JiamingLiu-Jeremy/DriveMoT",
+    "githubRepoRole": "project-page",
+    "summary": "在驾驶世界动作模型中加入可替换的视觉专家，比较不同的视觉适应训练对规划、场景预测和跨域驾驶的影响。",
+    "project": "https://jiamingliu-jeremy.github.io/DriveMoT/"
+  },
+  {
     "id": "2612-44723",
     "track": "world-model",
     "name": "WanDrive",
@@ -10677,6 +10976,52 @@
     "citationCheckedAt": "2026-12-05",
     "citationURL": null,
     "code": "https://github.com/RadGB/RadGB"
+  },
+  {
+    "id": "2611-08128",
+    "track": "world-model",
+    "name": "FreeOcc (forecasting)",
+    "title": "FreeOcc: Decoupling Ego-Motion for Efficient 4D Occupancy Forecasting via Continuous Flow Matching",
+    "published": "2026-11",
+    "submitted": "2026-11-05",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2611.08128",
+    "authors": [
+      "Zeping Zhang",
+      "Zhuoya Zhao",
+      "Samy Metari",
+      "Robert Laganière"
+    ],
+    "tags": [
+      "4D occupancy forecasting",
+      "Ego-motion decoupling",
+      "Continuous flow matching"
+    ],
+    "datasets": [
+      "nuScenes",
+      "SemanticKITTI"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2611.08128v3",
+      "note": "正文和附录 A.2 在 nuScenes 训练并评估时序占用，用几何校准后的 SemanticKITTI 检验零样本迁移。论文明确未采用 Occ3D。"
+    },
+    "updated": "2026-12-29",
+    "year": 2026,
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-31",
+    "citationURL": null,
+    "openSource": false,
+    "codeStatus": "pending",
+    "codeNote": "The repository lists a release plan. Only documentation and project assets were visible.",
+    "codeCheckedAt": "2026-12-31",
+    "githubRepo": "https://github.com/realkris10240/FreeOcc",
+    "githubRepoRole": "pending-implementation",
+    "summary": "先用平面刚体变换剥离自车运动，再用连续时间流匹配预测剩余场景变化，并在异构传感器数据上检查迁移表现。"
   },
   {
     "id": "2611-36334",
@@ -14420,6 +14765,50 @@
     "codeScope": "partial"
   },
   {
+    "id": "2602-12540",
+    "track": "world-model",
+    "name": "AD-LiST-JEPA",
+    "title": "Self-Supervised JEPA-based World Models for LiDAR Occupancy Completion and Forecasting",
+    "published": "2026-02",
+    "submitted": "2026-02-13",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2602.12540",
+    "authors": [
+      "Haoran Zhu",
+      "Anna Choromanska"
+    ],
+    "tags": [
+      "Self-supervised LiDAR world models",
+      "Occupancy completion and forecasting"
+    ],
+    "datasets": [
+      "Waymo Open Dataset",
+      "LiDAR-derived occupancy labels"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2602.12540v1",
+      "note": "实验与附录以 Waymo 激光序列构造时空占用标签，比较用 190 或 950 段序列预训练后的补全与预测结果。"
+    },
+    "year": 2026,
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-31",
+    "citationURL": null,
+    "openSource": true,
+    "codeStatus": "released",
+    "codeNote": "The authors label this a preview release. Pretraining and occupancy forecasting code is present. No experiments were run.",
+    "codeCheckedAt": "2026-12-31",
+    "githubRepo": "https://github.com/HaoranZhuExplorer/AD-LiST-JEPA-Preview",
+    "githubRepoRole": "partial-release",
+    "summary": "通过预测激光点云序列的隐藏表征进行自监督预训练，再比较不同预训练规模对当前占用补全与未来预测的影响。",
+    "code": "https://github.com/HaoranZhuExplorer/AD-LiST-JEPA-Preview",
+    "codeScope": "partial"
+  },
+  {
     "id": "2602-05617",
     "track": "world-model",
     "name": "XSIM",
@@ -16761,6 +17150,58 @@
     "codeCheckedAt": "2026-10-09"
   },
   {
+    "id": "2612-16385",
+    "track": "rsi",
+    "name": "DriveSurgeon",
+    "title": "DriveSurgeon: LLM Agents Repair Autonomous Driving Policies by Weight Space Editing",
+    "published": "2026-12",
+    "submitted": "2026-12-10",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.16385",
+    "tags": [
+      "Driving policy repair",
+      "LLM-guided weight editing"
+    ],
+    "datasets": [
+      "CARLA cut-in routes",
+      "Bench2Drive",
+      "MetaDrive expert demonstrations",
+      "MetaDrive held-out episodes"
+    ],
+    "authors": [
+      "Zirui Li",
+      "Zhiqi Mao",
+      "Dongming Wu",
+      "Qihang Huang",
+      "Zhan Chen",
+      "Zhidong Wang",
+      "Zitong Shan",
+      "Ziwei Liu",
+      "Chen Lv"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.16385v1",
+      "note": "§IV–V 用定制加塞路线定位失败，用 Bench2Drive 检验原能力。MetaDrive 示范提供行为克隆参考，另用未见的漂移及无漂移场景评估。"
+    },
+    "year": 2026,
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-31",
+    "citationURL": null,
+    "openSource": true,
+    "codeStatus": "released",
+    "codeNote": "The paper links the repository with policy edits, replay and evaluation tools. No experiments were run.",
+    "codeCheckedAt": "2026-12-31",
+    "githubRepo": "https://github.com/lzrbit/DriveSurgeon",
+    "githubRepoRole": "implementation",
+    "summary": "利用失败路线和中间表征，让语言模型选择并修改少量驾驶策略参数，再以未参与修改的路线检查原有能力是否保留。",
+    "code": "https://github.com/lzrbit/DriveSurgeon"
+  },
+  {
     "id": "2612-34776",
     "track": "rsi",
     "name": "AutoRSI",
@@ -17683,6 +18124,245 @@
     "githubRepoRole": "implementation",
     "githubStarsCheckedAt": "2026-10-09",
     "codeCheckedAt": "2026-10-09"
+  },
+  {
+    "id": "2612-46834",
+    "track": "perception-other",
+    "name": "PickAlign",
+    "title": "Select, Don't Estimate: Cross-Modal Evidence for Correcting Misaligned LiDAR-Camera Fusion",
+    "published": "2026-12",
+    "submitted": "2026-12-29",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.46834",
+    "authors": [
+      "Shencheng Zhou",
+      "Zhuoqun Zou",
+      "Quan Qian"
+    ],
+    "tags": [
+      "LiDAR–camera alignment",
+      "Cross-modal hypothesis selection"
+    ],
+    "datasets": [
+      "nuScenes",
+      "MultiCorrupt",
+      "COCO pretrained detector"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.46834v1",
+      "note": "实验在 nuScenes 训练集注入两类错位，按 MultiCorrupt 评测时空错位下的检测精度。使用 COCO 预训练检测器为图像匹配提供六个共享类别。"
+    },
+    "year": 2026,
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-31",
+    "citationURL": null,
+    "openSource": true,
+    "codeStatus": "released",
+    "codeNote": "Implementation files visible in the author-linked repository. No code was run.",
+    "codeCheckedAt": "2026-12-31",
+    "githubRepo": "https://github.com/JayceZhou/PickAlign",
+    "githubRepoRole": "implementation",
+    "summary": "从点云配准和车辆位姿得到一组修正候选，再由图像和激光雷达共同选择，缓解传感器时空错位对检测的影响。",
+    "code": "https://github.com/JayceZhou/PickAlign"
+  },
+  {
+    "id": "2612-46195",
+    "track": "perception-other",
+    "name": "Event-Flow-STR",
+    "title": "Event-based Optical Flow Using Spatio-temporal Registration",
+    "published": "2026-12",
+    "submitted": "2026-12-29",
+    "venue": "IEEE TPAMI 2026",
+    "paper": "https://arxiv.org/abs/2612.46195",
+    "authors": [
+      "Zhichao Li",
+      "Arren Glover",
+      "Lorenzo Natale",
+      "Chiara Bartolozzi"
+    ],
+    "tags": [
+      "Event-based optical flow",
+      "Spatiotemporal registration"
+    ],
+    "datasets": [
+      "MVSEC",
+      "DSEC",
+      "ECD",
+      "M3ED",
+      "Synthetic object motion (Unreal and ESIM)"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.46195v1",
+      "note": "实验用车载、无人机及足式机器人事件流比较光流精度与速度。另用 Unreal 高帧率渲染和 ESIM 生成独立物体运动数据。"
+    },
+    "doi": "10.1109/TPAMI.2026.3729469",
+    "year": 2026,
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-31",
+    "citationURL": null,
+    "openSource": true,
+    "codeStatus": "released",
+    "codeNote": "Implementation files visible in the author-linked repository. No code was run.",
+    "codeCheckedAt": "2026-12-31",
+    "githubRepo": "https://github.com/event-driven-robotics/event-flow-str",
+    "githubRepoRole": "implementation",
+    "summary": "通过对齐不同时刻的事件观测估计光流，在行车、飞行和机器人运动序列上检查运动估计误差与实时处理速度。",
+    "project": "https://event-driven-robotics.github.io/event-flow-str/",
+    "code": "https://github.com/event-driven-robotics/event-flow-str"
+  },
+  {
+    "id": "2612-45651",
+    "track": "perception-other",
+    "name": "3D Detector Context",
+    "title": "How Much Context Do 3D Object Detectors Need? An Oracle-Based Sensitivity Analysis",
+    "published": "2026-12",
+    "submitted": "2026-12-28",
+    "venue": "SIBGRAPI 2026",
+    "paper": "https://arxiv.org/abs/2612.45651",
+    "authors": [
+      "Gregorio F. Azevedo",
+      "Tiago A. Almeida"
+    ],
+    "tags": [
+      "LiDAR 3D detection",
+      "Oracle background filtering"
+    ],
+    "datasets": [
+      "nuScenes",
+      "Ground-truth 3D boxes"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.45651v1",
+      "note": "实验使用官方训练与验证集，根据真值框划分前景与背景点云，控制训练及评估阶段的背景保留量。真值筛选用于敏感性分析。"
+    },
+    "doi": "10.1109/SIBGRAPI72550.2026.11799193",
+    "year": 2026,
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-31",
+    "citationURL": null,
+    "openSource": true,
+    "codeStatus": "released",
+    "codeNote": "Implementation files visible in the author-linked repository. No code was run.",
+    "codeCheckedAt": "2026-12-31",
+    "githubRepo": "https://github.com/UFSCar-LaSID/bg_gt_filter",
+    "githubRepoRole": "implementation",
+    "summary": "用真实三维标注控制训练和测试时保留多少背景点，分别测量不同检测架构对周边场景上下文的依赖。",
+    "code": "https://github.com/UFSCar-LaSID/bg_gt_filter"
+  },
+  {
+    "id": "2612-41852",
+    "track": "perception-other",
+    "name": "DIVE-Mapping",
+    "title": "DIVE-Mapping: Metric-Divergence-Guided Large-Scale Multi-Session LiDAR Mapping",
+    "published": "2026-12",
+    "submitted": "2026-12-25",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.41852",
+    "authors": [
+      "Xiaoyi Zhong",
+      "Lijie Wang",
+      "Xieyuanli Chen",
+      "Yuxin Fan",
+      "Shuhang Ji",
+      "Kenghou Hoi",
+      "Qianhao Wang",
+      "Jialiang Hou",
+      "Fei Gao"
+    ],
+    "tags": [
+      "Multi-session LiDAR mapping",
+      "Metric divergence",
+      "Pose graph optimization"
+    ],
+    "datasets": [
+      "MCD",
+      "Oxford Spires",
+      "S3E",
+      "MARS-LVIG",
+      "GEODE",
+      "Self-collected Livox Mid-360 sequences"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.41852v1",
+      "note": "实验设置及表 I 从五套公开数据选择多会话序列，用于轨迹误差、地图质量和重定位评估。图 6 另列四旋翼搭载激光雷达采集的多航次数据。"
+    },
+    "year": 2026,
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-31",
+    "citationURL": null,
+    "openSource": false,
+    "codeStatus": "not-found",
+    "codeNote": "The README identifies the authors and arXiv ID. No implementation was visible.",
+    "codeCheckedAt": "2026-12-31",
+    "githubRepo": "https://github.com/zxyzhong/DIVE-Mapping",
+    "githubRepoRole": "documentation",
+    "summary": "用不同采集时段之间的几何差异决定如何拆分点云并优化位姿，比较大范围地图中轨迹精度与重定位表现。"
+  },
+  {
+    "id": "2612-16897",
+    "track": "perception-other",
+    "name": "WarpVox",
+    "title": "WarpVox: Observation-Guided Deformable Voxel Maps for Efficient TSDF Correction after Loop Closure",
+    "published": "2026-12",
+    "submitted": "2026-12-10",
+    "venue": "IEEE RA-L 2026",
+    "paper": "https://arxiv.org/abs/2612.16897",
+    "tags": [
+      "Loop closure",
+      "Deformable TSDF correction"
+    ],
+    "datasets": [
+      "Kimera-Multi",
+      "KITTI LiDAR"
+    ],
+    "authors": [
+      "Jixian Tang",
+      "Boyang Sun",
+      "Marc Pollefeys",
+      "Daniel Barath"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.16897v1",
+      "note": "§IV 用 18 段 RGB-D 序列和六段车载点云比较回环修正后的几何误差，分别覆盖 39 次回环和 12 个激光雷达案例。"
+    },
+    "doi": "10.1109/LRA.2026.3761684",
+    "year": 2026,
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-31",
+    "citationURL": null,
+    "openSource": true,
+    "codeStatus": "released",
+    "codeNote": "Implementation files visible in the author-linked repository. No code was run.",
+    "codeCheckedAt": "2026-12-31",
+    "githubRepo": "https://github.com/giltchcity/WarpVox",
+    "githubRepoRole": "implementation",
+    "summary": "根据历史观测变形体素地图，比较出现回环后增量修正与重新建图的几何误差、运行时间和内存开销。",
+    "code": "https://github.com/giltchcity/WarpVox"
   },
   {
     "id": "2612-45033",
@@ -23126,6 +23806,57 @@
     }
   },
   {
+    "id": "2610-26816",
+    "track": "perception-other",
+    "name": "StreamRPS",
+    "title": "Real-Time Radar Semantic and Panoptic Scene Understanding",
+    "published": "2026-10",
+    "submitted": "2026-10-19",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2610.26816",
+    "authors": [
+      "Santosh Parit",
+      "Julia Hindel",
+      "Rohit Mohan",
+      "Georgi Pramatarov",
+      "Paul Newman",
+      "Daniele De Martini",
+      "Abhinav Valada"
+    ],
+    "tags": [
+      "Streaming FMCW radar segmentation",
+      "LiDAR-assisted panoptic labeling"
+    ],
+    "datasets": [
+      "SAX",
+      "Boreas",
+      "SemanticKITTI",
+      "Hand-labeled radar scans"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2610.26816v2",
+      "note": "实验以 SAX 和 Boreas 的雷达与激光记录生成训练标注，用 SemanticKITTI 预训练的 PaSCo 辅助自动标注，分开比较人工和自动标注上的表现。"
+    },
+    "updated": "2026-12-29",
+    "year": 2026,
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-31",
+    "citationURL": null,
+    "openSource": false,
+    "codeStatus": "pending",
+    "codeNote": "The university project page links this repository and the same paper. Its README says Coming soon.",
+    "codeCheckedAt": "2026-12-31",
+    "githubRepo": "https://github.com/robot-learning-freiburg/StreamRPS",
+    "githubRepoRole": "pending-implementation",
+    "summary": "借助激光雷达自动生成标注，在连续扫描的车载雷达数据中同时跟踪物体实例与背景语义，比较人工和自动标注的差异。",
+    "project": "https://streamrps.cs.uni-freiburg.de/"
+  },
+  {
     "id": "2610-41772",
     "name": "WorkIng",
     "title": "WorkIng: A Real-World and Synthetic Highway Work-Zone Benchmark Dataset for Autonomous Navigation",
@@ -24741,6 +25472,53 @@
       "source": "https://arxiv.org/pdf/2604.01081v1",
       "note": "Datasets 章节以前两项训练与评测语义占用，后三个 VAA 基准用于检验异常物体检测。"
     }
+  },
+  {
+    "id": "2603-06166",
+    "track": "perception-other",
+    "name": "FreeOcc (panoptic)",
+    "title": "FreeOcc: Training-free Panoptic Occupancy Prediction via Foundation Models",
+    "published": "2026-03",
+    "submitted": "2026-03-06",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2603.06166",
+    "authors": [
+      "Andrew Caunes",
+      "Thierry Chateau",
+      "Vincent Fremont"
+    ],
+    "tags": [
+      "Training-free panoptic occupancy",
+      "Multi-view mask fusion"
+    ],
+    "datasets": [
+      "Occ3D-nuScenes",
+      "nuScenes",
+      "SAM3 masks",
+      "MapAnything geometry"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2603.06166v1",
+      "note": "实验按 Occ3D 语义类别构造提示，以多视角掩码和度量几何构造三维预测。用 nuScenes 的实例信息扩展评测，分别衡量语义和全景占用。"
+    },
+    "year": 2026,
+    "stars": null,
+    "githubStarsCheckedAt": null,
+    "citationCount": null,
+    "citationSource": "OpenAlex",
+    "citationStatus": "unavailable",
+    "citationCheckedAt": "2026-12-31",
+    "citationURL": null,
+    "openSource": true,
+    "codeStatus": "released",
+    "codeNote": "Benchmark preparation and evaluation utilities for Occ3D-nuScenes are available. Full inference pipeline not verified.",
+    "codeCheckedAt": "2026-12-31",
+    "githubRepo": "https://github.com/andrewcaunes/FreeOcc",
+    "githubRepoRole": "partial-release",
+    "summary": "将多相机的分割掩码与几何重建结果合并到三维空间，不额外训练占用模型即可区分场景类别与不同物体实例。",
+    "code": "https://github.com/andrewcaunes/FreeOcc",
+    "codeScope": "partial"
   },
   {
     "id": "2603-28091",
