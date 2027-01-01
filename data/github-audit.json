@@ -14121,6 +14121,466 @@
         "LICENSE",
         "README.md"
       ]
+    },
+    "2612-48061": {
+      "checkedAt": "2027-01-01",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/OpenDriveLab/LaGym",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Implementation files visible in the author-linked repository. No code was run.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.48061",
+        "https://arxiv.org/pdf/2612.48061v2",
+        "https://github.com/OpenDriveLab/LaGym"
+      ],
+      "rootFiles": [
+        "assets",
+        "navsim",
+        "scripts",
+        "LICENSE",
+        "README.md",
+        "environment.yml",
+        "requirements.txt",
+        "setup.py"
+      ]
+    },
+    "2612-48132": {
+      "checkedAt": "2027-01-01",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": "https://github.com/COOWAI/ESD",
+      "repositoryRole": "project-page",
+      "stars": null,
+      "note": "The authors publish their paper and interactive project page. Training and deployment code are not included.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.48132",
+        "https://arxiv.org/pdf/2612.48132v1",
+        "https://coowai.github.io/ESD/",
+        "https://github.com/COOWAI/ESD"
+      ],
+      "rootFiles": [
+        "assets",
+        "ESD-standalone.html",
+        "README.md",
+        "favicon.svg",
+        "index.html",
+        "paper.pdf",
+        "script.js",
+        "styles.css"
+      ]
+    },
+    "2612-47804": {
+      "checkedAt": "2027-01-01",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/zju3dv/StreetWorld",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Implementation files visible in the author-linked repository. No code was run.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.47804",
+        "https://arxiv.org/pdf/2612.47804v1",
+        "https://zju3dv.github.io/StreetWorld/",
+        "https://github.com/zju3dv/StreetWorld"
+      ],
+      "rootFiles": [
+        "assets",
+        "catalog",
+        "documentation",
+        "policy_launcher",
+        "streetworld",
+        "submodules",
+        "LICENSE.txt",
+        "README.md",
+        "pyproject.toml"
+      ]
+    },
+    "2612-48156": {
+      "checkedAt": "2027-01-01",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/ZYT-AIM/DriveROM",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Implementation files visible in the author-linked repository. No code was run.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.48156",
+        "https://arxiv.org/pdf/2612.48156v1",
+        "https://github.com/ZYT-AIM/DriveROM"
+      ],
+      "rootFiles": [
+        "diffsynth",
+        "driverom",
+        "examples",
+        "media",
+        "LICENSE",
+        "README.md",
+        "pyproject.toml",
+        "requirements.txt"
+      ]
+    },
+    "2612-48247": {
+      "checkedAt": "2027-01-01",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": "https://github.com/wzm206/CodeDrive",
+      "repositoryRole": "documentation",
+      "stars": null,
+      "note": "The paper points to the GitHub Pages site for this exact owner and repository. The repository currently contains only a short readme.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.48247",
+        "https://arxiv.org/pdf/2612.48247v1",
+        "https://wzm206.github.io/CodeDrive/",
+        "https://github.com/wzm206/CodeDrive"
+      ],
+      "rootFiles": [
+        "readme.md"
+      ]
+    },
+    "2612-49116": {
+      "checkedAt": "2027-01-01",
+      "codeStatus": "pending",
+      "codeScope": null,
+      "repository": "https://github.com/aryasenna/CaLiCaNet-T",
+      "repositoryRole": "pending-implementation",
+      "stars": null,
+      "note": "The repository lists a release plan. Only documentation and project assets were visible.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.49116",
+        "https://arxiv.org/pdf/2612.49116v1",
+        "https://calicanet-t.github.io/",
+        "https://github.com/aryasenna/CaLiCaNet-T"
+      ],
+      "rootFiles": [
+        "README.md"
+      ]
+    },
+    "2612-47798": {
+      "checkedAt": "2027-01-01",
+      "codeStatus": "pending",
+      "codeScope": null,
+      "repository": "https://github.com/cnldkp/RVWNet",
+      "repositoryRole": "pending-implementation",
+      "stars": null,
+      "note": "The repository lists a release plan. Only documentation and project assets were visible.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.47798",
+        "https://arxiv.org/pdf/2612.47798v1",
+        "https://github.com/cnldkp/RVWNet"
+      ],
+      "rootFiles": [
+        "README.md"
+      ]
+    },
+    "2612-48154": {
+      "checkedAt": "2027-01-01",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": "https://github.com/DarrenWong/rsi_recon",
+      "repositoryRole": "project-page",
+      "stars": null,
+      "note": "The paper links this repository with the PDF, figures and an interactive reconstruction demo. No reconstruction implementation verified.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.48154",
+        "https://arxiv.org/pdf/2612.48154v1",
+        "https://github.com/DarrenWong/rsi_recon"
+      ],
+      "rootFiles": [
+        "figures",
+        "videos",
+        "2612.48154v1.pdf",
+        "Demo.html",
+        "README.md"
+      ]
+    },
+    "2612-47511": {
+      "checkedAt": "2027-01-01",
+      "codeStatus": "released",
+      "codeScope": "partial",
+      "repository": "https://github.com/MOLAorg/lidar_bag_correction",
+      "repositoryRole": "partial-release",
+      "stars": null,
+      "note": "The data availability statement links the correction utility. Per-run results and gain calculations are arXiv ancillary files.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.47511",
+        "https://arxiv.org/pdf/2612.47511v1",
+        "https://github.com/MOLAorg/lidar_bag_correction"
+      ],
+      "rootFiles": [
+        "config",
+        "verify",
+        "AUTHORS",
+        "LICENSE",
+        "README.md",
+        "lidar_correct_bag.py"
+      ]
+    },
+    "2612-48133": {
+      "checkedAt": "2027-01-01",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/yaxley233/Air-Ground-Cooperative-Perception",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Implementation files visible in the author-linked repository. No code was run.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.48133",
+        "https://arxiv.org/pdf/2612.48133v1",
+        "https://github.com/yaxley233/Air-Ground-Cooperative-Perception"
+      ],
+      "rootFiles": [
+        "uav_ugv_fusion",
+        "LICENSE",
+        "README.md"
+      ]
+    },
+    "2603-23034": {
+      "checkedAt": "2027-01-01",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": "https://github.com/guoyangzhao/TS1M-Traffic-Sign",
+      "repositoryRole": "documentation",
+      "stars": null,
+      "note": "The author site links this README, benchmark and dataset download. No training code verified.",
+      "evidence": [
+        "https://arxiv.org/abs/2603.23034",
+        "https://arxiv.org/pdf/2603.23034v3",
+        "https://guoyangzhao.github.io/projects/ts1m/",
+        "https://github.com/guoyangzhao/TS1M-Traffic-Sign"
+      ],
+      "rootFiles": [
+        "LICENSE",
+        "README.md"
+      ]
+    },
+    "2612-47901": {
+      "checkedAt": "2027-01-01",
+      "codeStatus": "released",
+      "codeScope": "partial",
+      "repository": "https://github.com/HaoyangWang00/ELF-Net",
+      "repositoryRole": "partial-release",
+      "stars": null,
+      "note": "The repository under coauthor Haoyang Wang’s name matches the model, teacher, data and evaluation. Evaluation code and weights are visible. Full training not verified.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.47901",
+        "https://arxiv.org/pdf/2612.47901v1",
+        "https://github.com/HaoyangWang00/ELF-Net",
+        "https://haoyangwang00.github.io/"
+      ],
+      "rootFiles": [
+        "checkpoints",
+        "docs",
+        "models",
+        "ops",
+        "results",
+        "scripts",
+        "tools",
+        "ELF-Net-evaluation-walkthrough.mp4",
+        "ELF-Net-method-overview.png",
+        "ELF-Net-results.ipynb"
+      ]
+    },
+    "2610-13232": {
+      "checkedAt": "2027-01-01",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/CountNemoChan/FPD-Drive",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "The paper title, authors and arXiv identifier match the repository citation. Implementation files are visible. No code was run.",
+      "evidence": [
+        "https://arxiv.org/abs/2610.13232",
+        "https://arxiv.org/pdf/2610.13232v1",
+        "https://github.com/CountNemoChan/FPD-Drive"
+      ],
+      "rootFiles": [
+        "assets",
+        "diffsynth",
+        "fpd_drive",
+        "submodules",
+        "LICENSE",
+        "NOTICE",
+        "README.md",
+        "index.html",
+        "requirements-inference.txt",
+        "run_inference.py"
+      ]
+    },
+    "2603-18561": {
+      "checkedAt": "2027-01-01",
+      "codeStatus": "pending",
+      "codeScope": null,
+      "repository": "https://github.com/JesseTowne/CausalVAD",
+      "repositoryRole": "pending-implementation",
+      "stars": null,
+      "note": "The CVPR authors list the exact paper and arXiv ID. The README announces a future release.",
+      "evidence": [
+        "https://arxiv.org/abs/2603.18561",
+        "https://arxiv.org/pdf/2603.18561v2",
+        "https://github.com/JesseTowne/CausalVAD"
+      ],
+      "rootFiles": [
+        "assets",
+        "LICENSE",
+        "README.md"
+      ]
+    },
+    "2612-14504": {
+      "checkedAt": "2027-01-01",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": "https://github.com/interactvla/interactvla.github.io",
+      "repositoryRole": "project-page",
+      "stars": null,
+      "note": "The project site names the paper and its authors. Repository files serve the interactive website, not the driving policy.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.14504",
+        "https://arxiv.org/pdf/2612.14504v1",
+        "https://interactvla.github.io/",
+        "https://github.com/interactvla/interactvla.github.io"
+      ],
+      "rootFiles": [
+        "assets",
+        "app.js",
+        "index.html",
+        "style.css"
+      ]
+    },
+    "2611-34614": {
+      "checkedAt": "2027-01-01",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": "https://github.com/alien-kai/Commit2Drive-page",
+      "repositoryRole": "project-page",
+      "stars": null,
+      "note": "The README links the paper and hosts its website. Model code is announced for later.",
+      "evidence": [
+        "https://arxiv.org/abs/2611.34614",
+        "https://arxiv.org/pdf/2611.34614v2",
+        "https://alien-kai.github.io/Commit2Drive-page/",
+        "https://github.com/alien-kai/Commit2Drive-page"
+      ],
+      "rootFiles": [
+        "static",
+        "README.md",
+        "index.html"
+      ]
+    },
+    "2609-18623": {
+      "checkedAt": "2027-01-01",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": "https://github.com/fiveai/five-vla",
+      "repositoryRole": "documentation",
+      "stars": null,
+      "note": "The authors’ Five AI research page links this repository. At review it contained a README and figures. Checkpoints are marked coming soon.",
+      "evidence": [
+        "https://arxiv.org/abs/2609.18623",
+        "https://arxiv.org/pdf/2609.18623v2",
+        "https://www.five.ai/research/five-vla",
+        "https://github.com/fiveai/five-vla"
+      ],
+      "rootFiles": [
+        "assets",
+        "README.md"
+      ]
+    },
+    "2605-24531": {
+      "checkedAt": "2027-01-01",
+      "codeStatus": "released",
+      "codeScope": "partial",
+      "repository": "https://github.com/chiehchiYang/NudgeVAD",
+      "repositoryRole": "partial-release",
+      "stars": null,
+      "note": "The first author’s repository identifies the same three authors, challenge and method under an alternate title. Inference files and checkpoints are visible.",
+      "evidence": [
+        "https://arxiv.org/abs/2605.24531",
+        "https://arxiv.org/pdf/2605.24531v2",
+        "https://github.com/chiehchiYang/NudgeVAD"
+      ],
+      "rootFiles": [
+        "ckpts",
+        "projects",
+        "submissions",
+        "tools",
+        "LICENSE",
+        "README.md",
+        "requirements.txt"
+      ]
+    },
+    "2610-34650": {
+      "checkedAt": "2027-01-01",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": "https://github.com/dream2assist/dream2assist.github.io",
+      "repositoryRole": "project-page",
+      "stars": null,
+      "note": "The project site contains the extended paper under /extended/ with the new driving studies. No implementation for that version verified.",
+      "evidence": [
+        "https://arxiv.org/abs/2610.34650",
+        "https://arxiv.org/pdf/2610.34650v1",
+        "https://dream2assist.github.io/extended/",
+        "https://github.com/dream2assist/dream2assist.github.io",
+        "https://dream2assist.github.io/"
+      ],
+      "rootFiles": [
+        "extended",
+        "figures",
+        "README.md",
+        "index.html",
+        "style.css"
+      ]
+    },
+    "2608-22187": {
+      "checkedAt": "2027-01-01",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": "https://github.com/BehaviorWorldGen/BehaviorWorldGen.github.io",
+      "repositoryRole": "project-page",
+      "stars": null,
+      "note": "The AFARI World Model Team website links the matching arXiv identifier and showcases examples. Model implementation not verified.",
+      "evidence": [
+        "https://arxiv.org/abs/2608.22187",
+        "https://arxiv.org/pdf/2608.22187v3",
+        "https://behaviorworldgen.github.io/",
+        "https://github.com/BehaviorWorldGen/BehaviorWorldGen.github.io"
+      ],
+      "rootFiles": [
+        "css",
+        "img",
+        "js",
+        "sections",
+        "video",
+        "index.html"
+      ]
+    },
+    "2612-03231": {
+      "checkedAt": "2027-01-01",
+      "codeStatus": "released",
+      "codeScope": "partial",
+      "repository": "https://github.com/K2026AI/ADVersa_Plan",
+      "repositoryRole": "partial-release",
+      "stars": null,
+      "note": "The first page of the paper names this repository and the title, results and method agree. Inference and evaluation scripts are released. Offline training was not verified.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.03231",
+        "https://arxiv.org/pdf/2612.03231v1",
+        "https://github.com/K2026AI/ADVersa_Plan"
+      ],
+      "rootFiles": [
+        "assets",
+        "configs",
+        "hugsim",
+        "media",
+        "scripts",
+        "third_party",
+        "tools",
+        "weights",
+        "README.md",
+        "requirements.txt"
+      ]
     }
   },
   "lastIncrementalUpdate": {
@@ -14465,6 +14925,37 @@
       "updated": [],
       "scope": "New primary sources and archive transfers. Repository status assessed separately from implementation availability.",
       "discoveryAudit": "data/daily-discovery-audit-2026-12-31.json"
+    },
+    {
+      "checkedAt": "2027-01-01",
+      "added": [
+        "2612-48061",
+        "2612-48132",
+        "2612-47804",
+        "2612-48156",
+        "2612-48247",
+        "2612-49116",
+        "2612-47798",
+        "2612-48154",
+        "2612-47511",
+        "2612-48133",
+        "2603-23034",
+        "2612-47901"
+      ],
+      "promoted": [
+        "2610-13232",
+        "2603-18561",
+        "2612-14504",
+        "2611-34614",
+        "2609-18623",
+        "2605-24531",
+        "2610-34650",
+        "2608-22187",
+        "2612-03231"
+      ],
+      "updated": [],
+      "scope": "New primary sources and archive transfers. Repository status assessed separately from implementation availability.",
+      "discoveryAudit": "data/daily-discovery-audit-2027-01-01.json"
     }
   ],
   "catalogPolicy": {

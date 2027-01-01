@@ -2420,39 +2420,6 @@
     }
   },
   {
-    "id": "2610-13232",
-    "track": "e2e",
-    "name": "FPD-Drive",
-    "title": "FPD-Drive: Future Policy Distillation for End-to-End Autonomous Driving",
-    "published": "2026-10",
-    "venue": "arXiv 2026",
-    "paper": "https://arxiv.org/abs/2610.13232",
-    "tags": [
-      "Privileged Future Supervision",
-      "Policy Distillation",
-      "Safety-Aware Scoring"
-    ],
-    "datasets": [
-      "NAVSIM",
-      "HUGSIM"
-    ],
-    "authors": [
-      "Li-Heng Chen",
-      "Qifeng Chen",
-      "Chengwei Wu",
-      "Yingjie Zhang",
-      "Sheng Yang",
-      "Hongbo Fu",
-      "Shaoqing Ren"
-    ],
-    "submitted": "2026-10-09",
-    "datasetVerification": {
-      "status": "unconfirmed",
-      "note": "Original dataset evidence is incomplete. Recheck the experiment settings and data sources.",
-      "source": "https://arxiv.org/abs/2610.13232"
-    }
-  },
-  {
     "id": "2610-11583",
     "track": "e2e",
     "name": "SDPAD",
@@ -3018,42 +2985,6 @@
       "status": "verified",
       "source": "https://arxiv.org/pdf/2603.25946v2",
       "note": "§4 及附录用正常与碰撞轨迹和自动描述训练，在 Town 13 留出集评估定位并做闭环测试，帧标签只用于评估。"
-    }
-  },
-  {
-    "id": "2603-18561",
-    "track": "e2e",
-    "name": "CausalVAD",
-    "title": "CausalVAD: De-confounding End-to-End Autonomous Driving via Causal Intervention",
-    "published": "2026-03",
-    "submitted": "2026-03-19",
-    "venue": "CVPR 2026",
-    "paper": "https://arxiv.org/abs/2603.18561",
-    "tags": [
-      "Causal Intervention",
-      "End-to-End Planning",
-      "Shortcut Learning"
-    ],
-    "datasets": [
-      "nuScenes",
-      "VAD training query embeddings",
-      "NAVSIM",
-      "Bench2Drive",
-      "CARLA"
-    ],
-    "authors": [
-      "Jiacheng Tang",
-      "Zhiyuan Zhou",
-      "Zhuolin He",
-      "Jia Zhang",
-      "Kai Zhang",
-      "Jian Pu"
-    ],
-    "updated": "2026-04-10",
-    "datasetVerification": {
-      "status": "verified",
-      "source": "https://arxiv.org/pdf/2603.18561v2",
-      "note": "§4.1 及表 4 从训练数据提取 VAD 查询并聚类构建干预依据，在 nuScenes 测规划，以 NAVSIM 及 Bench2Drive 评估非反应式与闭环驾驶。"
     }
   },
   {
@@ -4321,43 +4252,6 @@
     }
   },
   {
-    "id": "2612-14504",
-    "track": "vla",
-    "name": "InteractVLA",
-    "title": "InteractVLA: Self-Improving Autonomous Driving through Imagined Interaction",
-    "published": "2026-12",
-    "submitted": "2026-12-09",
-    "venue": "arXiv 2026",
-    "paper": "https://arxiv.org/abs/2612.14504",
-    "tags": [
-      "Vision-language-action driving",
-      "Imagined Interaction",
-      "Policy Self-Improvement"
-    ],
-    "datasets": [
-      "NAVSIM v1",
-      "NAVSIM v2",
-      "NAVHARD",
-      "nuPlan",
-      "Bench2Drive",
-      "PhysicalAI-AV"
-    ],
-    "authors": [
-      "Pin Tang",
-      "Guoqing Wang",
-      "Xiangxuan Ren",
-      "Haoyu Zhao",
-      "Guodongfang Zhao",
-      "Liping Hou",
-      "Chao Ma"
-    ],
-    "datasetVerification": {
-      "status": "verified",
-      "source": "https://arxiv.org/html/2612.14504v1",
-      "note": "§4及附录B。nuPlan是NAVSIM的日志来源，navtrain训练，v1/v2 navtest和NAVHARD评估；PhysicalAI-AV用于额外预训练变体，Bench2Drive作CARLA闭环测试，并比较仿真强化学习。"
-    }
-  },
-  {
     "id": "2612-15210",
     "track": "vla",
     "name": "GeoAuto",
@@ -4843,6 +4737,45 @@
     "review": "abstract"
   },
   {
+    "id": "2611-39889",
+    "track": "vla",
+    "name": "DynaDrive-Bench",
+    "title": "Beyond Trip Completion: Evaluating User Experience with LLM Driving Agents in Dynamic Cities",
+    "published": "2026-11",
+    "submitted": "2026-11-29",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2611.39889",
+    "authors": [
+      "Jingjie Hu",
+      "Lei Li",
+      "Jiayi Su",
+      "Runmin Cong",
+      "Cong Zhang",
+      "Wencheng Han"
+    ],
+    "tags": [
+      "LLM driving agents",
+      "Dynamic trip planning",
+      "Parking and charging decisions"
+    ],
+    "datasets": [
+      "DynaDrive",
+      "DynaDrive-Bench",
+      "OpenStreetMap",
+      "AMap",
+      "TomTom Traffic Index",
+      "Baidu Maps traffic index",
+      "Parking Birmingham",
+      "UrbanEV"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2611.39889v2",
+      "note": "仿真器与表 7 用 OpenStreetMap 和高德构建十六城路网、场所并标定路线，两套交通指数拟合拥堵，停车与充电数据校准占用及价格。在 1,496 个实例上评估整日出行决策。"
+    },
+    "updated": "2026-12-30"
+  },
+  {
     "id": "2611-06160",
     "track": "vla",
     "name": "DSRS-Net",
@@ -4961,35 +4894,6 @@
       "status": "unconfirmed",
       "note": "Original dataset evidence is incomplete. Recheck the experiment settings and data sources.",
       "source": "https://arxiv.org/abs/2611.33878"
-    },
-    "review": "abstract"
-  },
-  {
-    "id": "2611-34614",
-    "track": "vla",
-    "name": "Commit2Drive",
-    "title": "Commit2Drive: Perception-Grounded Language Decisions as Commitments for Trajectory Planning in Vision-Language-Action Driving Models",
-    "published": "2026-11",
-    "submitted": "2026-11-25",
-    "venue": "arXiv 2026",
-    "paper": "https://arxiv.org/abs/2611.34614",
-    "tags": [
-      "Language Grounding",
-      "Closed-Loop Planning"
-    ],
-    "datasets": [
-      "Bench2Drive"
-    ],
-    "authors": [
-      "Zikai Zhang",
-      "Hubert P. H. Shum",
-      "Toby P. Breckon"
-    ],
-    "updated": "2026-11-30",
-    "datasetVerification": {
-      "status": "unconfirmed",
-      "note": "Original dataset evidence is incomplete. Recheck the experiment settings and data sources.",
-      "source": "https://arxiv.org/abs/2611.34614"
     },
     "review": "abstract"
   },
@@ -5744,38 +5648,6 @@
     }
   },
   {
-    "id": "2609-18623",
-    "track": "vla",
-    "name": "FIVE-VLA",
-    "title": "FIVE-VLA: Fast and EffectIVE Autonomous Driving with Recurrent Action Memory",
-    "published": "2026-09",
-    "submitted": "2026-09-16",
-    "venue": "arXiv 2026",
-    "paper": "https://arxiv.org/abs/2609.18623",
-    "tags": [
-      "Efficient vision-language-action model",
-      "Recurrent Action Memory",
-      "Direct Trajectory Prediction"
-    ],
-    "datasets": [
-      "Bench2Drive",
-      "NVIDIA Physical AI AV"
-    ],
-    "authors": [
-      "Kemal Oksuz",
-      "Alexandru Buburuzan",
-      "Yuhan Yao",
-      "Puneet K. Dokania"
-    ],
-    "updated": "2026-12-04",
-    "datasetVerification": {
-      "status": "unconfirmed",
-      "note": "Original dataset evidence is incomplete. Recheck the experiment settings and data sources.",
-      "source": "https://arxiv.org/abs/2609.18623"
-    },
-    "review": "abstract"
-  },
-  {
     "id": "2609-17728",
     "track": "vla",
     "name": "RAF-VLA",
@@ -6142,35 +6014,6 @@
       "note": "Original dataset evidence is incomplete. Recheck the experiment settings and data sources.",
       "source": "https://arxiv.org/abs/2606.08525"
     }
-  },
-  {
-    "id": "2605-24531",
-    "track": "vla",
-    "name": "NudgeVAD",
-    "title": "NudgeVAD: Language-Nudged End-to-End Driving via FiLM Residuals",
-    "published": "2026-05",
-    "submitted": "2026-05-23",
-    "venue": "CVPR 2026 doScenes Challenge report",
-    "paper": "https://arxiv.org/abs/2605.24531",
-    "authors": [
-      "Chieh-Chi Yang",
-      "Yu-Hsiang Chen",
-      "Yi-Ting Chen"
-    ],
-    "tags": [
-      "Language-conditioned planning",
-      "FiLM residual control"
-    ],
-    "datasets": [
-      "doScenes",
-      "nuScenes"
-    ],
-    "datasetVerification": {
-      "status": "verified",
-      "source": "https://arxiv.org/pdf/2605.24531v2",
-      "note": "赛题技术说明的实验设置使用 nuScenes 衍生的 doScenes 指令任务，评测六秒开环轨迹，指令推断仅用历史运动。"
-    },
-    "updated": "2026-12-27"
   },
   {
     "id": "2605-21061",
@@ -7397,6 +7240,68 @@
       "status": "unconfirmed",
       "note": "Original dataset evidence is incomplete. Recheck the experiment settings and data sources.",
       "source": "https://arxiv.org/abs/2309.10228"
+    }
+  },
+  {
+    "id": "2612-47956",
+    "track": "world-model",
+    "name": "MotionWorld",
+    "title": "Rethinking 4D Occupancy Forecasting as Structured Scene Evolution",
+    "published": "2026-12",
+    "submitted": "2026-12-30",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.47956",
+    "authors": [
+      "Guangfa Wang",
+      "Zhiqiang Yan",
+      "Wenxuan Fang",
+      "Yuan Wu",
+      "Jun Li"
+    ],
+    "tags": [
+      "4D occupancy forecasting",
+      "Temporal instance association",
+      "Motion extrapolation"
+    ],
+    "datasets": [
+      "Occ3D-nuScenes",
+      "Camera-predicted nuScenes occupancy"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.47956v1",
+      "note": "§4 和补充材料 7.1–7.2 用真实与相机预测占用作为输入，对比解析运动外推和学习式细化，按预测时距报告几何和语义重叠度。"
+    }
+  },
+  {
+    "id": "2612-48192",
+    "track": "world-model",
+    "name": "GraphWorld",
+    "title": "GraphWorld: Motion-Attributed Relational Graphs for 4D Occupancy Forecasting",
+    "published": "2026-12",
+    "submitted": "2026-12-30",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.48192",
+    "authors": [
+      "Guangfa Wang",
+      "Wenxuan Fang",
+      "Zhiqiang Yan",
+      "Jiangwei Weng",
+      "Jun Li"
+    ],
+    "tags": [
+      "4D occupancy forecasting",
+      "Motion-attributed relational graphs",
+      "Iterative motion and association"
+    ],
+    "datasets": [
+      "Occ3D-nuScenes",
+      "Occ3D-Waymo"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.48192v1",
+      "note": "§5.1 及补充材料 9 在 nuScenes 的四帧历史占用上训练和测试未来场景演化，使用实例关系指标，再到 Waymo 零样本评测跨域泛化。"
     }
   },
   {
@@ -9552,44 +9457,6 @@
     }
   },
   {
-    "id": "2610-34650",
-    "track": "world-model",
-    "name": "Dream2Assist",
-    "title": "Dream to Assist: Intent-Conditioned World Models for Shared Vehicle Control",
-    "published": "2026-10",
-    "venue": "arXiv 2026",
-    "paper": "https://arxiv.org/abs/2610.34650",
-    "tags": [
-      "World Model",
-      "Model-Based reinforcement learning",
-      "Shared Control",
-      "Human Intent"
-    ],
-    "datasets": [
-      "GRIP"
-    ],
-    "authors": [
-      "Jonathan DeCastro",
-      "Thomas Balch",
-      "Emily Sumner",
-      "Deepak Gopinath",
-      "Laporsha Dees",
-      "Patricio Reyes Gomez",
-      "Elliot Weiss",
-      "Megan Applegate-Kenton",
-      "Todd Rowell",
-      "John Leonard",
-      "Avinash Balachandran",
-      "Guy Rosman"
-    ],
-    "submitted": "2026-10-26",
-    "datasetVerification": {
-      "status": "unconfirmed",
-      "note": "Original dataset evidence is incomplete. Recheck the experiment settings and data sources.",
-      "source": "https://arxiv.org/abs/2610.34650"
-    }
-  },
-  {
     "id": "2610-17688",
     "track": "world-model",
     "name": "OccWAM",
@@ -9942,50 +9809,6 @@
       "note": "第 2 节用印度 22 城的街景视频建模拥挤交通，与后两套数据的同类场景对照密度分布。"
     },
     "updated": "2026-12-25"
-  },
-  {
-    "id": "2608-22187",
-    "track": "world-model",
-    "name": "BehaviorWorldGen",
-    "title": "BehaviorWorldGen: Closing the Loop between Action Models and World Simulators via Controllable Behavior-Aware Structured World Generation",
-    "published": "2026-08",
-    "venue": "arXiv 2026",
-    "paper": "https://arxiv.org/abs/2608.22187",
-    "tags": [
-      "Behavior-Conditioned Generation",
-      "Driving Simulation",
-      "World Model"
-    ],
-    "datasets": [
-      "NAVSIM"
-    ],
-    "authors": [
-      "Jiaqi Wang",
-      "Zhuo Zhang",
-      "Haining Guan",
-      "Tingguang Zhou",
-      "Haowen Cui",
-      "ChuanYe Wang",
-      "Zhongyang Zhu",
-      "Yulong Zheng",
-      "Xuefeng Chen",
-      "Zhen Yang",
-      "Tianchen Deng",
-      "Feiyang Tan",
-      "Hangning Zhou",
-      "Bo Dai",
-      "Lixia Shen",
-      "Xiwu Chen",
-      "Xiyang Wang",
-      "Jiajun Zhu"
-    ],
-    "submitted": "2026-08-23",
-    "updated": "2026-09-22",
-    "datasetVerification": {
-      "status": "unconfirmed",
-      "note": "Original dataset evidence is incomplete. Recheck the experiment settings and data sources.",
-      "source": "https://arxiv.org/abs/2608.22187"
-    }
   },
   {
     "id": "2608-20430",
@@ -11026,41 +10849,6 @@
     "review": "abstract"
   },
   {
-    "id": "2612-03231",
-    "track": "rsi",
-    "name": "Adversa-Plan",
-    "title": "Abductive Real-Crash Elicitation for Egocentric Safe Planning",
-    "published": "2026-12",
-    "submitted": "2026-12-02",
-    "venue": "arXiv 2026",
-    "paper": "https://arxiv.org/abs/2612.03231",
-    "tags": [
-      "Crash Memory",
-      "Counterfactual Planning",
-      "Self-Improvement"
-    ],
-    "datasets": [],
-    "authors": [
-      "Lei-lei Li",
-      "Yibo Yuan",
-      "Xu Zhang",
-      "Haojie Wei",
-      "Haitao Qian",
-      "Hao-wen Wang",
-      "Liting Jiang",
-      "Xuefeng Jiang",
-      "Ke Wang",
-      "Junbin Xiao",
-      "Jianwu Fang"
-    ],
-    "datasetVerification": {
-      "status": "unconfirmed",
-      "note": "Original dataset evidence is incomplete. Recheck the experiment settings and data sources.",
-      "source": "https://arxiv.org/abs/2612.03231"
-    },
-    "review": "abstract"
-  },
-  {
     "id": "2612-01252",
     "track": "rsi",
     "name": "DriveEL",
@@ -11817,6 +11605,202 @@
     }
   },
   {
+    "id": "2612-47753",
+    "track": "perception-other",
+    "name": "PEBA",
+    "title": "Predictive Energy-Based Attractors for Open-Ended Streaming Visual Memory",
+    "published": "2026-12",
+    "submitted": "2026-12-30",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.47753",
+    "authors": [
+      "Qing Su",
+      "Jiaxin Yuan",
+      "Shihao Ji"
+    ],
+    "tags": [
+      "Streaming visual memory",
+      "Predictive energy attractors",
+      "Driving loop relocalization"
+    ],
+    "datasets": [
+      "HM3D",
+      "ScanNet",
+      "ScanNet++",
+      "EPIC-KITCHENS",
+      "KITTI Odometry"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.47753v1",
+      "note": "§5.1 和附录 D 用 HM3D 训练及消融，以 ScanNet 扩大训练，分场景验证室内视频。在 EPIC-KITCHENS 和 KITTI 五条城市环路上零样本测试记忆召回和回环漂移。"
+    }
+  },
+  {
+    "id": "2612-47779",
+    "track": "perception-other",
+    "name": "ChronoTube-4D",
+    "title": "ChronoTube-4D: Ray Localization and Pre-Selection Ranking for Sparse Multi-Camera 3D Detection",
+    "published": "2026-12",
+    "submitted": "2026-12-30",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.47779",
+    "authors": [
+      "Xiehe Huang",
+      "Jian Qin",
+      "Feng Ding",
+      "Donghao Zhang",
+      "Shan Tian"
+    ],
+    "tags": [
+      "Sparse multicamera 3D detection",
+      "Ray depth refinement",
+      "Preselection ranking"
+    ],
+    "datasets": [
+      "nuScenes",
+      "Argoverse 2 Sensor",
+      "TruckDrive",
+      "nuScenes LiDAR and occupancy targets"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.47779v1",
+      "note": "检测评测与补充材料 C 用 nuScenes 训练、验证及服务器测试，训练加入深度、未来占用与轨迹辅助监督，再微调至 Argoverse 2 和 TruckDrive。Depth Anything V2 用于骨干初始化。"
+    }
+  },
+  {
+    "id": "2612-47790",
+    "track": "perception-other",
+    "name": "AppiaDet",
+    "title": "AppiaDet: A Deployable Drivable Area Detection Network with Interpretable Geometric Feature Transformation and Infusion",
+    "published": "2026-12",
+    "submitted": "2026-12-30",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.47790",
+    "authors": [
+      "Yu Ma",
+      "Yi Feng",
+      "Zuyi Xiong",
+      "Zhongxing Yang",
+      "Mingjian Sun",
+      "Feifei Zhang",
+      "Rui Fan"
+    ],
+    "tags": [
+      "Monocular drivable area",
+      "Geometric feature infusion",
+      "Self-supervised depth"
+    ],
+    "datasets": [
+      "KITTI Semantics",
+      "KITTI Road",
+      "Appia-DAD",
+      "nuScenes",
+      "ORFD",
+      "Agricultural Off-Road",
+      "Cityscapes"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.47790v1",
+      "note": "§IV-A 与迁移实验在结构化道路、轮式机器人采集及两种越野场景做分割，nuScenes 投影点级标注生成监督，另测 Appia-DAD 到 KITTI Road 和 nuScenes 到 Cityscapes 的跨域迁移。"
+    }
+  },
+  {
+    "id": "2612-48419",
+    "track": "perception-other",
+    "name": "Eco-SQD",
+    "title": "An Eco-Driving Approach for Connected and Automated Vehicles at Signalized Intersections Under Queue Uncertainty",
+    "published": "2026-12",
+    "submitted": "2026-12-30",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.48419",
+    "authors": [
+      "Jie Han",
+      "Hanghang Cui",
+      "Arash Khalatbarisoltani",
+      "Hai L. Vu",
+      "Jun Yang"
+    ],
+    "tags": [
+      "Signalized intersection eco-driving",
+      "Stochastic queue discharge",
+      "Speed planning"
+    ],
+    "datasets": [
+      "SinD 2.0",
+      "SinD queue events",
+      "SUMO–Python co-simulation"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.48419v1",
+      "note": "队列标定与表 III 从天津、重庆和西安轨迹提取 294 个队列事件，189 个拟合、105 个测试。在单路口和七路口联合仿真中比较能耗、时间和舒适性。"
+    }
+  },
+  {
+    "id": "2612-48580",
+    "track": "perception-other",
+    "name": "Accessible eHMI",
+    "title": "Exploring Road Crossing Challenges and Accessible eHMI Concepts for Deaf and Hard-of-Hearing Pedestrians: A Multidisciplinary Focus Group Study",
+    "published": "2026-12",
+    "submitted": "2026-12-30",
+    "venue": "arXiv 2026 (supplement to CHI 2026)",
+    "paper": "https://arxiv.org/abs/2612.48580",
+    "authors": [
+      "Wenge Xu",
+      "Foroogh Hajiseyedjavadi",
+      "Mark Colley"
+    ],
+    "tags": [
+      "Automated vehicle–pedestrian communication",
+      "Visual eHMI accessibility",
+      "Deaf and hard-of-hearing pedestrians"
+    ],
+    "datasets": [
+      "eHMI multidisciplinary focus group",
+      "Six visual eHMI concepts"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.48580v1",
+      "note": "§2 及研究结果。CHI 2026 相关工作的补充研究，用六名听障参与者和六名其他利益相关者的线上讨论分析过街困难与六种视觉交互设计。"
+    }
+  },
+  {
+    "id": "2612-48843",
+    "track": "perception-other",
+    "name": "Air-to-ground Observation Reuse",
+    "title": "Bounding Observation Reuse in Feedback-Free Air-to-Ground Cooperative Perception",
+    "published": "2026-12",
+    "submitted": "2026-12-30",
+    "venue": "arXiv 2026",
+    "paper": "https://arxiv.org/abs/2612.48843",
+    "authors": [
+      "Yangxiao Zhu",
+      "Zhibin Gao",
+      "Changjin Yang",
+      "Zhenpu Zhang",
+      "Haotong Yang",
+      "Jiajing Lan"
+    ],
+    "tags": [
+      "Cooperative vehicle detection",
+      "Feedback-free LiDAR scheduling",
+      "Observation reuse bounds"
+    ],
+    "datasets": [
+      "V2U4Real",
+      "OPV2V-Air"
+    ],
+    "datasetVerification": {
+      "status": "verified",
+      "source": "https://arxiv.org/pdf/2612.48843v1",
+      "note": "§IV-A、表 I 用八段 V2U4Real 训练记录拟合，九段验证记录评估，迁移至 OPV2V-Air 仿真数据，固定检测器后比较传输量和车辆检测精度。"
+    }
+  },
+  {
     "id": "2612-46086",
     "track": "perception-other",
     "name": "OSM-VSLAM",
@@ -12389,7 +12373,8 @@
     ],
     "tags": [
       "Temporal traffic scene graphs",
-      "Ego-centric hazard reasoning"
+      "Ego-centric hazard severity",
+      "Lane-change risk transfer"
     ],
     "datasets": [
       "Cityscapes",
@@ -12398,9 +12383,10 @@
     ],
     "datasetVerification": {
       "status": "verified",
-      "source": "https://arxiv.org/pdf/2612.44374v1",
-      "note": "数据与实验在 Cityscapes 子集添加实体关系和严重度标注，用实拍和合成片段检验二分类风险迁移。"
-    }
+      "source": "https://arxiv.org/pdf/2612.44374v2",
+      "note": "v2 实验 A 和表 I 在 Cityscapes 七城子集标注实体关系与风险属性，在 Honda-571 实拍及 Syn-1043 合成片段检验变道风险，另按源行程划分 Honda 数据以降低泄漏。"
+    },
+    "updated": "2026-12-31"
   },
   {
     "id": "2612-41685",
