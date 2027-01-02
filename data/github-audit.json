@@ -14581,6 +14581,520 @@
         "README.md",
         "requirements.txt"
       ]
+    },
+    "2612-49521": {
+      "checkedAt": "2027-01-02",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": "https://github.com/xypeng12/reasoning-in-motion",
+      "repositoryRole": "project-page",
+      "stars": null,
+      "note": "Paper-specific project page and assets. No model implementation verified.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.49521",
+        "https://arxiv.org/pdf/2612.49521v1",
+        "https://xypeng12.github.io/reasoning-in-motion/",
+        "https://github.com/xypeng12/reasoning-in-motion"
+      ],
+      "rootFiles": [
+        "data",
+        "LICENSE",
+        "README.md",
+        "app.js",
+        "index.html",
+        "paper.pdf",
+        "style.css"
+      ]
+    },
+    "2612-50522": {
+      "checkedAt": "2027-01-02",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/TUM-AVS/Minimal-Risk-Maneuver-Planning",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "The repository citation matches the title, all authors and ITSC venue. Embedded and ROS components are visible.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.50522",
+        "https://arxiv.org/pdf/2612.50522v1",
+        "https://github.com/TUM-AVS/Minimal-Risk-Maneuver-Planning"
+      ],
+      "rootFiles": [
+        "FW",
+        "LICENSES",
+        "ROS",
+        "common_sources",
+        "config",
+        "container_definitions",
+        "docs",
+        "scripts",
+        "tests",
+        "CITATION.cff"
+      ]
+    },
+    "2612-50580": {
+      "checkedAt": "2027-01-02",
+      "codeStatus": "pending",
+      "codeScope": null,
+      "repository": "https://github.com/shadymeowy/ogam-slam",
+      "repositoryRole": "pending-implementation",
+      "stars": null,
+      "note": "The manuscript names this public repository for a future release. The repository was empty at verification.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.50580",
+        "https://arxiv.org/pdf/2612.50580v1",
+        "https://github.com/shadymeowy/ogam-slam"
+      ],
+      "rootFiles": []
+    },
+    "2612-50734": {
+      "checkedAt": "2027-01-02",
+      "codeStatus": "released",
+      "codeScope": "partial",
+      "repository": "https://github.com/wyh-autonomy/PolarFlow",
+      "repositoryRole": "partial-release",
+      "stars": null,
+      "note": "The repository provides inference and evaluation. Its training instructions are marked coming soon.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.50734",
+        "https://arxiv.org/pdf/2612.50734v1",
+        "https://github.com/wyh-autonomy/PolarFlow"
+      ],
+      "rootFiles": [
+        "assets",
+        "docs",
+        "polarflow",
+        "scripts",
+        "tests",
+        "LICENSE",
+        "README.md",
+        "pyproject.toml"
+      ]
+    },
+    "2612-49912": {
+      "checkedAt": "2027-01-02",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/Mi3-Lab/driving-through-weather",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Implementation files visible in the author-linked repository. No code was run.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.49912",
+        "https://arxiv.org/pdf/2612.49912v1",
+        "https://github.com/Mi3-Lab/driving-through-weather"
+      ],
+      "rootFiles": [
+        "bin",
+        "docs",
+        "smokedrive",
+        "tests",
+        "tools",
+        "README.md",
+        "env.sh.example",
+        "pyproject.toml",
+        "run.py",
+        "score.py"
+      ]
+    },
+    "2612-50937": {
+      "checkedAt": "2027-01-02",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/jewelben/reversed-action-effects",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Implementation files visible in the author-linked repository. No code was run.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.50937",
+        "https://arxiv.org/pdf/2612.50937v1",
+        "https://github.com/jewelben/reversed-action-effects"
+      ],
+      "rootFiles": [
+        "results",
+        "simulator",
+        "tests",
+        "CITATION.cff",
+        "LICENSE",
+        "LICENSE-le-wm",
+        "README.md",
+        "drives.py",
+        "evaluate.py",
+        "highd.py"
+      ]
+    },
+    "2604-01259": {
+      "checkedAt": "2027-01-02",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/Thinklab-SJTU/Bench2Drive-VL",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Implementation files visible in the author-linked repository. No code was run.",
+      "evidence": [
+        "https://arxiv.org/abs/2604.01259",
+        "https://arxiv.org/html/2604.01259v2",
+        "https://github.com/Thinklab-SJTU/Bench2Drive-VL"
+      ],
+      "rootFiles": [
+        "B2DVL_Adapter",
+        "DriveLangVis",
+        "assets",
+        "docs",
+        "leaderboard",
+        "scenario_runner",
+        "tools",
+        "Dockerfile.carla",
+        "LICENSE",
+        "README.md"
+      ]
+    },
+    "2612-49943": {
+      "checkedAt": "2027-01-02",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": "https://github.com/luxiaohan888/consca",
+      "repositoryRole": "project-page",
+      "stars": null,
+      "note": "The repository serves the linked paper website with comparisons and media. No reconstruction pipeline was verified.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.49943",
+        "https://arxiv.org/html/2612.49943v1",
+        "https://luxiaohan888.github.io/consca/",
+        "https://github.com/luxiaohan888/consca"
+      ],
+      "rootFiles": [
+        "assets",
+        "compare.js",
+        "comparison-wipe.css",
+        "comparison-wipe.js",
+        "films.css",
+        "films.js",
+        "index.html",
+        "page.js",
+        "style.css"
+      ]
+    },
+    "2609-08914": {
+      "checkedAt": "2027-01-02",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/rashiedomar/crosswalk-cctv",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "The repository cites the same arXiv identifier and authors under an earlier title. Analysis notebooks and results are visible.",
+      "evidence": [
+        "https://arxiv.org/abs/2609.08914",
+        "https://arxiv.org/pdf/2609.08914v3",
+        "https://github.com/rashiedomar/crosswalk-cctv"
+      ],
+      "rootFiles": [
+        "notebooks",
+        "outputs",
+        "phase1_mask",
+        "CHANGELOG.md",
+        "LICENSE",
+        "README.md",
+        "environment.yml",
+        "requirements.txt",
+        "selection_analysis.py"
+      ]
+    },
+    "2612-01257": {
+      "checkedAt": "2027-01-02",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": "https://github.com/mingqij/spartrack3d",
+      "repositoryRole": "project-page",
+      "stars": null,
+      "note": "Paper-specific project page and assets. No model implementation verified.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.01257",
+        "https://arxiv.org/pdf/2612.01257v1",
+        "https://mingqij.github.io/spartrack3d/",
+        "https://github.com/mingqij/spartrack3d"
+      ],
+      "rootFiles": [
+        "static",
+        "index.html"
+      ]
+    },
+    "2612-50262": {
+      "checkedAt": "2027-01-02",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": "https://github.com/ZYT-AIM/ZYT-MoBoT-0.5",
+      "repositoryRole": "project-page",
+      "stars": null,
+      "note": "The paper lists this project page. The repository contains site assets and HTML only.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.50262",
+        "https://arxiv.org/pdf/2612.50262v1",
+        "https://zyt-aim.github.io/ZYT-MoBoT-0.5/",
+        "https://github.com/ZYT-AIM/ZYT-MoBoT-0.5"
+      ],
+      "rootFiles": [
+        "assets",
+        "index.html"
+      ]
+    },
+    "2611-36881": {
+      "checkedAt": "2027-01-02",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/2far2long-cmd/WorldOcc",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "The v2 repository includes the occupancy simulator, release files and examples. The authors also link a separate browser demo.",
+      "evidence": [
+        "https://arxiv.org/abs/2611.36881",
+        "https://arxiv.org/pdf/2611.36881v2",
+        "https://2far2long-cmd.github.io/page/",
+        "https://github.com/2far2long-cmd/WorldOcc",
+        "https://2far2long-cmd.github.io/WorldOcc-Drive/"
+      ],
+      "rootFiles": [
+        "LICENSES",
+        "docs",
+        "examples",
+        "release",
+        "tests",
+        "tools",
+        "worldocc",
+        "CHANGELOG.md",
+        "CITATION.cff",
+        "CONTRIBUTING.md"
+      ]
+    },
+    "2612-36250": {
+      "checkedAt": "2027-01-02",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/61a/DSCE-Net",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "The v2 paper links the repository with segmentation code, tests and checkpoints. No experiment was run.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.36250",
+        "https://arxiv.org/pdf/2612.36250v2",
+        "https://github.com/61a/DSCE-Net"
+      ],
+      "rootFiles": [
+        "checkpoints",
+        "dsce",
+        "results",
+        "tests",
+        "NOTICE.md",
+        "README.md",
+        "README.zh-CN.md",
+        "REPRODUCING.md",
+        "infer.py",
+        "prepare.py"
+      ]
+    },
+    "2611-34658": {
+      "checkedAt": "2027-01-02",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/BaoyunWang/FeaXDrive2",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Implementation files visible in the author-linked repository. No code was run.",
+      "evidence": [
+        "https://arxiv.org/abs/2611.34658",
+        "https://arxiv.org/pdf/2611.34658v1",
+        "https://github.com/BaoyunWang/FeaXDrive2"
+      ],
+      "rootFiles": [
+        "docs",
+        "examples",
+        "feaxdrive2",
+        "licenses",
+        "tests",
+        "LICENSE",
+        "NOTICE",
+        "README.md",
+        "pyproject.toml"
+      ]
+    },
+    "2611-26294": {
+      "checkedAt": "2027-01-02",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/empiric-earth/badas3",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Implementation files visible in the author-linked repository. No code was run.",
+      "evidence": [
+        "https://arxiv.org/abs/2611.26294",
+        "https://arxiv.org/pdf/2611.26294v1",
+        "https://github.com/empiric-earth/badas3"
+      ],
+      "rootFiles": [
+        "badas3",
+        "benchmarks",
+        "docs",
+        "examples",
+        "results",
+        "scripts",
+        "tests",
+        "CHANGELOG.md",
+        "CITATION.cff",
+        "CODE_OF_CONDUCT.md"
+      ]
+    },
+    "2611-05072": {
+      "checkedAt": "2027-01-02",
+      "codeStatus": "released",
+      "codeScope": "partial",
+      "repository": "https://github.com/Rupertail/RFWorld",
+      "repositoryRole": "partial-release",
+      "stars": null,
+      "note": "The author repository contains NAVSIM code. A complete Bench2Drive release was not verified.",
+      "evidence": [
+        "https://arxiv.org/abs/2611.05072",
+        "https://arxiv.org/pdf/2611.05072v1",
+        "https://github.com/Rupertail/RFWorld"
+      ],
+      "rootFiles": [
+        "assets",
+        "download",
+        "navsim",
+        "scripts",
+        "LICENSE",
+        "README.md",
+        "environment.yml",
+        "requirements.txt",
+        "setup.py"
+      ]
+    },
+    "2611-07912": {
+      "checkedAt": "2027-01-02",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/TUMFTM/GuidedWAM",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Implementation files visible in the author-linked repository. No code was run.",
+      "evidence": [
+        "https://arxiv.org/abs/2611.07912",
+        "https://arxiv.org/pdf/2611.07912v2",
+        "https://tumftm.github.io/GuidedWAM/",
+        "https://github.com/TUMFTM/GuidedWAM"
+      ],
+      "rootFiles": [
+        "configs",
+        "docs",
+        "envs",
+        "guidedwam",
+        "scripts",
+        "third_party",
+        "LICENSE",
+        "README.md",
+        "pyproject.toml"
+      ]
+    },
+    "2610-08640": {
+      "checkedAt": "2027-01-02",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": "https://github.com/JJingXie/riwanav-website",
+      "repositoryRole": "project-page",
+      "stars": null,
+      "note": "The repository README names the arXiv paper and hosts the project site and videos. No policy implementation was verified.",
+      "evidence": [
+        "https://arxiv.org/abs/2610.08640",
+        "https://arxiv.org/pdf/2610.08640v1",
+        "https://github.com/JJingXie/riwanav-website"
+      ],
+      "rootFiles": [
+        "assets",
+        "README.md",
+        "config.js",
+        "index.html",
+        "navigation-results.js",
+        "script.js",
+        "styles.css"
+      ]
+    },
+    "2612-03058": {
+      "checkedAt": "2027-01-02",
+      "codeStatus": "not-found",
+      "codeScope": null,
+      "repository": "https://github.com/kensukenk/CrashTransfer",
+      "repositoryRole": "project-page",
+      "stars": null,
+      "note": "This repository hosts the paper website, PDF and example videos. No simulator implementation was verified.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.03058",
+        "https://arxiv.org/pdf/2612.03058v2",
+        "https://kensukenk.github.io/CrashTransfer/",
+        "https://github.com/kensukenk/CrashTransfer"
+      ],
+      "rootFiles": [
+        "figures",
+        "posters",
+        "videos",
+        "CrashTransfer.pdf",
+        "README.md",
+        "index.html",
+        "script.js",
+        "style.css",
+        "videos.json"
+      ]
+    },
+    "2612-03708": {
+      "checkedAt": "2027-01-02",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/linghaiCTL/DriveForge",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "Implementation files visible in the author-linked repository. No code was run.",
+      "evidence": [
+        "https://arxiv.org/abs/2612.03708",
+        "https://arxiv.org/pdf/2612.03708v1",
+        "https://linghaictl.github.io/DriveForge/",
+        "https://github.com/linghaiCTL/DriveForge"
+      ],
+      "rootFiles": [
+        "assets",
+        "configs",
+        "driveforge",
+        "scripts",
+        "DATA.md",
+        "LICENSE",
+        "README.md",
+        "pyproject.toml",
+        "requirements.txt"
+      ]
+    },
+    "2604-16783": {
+      "checkedAt": "2027-01-02",
+      "codeStatus": "released",
+      "codeScope": null,
+      "repository": "https://github.com/SeungjinStevenKim/EdgeVTP",
+      "repositoryRole": "implementation",
+      "stars": null,
+      "note": "The manuscript and arXiv abstract link this repository. Models, training scripts and an inference package are visible. The author list follows the full byline on page 1.",
+      "evidence": [
+        "https://arxiv.org/abs/2604.16783",
+        "https://arxiv.org/pdf/2604.16783v1",
+        "https://github.com/SeungjinStevenKim/EdgeVTP",
+        "https://openaccess.thecvf.com/content/CVPR2026W/EVW/papers/Kim_EdgeVTP_Exploration_of_Latency-efficient_Trajectory_Prediction_for_Edge-based_Embedded_Vision_CVPRW_2026_paper.pdf"
+      ],
+      "rootFiles": [
+        "configs",
+        "docs/figures",
+        "experiments/vehicle",
+        "inference_package",
+        "models",
+        "scripts",
+        "utils",
+        "LICENSE",
+        "README.md",
+        "environment.yml"
+      ]
     }
   },
   "lastIncrementalUpdate": {
@@ -14956,6 +15470,37 @@
       "updated": [],
       "scope": "New primary sources and archive transfers. Repository status assessed separately from implementation availability.",
       "discoveryAudit": "data/daily-discovery-audit-2027-01-01.json"
+    },
+    {
+      "checkedAt": "2027-01-02",
+      "added": [
+        "2612-49521",
+        "2612-50522",
+        "2612-50580",
+        "2612-50734",
+        "2612-49912",
+        "2612-50937",
+        "2604-01259",
+        "2612-49943",
+        "2609-08914",
+        "2612-01257",
+        "2612-50262",
+        "2604-16783"
+      ],
+      "promoted": [
+        "2611-36881",
+        "2612-36250",
+        "2611-34658",
+        "2611-26294",
+        "2611-05072",
+        "2611-07912",
+        "2610-08640",
+        "2612-03058",
+        "2612-03708"
+      ],
+      "updated": [],
+      "scope": "New primary sources and archive transfers. Repository status assessed separately from implementation availability.",
+      "discoveryAudit": "data/daily-discovery-audit-2027-01-02.json"
     }
   ],
   "catalogPolicy": {
